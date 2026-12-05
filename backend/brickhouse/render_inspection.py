@@ -171,7 +171,7 @@ def _png(image: np.ndarray) -> bytes:
             + chunk(b"IDAT", zlib.compress(rows, level=6)) + chunk(b"IEND", b""))
 
 
-def _render(objects, camera, digest, width, height):
+def _render(objects, camera, digest, width, height, *, include_pixels=False):
     basis = _camera_basis(camera)
     labels = np.zeros((height, width), dtype=np.int32)
     depth = np.full((height, width), np.inf)
@@ -204,7 +204,9 @@ def _render(objects, camera, digest, width, height):
             distances = (float(z.min()), float(z.max()))
         metrics.append(ObjectPixels(obj.object_id, projected_count, len(xx), bounds, distances))
     mask_hash = hashlib.sha256(labels.astype("<i4", copy=False).tobytes()).hexdigest()
-    return RenderedView(camera, digest, _png(palette[labels]), tuple(metrics), width, height, mask_hash)
+    rgb = palette[labels]
+    rendered = RenderedView(camera, digest, _png(rgb), tuple(metrics), width, height, mask_hash)
+    return (rendered, rgb, labels) if include_pixels else rendered
 
 
 def render_views(objects: Iterable[MeshObject], cameras: Iterable[Camera], *,
