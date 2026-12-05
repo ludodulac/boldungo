@@ -33,6 +33,7 @@ def test_real_photos_leave_weakly_supported_functions_open():
     by_id = {row["object_id"]: row for row in report["objects"]}
     assert report["photographic_status"] == "not_certified"
     assert report["structural_certification"] is False
+    assert {q["subject_observation_ids"][0] for q in report["suggested_questions"]} == set(by_id)
     for object_id in ("front-opening-6", "right-opening-3"):
         row = by_id[object_id]
         assert row["selected_role"] is None

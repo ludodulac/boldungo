@@ -64,6 +64,10 @@ def test_platform_support_does_not_discriminate_uses():
     assert result["selected_role"] is None
     assert result["decision_reason"]=="observations_do_not_break_tie"
     assert len({h["support_score"] for h in result["hypotheses"]})==1
+    with_use=dossier("raised_platform","walkable_outdoor_area")
+    clues=with_use["objects"][0]["clues"]
+    clues.append({**clues[0],"id":"grade","clue_key":"built_on_grade"})
+    assert reason_about_objects(with_use)["objects"][0]["selected_role"]=="terrace"
 
 
 def test_evidence_without_role_or_with_tie_does_not_generate_geometry():

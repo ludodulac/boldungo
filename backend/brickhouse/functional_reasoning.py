@@ -142,9 +142,16 @@ def reason_about_objects(evidence: FunctionalEvidence | dict):
     if not isinstance(evidence, FunctionalEvidence):
         evidence = FunctionalEvidence.model_validate(evidence)
     objects = [_rank_object(obj) for obj in evidence.objects]
-    questions = [q for obj in objects for q in obj["open_questions"]]
-    impact_order = [x.value for x in QuestionImpact]
-    questions.sort(key=lambda q: (-impact_order.index(q["impact"]),q["id"]))
+    # At equal impact, prefer one question per object before a second one
+    # for the same object. Otherwise alphabetical IDs can crowd out whole
+    # portions of a building (for example all questions about a staircase).
+    ordered_objects = sorted(objects, key=lambda o: o["object_id"])
+    questions = []
+    for impact in reversed(list(QuestionImpact)):
+        groups = [[q for q in o["open_questions"] if q["impact"] == impact.value]
+                  for o in ordered_objects]
+        for position in range(max(map(len,groups), default=0)):
+            questions.extend(g[position] for g in groups if position < len(g))
     return {"schema_version":"boldungo.functional-report.v1", "source":evidence.source,
             "photo_count":evidence.photo_count, "objects":objects,
             "suggested_questions":questions[:5],
