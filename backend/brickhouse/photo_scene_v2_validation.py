@@ -2,7 +2,7 @@
 import math
 
 def number(x):
-    return type(x) in (int, float) and math.isfinite(x)
+    return abs(x) <= 1e6 if type(x) is int else type(x) is float and math.isfinite(x) and abs(x) <= 1e6
 
 def validate_geometry(scene, manifest, tolerance=0.02):
     issues = []
@@ -51,7 +51,7 @@ def validate_geometry(scene, manifest, tolerance=0.02):
         ident = register(stair, "stair_id")
         a,b,r,h = (stair.get(k) for k in ("from_z_m","to_z_m","total_rise_m","step_rise_m"))
         counts = [f.get("steps") for f in stair.get("flights", [])]
-        if not all(number(v) for v in (a,b,r,h)) or not counts or not all(type(n) is int and n>0 for n in counts):
+        if not all(number(v) for v in (a,b,r,h)) or not counts or not all(type(n) is int and 0<n<=10000 for n in counts):
             fail("STAIR_UNRESOLVED", ident)
         elif r<=0 or h<=0 or abs(abs(b-a)-r)>tolerance or abs(sum(counts)*h-r)>tolerance:
             fail("STAIR_RISE", ident)

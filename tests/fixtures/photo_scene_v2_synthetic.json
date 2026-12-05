@@ -1,0 +1,86 @@
+{
+  "schema_version": "boldungo.scene.v2",
+  "units": "meters",
+  "building": {
+    "footprint": {
+      "width_m": 6,
+      "depth_m": 8
+    },
+    "levels": [
+      {
+        "level_id": "L",
+        "floor_z_m": 0,
+        "height_m": 3
+      }
+    ],
+    "roof": {
+      "type": "GABLE",
+      "ridge_direction": "X",
+      "pitch_deg": 45
+    }
+  },
+  "facades": [
+    {
+      "facade_id": "wall",
+      "side": "FRONT",
+      "width_m": 6,
+      "ground_z_m": 0,
+      "openings": [
+        {
+          "opening_id": "door",
+          "level_id": "L",
+          "type": "DOOR",
+          "x_m": 1,
+          "width_m": 1,
+          "height_m": 2,
+          "sill_above_floor_m": 1
+        }
+      ]
+    }
+  ],
+  "platforms": [
+    {
+      "platform_id": "deck",
+      "attached_facade": "wall",
+      "top_z_m": 1,
+      "thickness_m": 0.2,
+      "footprint": {
+        "x_min_m": 0,
+        "x_max_m": 3,
+        "y_min_m": -2,
+        "y_max_m": 0
+      },
+      "supports": [
+        {
+          "x_m": 0.5,
+          "y_m": -1.8
+        }
+      ],
+      "access_refs": [
+        "stair"
+      ]
+    }
+  ],
+  "stairs": [
+    {
+      "stair_id": "stair",
+      "attached_facade": "wall",
+      "from_z_m": 0,
+      "to_z_m": 1,
+      "total_rise_m": 1,
+      "step_rise_m": 0.2,
+      "step_run_m": 0.2,
+      "width_m": 0.9,
+      "serves": "deck",
+      "provenance": "INFERRED",
+      "flights": [
+        {
+          "steps": 5,
+          "direction": "+y",
+          "start_x_m": 1,
+          "start_y_m": -3
+        }
+      ]
+    }
+  ]
+}
