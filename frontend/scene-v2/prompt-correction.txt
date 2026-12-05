@@ -12,6 +12,7 @@ Pour chaque paire photo/rendu, vérifie dans cet ordre :
   3. Proportions : taille relative de chaque élément par rapport à la façade ou à un élément voisin dans le même plan (fenêtre vs façade, terrasse vs façade, hauteur de l'escalier vs étage).
   4. Topologie : l'escalier relie-t-il bien le sol à l'élément desservi, avec le bon nombre de volées, de marches et de changements de direction ? La plateforme est-elle posée à la bonne hauteur ? L'espace sous la plateforme est-il ouvert ou fermé comme sur la photo ?
   5. Toiture, cheminées et volumes annexes.
+Avant toute correction, distingue erreur de caméra et erreur de géométrie à partir des ancres communes. Si la caméra est insuffisamment alignée, signale le problème dans remaining_issues et ne modifie pas la géométrie sur cette seule base. Ne modifie jamais une mesure confirmée par le propriétaire.
 Exprime chaque écart en rapport mesurable (« la terrasse fait environ 55 % de la largeur de façade sur la photo, 20 % dans le rendu ») et traduis-le en nouvelle valeur en mètres, avec l'échelle de la scène.
 
 RÈGLES
@@ -19,7 +20,7 @@ RÈGLES
 - Une correction conserve le même schéma boldungo.scene.v2 et les mêmes identifiants.
 - Chaque correction cite les photo_refs et donne la nouvelle valeur ; une zone non visible n'est pas corrigée.
 - Si deux photos donnent des corrections contradictoires, garde la valeur la mieux soutenue (vue frontale, perpendiculaire au plan concerné) et signale le conflit.
-- Arrête la boucle quand l'écart maximal restant est faible.
+- Ne déclare converged=true que si chaque vue a une caméra suffisamment alignée, que les écarts mesurés sont sous des seuils explicites fournis par le logiciel et qu'aucune contradiction topologique ni régression n'est présente. Sans ces preuves, converged=false.
 
 SORTIE
 Réponds uniquement avec un objet JSON valide :
