@@ -179,3 +179,19 @@ escalier provisoire, sans forcer le rôle des quatre autres objets.
 Prochaine mission : annoter les vrais seuils et jonctions, distinguer les
 appuis et continuités des simples contacts, puis étendre le catalogue et
 calibrer les vues sur un jeu de contrôle. Aucun déploiement.
+
+## 2026-12-05 : enquête autonome et correction de profil en 3D
+
+[Résultats et commandes](docs/autonomous-photo-investigation.md). Le
+prototype recherche de nouveaux indices dans les photos lorsqu'une question
+fonctionnelle reste ouverte. Les propositions externes restent non vérifiées.
+En local, il remplace visiblement une rampe par des marches dans un
+bâtiment de contrôle : 207 pixels d'écart de silhouette éliminés sur la vue
+réservée. La pente de contrôle n'est pas modifiée et une contradiction
+sur la vue réservée bloque la substitution.
+
+Sur les cinq originaux, un audit sans annotation ne trouve qu'une paire
+candidate et aucune piste cohérente sur trois vues. Les poses et l'échelle
+restent inconnues. Prochaine mission : correspondances robustes aux grands
+écarts d'angle et calibration revue sur des points indépendants. Scène de
+référence inchangée, pas de fusion ni déploiement.
