@@ -111,3 +111,10 @@ body.construction-mode #viewer{position:absolute;inset:96px 0 70px;width:100%;he
 .model-kind-status[data-kind="visual"]{background:#3d2917;border-color:#f6bd60;color:#fff0ce}
 .model-kind-status[data-kind="lego"]{background:#132d40;border-color:#74d5fa;color:#e6f7ff}
 .model-kind-status[data-kind="other"]{background:#292d3a;border-color:#9da8c0}
+
+/* The comparison page repeats the photo and scene notes outside the embedded view. */
+body.architecture-comparison-embed .app-shell { display: block; min-height: 100dvh; }
+body.architecture-comparison-embed .panel,
+body.architecture-comparison-embed .viewer-hint,
+body.architecture-comparison-embed .site-nav-root { display: none !important; }
+body.architecture-comparison-embed .viewer-wrap { position: relative; top: auto; height: 100dvh; min-height: 100dvh; }

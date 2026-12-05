@@ -12,6 +12,27 @@ const rearButton = document.querySelector('#view-rear');
 const leftButton = document.querySelector('#view-left');
 const rightButton = document.querySelector('#view-right');
 const localSceneInput = document.querySelector('#scene-json-local');
+const viewerParams = new URLSearchParams(location.search);
+const comparisonMode = viewerParams.get('mode') === 'photo-comparison';
+document.body.classList.toggle('architecture-comparison-embed', comparisonMode);
+let comparisonSourceHash = null;
+const comparisonCameras = Object.freeze({
+  front: [0, 0, 1], rear: [0, 0, -1], left: [-1, 0, 0], right: [1, 0, 0],
+  'left-oblique': [-1, 0.1, -0.5], perspective: [0.9, 0.7, 1.1],
+});
+
+function comparisonStatus(report) {
+  // Display a falsifiable observation in the iframe and in its same-origin parent.
+  if (!comparisonMode) return;
+  document.documentElement.dataset.comparisonStatus = report.status;
+  if (window.parent !== window) {
+    window.parent.postMessage({ type: 'boldungo-architecture-comparison', request: viewerParams.get('request'), ...report }, location.origin);
+  }
+}
+async function sha256(bytes) {
+  return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes)),
+    byte => byte.toString(16).padStart(2, '0')).join('');
+}
 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x101827);
@@ -314,9 +335,9 @@ function modelFrame() {
 function frame(view = 'perspective') {
   const info = modelFrame(); if (!info) return;
   const d = Math.max(info.size.x, info.size.y, info.size.z, 1) * 1.9;
-  const directions = { front: new THREE.Vector3(0, 0, 1), rear: new THREE.Vector3(0, 0, -1), left: new THREE.Vector3(-1, 0, 0), right: new THREE.Vector3(1, 0, 0), perspective: new THREE.Vector3(0.9, 0.7, 1.1) };
+  const direction = new THREE.Vector3(...comparisonCameras[view]);
   controls.target.copy(info.center);
-  camera.position.copy(info.center).addScaledVector(directions[view].normalize(), d);
+  camera.position.copy(info.center).addScaledVector(direction.normalize(), d);
   camera.lookAt(info.center); controls.update();
 }
 
@@ -334,6 +355,22 @@ function isArchitecturalScene(candidate) {
 async function loadScene() {
   const params = new URLSearchParams(window.location.search);
   const localOnly = params.get('mode') === 'local';
+  if (comparisonMode) {
+    const sourcePath = params.get('scene'), expected = params.get('sha256');
+    if (!sourcePath || !/^[a-f0-9]{64}$/.test(expected ?? '')) {
+      throw new Error('Une scène figée et son empreinte sont requises pour la comparaison.');
+    }
+    const source = new URL(sourcePath, location.href);
+    if (source.origin !== location.origin) throw new Error('La scène doit provenir de la même origine.');
+    const response = await fetch(source, { mode: 'same-origin' });
+    if (!response.ok) throw new Error(`Scène de comparaison indisponible (${response.status}).`);
+    const bytes = await response.arrayBuffer();
+    comparisonSourceHash = await sha256(bytes);
+    if (comparisonSourceHash !== expected) throw new Error('Empreinte de scène inattendue : rendu refusé.');
+    const candidate = JSON.parse(new TextDecoder().decode(bytes));
+    if (!isArchitecturalScene(candidate)) throw new Error('La scène de comparaison doit être une ArchitecturalScene v0.2.');
+    return candidate;
+  }
   if (localOnly) {
     try {
       const raw = localStorage.getItem('brickhouse.localArchitecturalScene');
@@ -378,13 +415,46 @@ if (!currentScene) {
       ? 'Mode local : choisissez « Ouvrir un JSON local » pour afficher votre scène. Aucune ancienne référence n’est chargée.'
       : 'Aucune ArchitecturalScene disponible. Revenez au parcours Photos et validez d’abord la reconstruction.';
   }
+  comparisonStatus({ status: 'error', detail: messageEl.textContent });
 } else {
-  renderVolumes(); renderOpenings(); renderPlatforms(); renderPartialWallSegments(); renderStairs(); renderTerrain(); renderRoofs(); updateSummary(); frame();
+  const requested = viewerParams.get('view');
+  const view = comparisonMode && Object.hasOwn(comparisonCameras, requested) ? requested : 'perspective';
+  renderVolumes(); renderOpenings(); renderPlatforms(); renderPartialWallSegments(); renderStairs(); renderTerrain(); renderRoofs(); updateSummary(); frame(view);
   const exteriorCount = (currentScene.platforms?.length ?? 0) + (currentScene.partial_wall_segments?.length ?? 0) + (currentScene.stairs?.length ?? 0);
   const baseMessage = exteriorCount
     ? `Aperçu architectural chargé, avec ${exteriorCount} élément(s) extérieur(s) métriquement défini(s). Les détails non mesurés ne sont pas inventés.`
     : 'Aperçu architectural chargé. Cette vue ne remplace pas la validation nécessaire avant la construction LEGO.';
   messageEl.textContent = [baseMessage, ...terrainNotes].join(' ');
+  if (comparisonMode) {
+    let meshes = 0, triangles = 0;
+    const geometryRevision = [];
+    group.updateMatrixWorld(true);
+    group.traverse(object => {
+      if (!object.isMesh) return;
+      meshes += 1;
+      const geometry = object.geometry, positions = geometry.getAttribute('position');
+      triangles += (geometry.index?.count ?? positions.count) / 3;
+      geometryRevision.push({
+        vertices: Array.from(positions.array), indices: geometry.index ? Array.from(geometry.index.array) : null,
+        world: object.matrixWorld.toArray(), // independent of camera or viewport
+      });
+    });
+    const geometrySha256 = await sha256(new TextEncoder().encode(JSON.stringify(geometryRevision)));
+    // Report only after actual GPU draw, not just successful JSON decoding.
+    resize();
+    renderer.render(scene, camera);
+    comparisonStatus({
+      status: meshes ? 'rendered' : 'error', detail: meshes ? '' : 'Aucun maillage architectural.',
+      sceneId: currentScene.id, sceneSha256: comparisonSourceHash, geometrySha256, view, meshes, triangles,
+      drawCalls: renderer.info.render.calls,
+      cameraPosition: camera.position.toArray(), cameraTarget: controls.target.toArray(),
+      sourceNotes: currentScene.notes ?? '', roofNote: roofNote.textContent, terrainNotes,
+      // These classes are preserved in Scene v0.2 but not drawn by this viewer.
+      omittedClasses: Object.fromEntries(['chimneys', 'equipment', 'visibility', 'relations']
+        .map(name => [name, currentScene[name]?.length ?? 0]).filter(([, count]) => count)),
+      volumes: (currentScene.volumes ?? []).map(({ id, width, depth, height }) => ({ id, width, depth, height })),
+    });
+  }
 }
 
 resetButton.addEventListener('click', () => frame('perspective'));

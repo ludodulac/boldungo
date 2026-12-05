@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #172033; background: #f3f5f8; font: 1rem/1.5 system-ui, sans-serif; }
+main { width: min(96%, 80rem); margin: 1rem auto 3rem; }
+.eyebrow { color: #375875; }
+h1 { margin-block: .2em; }
+#view-buttons { display: flex; flex-wrap: wrap; gap: .45rem; }
+button { border: 1px solid #536a85; padding: .55rem .75rem; background: white; border-radius: .4rem; color: inherit; font: inherit; cursor: pointer; }
+button[aria-pressed=true] { color: white; border-color: #203d59; background: #203d59; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+figure { margin: 0; background: white; border: 1px solid #ccd3de; border-radius: .5rem; overflow: hidden; }
+figure img, figure iframe { display: block; width: 100%; height: clamp(17rem, 50vh, 37rem); border: 0; background: #101827; }
+figure img[hidden] { display: none; }
+figure img { object-fit: contain; }
+figcaption, dl { padding: .6rem .8rem; }
+dt { font-weight: bold; }
+dd { margin: 0 0 .7rem; overflow-wrap: anywhere; }
+@media (max-width: 720px) { .pair { grid-template-columns: 1fr; } }

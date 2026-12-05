@@ -1,0 +1,18 @@
+{
+  "schema_version": "boldungo-photo-comparison-0.1",
+  "photo_manifest": "./manifest.json",
+  "scene": {
+    "path": "./materialized-scene-v0.2.json",
+    "sha256": "07fc2318c5055cfd4d8a25150704e3ed0c0d7ae15689ec6d8724296f9fe05e90"
+  },
+  "views": [
+    {"photo_index": 1, "preset": "front", "label": "Avant", "capture_id": "FRONT_001"},
+    {"photo_index": 2, "preset": "right", "label": "Droite", "capture_id": "RIGHT_001"},
+    {"photo_index": 3, "preset": "left", "label": "Gauche", "capture_id": "LEFT_001"},
+    {"photo_index": 4, "preset": "left-oblique", "label": "Gauche, vue oblique indicative", "capture_id": "LEFT_002"},
+    {"photo_index": 5, "preset": "rear", "label": "Arrière", "capture_id": "REAR_001"}
+  ],
+  "reference_measurements": [
+    {"volume_id": "volume_main", "axis": "width", "metres": 9.3, "label": "Largeur de façade communiquée séparément (dossier scene-v2-test)"}
+  ]
+}

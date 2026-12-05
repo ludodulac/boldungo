@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOLDÜNGO · Comparaison photo / architecture</title>
+  <link rel="stylesheet" href="./architecture-photo-comparison.css">
+  <script type="module" src="./architecture-photo-comparison.js"></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">BOLDÜNGO · Reconstruction expérimentale</p>
+    <h1>Une scène 3D, cinq photos</h1>
+    <p>Les caméras 3D sont orientées à titre de comparaison ; ce ne sont pas les caméras calibrées des photos. Les vues changent, le bâtiment reste la même scène. Il ne s’agit ni d’une validation de fidélité ni d’un modèle LEGO.</p>
+    <nav id="view-buttons" aria-label="Choisir une photo"></nav>
+    <p id="comparison-status" role="status">Chargement…</p>
+    <div class="pair">
+      <figure><img id="photo" alt="" hidden><figcaption id="photo-caption">Photo originale</figcaption></figure>
+      <figure><iframe id="scene-view" title="Scène architecturale 3D : faire glisser pour tourner"></iframe><figcaption id="scene-caption">Aperçu 3D, sans LEGO</figcaption></figure>
+    </div>
+    <section aria-labelledby="evidence-heading">
+      <h2 id="evidence-heading">Ce que cette comparaison permet de dire</h2>
+      <dl id="evidence"></dl>
+    </section>
+  </main>
+</body>
+</html>
