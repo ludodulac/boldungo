@@ -10,7 +10,7 @@ import httpx
 from pydantic import ValidationError
 
 from .models import PhotoAnalysisResult
-from .openai_provider import MAX_VISION_PHOTOS, PhotoInput, SYSTEM_PROMPT
+from .openai_provider import MAX_VISION_PHOTOS, PhotoInput, photo_analysis_system_prompt
 
 MAX_GEMINI_INLINE_RAW_BYTES = 14 * 1024 * 1024
 
@@ -109,7 +109,7 @@ def analyze_building_photos_gemini(
     parts.append({"text": _prompt(user_notes, known_front_width_m, len(photos))})
     schema = PhotoAnalysisResult.model_json_schema()
     generation = {"responseMimeType": "application/json", "responseJsonSchema": schema}
-    body = {"system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]}, "contents": [{"role": "user", "parts": parts}], "generationConfig": generation}
+    body = {"system_instruction": {"parts": [{"text": photo_analysis_system_prompt()}]}, "contents": [{"role": "user", "parts": parts}], "generationConfig": generation}
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{selected_model}:generateContent"
     owns_client = client is None
     http = client or httpx.Client(timeout=90.0)
@@ -118,7 +118,7 @@ def analyze_building_photos_gemini(
         try:
             return _validate_result(text)
         except (json.JSONDecodeError, ValidationError, ValueError) as first_error:
-            repair_body = {"system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]}, "contents": [{"role": "user", "parts": [{"text": _repair_prompt(text, first_error)}]}], "generationConfig": generation}
+            repair_body = {"system_instruction": {"parts": [{"text": photo_analysis_system_prompt()}]}, "contents": [{"role": "user", "parts": [{"text": _repair_prompt(text, first_error)}]}], "generationConfig": generation}
             repaired = _post_json(http, url, key, repair_body)
             try:
                 return _validate_result(repaired)

@@ -21,6 +21,10 @@ Utilise les labels du manifest pour l'orientation. Si une photo semble contredir
 Un même objet vu sur plusieurs photos ne doit apparaître qu'UNE fois dans la scène. Pour décider que deux occurrences sont le même objet, utilise : ancres communes, ordre relatif stable, continuité structurelle à un angle de bâtiment, détail de forme, déclaration de l'utilisateur. Ne fusionne pas sur simple ressemblance. Si le doute persiste, conserve les occurrences comme hypothèses dans assumptions sans créer deux objets physiques certains.
 Distingue le bâtiment cible des bâtiments mitoyens ou voisins : les voisins vont dans "context_objects" et ne sont jamais construits.
 
+RAISONNEMENT FONCTIONNEL (avant d'attribuer des dimensions)
+Pour chaque objet, compare plusieurs usages compatibles avec son apparence. Un rectangle peut être une fenêtre, un coffret, une ventilation ou une porte : cherche un vitrage qui éclaire un local, un fond de niche, un conduit d’air ou un seuil de passage. Un escalier peut être confondu avec une rampe ou un palier : vérifie le départ, l’arrivée, les marches, les virages, les appuis et les protections visibles. Une surface portée n’est pas à elle seule une terrasse ; vérifie les accès, l’usage, les connexions et le parcours de charge.
+Passe en revue chaque photo, y compris les vues non concluantes. Cherche un indice positif qui contredit chaque hypothèse ; une zone hors champ ou cachée ne réfute rien. Choisis l'hypothèse provisoire la mieux étayée si elle se distingue des autres. Sinon conserve les alternatives. Note les indices, contradictions et relations non vérifiées dans les champs assumptions, consistency_issues, photo_refs et questions existants ; n’ajoute pas de mesure ou de champ pour combler les inconnues.
+
 ÉTAPE 3 — ÉCHELLE
 1. Si le manifest donne une ou plusieurs dimensions réelles (ex. largeur de façade), c'est ton étalon : toutes les autres dimensions s'en déduisent par ratios mesurés sur les photos (en tenant compte de la perspective : compare des éléments situés dans le même plan de façade).
 2. Sans dimension donnée, utilise des repères standard et mets confidence = LOW :

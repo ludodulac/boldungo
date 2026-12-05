@@ -59,7 +59,7 @@ def _proposals(scene, manifest, report, tolerance):
 
 
 def run_inspection_loop(scene, manifest=None, *, tolerance=0.02, max_iterations=5,
-                        visual_check: VisualCheck | None = None):
+                        visual_check: VisualCheck | None = None, functional_review=None):
     if type(max_iterations) is not int or not 0<=max_iterations<=20:
         raise ValueError("max_iterations must be an integer between 0 and 20.")
     manifest = {} if manifest is None else manifest
@@ -73,7 +73,10 @@ def run_inspection_loop(scene, manifest=None, *, tolerance=0.02, max_iterations=
             visual = tuple(visual_check(deepcopy(model)))
             if any(not isinstance(f,Finding) for f in visual):
                 raise TypeError("visual_check must return Finding objects")
-        return set(geometric.findings) | set(visual)
+        functional = () if functional_review is None or any(
+            f.code == "INVALID_STRUCTURE" for f in geometric.findings
+        ) else tuple(functional_review.findings(model, geometry_findings=geometric.findings))
+        return set(geometric.findings) | set(visual) | set(functional)
 
     def serial(findings):
         return [asdict(item) for item in sorted(findings,key=lambda f: (f.severity,f.code,f.object_id,f.reason))]
@@ -92,6 +95,12 @@ def run_inspection_loop(scene, manifest=None, *, tolerance=0.02, max_iterations=
         accepted = False
         for patch in _proposals(candidate, manifest, found, tolerance):
             if patch in rejected:
+                continue
+            if functional_review is not None and not functional_review.permits_patch(patch,candidate):
+                history.append({"patch":asdict(patch),"accepted":False,
+                                "reason":"functional_role_not_supported",
+                                "before_sha256":scene_digest(candidate),"resolved":[],"introduced":[]})
+                rejected.add(patch)
                 continue
             trial = deepcopy(candidate)
             trial["stairs"][patch.index][patch.field] = patch.after
@@ -119,6 +128,10 @@ def run_inspection_loop(scene, manifest=None, *, tolerance=0.02, max_iterations=
             "initial_findings":serial(first),"remaining_findings":serial(found),
             "iterations":history,"stop_reason":stop,"final_sha256":scene_digest(candidate),
             "visual_check":"provided" if visual_check else "not_run",
+            **({"functional_reasoning":functional_review.report,
+                "functional_checks":functional_review.inspect(candidate)
+                if not any(f.code=="INVALID_STRUCTURE" for f in found) else {}}
+               if functional_review is not None else {}),
             "photographic_status":"not_certified",
             "geometry_status":"contradicted" if any(f.severity=="error" for f in found) else
                 "unresolved" if found else "consistent_within_checks",
@@ -130,6 +143,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("scene",type=Path)
     parser.add_argument("--manifest",type=Path)
+    parser.add_argument("--functional-evidence",type=Path,help="Reviewed per-photo clues and visibility.")
     parser.add_argument("--output",type=Path,required=True)
     parser.add_argument("--max-iterations",type=int,default=5)
     parser.add_argument("--visual-output",type=Path,help="Render and inspect five views of the diagnostic mesh.")
@@ -141,9 +155,14 @@ def main():
     if opts.visual_output:
         from .photo_scene_v2_render import ModelRenderCheck
         visual=ModelRenderCheck(scene)
+    functional=None
+    if opts.functional_evidence:
+        from .functional_reasoning import FunctionalSceneReview
+        functional=FunctionalSceneReview(read(opts.functional_evidence))
     result=run_inspection_loop(scene,read(opts.manifest) if opts.manifest else None,
-                               max_iterations=opts.max_iterations,visual_check=visual)
-    if opts.output.resolve() in {p.resolve() for p in (opts.scene,opts.manifest) if p}:
+                               max_iterations=opts.max_iterations,visual_check=visual,
+                               functional_review=functional)
+    if opts.output.resolve() in {p.resolve() for p in (opts.scene,opts.manifest,opts.functional_evidence) if p}:
         parser.error("The result must not overwrite scene or measurement inputs.")
     if visual:
         visual(result["scene"])  # Report the accepted scene, never the last rejected candidate.

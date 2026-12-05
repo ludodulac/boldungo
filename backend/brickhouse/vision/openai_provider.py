@@ -75,6 +75,30 @@ The downstream BrickHouse compatibility layer decides whether the current LEGO e
 """
 
 
+def photo_analysis_system_prompt() -> str:
+    """Attach the same functional knowledge to both existing vision providers."""
+    from brickhouse.functional_knowledge import FUNCTIONAL_CATALOG
+
+    groups = []
+    for family, options in FUNCTIONAL_CATALOG.items():
+        lines = []
+        for h in options:
+            support = ", ".join(c.key for c in h.supporting_clues)
+            exclusions = ", ".join(c.key for c in h.excluding_clues)
+            lines.append(f"{h.key} ({h.function}): seek {support}; distinguish from {exclusions}")
+        groups.append(f"{family}: " + "; ".join(lines))
+    return SYSTEM_PROMPT + (
+        "\nFunctional investigation before geometry:\n"
+        "For each observed object maintain competing functional hypotheses in the existing multiview workspace. "
+        "Check the five or other supplied views for named differentiating features, positive contradictions and occlusions. "
+        "A named role is a proposal, not observation. Do not select by shape alone or count repeated views as independent votes. "
+        "Record candidate access/support/threshold/air-path relations separately from measured dimensions. "
+        "Do not give a surface a load path just because a support is nearby or make up a hidden junction to complete it. "
+        "Keep unresolvable alternatives and ask for the observation that would distinguish them. "
+        "Use the existing response fields; do not extend the schema or change known observations.\n" + "\n".join(groups)
+    )
+
+
 def _data_url(photo: PhotoInput) -> str:
     encoded = base64.b64encode(photo.content).decode("ascii")
     return f"data:{photo.media_type};base64,{encoded}"
@@ -120,7 +144,7 @@ def analyze_building_photos(
     api = client or OpenAI()
     response = api.responses.create(
         model=model or os.getenv("OPENAI_VISION_MODEL", "gpt-5"),
-        instructions=SYSTEM_PROMPT,
+        instructions=photo_analysis_system_prompt(),
         input=[{"role": "user", "content": content}],
         text={
             "format": {

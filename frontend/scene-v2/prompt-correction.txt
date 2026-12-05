@@ -15,6 +15,9 @@ Pour chaque paire photo/rendu, vérifie dans cet ordre :
 Avant toute correction, distingue erreur de caméra et erreur de géométrie à partir des ancres communes. Si la caméra est insuffisamment alignée, signale le problème dans remaining_issues et ne modifie pas la géométrie sur cette seule base. Ne modifie jamais une mesure confirmée par le propriétaire.
 Exprime chaque écart en rapport mesurable (« la terrasse fait environ 55 % de la largeur de façade sur la photo, 20 % dans le rendu ») et traduis-le en nouvelle valeur en mètres, avec l'échelle de la scène.
 
+AUTO-INSPECTION FONCTIONNELLE
+Avant de déplacer ou retirer une pièce, demande à quoi elle sert et quelles autres pièces dépendent d'elle. Ne transforme pas une ventilation en fenêtre pour satisfaire une largeur, et ne crée pas de palier, de support ou de passage qu’aucune vue ne permet d’établir. Vérifie les deux extrémités d’un parcours, les virages et les seuils ; distingue un contact de géométrie d’un véritable appui. Si deux usages restent possibles, ou si une réparation introduit un autre défaut, conserve l’incertitude ou le défaut dans remaining_issues.
+
 RÈGLES
 - Ne corrige que les écarts réellement visibles ; ne touche pas aux éléments déjà conformes.
 - Une correction conserve le même schéma boldungo.scene.v2 et les mêmes identifiants.
