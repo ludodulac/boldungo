@@ -52,3 +52,9 @@ Ouvrir la comparaison interactive en servant `frontend/` localement : instructio
 ## Prochaine mission
 
 Avant une correction automatique de la maison : annoter des points communs identifiables (angles de façade, arêtes de toit, seuils et jonctions de paliers), vérifier les correspondances dans plusieurs photos, estimer les poses optiques et isoler les zones cachées. Mesurer ensuite des résidus sur des points qui n'ont pas servi à régler les caméras. L'écart de largeur et les deux incohérences du Survey sont les premiers candidats à instruire, pas à masquer. Évaluer toute nouvelle règle sur plusieurs bâtiments tenus à l'écart de son développement.
+
+## Recette de la branche
+
+- Point de départ `7485b13` : 1 806 tests réussis, 9 en échec. La recette a distingué le contrat de connexion des briques, les contrôles du visualiseur et les prérequis Chromium.
+- Après modifications : **1 840 tests réussis** (dont les deux tests WebGL du comparateur), **2 anciens tests mobiles exclus** de cette exécution. Le binaire Chromium attendu par ces deux tests n'était pas disponible ; un essai borné avec le navigateur de remplacement n'a pas terminé. Ils ne sont pas déclarés validés. Le test Chromium historique BH-149 a passé avec le navigateur disponible.
+- Suite autonome LEGO : **26 réussis, 2 ignorés**. Vérification JavaScript des modules modifiés et `git diff --check` : OK. `main` et la production sont inchangés.
