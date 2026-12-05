@@ -18,7 +18,7 @@ Pour chaque photo : quelle façade ou quel côté est visible (face, droite, arr
 Utilise les labels du manifest pour l'orientation. Si une photo semble contredire son label, signale-le dans "assumptions" sans la renommer.
 
 ÉTAPE 2 — RACCORD ENTRE PHOTOS
-Un même objet vu sur plusieurs photos ne doit apparaître qu'UNE fois dans la scène. Pour décider que deux occurrences sont le même objet, utilise : ancres communes, ordre relatif stable, continuité structurelle à un angle de bâtiment, détail de forme, déclaration de l'utilisateur. Ne fusionne pas sur simple ressemblance. Si le doute persiste, garde les deux et note-le.
+Un même objet vu sur plusieurs photos ne doit apparaître qu'UNE fois dans la scène. Pour décider que deux occurrences sont le même objet, utilise : ancres communes, ordre relatif stable, continuité structurelle à un angle de bâtiment, détail de forme, déclaration de l'utilisateur. Ne fusionne pas sur simple ressemblance. Si le doute persiste, conserve les occurrences comme hypothèses dans assumptions sans créer deux objets physiques certains.
 Distingue le bâtiment cible des bâtiments mitoyens ou voisins : les voisins vont dans "context_objects" et ne sont jamais construits.
 
 ÉTAPE 3 — ÉCHELLE
@@ -63,7 +63,7 @@ Dimensionne la plateforme par ratios avec des éléments voisins visibles dans l
 Murets, murs de soutènement, annexes, auvents, clôtures, portails, arbres ou végétation seulement s'ils jouent un rôle structurel ou touchent le bâtiment. Le mobilier, les plantes en pot et les objets mobiles sont ignorés (ou listés dans context_objects).
 
 ÉTAPE 5 — ZONES CACHÉES
-Complète une zone non visible avec la valeur la plus probable (standard, symétrie, continuité), toujours avec provenance INFERRED et confidence LOW, et note-la dans "assumptions". Ne complète jamais une zone visible de façon contraire à ce que montrent les photos.
+Ne crée aucun objet caché sans preuve. Si une dimension est indispensable au rendu provisoire, utilise une hypothèse INFERRED de confiance LOW, documente son intervalle plausible et sa justification dans assumptions. Une hypothèse de rendu ne devient jamais un fait architectural. Ne complète jamais une zone visible de façon contraire à ce que montrent les photos.
 
 ÉTAPE 6 — AUTO-CONTRÔLE (obligatoire avant d'écrire le JSON)
   1. Chaque ouverture est dans les limites de sa façade et de son niveau.
