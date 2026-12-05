@@ -19,6 +19,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("scene",type=Path)
     parser.add_argument("survey",type=Path)
+    parser.add_argument("--functional-evidence",type=Path,help="Report reviewed functional clues against the canonical model.")
     options=parser.parse_args()
     scene_raw=options.scene.read_bytes()
     survey_raw=options.survey.read_bytes()
@@ -30,7 +31,12 @@ def main():
     spatial=analyze_scene_spatial_relations(scene)
     fidelity=validate_scene_against_survey(survey,scene)
     bbox_pairs={tuple(sorted((p.subject_id,p.object_id))) for p in spatial.pairs if p.overlaps_3d is True}
+    functional={}
+    if options.functional_evidence:
+        from brickhouse.functional_reference_audit import audit_reference_functions
+        functional=audit_reference_functions(scene,json.loads(options.functional_evidence.read_text(encoding="utf-8")))
     print(json.dumps({
+        **functional,
         "scene_sha256":hashlib.sha256(scene_raw).hexdigest(),
         "survey_sha256":hashlib.sha256(survey_raw).hexdigest(),
         "photographic_status":"not_certified",

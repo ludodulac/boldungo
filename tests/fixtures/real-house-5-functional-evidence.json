@@ -1,0 +1,355 @@
+{
+  "schema_version": "boldungo.functional-evidence.v1",
+  "source": "curated",
+  "photo_count": 5,
+  "objects": [
+    {
+      "object_id": "front-opening-6",
+      "family": "opening",
+      "views": [
+        {
+          "photo_index": 1,
+          "subject_hint": "grande ouverture basse droite de façade avant",
+          "visibility": "visible",
+          "statement": "Deux panneaux vitrés dans un cadre ; la partie basse gauche du cadre rejoint visuellement le niveau extérieur. Végétation sur le bord droit."
+        },
+        {
+          "photo_index": 2,
+          "subject_hint": "façade latérale droite au coin avant",
+          "visibility": "non_visible",
+          "statement": "Le mur avant ne se trouve pas dans la vue utile."
+        },
+        {
+          "photo_index": 3,
+          "subject_hint": "vue de façade gauche",
+          "visibility": "non_visible",
+          "statement": "L’ouverture avant n’est pas montrée dans la vue utile."
+        },
+        {
+          "photo_index": 4,
+          "subject_hint": "vue rapprochée du complexe extérieur gauche",
+          "visibility": "non_visible",
+          "statement": "L’ouverture avant n’est pas montrée."
+        },
+        {
+          "photo_index": 5,
+          "subject_hint": "vue du côté gauche et arrière",
+          "visibility": "non_visible",
+          "statement": "L’ouverture avant n’est pas montrée."
+        }
+      ],
+      "clues": [
+        {
+          "id": "front-frame-glazed",
+          "photo_index": 1,
+          "status": "inferred",
+          "visibility": "visible",
+          "statement": "Les deux panneaux et leurs traverses sont visibles ; du vitrage est discernable dans le cadre.",
+          "clue_key": "daylight_glazing",
+          "region": {
+            "x0": 0.57,
+            "y0": 0.585,
+            "x1": 0.81,
+            "y1": 0.69
+          }
+        },
+        {
+          "id": "front-frame-threshold",
+          "photo_index": 1,
+          "status": "inferred",
+          "visibility": "visible",
+          "statement": "Le cadre descend à la base de la façade du côté gauche jusqu’au contact apparent avec l’accès extérieur.",
+          "clue_key": "walkthrough_threshold",
+          "region": {
+            "x0": 0.575,
+            "y0": 0.665,
+            "x1": 0.8,
+            "y1": 0.71
+          }
+        },
+        {
+          "id": "front-no-interior-view",
+          "photo_index": 1,
+          "status": "unknown",
+          "visibility": "occluded",
+          "statement": "Le local et le plancher derrière le cadre ne sont pas montrés. Aucun passage ne peut être confirmé.",
+          "clue_key": "through_opening_to_room"
+        }
+      ]
+    },
+    {
+      "object_id": "right-opening-3",
+      "family": "opening",
+      "views": [
+        {
+          "photo_index": 1,
+          "subject_hint": "avant et portion oblique du mur droit",
+          "visibility": "non_visible",
+          "statement": "La zone basse éloignée du mur droit n’est pas identifiable."
+        },
+        {
+          "photo_index": 2,
+          "subject_hint": "baie basse éloignée côté droit",
+          "visibility": "visible",
+          "statement": "Une grille régulière de cellules carrées est visible dans un renfoncement près du sol."
+        },
+        {
+          "photo_index": 3,
+          "subject_hint": "vue gauche",
+          "visibility": "non_visible",
+          "statement": "Le mur droit n’est pas montré."
+        },
+        {
+          "photo_index": 4,
+          "subject_hint": "vue rapprochée du complexe extérieur gauche",
+          "visibility": "non_visible",
+          "statement": "Le mur droit n’est pas montré."
+        },
+        {
+          "photo_index": 5,
+          "subject_hint": "vue du côté gauche et arrière",
+          "visibility": "non_visible",
+          "statement": "Pas de vue utile de cette baie droite."
+        }
+      ],
+      "clues": [
+        {
+          "id": "right-window-grid",
+          "photo_index": 2,
+          "status": "inferred",
+          "visibility": "visible",
+          "statement": "Le motif quadrillé et le renfoncement évoquent un remplissage vitré ; lumière transmise, arrière-plan et mode d’ouverture ne sont pas établis.",
+          "clue_key": "daylight_glazing",
+          "region": {
+            "x0": 0.71,
+            "y0": 0.605,
+            "x1": 0.83,
+            "y1": 0.705
+          }
+        },
+        {
+          "id": "right-no-duct-view",
+          "photo_index": 2,
+          "status": "unknown",
+          "visibility": "occluded",
+          "statement": "La paroi derrière le motif ne peut pas être vue ; aucun trajet d’air ne peut être confirmé.",
+          "clue_key": "connected_duct"
+        }
+      ]
+    },
+    {
+      "object_id": "stair-exterior-1",
+      "family": "staircase",
+      "views": [
+        {
+          "photo_index": 1,
+          "subject_hint": "vue avant",
+          "visibility": "non_visible",
+          "statement": "L’escalier latéral n’est pas identifiable."
+        },
+        {
+          "photo_index": 2,
+          "subject_hint": "vue latérale droite",
+          "visibility": "non_visible",
+          "statement": "Pas de vue utile de l’escalier de l’autre côté."
+        },
+        {
+          "photo_index": 3,
+          "subject_hint": "en bas à gauche du complexe extérieur",
+          "visibility": "visible",
+          "statement": "Le parapet oblique part de la zone de cour et descend vers celle-ci ; végétation/maçonnerie cachent des raccords."
+        },
+        {
+          "photo_index": 4,
+          "subject_hint": "premier plan gauche puis vers la maçonnerie",
+          "visibility": "visible",
+          "statement": "Des marches et un parapet sont visibles au premier plan ; la deuxième progression oblique est partiellement masquée."
+        },
+        {
+          "photo_index": 5,
+          "subject_hint": "premier plan et complexe bâti au centre",
+          "visibility": "visible",
+          "statement": "Des marches au départ et des parapets obliques non colinéaires sont visibles. Leur décompte complet et le débouché exact ne sont pas observables."
+        }
+      ],
+      "clues": [
+        {
+          "id": "stair-lower-visible-treads",
+          "photo_index": 4,
+          "status": "observed",
+          "visibility": "visible",
+          "statement": "Une succession de nez de marche est visible au premier plan, entre des parapets.",
+          "clue_key": "repeated_access_treads",
+          "region": {
+            "x0": 0,
+            "y0": 0.783,
+            "x1": 0.105,
+            "y1": 0.878
+          }
+        },
+        {
+          "id": "stair-change-of-direction",
+          "photo_index": 5,
+          "status": "inferred",
+          "visibility": "visible",
+          "statement": "Deux directions de montée sont indiquées par les parapets au voisinage du changement de direction. Une surface horizontale intermédiaire est plausible mais non entièrement visible.",
+          "clue_key": "intermediate_horizontal_transfer",
+          "region": {
+            "x0": 0.22,
+            "y0": 0.475,
+            "x1": 0.71,
+            "y1": 0.65
+          }
+        },
+        {
+          "id": "stair-no-end-level",
+          "photo_index": 5,
+          "status": "unknown",
+          "visibility": "occluded",
+          "statement": "Le sol de départ et le débouché complet ne sont pas simultanément mesurables dans ce cadrage.",
+          "clue_key": "linked_levels"
+        }
+      ]
+    },
+    {
+      "object_id": "platform-massive-1",
+      "family": "raised_platform",
+      "views": [
+        {
+          "photo_index": 1,
+          "subject_hint": "vue avant",
+          "visibility": "non_visible",
+          "statement": "La maçonnerie côté gauche n’est pas identifiable."
+        },
+        {
+          "photo_index": 2,
+          "subject_hint": "vue droite",
+          "visibility": "non_visible",
+          "statement": "L’ensemble maçonné de l’autre côté n’est pas dans le champ utile."
+        },
+        {
+          "photo_index": 3,
+          "subject_hint": "vue gauche",
+          "visibility": "occluded",
+          "statement": "Une partie de l’ensemble est masquée par la végétation et le parapet ; son dessous n’est pas pleinement lisible."
+        },
+        {
+          "photo_index": 4,
+          "subject_hint": "maçonnerie claire au-dessus d’une baie ouverte",
+          "visibility": "visible",
+          "statement": "Un espace couvert et en retrait est visible sous la partie horizontale, distinct de la portion à lames en bois à droite."
+        },
+        {
+          "photo_index": 5,
+          "subject_hint": "maçonnerie claire au-delà du parapet",
+          "visibility": "visible",
+          "statement": "Le vide couvert est recoupé depuis un point de vue où le parapet apparaît au premier plan."
+        }
+      ],
+      "clues": [
+        {
+          "id": "masonry-recess",
+          "photo_index": 4,
+          "status": "observed",
+          "visibility": "visible",
+          "statement": "La joue maçonnée droite est visible de la surface extérieure jusqu’au dessous de la partie horizontale. La baie sous celle-ci est ouverte ; appui visible n’implique ni fondation ni capacité portante.",
+          "clue_key": "bearing_ground_or_substructure",
+          "region": {
+            "x0": 0.336,
+            "y0": 0.399,
+            "x1": 0.805,
+            "y1": 0.788
+          }
+        },
+        {
+          "id": "masonry-near-stair",
+          "photo_index": 5,
+          "status": "inferred",
+          "visibility": "visible",
+          "statement": "La partie haute du parapet incliné atteint visuellement le voisinage du dessus maçonné ; le contact précis ne peut pas être mesuré.",
+          "clue_key": "horizontal_route_surface",
+          "region": {
+            "x0": 0.384,
+            "y0": 0.46,
+            "x1": 0.842,
+            "y1": 0.671
+          }
+        }
+      ]
+    },
+    {
+      "object_id": "platform-timber-1",
+      "family": "raised_platform",
+      "views": [
+        {
+          "photo_index": 1,
+          "subject_hint": "vue avant",
+          "visibility": "non_visible",
+          "statement": "Une lisière au bord gauche ne suffit pas pour identifier la terrasse bois."
+        },
+        {
+          "photo_index": 2,
+          "subject_hint": "vue latérale droite",
+          "visibility": "non_visible",
+          "statement": "La terrasse de l’autre côté n’est pas dans le champ utile."
+        },
+        {
+          "photo_index": 3,
+          "subject_hint": "structure bois en saillie devant le mur clair",
+          "visibility": "visible",
+          "statement": "Long garde-corps à lames et poteau sous le bord extérieur, avec deux pièces obliques ; dessous ouvert."
+        },
+        {
+          "photo_index": 4,
+          "subject_hint": "portion bois derrière la maçonnerie à droite",
+          "visibility": "visible",
+          "statement": "Une portion de garde-corps et d’éléments porteurs est visible ; largeur et détail de jonction sont masqués."
+        },
+        {
+          "photo_index": 5,
+          "subject_hint": "au-delà de la maçonnerie droite dans l’image",
+          "visibility": "occluded",
+          "statement": "Le bord de la structure est en grande partie masqué ; un fragment n’établit pas le contour."
+        }
+      ],
+      "clues": [
+        {
+          "id": "timber-guard",
+          "photo_index": 3,
+          "status": "inferred",
+          "visibility": "visible",
+          "statement": "Lames verticales répétées le long du bord extérieur et retour, au-dessus du couronnement ; ces indices évoquent une surface extérieure praticable, sans en établir l’usage.",
+          "clue_key": "walkable_outdoor_area",
+          "region": {
+            "x0": 0.365,
+            "y0": 0.445,
+            "x1": 0.69,
+            "y1": 0.661
+          }
+        },
+        {
+          "id": "timber-under-support",
+          "photo_index": 4,
+          "status": "observed",
+          "visibility": "visible",
+          "statement": "Sous la portion de rive, un élément vertical et des pièces obliques sont visibles. Fixations, fondations et capacité portante ne sont pas constatables.",
+          "clue_key": "bearing_ground_or_substructure",
+          "region": {
+            "x0": 0.79,
+            "y0": 0.495,
+            "x1": 0.999,
+            "y1": 0.717
+          }
+        },
+        {
+          "id": "timber-attachment-hidden",
+          "photo_index": 4,
+          "status": "unknown",
+          "visibility": "occluded",
+          "statement": "La liaison entre la pièce supérieure et le mur est cachée à cet angle.",
+          "clue_key": "building_bearing_connection"
+        }
+      ]
+    }
+  ]
+}

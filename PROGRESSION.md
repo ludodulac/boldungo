@@ -165,3 +165,17 @@ dont la largeur reste incompatible avec la cote indépendante.
 Prochaine mission : correspondances photo–modèle contrôlées et calibration,
 avant d'autoriser une modification des dimensions de la maison de référence.
 Aucune fusion ni publication.
+
+## 2026-12-05 : raisonnement fonctionnel (branche expérimentale)
+
+[Catalogue, expériences et commandes reproductibles](docs/functional-architecture-rd.md).
+Le logiciel ne traite plus une forme seule comme l'identité d'un objet :
+il compare des fonctions à partir d'indices localisés, vérifie les relations
+associées et laisse les questions ouvertes. La boucle ne corrige toujours
+que des champs dérivés et requiert maintenant un rôle compatible si le
+dossier fonctionnel est fourni. Le benchmark des cinq photos retient un
+escalier provisoire, sans forcer le rôle des quatre autres objets.
+
+Prochaine mission : annoter les vrais seuils et jonctions, distinguer les
+appuis et continuités des simples contacts, puis étendre le catalogue et
+calibrer les vues sur un jeu de contrôle. Aucun déploiement.
