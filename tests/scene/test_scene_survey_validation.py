@@ -1,3 +1,5 @@
+import pytest
+
 from brickhouse.scene import ArchitecturalScene, validate_scene_against_survey
 from brickhouse.survey import ArchitecturalSurvey
 
@@ -80,3 +82,25 @@ def test_prompt_defines_exterior_view_offsets_and_no_roof_material_guessing() ->
     assert "Ne miroir jamais la maison" in prompt
     assert "Une zone `unknown` ou `occluded` ne reçoit AUCUNE ouverture inventée" in prompt
     assert "N’infère jamais \"tuile\"" in prompt
+
+
+@pytest.mark.parametrize(
+    ("start_elevation", "end_elevation", "depth"),
+    [
+        (None, 1.5, 9.0),
+        (0.0, None, 9.0),
+        (None, None, 9.0),
+        (0.0, 1.5, None),
+    ],
+)
+def test_clearance_without_metric_grade_is_uncheckable(start_elevation, end_elevation, depth):
+    payload = scene().model_dump(mode="json", by_alias=True)
+    payload["openings"][1]["local_grade_clearance"] = 0.2
+    payload["terrain"]["profiles"][0].update(start_elevation=start_elevation, end_elevation=end_elevation)
+    payload["volumes"][0]["depth"]["value"] = depth
+    candidate = ArchitecturalScene.model_validate(payload)
+    issues = validate_scene_against_survey(survey(), candidate)
+    relevant = [issue for issue in issues if issue.object_id == "right_workshop"]
+    assert [(issue.code, issue.severity.value) for issue in relevant if issue.code.startswith("local_grade_clearance")] == [
+        ("local_grade_clearance_uncheckable", "warning"),
+    ]

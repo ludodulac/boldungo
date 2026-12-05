@@ -243,13 +243,13 @@ def _local_grade_elevation(scene, opening):
     if scene.terrain is None:
         return None
     profile = next((item for item in scene.terrain.profiles if item.facade is opening.facade), None)
-    if profile is None:
+    if profile is None or profile.start_elevation is None or profile.end_elevation is None:
         return None
     volume = next((item for item in scene.volumes if item.id == opening.volume_id), None)
     if volume is None:
         return None
     span = volume.width.value if opening.facade in {Facade.FRONT, Facade.REAR} else volume.depth.value
-    if span <= 0:
+    if span is None or span <= 0:
         return None
     center = min(max((opening.offset_horizontal + opening.width / 2) / span, 0.0), 1.0)
     return profile.start_elevation + (profile.end_elevation - profile.start_elevation) * center
@@ -356,7 +356,7 @@ def validate_scene_against_survey(
                         code="local_grade_clearance_uncheckable",
                         severity=SceneSurveySeverity.WARNING,
                         object_id=opening.id,
-                        message=f"L’ouverture {opening.id!r} définit une garde au sol locale, mais aucun profil de terrain correspondant ne permet de la vérifier.",
+                        message=f"L’ouverture {opening.id!r} définit une garde au sol locale, mais les données métriques du terrain ne permettent pas de la vérifier.",
                     )
                 )
             else:
