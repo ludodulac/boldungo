@@ -55,7 +55,29 @@ def validate_geometry(scene, manifest, tolerance=0.02):
             fail("STAIR_UNRESOLVED", ident)
         elif r<=0 or h<=0 or abs(abs(b-a)-r)>tolerance or abs(sum(counts)*h-r)>tolerance:
             fail("STAIR_RISE", ident)
+    platforms = {p.get("platform_id"): p for p in scene.get("platforms", [])}
+    openings = {o.get("opening_id"): o for f in scene.get("facades", []) for o in f.get("openings", [])}
+    facades = {f.get("facade_id") for f in scene.get("facades", [])}
+    for p in platforms.values():
+        if p.get("attached_facade") not in facades:
+            fail("PLATFORM_ATTACHMENT", p.get("platform_id"))
     for stair in scene.get("stairs", []):
-        if stair.get("serves") not in ids:
-            fail("STAIR_TARGET", stair.get("stair_id"))
+        ident = stair.get("stair_id")
+        target = stair.get("serves")
+        if target not in platforms and target not in openings:
+            fail("STAIR_TARGET", ident)
+        if stair.get("attached_facade") not in facades:
+            fail("STAIR_ATTACHMENT", ident)
+        if target in platforms:
+            z = platforms[target].get("top_z_m")
+            end = stair.get("to_z_m")
+            if not number(z) or not number(end) or abs(z-end)>tolerance:
+                fail("STAIR_PLATFORM_LEVEL", ident)
+        flights = stair.get("flights", [])
+        directions = [f.get("direction") for f in flights]
+        if any(d not in ("+x","-x","+y","-y") for d in directions):
+            fail("STAIR_DIRECTION", ident)
+        turns = sum(a != b for a,b in zip(directions,directions[1:]))
+        if len(stair.get("landings", [])) < turns:
+            fail("STAIR_TURN_LANDING", ident)
     return {"geometry_pass": not issues, "photo_pass": False, "issues": issues}
