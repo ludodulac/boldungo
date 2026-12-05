@@ -143,3 +143,72 @@ def test_existing_provider_prompt_includes_shared_functional_contract():
     assert "connected_duct" in prompt and "intermediate_landing" in prompt
     assert "Do not give a surface a load path" in prompt
     assert "existing response fields" in prompt
+
+
+def test_followup_discovers_clue_on_another_view_without_promoting_provider():
+    from types import SimpleNamespace
+    from brickhouse.vision.functional_photo_review import pursue_functions
+
+    first = dossier("staircase", ident="access")
+    first["objects"][0]["views"][2]["visibility"] = "visible"
+    first["objects"][0]["clues"] = [{
+        "id": "proposed", "photo_index": 1, "status": "inferred", "visibility": "visible",
+        "statement": "A slope might be visible.", "clue_key": "continuous_walkable_slope",
+    }]
+    reply = {"object_id":"access","clues":[{
+        "id":"duplicate-provider-id", "photo_index":3, "status":"observed", "visibility":"visible",
+        "statement":"Three horizontal treads separated by vertical faces.",
+        "clue_key":"repeated_access_treads","region":{"x0":.1,"y0":.2,"x1":.4,"y1":.7},
+    }]}
+    calls = []
+
+    def create(**kwargs):
+        calls.append(kwargs)
+        return SimpleNamespace(output_text=json.dumps(first if len(calls)==1 else reply))
+
+    photos = [PhotoInput(content=b"std-test", media_type="image/jpeg",filename="test.jpg")]*5
+    client = SimpleNamespace(responses=SimpleNamespace(create=create))
+    evidence, log = pursue_functions(photos, client=client, model="mock")
+    assert len(calls)==2
+    assert evidence.source=="model_proposed"
+    assert log["first_pass"]["objects"][0]["selected_role"] is None
+    assert log["rounds"][0]["photo_order"]==[1,3]
+    assert log["rounds"][0]["new_observations"]==1
+    assert log["final"]["objects"][0]["selected_role"]=="staircase"
+    assert log["final"]["objects"][0]["observed_clues"][0]["photo_indexes"]==[3]
+    assert evidence.objects[0].clues[0].id=="proposed"
+    assert not FunctionalSceneReview(evidence).permits_patch(
+        SimpleNamespace(rule="stair_rise_from_endpoints_and_step_count",object_id="access"), {})
+    calls.clear()
+    reply["clues"][0]["photo_index"]=5
+    evidence, log = pursue_functions(photos,client=client,model="mock",max_rounds=1)
+    assert log["rounds"][0]["status"]=="rejected_response"
+    assert log["final"]["objects"][0]["selected_role"] is None
+    assert len(calls)==2
+
+
+def test_followup_abstains_without_localized_new_clue():
+    from types import SimpleNamespace
+    from brickhouse.vision.functional_photo_review import pursue_functions
+    first = dossier("opening",ident="opening")
+    reply = {"object_id":"opening", "clues":[{
+        "id":"no-box","photo_index":1,"status":"observed","visibility":"visible",
+        "statement":"Unlocalized proposal","clue_key":"daylight_glazing",
+    }]}
+    responses = iter([first,reply])
+    api = SimpleNamespace(create=lambda **_: SimpleNamespace(output_text=json.dumps(next(responses))))
+    p = PhotoInput(content=b"test",media_type="image/jpeg",filename="test.jpg")
+    e, log = pursue_functions([p]*5,client=SimpleNamespace(responses=api),model="mock",max_rounds=1)
+    assert log["rounds"][0]["status"]=="no_new_usable_evidence"
+    assert not e.objects[0].clues
+
+
+def test_followup_tries_a_different_question_after_an_inconclusive_round():
+    from brickhouse.vision.functional_photo_review import pursue_functions
+    first = dossier("staircase", ident="access")
+    response = iter([first, {"object_id":"access","clues":[]}, {"object_id":"access","clues":[]}])
+    api = SimpleNamespace(create=lambda **_: SimpleNamespace(output_text=json.dumps(next(response))))
+    photos = [PhotoInput(content=b"test",media_type="image/jpeg",filename="test.jpg")]*5
+    _, log = pursue_functions(photos,client=SimpleNamespace(responses=api),model="mock",max_rounds=2)
+    assert len({r["question_id"] for r in log["rounds"]})==2
+    assert {r["status"] for r in log["rounds"]}=={"no_new_usable_evidence"}
