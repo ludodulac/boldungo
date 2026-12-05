@@ -151,3 +151,17 @@ Les photos de maison, PDF, Survey, Scene privés et mesures exactes privées ne 
 ## Instruction de reprise
 
 > Lis `AI_START_HERE.md`, vérifie l'état réel de `main`, puis lis `PROGRESSION.md`. Reprends la première brique non résolue dans l'ordre indiqué. Ne relance pas un rendu réel avant d'avoir avancé sur la vérité spatiale, la planification LEGO et les portes de constructibilité décrites par ADR-016/BH-153.
+
+## 2026-12-05 : chantier photo et auto-inspection (branche expérimentale)
+
+Voir [le suivi R&D reproductible](docs/photo-reconstruction-rd.md). Les sept
+commits d'entrée sont conservés. Deux régressions historiques sont corrigées,
+et l'inspection V2 réutilise la validation existante avant de refaire cinq
+rendus sur une même géométrie de contrôle. Trois cas synthétiques progressent
+sans écraser de mesure ni effacer les problèmes restants. Le comparateur
+sans LEGO utilise les cinq photos déjà présentes et la scène v0.2 existante,
+dont la largeur reste incompatible avec la cote indépendante.
+
+Prochaine mission : correspondances photo–modèle contrôlées et calibration,
+avant d'autoriser une modification des dimensions de la maison de référence.
+Aucune fusion ni publication.
