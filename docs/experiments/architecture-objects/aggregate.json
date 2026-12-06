@@ -1,0 +1,687 @@
+{
+  "method": "GroundingDINO tiny; score and cross-prompt/raster consistency, not accuracy or geometry",
+  "model_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+  "threads": 2,
+  "rasters": [
+    [
+      560,
+      840
+    ],
+    [
+      704,
+      1056
+    ]
+  ],
+  "phrases": {
+    "building": [
+      "house",
+      "whole building"
+    ],
+    "wall": [
+      "wall",
+      "exterior facade wall"
+    ],
+    "window": [
+      "window",
+      "glazed exterior window"
+    ],
+    "door": [
+      "door",
+      "outside entrance door"
+    ],
+    "roof": [
+      "roof",
+      "pitched building roof"
+    ],
+    "eave": [
+      "roof edge",
+      "eaves fascia"
+    ],
+    "parapet": [
+      "parapet",
+      "solid low wall along stairs"
+    ],
+    "steps": [
+      "steps",
+      "outdoor stair treads"
+    ],
+    "landing": [
+      "stair landing",
+      "flat masonry platform at top of stairs"
+    ],
+    "guardrail": [
+      "railing",
+      "deck safety guardrail"
+    ],
+    "deck": [
+      "wooden deck",
+      "raised outdoor timber deck floor"
+    ],
+    "post": [
+      "support post",
+      "vertical column supporting a deck"
+    ],
+    "brace": [
+      "diagonal brace",
+      "diagonal wooden structural support"
+    ],
+    "sidewalk": [
+      "sidewalk",
+      "paved footway beside a street"
+    ],
+    "ground": [
+      "ground",
+      "surface of surrounding terrain"
+    ]
+  },
+  "threshold": 0.24,
+  "owner_dimensions_used": 0,
+  "instance_membership_resolved": false,
+  "sets": {
+    "house": {
+      "view_count": 5,
+      "views": [
+        {
+          "view": 1,
+          "runtime_seconds": 20.82,
+          "per_run_roles": {
+            "A0": {
+              "building": 1,
+              "window": 4,
+              "post": 2,
+              "door": 4,
+              "deck": 1
+            },
+            "A1": {
+              "building": 1,
+              "window": 7,
+              "deck": 1,
+              "post": 1,
+              "door": 4
+            },
+            "B0": {
+              "building": 1,
+              "window": 4,
+              "door": 4,
+              "brace": 1,
+              "wall": 1
+            },
+            "B1": {
+              "building": 1,
+              "window": 7,
+              "brace": 1,
+              "door": 5,
+              "wall": 3,
+              "steps": 1
+            }
+          },
+          "union_role_counts": {
+            "building": 1,
+            "window": 8,
+            "door": 6,
+            "deck": 1,
+            "post": 2,
+            "brace": 1,
+            "wall": 3,
+            "steps": 1
+          },
+          "stability_role_counts": {
+            "building": 1,
+            "window": 4,
+            "door": 3
+          },
+          "material_cue_counts": {
+            "render_or_painted_masonry_candidate": 3,
+            "bare_concrete_or_stone_alternative": 3
+          }
+        },
+        {
+          "view": 2,
+          "runtime_seconds": 21.98,
+          "per_run_roles": {
+            "A0": {
+              "building": 1,
+              "window": 2,
+              "door": 1,
+              "ground": 1,
+              "deck": 1,
+              "post": 1,
+              "steps": 1,
+              "roof": 1
+            },
+            "A1": {
+              "window": 2,
+              "building": 1,
+              "door": 2,
+              "steps": 1,
+              "ground": 1,
+              "deck": 1,
+              "wall": 1,
+              "roof": 1
+            },
+            "B0": {
+              "window": 2,
+              "building": 1,
+              "door": 2,
+              "brace": 1,
+              "guardrail": 1,
+              "wall": 1
+            },
+            "B1": {
+              "window": 1,
+              "door": 2,
+              "building": 1,
+              "wall": 1,
+              "guardrail": 1,
+              "steps": 3
+            }
+          },
+          "union_role_counts": {
+            "door": 3,
+            "window": 2,
+            "building": 1,
+            "wall": 1,
+            "ground": 1,
+            "guardrail": 1,
+            "steps": 3,
+            "deck": 1,
+            "post": 1,
+            "brace": 1,
+            "roof": 2
+          },
+          "stability_role_counts": {
+            "door": 1,
+            "window": 2,
+            "building": 1,
+            "wall": 1
+          },
+          "material_cue_counts": {
+            "render_or_painted_masonry_candidate": 3,
+            "bare_concrete_or_stone_alternative": 3
+          }
+        },
+        {
+          "view": 3,
+          "runtime_seconds": 21.06,
+          "per_run_roles": {
+            "A0": {
+              "building": 1,
+              "door": 3,
+              "window": 5,
+              "post": 2,
+              "guardrail": 1,
+              "eave": 1,
+              "roof": 1
+            },
+            "A1": {
+              "building": 1,
+              "door": 1,
+              "window": 5,
+              "guardrail": 1,
+              "deck": 1,
+              "eave": 1,
+              "roof": 1,
+              "post": 2,
+              "wall": 1,
+              "steps": 2
+            },
+            "B0": {
+              "building": 2,
+              "door": 2,
+              "window": 5,
+              "steps": 1,
+              "guardrail": 2
+            },
+            "B1": {
+              "building": 2,
+              "door": 3,
+              "window": 5,
+              "guardrail": 1,
+              "steps": 1,
+              "wall": 1
+            }
+          },
+          "union_role_counts": {
+            "building": 1,
+            "window": 5,
+            "guardrail": 1,
+            "door": 4,
+            "steps": 2,
+            "roof": 1,
+            "post": 3,
+            "eave": 1,
+            "wall": 1,
+            "deck": 1
+          },
+          "stability_role_counts": {
+            "building": 1,
+            "window": 5,
+            "guardrail": 1,
+            "door": 2,
+            "steps": 1
+          },
+          "material_cue_counts": {
+            "render_or_painted_masonry_candidate": 2,
+            "bare_concrete_or_stone_alternative": 2,
+            "timber_candidate": 2,
+            "brown_paint_or_stain_alternative": 2
+          }
+        },
+        {
+          "view": 4,
+          "runtime_seconds": 21.31,
+          "per_run_roles": {
+            "A0": {
+              "window": 2,
+              "door": 1,
+              "building": 3,
+              "ground": 2,
+              "post": 2,
+              "sidewalk": 2,
+              "deck": 1,
+              "eave": 1,
+              "brace": 1,
+              "roof": 1
+            },
+            "A1": {
+              "window": 3,
+              "door": 1,
+              "building": 2,
+              "post": 3,
+              "ground": 2,
+              "sidewalk": 3,
+              "brace": 1,
+              "deck": 2,
+              "roof": 1
+            },
+            "B0": {
+              "window": 1,
+              "door": 2,
+              "building": 1,
+              "guardrail": 1,
+              "steps": 2
+            },
+            "B1": {
+              "window": 1,
+              "guardrail": 1,
+              "door": 2,
+              "building": 1,
+              "steps": 2
+            }
+          },
+          "union_role_counts": {
+            "window": 3,
+            "door": 2,
+            "building": 1,
+            "guardrail": 1,
+            "steps": 2,
+            "roof": 1,
+            "ground": 1,
+            "post": 2,
+            "sidewalk": 2,
+            "deck": 2,
+            "brace": 2,
+            "eave": 1
+          },
+          "stability_role_counts": {
+            "window": 1,
+            "door": 1,
+            "building": 1
+          },
+          "material_cue_counts": {
+            "render_or_painted_masonry_candidate": 1,
+            "bare_concrete_or_stone_alternative": 1
+          }
+        },
+        {
+          "view": 5,
+          "runtime_seconds": 20.89,
+          "per_run_roles": {
+            "A0": {
+              "window": 1,
+              "building": 2,
+              "sidewalk": 1,
+              "door": 2,
+              "brace": 1,
+              "steps": 1,
+              "ground": 1,
+              "post": 1,
+              "roof": 2,
+              "deck": 1
+            },
+            "A1": {
+              "window": 2,
+              "building": 1,
+              "sidewalk": 1,
+              "brace": 1,
+              "post": 3,
+              "ground": 2,
+              "roof": 2,
+              "door": 3,
+              "guardrail": 1,
+              "wall": 1
+            },
+            "B0": {
+              "window": 1,
+              "building": 2,
+              "door": 3,
+              "guardrail": 1
+            },
+            "B1": {
+              "window": 1,
+              "building": 2,
+              "door": 3,
+              "steps": 1
+            }
+          },
+          "union_role_counts": {
+            "window": 2,
+            "building": 1,
+            "door": 3,
+            "brace": 1,
+            "sidewalk": 1,
+            "post": 3,
+            "ground": 1,
+            "roof": 2,
+            "steps": 2,
+            "guardrail": 2,
+            "deck": 1,
+            "wall": 1
+          },
+          "stability_role_counts": {
+            "window": 1,
+            "building": 1,
+            "door": 3
+          },
+          "material_cue_counts": {
+            "render_or_painted_masonry_candidate": 3,
+            "bare_concrete_or_stone_alternative": 3,
+            "timber_candidate": 1,
+            "brown_paint_or_stain_alternative": 1
+          }
+        }
+      ]
+    },
+    "sceaux": {
+      "view_count": 2,
+      "views": [
+        {
+          "view": 1,
+          "runtime_seconds": 27.83,
+          "per_run_roles": {
+            "A0": {
+              "building": 1,
+              "door": 1,
+              "landing": 1,
+              "ground": 1,
+              "guardrail": 2,
+              "steps": 3,
+              "window": 8,
+              "sidewalk": 1,
+              "deck": 1,
+              "roof": 4,
+              "wall": 1
+            },
+            "A1": {
+              "building": 1,
+              "guardrail": 1,
+              "door": 2,
+              "ground": 1,
+              "window": 12,
+              "deck": 1,
+              "roof": 1,
+              "steps": 3,
+              "sidewalk": 1,
+              "wall": 2
+            },
+            "B0": {
+              "building": 1,
+              "steps": 1,
+              "door": 1,
+              "guardrail": 1,
+              "window": 4
+            },
+            "B1": {
+              "building": 1,
+              "door": 2,
+              "window": 7,
+              "steps": 1,
+              "brace": 1,
+              "guardrail": 1
+            }
+          },
+          "union_role_counts": {
+            "building": 1,
+            "door": 2,
+            "steps": 3,
+            "guardrail": 2,
+            "window": 12,
+            "ground": 1,
+            "sidewalk": 1,
+            "wall": 2,
+            "landing": 1,
+            "deck": 2,
+            "roof": 4,
+            "brace": 1
+          },
+          "stability_role_counts": {
+            "building": 1,
+            "door": 1,
+            "steps": 1,
+            "guardrail": 1,
+            "window": 7
+          },
+          "material_cue_counts": {
+            "render_or_painted_masonry_candidate": 2,
+            "bare_concrete_or_stone_alternative": 2
+          }
+        },
+        {
+          "view": 2,
+          "runtime_seconds": 26.9,
+          "per_run_roles": {
+            "A0": {
+              "building": 1,
+              "door": 1,
+              "post": 1,
+              "guardrail": 3,
+              "roof": 5,
+              "window": 17,
+              "ground": 1,
+              "deck": 1,
+              "sidewalk": 1
+            },
+            "A1": {
+              "door": 1,
+              "building": 1,
+              "window": 17,
+              "ground": 1,
+              "deck": 1,
+              "guardrail": 5,
+              "roof": 4,
+              "post": 1,
+              "sidewalk": 1,
+              "steps": 1
+            },
+            "B0": {
+              "building": 1,
+              "door": 1,
+              "steps": 1,
+              "eave": 2,
+              "guardrail": 2,
+              "window": 8,
+              "wall": 1
+            },
+            "B1": {
+              "building": 1,
+              "door": 1,
+              "guardrail": 2,
+              "eave": 1,
+              "steps": 1,
+              "window": 13,
+              "brace": 1,
+              "wall": 1
+            }
+          },
+          "union_role_counts": {
+            "building": 1,
+            "door": 1,
+            "guardrail": 3,
+            "window": 17,
+            "steps": 2,
+            "post": 1,
+            "ground": 1,
+            "deck": 1,
+            "roof": 4,
+            "eave": 2,
+            "wall": 1,
+            "sidewalk": 1,
+            "brace": 1
+          },
+          "stability_role_counts": {
+            "building": 1,
+            "door": 1,
+            "guardrail": 2,
+            "window": 13
+          },
+          "material_cue_counts": {}
+        }
+      ]
+    },
+    "herz": {
+      "view_count": 2,
+      "views": [
+        {
+          "view": 1,
+          "runtime_seconds": 32.36,
+          "per_run_roles": {
+            "A0": {
+              "building": 1,
+              "window": 2,
+              "door": 2,
+              "deck": 1,
+              "guardrail": 2,
+              "post": 1,
+              "roof": 1,
+              "brace": 1
+            },
+            "A1": {
+              "door": 1,
+              "window": 2,
+              "building": 2,
+              "guardrail": 3,
+              "roof": 3,
+              "landing": 1,
+              "deck": 2,
+              "post": 2,
+              "eave": 1
+            },
+            "B0": {
+              "window": 2,
+              "building": 2,
+              "guardrail": 2,
+              "door": 1,
+              "wall": 1,
+              "steps": 2
+            },
+            "B1": {
+              "roof": 1,
+              "building": 2,
+              "window": 3,
+              "door": 3,
+              "guardrail": 2,
+              "steps": 2,
+              "brace": 1,
+              "wall": 1
+            }
+          },
+          "union_role_counts": {
+            "window": 2,
+            "building": 1,
+            "guardrail": 3,
+            "door": 3,
+            "roof": 2,
+            "steps": 2,
+            "deck": 2,
+            "wall": 1,
+            "post": 2,
+            "landing": 1,
+            "eave": 1,
+            "brace": 2
+          },
+          "stability_role_counts": {
+            "window": 2,
+            "building": 1,
+            "guardrail": 2,
+            "door": 2
+          },
+          "material_cue_counts": {}
+        },
+        {
+          "view": 2,
+          "runtime_seconds": 30.96,
+          "per_run_roles": {
+            "A0": {
+              "door": 4,
+              "building": 1,
+              "post": 3,
+              "window": 5,
+              "deck": 1,
+              "guardrail": 2,
+              "landing": 1,
+              "roof": 1,
+              "wall": 1
+            },
+            "A1": {
+              "door": 2,
+              "building": 2,
+              "post": 2,
+              "guardrail": 3,
+              "window": 4,
+              "deck": 1,
+              "roof": 1,
+              "wall": 1
+            },
+            "B0": {
+              "door": 2,
+              "building": 2,
+              "steps": 2,
+              "guardrail": 3,
+              "wall": 1,
+              "brace": 2
+            },
+            "B1": {
+              "building": 2,
+              "door": 1,
+              "guardrail": 3,
+              "window": 1,
+              "wall": 2,
+              "steps": 1
+            }
+          },
+          "union_role_counts": {
+            "building": 1,
+            "door": 4,
+            "guardrail": 3,
+            "wall": 1,
+            "window": 5,
+            "steps": 2,
+            "post": 4,
+            "roof": 1,
+            "landing": 1,
+            "deck": 2,
+            "brace": 1
+          },
+          "stability_role_counts": {
+            "building": 1,
+            "door": 2,
+            "guardrail": 3,
+            "wall": 1,
+            "window": 1
+          },
+          "material_cue_counts": {}
+        }
+      ]
+    }
+  }
+}
