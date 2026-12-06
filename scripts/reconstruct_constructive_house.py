@@ -149,26 +149,48 @@ def _axis(points):
     return float(np.degrees(np.arctan2(-(b-a)[1],(b-a)[0])))
 
 
-def _flight(objects, name, start, end, width, n):
-    """Dashed-detail alternative uses treads symbolically; counts are not measured."""
+def _flight(objects, name, start, end, width, n, *, terminal_face=None):
+    """Build symbolic treads, optionally mitering them to a landing face.
+
+    The landing is kept fixed. A straight seam is allowed only if both ends
+    fit within the receiving slab, and every tread stays forward in plan.
+    """
     a,b=map(np.asarray,(start,end)); d=b-a
     unit=np.r_[-d[1],d[0],0.]; unit*=width/2/np.linalg.norm(unit)
+    final=unit.copy()
+    if terminal_face is not None:
+        axis, lo, hi = terminal_face
+        if axis not in (0,1) or abs(d[axis])<1e-8:
+            raise ValueError("Flight is parallel to landing boundary")
+        # Translate each nominal edge longitudinally until it touches the
+        # plane. Respect the same centreline and transverse flight width.
+        shift=-unit[axis]/d[axis]
+        if abs(shift)>=.75:
+            raise ValueError("Miter would distort the flight beyond the allowed envelope")
+        final += np.r_[d[:2]*shift,0.]
+        transverse=1-axis
+        # Include the symbolic parapet thickness in the envelope check.
+        if not lo<=b[transverse]-abs(final[transverse])*1.24<=b[transverse]+abs(final[transverse])*1.24<=hi:
+            raise ValueError("Miter does not fit inside the receiving slab")
     tris=[]
+    def side(t):
+        return unit if terminal_face is None else unit+(final-unit)*t
     for i in range(n):
         low=a+d*i/n; high=a+d*(i+1)/n
+        start_side,end_side=side(i/n),side((i+1)/n)
         middle=low.copy(); middle[2]=high[2]
-        tris.extend(_quad(low-unit, low+unit, middle+unit,middle-unit))
-        tris.extend(_quad(middle-unit,middle+unit,high+unit,high-unit))
+        tris.extend(_quad(low-start_side, low+start_side, middle+start_side,middle-start_side))
+        tris.extend(_quad(middle-start_side,middle+start_side,high+end_side,high-end_side))
     objects.append(MeshObject(name,tuple(tris),CONCRETE))
-    for side in (-1,1):
-        inset=side*unit
+    for sign in (-1,1):
+        inset=sign*unit
+        far_inset=sign*final
         top=np.array([0.,0.,.079])
-        p,q=a+inset,b+inset
-        o=inset*.24
-        out=p+o; far=q+o
+        p,q=a+inset,b+far_inset
+        out=p+inset*.24; far=q+far_inset*.24
         skin=(_quad(p,q,q+top,p+top)+_quad(out,far,far+top,out+top)
               +_quad(p+top,q+top,far+top,out+top))
-        objects.append(MeshObject(f"{name}-parapet-{side}",skin,(213,208,187)))
+        objects.append(MeshObject(f"{name}-parapet-{sign}",skin,(213,208,187)))
 
 
 def _beam_between(objects, name, p, q, thickness, color):
@@ -183,7 +205,7 @@ def _beam_between(objects, name, p, q, thickness, color):
     objects.append(MeshObject(name,tri,color))
 
 
-def build(paths, style="visual"):
+def build(paths, style="visual", *, miter_landing=False):
     """Build fresh photo hypotheses in units of a reviewed front wall width."""
     if style not in {"visual","constructive"}:
         raise ValueError("Choose visual or constructive.")
@@ -260,7 +282,8 @@ def build(paths, style="visual"):
     turn=(-.252,depth+.155,floor_z*.47) if not grown else (-.235,depth+.145,floor_z*.48)
     end=(-.158,masonry_end,floor_z)
     _flight(objs,"stair-lower",start,turn,.103,6 if grown else 5)
-    _flight(objs,"stair-upper",turn,end,.097,6 if grown else 5)
+    _flight(objs,"stair-upper",turn,end,.097,6 if grown else 5,
+            terminal_face=(1,masonry_x,0.) if miter_landing else None)
     _block(objs,"stair-turn-landing",(turn[0]-.054,turn[0]+.054,turn[1]-.051,
             turn[1]+.051,turn[2]-.016,turn[2]),CONCRETE)
     # One obscured return is represented as a landing strip, with a precise
@@ -312,7 +335,8 @@ def build(paths, style="visual"):
                 "portal":{"depth_y_units":masonry_end-turn_y,"clear_mouth_units":-masonry_x-.060,
                           "local_level_units":floor_z},
                 "stair":{"hypothesis":"return with supported turn" if grown else "diagonal route",
-                         "flight_points":(start,turn,end),"treads_are_symbolic":True},
+                         "flight_points":(start,turn,end),"treads_are_symbolic":True,
+                         **({"landing_seam":"mitered provisional hypothesis"} if miter_landing else {})},
                 "terrain":{"street_back_relative_z":z1,"flat_test":not grown,"validated":False,
                            "upper_bound_from_clear_opening":bool(grown),
                            "modeled_clearance_below_low_recess_units":low_opening_sill-grade_at_farthest},
