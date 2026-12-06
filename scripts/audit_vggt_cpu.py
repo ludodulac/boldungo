@@ -185,6 +185,57 @@ def diagnostics(depth, k, rt, features, edge):
     return rows
 
 
+def compare_frozen_pair(paths,baseline,pair,*,baseline_indices,baseline_edge,pair_edge,audit_edge):
+    """Reuse the same verified RGB correspondences for two frozen inferences.
+
+    The arrays are local outputs of --private-arrays, not data to publish.
+    Public reports contain summary errors but no individual point positions.
+    """
+    cv.setNumThreads(1)
+    cv.setRNGSeed(7)
+    if len(paths)!=2:
+        raise ValueError("Provide the same two photos used by both models, in order.")
+    indices=list(baseline_indices)
+    frames,masks=pixel_batch(paths,audit_edge)
+    baseline_masks=baseline["masks"][indices]
+    if (list(map(tuple,baseline_masks))!=pixel_batch(paths,baseline_edge)[1]
+        or list(map(tuple,pair["masks"]))!=pixel_batch(paths,pair_edge)[1]):
+        raise ValueError("Image layouts do not match the two saved models.")
+    data=sift_features(frames,masks)
+    known=[(i,j) for i,j,_ in mutual_sift(data[0][1],data[1][1])]
+    if len(known)<16:
+        return {"status":"insufficient_reference","mutual_matches":len(known)}
+    a,b=np.asarray(known).T
+    old=rebase_features(data,masks,baseline_masks)
+    try:
+        _,inliers=cv.findFundamentalMat(old[0][0][a],old[1][0][b],cv.USAC_MAGSAC,
+                                       1.25*baseline_edge/252,0.999,10000)
+    except cv.error:
+        inliers=None
+    if inliers is None:
+        return {"status":"degenerate_epipolar_reference","mutual_matches":len(known)}
+    keep=inliers.ravel().astype(bool)
+    a,b=a[keep],b[keep]
+    occupied=[len(set(map(tuple,(old[v][0][q]//(baseline_edge/4)).astype(int))))
+              for v,q in enumerate((a,b))]
+    if len(a)<16 or min(occupied)<3:
+        return {"status":"insufficient_reference","mutual_matches":len(known),
+                "reference_inliers":len(a),"occupied_cells":occupied}
+    scores={}
+    for z,edge,i,j,tag in [(baseline,baseline_edge,*indices,"baseline"),
+                           (pair,pair_edge,0,1,"pair_only")]:
+        f=rebase_features(data,masks,z["masks"][[i,j]])
+        row=projection_checks(z["depth"],z["k"],z["rt"],i,j,f[0][0][a],f[1][0][b],edge)
+        for k in ["sampson_median_px","depth_median_px"]:
+            row[k.replace("_px","_pct_raster")]=None if row.get(k) is None else row[k]*100/edge
+        scores[tag]=row
+    return {"status":"checked_reference","audit_rgb_edge":audit_edge,
+            "baseline_model_edge":baseline_edge,"pair_model_edge":pair_edge,
+            "mutual_matches":len(known),"fixed_reference_matches":len(a),
+            "occupied_cells":occupied,"neither_model_used_audit_features":True,
+            "scores":scores}
+
+
 def draw_candidate(path,depth,conf,k,rt,masks):
     """Review raw depth geometry, without publishing any original RGB pixels."""
     from matplotlib.figure import Figure

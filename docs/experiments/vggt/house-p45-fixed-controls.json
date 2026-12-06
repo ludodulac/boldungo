@@ -1,0 +1,33 @@
+{
+  "status": "checked_reference",
+  "audit_rgb_edge": 1536,
+  "baseline_model_edge": 252,
+  "pair_model_edge": 504,
+  "mutual_matches": 27,
+  "fixed_reference_matches": 22,
+  "occupied_cells": [
+    6,
+    6
+  ],
+  "neither_model_used_audit_features": true,
+  "scores": {
+    "baseline": {
+      "status": "checked_reference",
+      "sampson_median_px": 13.050140820576047,
+      "depth_median_px": 23.68874573388069,
+      "depth_within_3px": 0.0,
+      "depth_front_count": 22,
+      "sampson_median_pct_raster": 5.1786273097524,
+      "depth_median_pct_raster": 9.400295926143132
+    },
+    "pair_only": {
+      "status": "checked_reference",
+      "sampson_median_px": 0.752981596581215,
+      "depth_median_px": 2.610473680389117,
+      "depth_within_3px": 0.5909090909090909,
+      "depth_front_count": 22,
+      "sampson_median_pct_raster": 0.14940111043278076,
+      "depth_median_pct_raster": 0.5179511270613327
+    }
+  }
+}

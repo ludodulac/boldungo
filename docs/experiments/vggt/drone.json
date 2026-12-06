@@ -1,0 +1,122 @@
+{
+  "backend": "VGGT-1B research",
+  "upstream": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "checkpoint_sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+  "input_view_count": 6,
+  "input_edge": 252,
+  "audit_edge": 252,
+  "threads": 2,
+  "fit_uses_owner_dimensions": false,
+  "fit_uses_manual_annotations": false,
+  "inference_seconds": 42.33,
+  "peak_rss_mb": 2115.2,
+  "non_padding_pixels": 285768,
+  "positive_depth_fraction": 1.0,
+  "independent_rgb_pair_checks": [
+    {
+      "first": 1,
+      "second": 2,
+      "status": "insufficient_reference",
+      "mutual_matches": 0
+    },
+    {
+      "first": 1,
+      "second": 3,
+      "status": "insufficient_reference",
+      "mutual_matches": 2
+    },
+    {
+      "first": 1,
+      "second": 4,
+      "status": "insufficient_reference",
+      "mutual_matches": 2
+    },
+    {
+      "first": 1,
+      "second": 5,
+      "status": "insufficient_reference",
+      "mutual_matches": 2
+    },
+    {
+      "first": 1,
+      "second": 6,
+      "status": "insufficient_reference",
+      "mutual_matches": 0
+    },
+    {
+      "first": 2,
+      "second": 3,
+      "status": "insufficient_reference",
+      "mutual_matches": 1
+    },
+    {
+      "first": 2,
+      "second": 4,
+      "status": "insufficient_reference",
+      "mutual_matches": 0
+    },
+    {
+      "first": 2,
+      "second": 5,
+      "status": "insufficient_reference",
+      "mutual_matches": 1
+    },
+    {
+      "first": 2,
+      "second": 6,
+      "status": "insufficient_reference",
+      "mutual_matches": 2
+    },
+    {
+      "first": 3,
+      "second": 4,
+      "status": "insufficient_reference",
+      "mutual_matches": 1
+    },
+    {
+      "first": 3,
+      "second": 5,
+      "status": "insufficient_reference",
+      "mutual_matches": 0
+    },
+    {
+      "first": 3,
+      "second": 6,
+      "status": "insufficient_reference",
+      "mutual_matches": 1
+    },
+    {
+      "first": 4,
+      "second": 5,
+      "status": "insufficient_reference",
+      "mutual_matches": 1
+    },
+    {
+      "first": 4,
+      "second": 6,
+      "status": "insufficient_reference",
+      "mutual_matches": 0
+    },
+    {
+      "first": 5,
+      "second": 6,
+      "status": "insufficient_reference",
+      "mutual_matches": 2
+    }
+  ],
+  "unseen_view_checks": [
+    {
+      "view": 1,
+      "status": "insufficient_correspondences",
+      "pose_candidates": 2,
+      "check_candidates": 6
+    },
+    {
+      "view": 2,
+      "status": "insufficient_correspondences",
+      "pose_candidates": 6,
+      "check_candidates": 10
+    }
+  ],
+  "geometry_status": "relative_experimental_not_metric"
+}
