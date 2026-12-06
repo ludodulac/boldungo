@@ -1,0 +1,33 @@
+{
+  "backend": "VGGT-1B research",
+  "upstream": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+  "checkpoint_sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+  "input_view_count": 2,
+  "input_edge": 168,
+  "threads": 2,
+  "fit_uses_owner_dimensions": false,
+  "fit_uses_manual_annotations": false,
+  "inference_seconds": 8.72,
+  "peak_rss_mb": 1432.9,
+  "non_padding_pixels": 42336,
+  "positive_depth_fraction": 1.0,
+  "independent_rgb_pair_checks": [
+    {
+      "first": 1,
+      "second": 2,
+      "status": "checked_reference",
+      "mutual_matches": 48,
+      "reference_inliers": 47,
+      "occupied_cells": [
+        8,
+        7
+      ],
+      "sampson_median_px": 2.913828904058448,
+      "depth_median_px": 7.894939159518092,
+      "depth_within_3px": 0.02127659574468085,
+      "depth_front_count": 47
+    }
+  ],
+  "unseen_view_checks": [],
+  "geometry_status": "relative_experimental_not_metric"
+}
