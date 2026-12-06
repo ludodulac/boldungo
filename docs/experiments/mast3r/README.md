@@ -45,3 +45,48 @@ Le chargement réseau Hugging Face est désactivé et les tentatives de connexio
 par les sockets Python sont bloquées pour l’inférence. Cette garde n’est pas
 un isolateur réseau OS pour des extensions natives arbitraires. Ni les photos,
 ni leurs métadonnées n’ont été envoyées à un service externe.
+
+### Résultats mesurés
+
+Toutes les inférences ont réellement tourné sur deux fils CPU, en 512.
+
+**Sceaux.** Médiane de 24.4 s par paire.
+
+| Méthode | Arêtes acceptées | Composantes (vues) | Médiane des correspondances réservées par paire | Triangles avec 3 arêtes acceptées et cycle ancré réservé |
+|---|---:|---|---:|---:|
+| MASt3R | 10/10 | 1–2–3–4–5 | 427 | 10/10 |
+| SIFT | 10/10 | 1–2–3–4–5 | 87.5 | 10/10 |
+
+| Paire | MASt3R : réservées compatibles / candidates | SIFT : réservées compatibles / candidates |
+|---|---:|---:|
+| 1-2 | 427 / 430 | 99 / 105 |
+| 1-3 | 388 / 388 | 52 / 56 |
+| 1-4 | 387 / 387 | 32 / 35 |
+| 1-5 | 395 / 395 | 18 / 23 |
+| 2-3 | 497 / 501 | 108 / 113 |
+| 2-4 | 445 / 449 | 80 / 83 |
+| 2-5 | 389 / 394 | 52 / 60 |
+| 3-4 | 520 / 522 | 137 / 138 |
+| 3-5 | 427 / 431 | 95 / 96 |
+| 4-5 | 518 / 521 | 117 / 120 |
+
+**Maison, cinq photos.** Médiane de 12.3 s par paire.
+
+| Méthode | Arêtes acceptées | Composantes (vues) | Médiane des correspondances réservées par paire | Triangles avec 3 arêtes acceptées et cycle ancré réservé |
+|---|---:|---|---:|---:|
+| MASt3R | 3/10 | 1; 2; 3–4–5 | 0 | 1/10 |
+| SIFT | 0/10 | 1; 2; 3; 4; 5 | 0 | 0/10 |
+
+| Paire | MASt3R : réservées compatibles / candidates | SIFT : réservées compatibles / candidates |
+|---|---:|---:|
+| 1-2 | 0 / 0 | 0 / 1 |
+| 1-3 | 0 / 0 | 0 / 1 |
+| 1-4 | 0 / 0 | 0 / 1 |
+| 1-5 | 0 / 1 | 0 / 0 |
+| 2-3 | 0 / 0 | 0 / 2 |
+| 2-4 | 0 / 0 | 0 / 1 |
+| 2-5 | 0 / 0 | 0 / 0 |
+| 3-4 | 165 / 165 | 0 / 2 |
+| 3-5 | 105 / 106 | 0 / 0 |
+| 4-5 | 307 / 308 | 0 / 12 |
+

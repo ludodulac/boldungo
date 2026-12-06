@@ -1,0 +1,951 @@
+{
+  "protocol": "offline MASt3R vs SIFT, MAGSAC fundamental matrices with fixed disjoint source tiles; no masks or owner measurements; no output pixels, keypoints, or photo names",
+  "model_license": "CC BY-NC-SA 4.0; research-only experiment, not a production dependency",
+  "upstream_commit": "f5209afc300cec36239a7ac992263f36847bbba0",
+  "dust3r_commit": "3cc8c88c413bb9e34c41db0e0eef99c2ee010b12",
+  "croco_commit": "d7de0705845239092414480bd829228723bf20de",
+  "checkpoint_sha256": "e28f91b488554653e2b46ddae9c78c1143e0bcb2e27d3e26cdb0b717f1568eb2",
+  "load_seconds": 7.58,
+  "torch": "2.15.0+cpu",
+  "sets": {
+    "public": {
+      "views": 5,
+      "inputs": [
+        {
+          "height": 384,
+          "width": 512
+        },
+        {
+          "height": 384,
+          "width": 512
+        },
+        {
+          "height": 384,
+          "width": 512
+        },
+        {
+          "height": 384,
+          "width": 512
+        },
+        {
+          "height": 384,
+          "width": 512
+        }
+      ],
+      "pair_seconds": {
+        "1-2": 26.92,
+        "1-3": 21.81,
+        "1-4": 22.39,
+        "1-5": 23.16,
+        "2-3": 23.17,
+        "2-4": 24.58,
+        "2-5": 25.75,
+        "3-4": 25.45,
+        "3-5": 26.17,
+        "4-5": 24.28
+      },
+      "mast3r": {
+        "pairs": {
+          "1-2": {
+            "reciprocal_matches": 1668,
+            "fit_candidates": 1238,
+            "reserved_candidates": 430,
+            "reserved_supported": 427,
+            "reserved_off_dominant_homography": 257,
+            "reserved_coverage_both": [
+              0.5232,
+              0.6051
+            ],
+            "fit_supported": 1235,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 170,
+            "dominant_homography_fit_inliers": 436,
+            "reserved_median_sampson_px": 0.193
+          },
+          "1-3": {
+            "reciprocal_matches": 1550,
+            "fit_candidates": 1162,
+            "reserved_candidates": 388,
+            "reserved_supported": 388,
+            "reserved_off_dominant_homography": 254,
+            "reserved_coverage_both": [
+              0.4484,
+              0.4091
+            ],
+            "fit_supported": 1158,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 134,
+            "dominant_homography_fit_inliers": 389,
+            "reserved_median_sampson_px": 0.176
+          },
+          "1-4": {
+            "reciprocal_matches": 1533,
+            "fit_candidates": 1146,
+            "reserved_candidates": 387,
+            "reserved_supported": 387,
+            "reserved_off_dominant_homography": 244,
+            "reserved_coverage_both": [
+              0.4449,
+              0.4132
+            ],
+            "fit_supported": 1144,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 143,
+            "dominant_homography_fit_inliers": 369,
+            "reserved_median_sampson_px": 0.169
+          },
+          "1-5": {
+            "reciprocal_matches": 1539,
+            "fit_candidates": 1144,
+            "reserved_candidates": 395,
+            "reserved_supported": 395,
+            "reserved_off_dominant_homography": 258,
+            "reserved_coverage_both": [
+              0.4463,
+              0.4064
+            ],
+            "fit_supported": 1144,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 137,
+            "dominant_homography_fit_inliers": 375,
+            "reserved_median_sampson_px": 0.19
+          },
+          "2-3": {
+            "reciprocal_matches": 1886,
+            "fit_candidates": 1385,
+            "reserved_candidates": 501,
+            "reserved_supported": 497,
+            "reserved_off_dominant_homography": 252,
+            "reserved_coverage_both": [
+              0.5927,
+              0.6478
+            ],
+            "fit_supported": 1369,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 245,
+            "dominant_homography_fit_inliers": 537,
+            "reserved_median_sampson_px": 0.186
+          },
+          "2-4": {
+            "reciprocal_matches": 1731,
+            "fit_candidates": 1282,
+            "reserved_candidates": 449,
+            "reserved_supported": 445,
+            "reserved_off_dominant_homography": 270,
+            "reserved_coverage_both": [
+              0.61,
+              0.6618
+            ],
+            "fit_supported": 1275,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 175,
+            "dominant_homography_fit_inliers": 433,
+            "reserved_median_sampson_px": 0.209
+          },
+          "2-5": {
+            "reciprocal_matches": 1547,
+            "fit_candidates": 1153,
+            "reserved_candidates": 394,
+            "reserved_supported": 389,
+            "reserved_off_dominant_homography": 251,
+            "reserved_coverage_both": [
+              0.5024,
+              0.5353
+            ],
+            "fit_supported": 1144,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 138,
+            "dominant_homography_fit_inliers": 380,
+            "reserved_median_sampson_px": 0.193
+          },
+          "3-4": {
+            "reciprocal_matches": 2088,
+            "fit_candidates": 1566,
+            "reserved_candidates": 522,
+            "reserved_supported": 520,
+            "reserved_off_dominant_homography": 188,
+            "reserved_coverage_both": [
+              0.7117,
+              0.7203
+            ],
+            "fit_supported": 1562,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 332,
+            "dominant_homography_fit_inliers": 884,
+            "reserved_median_sampson_px": 0.186
+          },
+          "3-5": {
+            "reciprocal_matches": 1630,
+            "fit_candidates": 1199,
+            "reserved_candidates": 431,
+            "reserved_supported": 427,
+            "reserved_off_dominant_homography": 248,
+            "reserved_coverage_both": [
+              0.574,
+              0.6059
+            ],
+            "fit_supported": 1191,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 179,
+            "dominant_homography_fit_inliers": 451,
+            "reserved_median_sampson_px": 0.211
+          },
+          "4-5": {
+            "reciprocal_matches": 1917,
+            "fit_candidates": 1396,
+            "reserved_candidates": 521,
+            "reserved_supported": 518,
+            "reserved_off_dominant_homography": 277,
+            "reserved_coverage_both": [
+              0.6341,
+              0.6538
+            ],
+            "fit_supported": 1393,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 241,
+            "dominant_homography_fit_inliers": 551,
+            "reserved_median_sampson_px": 0.22
+          }
+        },
+        "components": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "three_view_cycles": {
+          "1-2-3": {
+            "all_candidate_closures_gated": 244,
+            "closure_with_reserved_ij_anchor": 51,
+            "all_three_edges_supported": true
+          },
+          "1-2-4": {
+            "all_candidate_closures_gated": 232,
+            "closure_with_reserved_ij_anchor": 44,
+            "all_three_edges_supported": true
+          },
+          "1-2-5": {
+            "all_candidate_closures_gated": 210,
+            "closure_with_reserved_ij_anchor": 45,
+            "all_three_edges_supported": true
+          },
+          "1-3-4": {
+            "all_candidate_closures_gated": 249,
+            "closure_with_reserved_ij_anchor": 65,
+            "all_three_edges_supported": true
+          },
+          "1-3-5": {
+            "all_candidate_closures_gated": 238,
+            "closure_with_reserved_ij_anchor": 60,
+            "all_three_edges_supported": true
+          },
+          "1-4-5": {
+            "all_candidate_closures_gated": 250,
+            "closure_with_reserved_ij_anchor": 63,
+            "all_three_edges_supported": true
+          },
+          "2-3-4": {
+            "all_candidate_closures_gated": 133,
+            "closure_with_reserved_ij_anchor": 30,
+            "all_three_edges_supported": true
+          },
+          "2-3-5": {
+            "all_candidate_closures_gated": 131,
+            "closure_with_reserved_ij_anchor": 42,
+            "all_three_edges_supported": true
+          },
+          "2-4-5": {
+            "all_candidate_closures_gated": 231,
+            "closure_with_reserved_ij_anchor": 59,
+            "all_three_edges_supported": true
+          },
+          "3-4-5": {
+            "all_candidate_closures_gated": 16,
+            "closure_with_reserved_ij_anchor": 8,
+            "all_three_edges_supported": true
+          }
+        },
+        "status": "pixel-cycle evidence only, not a reconstruction or metric control"
+      },
+      "sift": {
+        "pairs": {
+          "1-2": {
+            "reciprocal_matches": 430,
+            "fit_candidates": 325,
+            "reserved_candidates": 105,
+            "reserved_supported": 99,
+            "reserved_off_dominant_homography": 56,
+            "reserved_coverage_both": [
+              0.345,
+              0.3356
+            ],
+            "fit_supported": 307,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 43,
+            "dominant_homography_fit_inliers": 142,
+            "reserved_median_sampson_px": 0.137
+          },
+          "1-3": {
+            "reciprocal_matches": 255,
+            "fit_candidates": 199,
+            "reserved_candidates": 56,
+            "reserved_supported": 52,
+            "reserved_off_dominant_homography": 31,
+            "reserved_coverage_both": [
+              0.3491,
+              0.3152
+            ],
+            "fit_supported": 186,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 21,
+            "dominant_homography_fit_inliers": 88,
+            "reserved_median_sampson_px": 0.313
+          },
+          "1-4": {
+            "reciprocal_matches": 171,
+            "fit_candidates": 136,
+            "reserved_candidates": 35,
+            "reserved_supported": 32,
+            "reserved_off_dominant_homography": 15,
+            "reserved_coverage_both": [
+              0.2515,
+              0.2336
+            ],
+            "fit_supported": 121,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 17,
+            "dominant_homography_fit_inliers": 68,
+            "reserved_median_sampson_px": 0.413
+          },
+          "1-5": {
+            "reciprocal_matches": 109,
+            "fit_candidates": 86,
+            "reserved_candidates": 23,
+            "reserved_supported": 18,
+            "reserved_off_dominant_homography": 7,
+            "reserved_coverage_both": [
+              0.2269,
+              0.2064
+            ],
+            "fit_supported": 72,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 11,
+            "dominant_homography_fit_inliers": 40,
+            "reserved_median_sampson_px": 0.491
+          },
+          "2-3": {
+            "reciprocal_matches": 502,
+            "fit_candidates": 389,
+            "reserved_candidates": 113,
+            "reserved_supported": 108,
+            "reserved_off_dominant_homography": 46,
+            "reserved_coverage_both": [
+              0.4367,
+              0.417
+            ],
+            "fit_supported": 374,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 62,
+            "dominant_homography_fit_inliers": 227,
+            "reserved_median_sampson_px": 0.106
+          },
+          "2-4": {
+            "reciprocal_matches": 380,
+            "fit_candidates": 297,
+            "reserved_candidates": 83,
+            "reserved_supported": 80,
+            "reserved_off_dominant_homography": 43,
+            "reserved_coverage_both": [
+              0.3892,
+              0.3752
+            ],
+            "fit_supported": 278,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 37,
+            "dominant_homography_fit_inliers": 129,
+            "reserved_median_sampson_px": 0.131
+          },
+          "2-5": {
+            "reciprocal_matches": 255,
+            "fit_candidates": 195,
+            "reserved_candidates": 60,
+            "reserved_supported": 52,
+            "reserved_off_dominant_homography": 22,
+            "reserved_coverage_both": [
+              0.3818,
+              0.363
+            ],
+            "fit_supported": 179,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 30,
+            "dominant_homography_fit_inliers": 93,
+            "reserved_median_sampson_px": 0.283
+          },
+          "3-4": {
+            "reciprocal_matches": 564,
+            "fit_candidates": 426,
+            "reserved_candidates": 138,
+            "reserved_supported": 137,
+            "reserved_off_dominant_homography": 17,
+            "reserved_coverage_both": [
+              0.3966,
+              0.3985
+            ],
+            "fit_supported": 410,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 120,
+            "dominant_homography_fit_inliers": 368,
+            "reserved_median_sampson_px": 0.104
+          },
+          "3-5": {
+            "reciprocal_matches": 358,
+            "fit_candidates": 262,
+            "reserved_candidates": 96,
+            "reserved_supported": 95,
+            "reserved_off_dominant_homography": 57,
+            "reserved_coverage_both": [
+              0.3948,
+              0.3867
+            ],
+            "fit_supported": 253,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 38,
+            "dominant_homography_fit_inliers": 118,
+            "reserved_median_sampson_px": 0.156
+          },
+          "4-5": {
+            "reciprocal_matches": 451,
+            "fit_candidates": 331,
+            "reserved_candidates": 120,
+            "reserved_supported": 117,
+            "reserved_off_dominant_homography": 46,
+            "reserved_coverage_both": [
+              0.4109,
+              0.4005
+            ],
+            "fit_supported": 314,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 71,
+            "dominant_homography_fit_inliers": 193,
+            "reserved_median_sampson_px": 0.079
+          }
+        },
+        "components": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "three_view_cycles": {
+          "1-2-3": {
+            "all_candidate_closures_gated": 160,
+            "closure_with_reserved_ij_anchor": 36,
+            "all_three_edges_supported": true
+          },
+          "1-2-4": {
+            "all_candidate_closures_gated": 101,
+            "closure_with_reserved_ij_anchor": 23,
+            "all_three_edges_supported": true
+          },
+          "1-2-5": {
+            "all_candidate_closures_gated": 54,
+            "closure_with_reserved_ij_anchor": 14,
+            "all_three_edges_supported": true
+          },
+          "1-3-4": {
+            "all_candidate_closures_gated": 102,
+            "closure_with_reserved_ij_anchor": 21,
+            "all_three_edges_supported": true
+          },
+          "1-3-5": {
+            "all_candidate_closures_gated": 57,
+            "closure_with_reserved_ij_anchor": 14,
+            "all_three_edges_supported": true
+          },
+          "1-4-5": {
+            "all_candidate_closures_gated": 62,
+            "closure_with_reserved_ij_anchor": 14,
+            "all_three_edges_supported": true
+          },
+          "2-3-4": {
+            "all_candidate_closures_gated": 254,
+            "closure_with_reserved_ij_anchor": 54,
+            "all_three_edges_supported": true
+          },
+          "2-3-5": {
+            "all_candidate_closures_gated": 143,
+            "closure_with_reserved_ij_anchor": 33,
+            "all_three_edges_supported": true
+          },
+          "2-4-5": {
+            "all_candidate_closures_gated": 151,
+            "closure_with_reserved_ij_anchor": 35,
+            "all_three_edges_supported": true
+          },
+          "3-4-5": {
+            "all_candidate_closures_gated": 246,
+            "closure_with_reserved_ij_anchor": 69,
+            "all_three_edges_supported": true
+          }
+        },
+        "status": "pixel-cycle evidence only, not a reconstruction or metric control"
+      }
+    },
+    "private": {
+      "views": 5,
+      "inputs": [
+        {
+          "height": 512,
+          "width": 224
+        },
+        {
+          "height": 512,
+          "width": 224
+        },
+        {
+          "height": 224,
+          "width": 512
+        },
+        {
+          "height": 512,
+          "width": 224
+        },
+        {
+          "height": 512,
+          "width": 224
+        }
+      ],
+      "pair_seconds": {
+        "1-2": 12.76,
+        "1-3": 13.99,
+        "1-4": 10.69,
+        "1-5": 10.9,
+        "2-3": 14.38,
+        "2-4": 13.45,
+        "2-5": 12.1,
+        "3-4": 11.56,
+        "3-5": 12.46,
+        "4-5": 11.05
+      },
+      "mast3r": {
+        "pairs": {
+          "1-2": {
+            "reciprocal_matches": 9,
+            "fit_candidates": 9,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "1-3": {
+            "reciprocal_matches": 0,
+            "fit_candidates": 0,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "1-4": {
+            "reciprocal_matches": 6,
+            "fit_candidates": 6,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "1-5": {
+            "reciprocal_matches": 4,
+            "fit_candidates": 3,
+            "reserved_candidates": 1,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "2-3": {
+            "reciprocal_matches": 0,
+            "fit_candidates": 0,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "2-4": {
+            "reciprocal_matches": 10,
+            "fit_candidates": 10,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "2-5": {
+            "reciprocal_matches": 7,
+            "fit_candidates": 7,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "3-4": {
+            "reciprocal_matches": 618,
+            "fit_candidates": 453,
+            "reserved_candidates": 165,
+            "reserved_supported": 165,
+            "reserved_off_dominant_homography": 124,
+            "reserved_coverage_both": [
+              0.388,
+              0.5005
+            ],
+            "fit_supported": 453,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 41,
+            "dominant_homography_fit_inliers": 122,
+            "reserved_median_sampson_px": 0.257
+          },
+          "3-5": {
+            "reciprocal_matches": 343,
+            "fit_candidates": 237,
+            "reserved_candidates": 106,
+            "reserved_supported": 105,
+            "reserved_off_dominant_homography": 69,
+            "reserved_coverage_both": [
+              0.1919,
+              0.1432
+            ],
+            "fit_supported": 237,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 36,
+            "dominant_homography_fit_inliers": 121,
+            "reserved_median_sampson_px": 0.17
+          },
+          "4-5": {
+            "reciprocal_matches": 1204,
+            "fit_candidates": 896,
+            "reserved_candidates": 308,
+            "reserved_supported": 307,
+            "reserved_off_dominant_homography": 280,
+            "reserved_coverage_both": [
+              0.564,
+              0.2582
+            ],
+            "fit_supported": 896,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 27,
+            "dominant_homography_fit_inliers": 194,
+            "reserved_median_sampson_px": 0.126
+          }
+        },
+        "components": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "three_view_cycles": {
+          "1-2-3": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "1-2-4": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "1-2-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "1-3-4": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "1-3-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "1-4-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "2-3-4": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "2-3-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "2-4-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "3-4-5": {
+            "all_candidate_closures_gated": 20,
+            "closure_with_reserved_ij_anchor": 6,
+            "all_three_edges_supported": true
+          }
+        },
+        "status": "pixel-cycle evidence only, not a reconstruction or metric control"
+      },
+      "sift": {
+        "pairs": {
+          "1-2": {
+            "reciprocal_matches": 3,
+            "fit_candidates": 2,
+            "reserved_candidates": 1,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "1-3": {
+            "reciprocal_matches": 1,
+            "fit_candidates": 0,
+            "reserved_candidates": 1,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "1-4": {
+            "reciprocal_matches": 6,
+            "fit_candidates": 5,
+            "reserved_candidates": 1,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "1-5": {
+            "reciprocal_matches": 2,
+            "fit_candidates": 2,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "2-3": {
+            "reciprocal_matches": 5,
+            "fit_candidates": 3,
+            "reserved_candidates": 2,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "2-4": {
+            "reciprocal_matches": 7,
+            "fit_candidates": 6,
+            "reserved_candidates": 1,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "2-5": {
+            "reciprocal_matches": 0,
+            "fit_candidates": 0,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "3-4": {
+            "reciprocal_matches": 5,
+            "fit_candidates": 3,
+            "reserved_candidates": 2,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "3-5": {
+            "reciprocal_matches": 1,
+            "fit_candidates": 1,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "4-5": {
+            "reciprocal_matches": 14,
+            "fit_candidates": 2,
+            "reserved_candidates": 12,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          }
+        },
+        "components": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ],
+        "three_view_cycles": {
+          "1-2-3": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "1-2-4": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "1-2-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "1-3-4": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "1-3-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "1-4-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "2-3-4": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "2-3-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "2-4-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          },
+          "3-4-5": {
+            "all_candidate_closures_gated": 0,
+            "closure_with_reserved_ij_anchor": 0,
+            "all_three_edges_supported": false
+          }
+        },
+        "status": "pixel-cycle evidence only, not a reconstruction or metric control"
+      }
+    }
+  }
+}
