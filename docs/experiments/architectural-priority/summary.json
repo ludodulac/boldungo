@@ -1,0 +1,1593 @@
+{
+  "owner_measurements_used": 0,
+  "blind_width": {
+    "low": 6.566489430820984,
+    "center": 7.667026140462297,
+    "high": 8.318414049708373
+  },
+  "wall": {
+    "width": 7.667026140462297,
+    "height": 6.524315326375204,
+    "depth": 6.80625,
+    "rise_fraction": 0.12458436033686987
+  },
+  "canonical_scene_changed": false,
+  "decisions": {
+    "opening_cycle": {
+      "decision": "insufficient",
+      "reason": "no_independent_holdout_improvement",
+      "regressions": [],
+      "improvements": [
+        {
+          "component": "facing_high_aperture",
+          "metric": "opening_presence",
+          "view_id": "P2",
+          "partition": "fit",
+          "projection": "proxy",
+          "section": "primary",
+          "priority_rank": 2,
+          "grade": "diagnostic",
+          "delta_loss": -1.0
+        },
+        {
+          "component": "facing_low_aperture",
+          "metric": "opening_presence",
+          "view_id": "P2",
+          "partition": "fit",
+          "projection": "proxy",
+          "section": "primary",
+          "priority_rank": 2,
+          "grade": "diagnostic",
+          "delta_loss": -1.0
+        }
+      ],
+      "lost_metrics": [],
+      "newly_measurable": [],
+      "diagnostic_changes": [],
+      "verified_improvements": [],
+      "blockers": []
+    },
+    "masonry_cycle": {
+      "decision": "insufficient",
+      "reason": "no_independent_holdout_improvement",
+      "regressions": [],
+      "improvements": [
+        {
+          "component": "landing-passage",
+          "metric": "masonry_volume",
+          "view_id": "P4",
+          "partition": "fit",
+          "projection": "proxy",
+          "section": "primary",
+          "priority_rank": 2,
+          "grade": "diagnostic",
+          "delta_loss": -1.0
+        },
+        {
+          "component": "landing-passage",
+          "metric": "masonry_volume",
+          "view_id": "P5",
+          "partition": "holdout",
+          "projection": "proxy",
+          "section": "primary",
+          "priority_rank": 2,
+          "grade": "diagnostic",
+          "delta_loss": -1.0
+        }
+      ],
+      "lost_metrics": [],
+      "newly_measurable": [],
+      "diagnostic_changes": [],
+      "verified_improvements": [],
+      "blockers": []
+    },
+    "stair_cycle": {
+      "decision": "reject",
+      "reason": "direct_regression",
+      "regressions": [
+        {
+          "component": "stair",
+          "metric": "stair_direction",
+          "view_id": "P5-pose-0",
+          "partition": "holdout",
+          "projection": "proxy",
+          "section": "primary",
+          "priority_rank": 2,
+          "grade": "diagnostic",
+          "delta_loss": 0.11370538512647531
+        }
+      ],
+      "improvements": [
+        {
+          "component": "stair",
+          "metric": "stair_direction",
+          "view_id": "P3-0",
+          "partition": "fit",
+          "projection": "proxy",
+          "section": "primary",
+          "priority_rank": 2,
+          "grade": "diagnostic",
+          "delta_loss": -0.22043291189991016
+        },
+        {
+          "component": "stair",
+          "metric": "stair_direction",
+          "view_id": "P3-1",
+          "partition": "fit",
+          "projection": "proxy",
+          "section": "primary",
+          "priority_rank": 2,
+          "grade": "diagnostic",
+          "delta_loss": -0.19235977294470463
+        },
+        {
+          "component": "stair",
+          "metric": "stair_direction",
+          "view_id": "P3-2",
+          "partition": "fit",
+          "projection": "proxy",
+          "section": "primary",
+          "priority_rank": 2,
+          "grade": "diagnostic",
+          "delta_loss": -0.1663476374478159
+        },
+        {
+          "component": "stair",
+          "metric": "stair_direction",
+          "view_id": "P5-pose-1",
+          "partition": "holdout",
+          "projection": "proxy",
+          "section": "primary",
+          "priority_rank": 2,
+          "grade": "diagnostic",
+          "delta_loss": -0.05843030401786584
+        },
+        {
+          "component": "stair",
+          "metric": "stair_direction",
+          "view_id": "P5-pose-2",
+          "partition": "holdout",
+          "projection": "proxy",
+          "section": "primary",
+          "priority_rank": 2,
+          "grade": "diagnostic",
+          "delta_loss": -0.03816852813300861
+        }
+      ],
+      "lost_metrics": [],
+      "newly_measurable": [],
+      "diagnostic_changes": [],
+      "verified_improvements": [],
+      "blockers": []
+    },
+    "filled_screen": {
+      "decision": "reject",
+      "reason": "direct_regression",
+      "regressions": [
+        {
+          "component": "landing-passage",
+          "metric": "passage_clearance",
+          "view_id": "nominal-portal-void",
+          "partition": "fit",
+          "projection": "model",
+          "section": "relations",
+          "priority_rank": 1,
+          "grade": "model",
+          "delta_loss": 1.0
+        }
+      ],
+      "improvements": [],
+      "lost_metrics": [],
+      "newly_measurable": [],
+      "diagnostic_changes": [],
+      "verified_improvements": [],
+      "blockers": []
+    }
+  },
+  "visible_right_openings": {
+    "00-fdb843e": 0,
+    "01-openings": 2,
+    "02-open-mouth": 2,
+    "03-stair-fit-only": 2
+  },
+  "nominal_modeled_void": {
+    "open_frame": {
+      "rays": 25,
+      "blocked": 0,
+      "scope": "nominal throat only"
+    },
+    "open_mouth": {
+      "rays": 25,
+      "blocked": 0,
+      "scope": "nominal throat only"
+    },
+    "filled": {
+      "rays": 25,
+      "blocked": 25,
+      "scope": "nominal throat only"
+    }
+  },
+  "ranked_experiments": {
+    "stair": {
+      "trials": {
+        "reference": {
+          "P3_angle_error_deg": [
+            46.63620274618006,
+            38.19176330452257,
+            30.89954287283839
+          ],
+          "P5_checks": [
+            {
+              "focal_px": 420.0,
+              "anchor_rms_px": 6.333141004265352,
+              "angle_error_deg": 1.8318954345356944
+            },
+            {
+              "focal_px": 650.0,
+              "anchor_rms_px": 7.20816209347391,
+              "angle_error_deg": 11.815589354540167
+            },
+            {
+              "focal_px": 900.0,
+              "anchor_rms_px": 7.762929786069771,
+              "angle_error_deg": 15.79983056098644
+            }
+          ],
+          "route_xyz_provisional": [
+            [
+              -2.7402124370775853,
+              8.712000000000002,
+              0.0
+            ],
+            [
+              -1.1091336054837848,
+              8.712000000000002,
+              1.0438904522200327
+            ],
+            [
+              -1.1091336054837848,
+              7.078500000000001,
+              2.3487535174950733
+            ]
+          ]
+        },
+        "start_y_-0.26": {
+          "P3_angle_error_deg": [
+            110.58128961310038,
+            106.67472100596132,
+            101.94293268432932
+          ],
+          "P5_checks": [
+            {
+              "focal_px": 420.0,
+              "anchor_rms_px": 6.333141004265352,
+              "angle_error_deg": 24.701614226435147
+            },
+            {
+              "focal_px": 650.0,
+              "anchor_rms_px": 7.20816209347391,
+              "angle_error_deg": 22.606871431242446
+            },
+            {
+              "focal_px": 900.0,
+              "anchor_rms_px": 7.762929786069771,
+              "angle_error_deg": 21.31841706658691
+            }
+          ],
+          "route_xyz_provisional": [
+            [
+              -2.7402124370775853,
+              6.942375000000001,
+              0.0
+            ],
+            [
+              -1.1091336054837848,
+              8.712000000000002,
+              1.0438904522200327
+            ],
+            [
+              -1.1091336054837848,
+              7.078500000000001,
+              2.3487535174950733
+            ]
+          ]
+        },
+        "start_y_-0.16": {
+          "P3_angle_error_deg": [
+            94.89236213693341,
+            88.39936126236285,
+            80.91597156657011
+          ],
+          "P5_checks": [
+            {
+              "focal_px": 420.0,
+              "anchor_rms_px": 6.333141004265352,
+              "angle_error_deg": 17.92207378915288
+            },
+            {
+              "focal_px": 650.0,
+              "anchor_rms_px": 7.20816209347391,
+              "angle_error_deg": 19.392523308762296
+            },
+            {
+              "focal_px": 900.0,
+              "anchor_rms_px": 7.762929786069771,
+              "angle_error_deg": 19.667733607781972
+            }
+          ],
+          "route_xyz_provisional": [
+            [
+              -2.7402124370775853,
+              7.623000000000001,
+              0.0
+            ],
+            [
+              -1.1091336054837848,
+              8.712000000000002,
+              1.0438904522200327
+            ],
+            [
+              -1.1091336054837848,
+              7.078500000000001,
+              2.3487535174950733
+            ]
+          ]
+        },
+        "start_y_-0.08": {
+          "P3_angle_error_deg": [
+            73.8908063886238,
+            65.06329323071752,
+            56.09080057283996
+          ],
+          "P5_checks": [
+            {
+              "focal_px": 420.0,
+              "anchor_rms_px": 6.333141004265352,
+              "angle_error_deg": 10.828220680995754
+            },
+            {
+              "focal_px": 650.0,
+              "anchor_rms_px": 7.20816209347391,
+              "angle_error_deg": 16.076229056715594
+            },
+            {
+              "focal_px": 900.0,
+              "anchor_rms_px": 7.762929786069771,
+              "angle_error_deg": 17.974376701101395
+            }
+          ],
+          "route_xyz_provisional": [
+            [
+              -2.7402124370775853,
+              8.167500000000002,
+              0.0
+            ],
+            [
+              -1.1091336054837848,
+              8.712000000000002,
+              1.0438904522200327
+            ],
+            [
+              -1.1091336054837848,
+              7.078500000000001,
+              2.3487535174950733
+            ]
+          ]
+        },
+        "start_y_+0.08": {
+          "P3_angle_error_deg": [
+            22.714724209461494,
+            17.071519561063038,
+            12.597764042647983
+          ],
+          "P5_checks": [
+            {
+              "focal_px": 420.0,
+              "anchor_rms_px": 6.333141004265352,
+              "angle_error_deg": 9.30041048760314
+            },
+            {
+              "focal_px": 650.0,
+              "anchor_rms_px": 7.20816209347391,
+              "angle_error_deg": 6.215020948843475
+            },
+            {
+              "focal_px": 900.0,
+              "anchor_rms_px": 7.762929786069771,
+              "angle_error_deg": 12.915060611382282
+            }
+          ],
+          "route_xyz_provisional": [
+            [
+              -2.7402124370775853,
+              9.2565,
+              0.0
+            ],
+            [
+              -1.1091336054837848,
+              8.712000000000002,
+              1.0438904522200327
+            ],
+            [
+              -1.1091336054837848,
+              7.078500000000001,
+              2.3487535174950733
+            ]
+          ]
+        },
+        "start_y_+0.16": {
+          "P3_angle_error_deg": [
+            6.958278604196235,
+            3.5670041744757346,
+            0.956968132231528
+          ],
+          "P5_checks": [
+            {
+              "focal_px": 420.0,
+              "anchor_rms_px": 6.333141004265352,
+              "angle_error_deg": 22.29886475730125
+            },
+            {
+              "focal_px": 650.0,
+              "anchor_rms_px": 7.20816209347391,
+              "angle_error_deg": 1.2981346313243154
+            },
+            {
+              "focal_px": 900.0,
+              "anchor_rms_px": 7.762929786069771,
+              "angle_error_deg": 8.92949549704489
+            }
+          ],
+          "route_xyz_provisional": [
+            [
+              -2.7402124370775853,
+              9.801000000000002,
+              0.0
+            ],
+            [
+              -1.1091336054837848,
+              8.712000000000002,
+              1.0438904522200327
+            ],
+            [
+              -1.1091336054837848,
+              7.078500000000001,
+              2.3487535174950733
+            ]
+          ]
+        },
+        "start_y_+0.26": {
+          "P3_angle_error_deg": [
+            4.6331694454640235,
+            6.535855983850625,
+            7.9638194848432216
+          ],
+          "P5_checks": [
+            {
+              "focal_px": 420.0,
+              "anchor_rms_px": 6.333141004265352,
+              "angle_error_deg": 39.51680663350881
+            },
+            {
+              "focal_px": 650.0,
+              "anchor_rms_px": 7.20816209347391,
+              "angle_error_deg": 14.506654501600783
+            },
+            {
+              "focal_px": 900.0,
+              "anchor_rms_px": 7.762929786069771,
+              "angle_error_deg": 1.2726398956018679
+            }
+          ],
+          "route_xyz_provisional": [
+            [
+              -2.7402124370775853,
+              10.481625000000001,
+              0.0
+            ],
+            [
+              -1.1091336054837848,
+              8.712000000000002,
+              1.0438904522200327
+            ],
+            [
+              -1.1091336054837848,
+              7.078500000000001,
+              2.3487535174950733
+            ]
+          ]
+        }
+      },
+      "fit_best": "start_y_+0.16",
+      "fit_baseline_median_deg": 38.19176330452257,
+      "fit_best_median_deg": 3.5670041744757346,
+      "independent_proxy_agrees": false,
+      "validated": false,
+      "geometry_selected": "reference",
+      "why": "P5 uses a non-metric proxy, excluded from fitting; reconstruction remains undetermined"
+    },
+    "deck": {
+      "profiles": {
+        "unchanged": {
+          "scores": [
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.7161548731642189,
+                "iou": 0.28384512683578106,
+                "photo_px": 3624,
+                "render_px": 1184
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.1662538392945606,
+                "iou": 0.8337461607054394,
+                "photo_px": 9949,
+                "render_px": 8559
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.1908695652173913,
+                "iou": 0.8091304347826087,
+                "photo_px": 11345,
+                "render_px": 9460
+              }
+            },
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.6725034199726403,
+                "iou": 0.32749658002735976,
+                "photo_px": 3624,
+                "render_px": 1228
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.1444444444444445,
+                "iou": 0.8555555555555555,
+                "photo_px": 9949,
+                "render_px": 9089
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.142794874030163,
+                "iou": 0.857205125969837,
+                "photo_px": 11345,
+                "render_px": 9959
+              }
+            },
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.6524473612250479,
+                "iou": 0.3475526387749521,
+                "photo_px": 3624,
+                "render_px": 1304
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.2788469988575446,
+                "iou": 0.7211530011424554,
+                "photo_px": 9949,
+                "render_px": 9636
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.209778793567872,
+                "iou": 0.790221206432128,
+                "photo_px": 11345,
+                "render_px": 10587
+              }
+            }
+          ],
+          "fascia_median_iou": 0.32749658002735976,
+          "rail_median_iou": 0.8337461607054394,
+          "mixed_median_iou": 0.8091304347826087,
+          "slab_changed": false
+        },
+        "shallower": {
+          "scores": [
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.7431315017337956,
+                "iou": 0.25686849826620434,
+                "photo_px": 3624,
+                "render_px": 1088
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.18137643792145974,
+                "iou": 0.8186235620785403,
+                "photo_px": 9949,
+                "render_px": 8390
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.21330434782608698,
+                "iou": 0.786695652173913,
+                "photo_px": 11345,
+                "render_px": 9202
+              }
+            },
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.7035519125683061,
+                "iou": 0.296448087431694,
+                "photo_px": 3624,
+                "render_px": 1121
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.14632222441333076,
+                "iou": 0.8536777755866692,
+                "photo_px": 9949,
+                "render_px": 8851
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.15941269008914527,
+                "iou": 0.8405873099108547,
+                "photo_px": 11345,
+                "render_px": 9715
+              }
+            },
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.6826710816777042,
+                "iou": 0.3173289183222958,
+                "photo_px": 3624,
+                "render_px": 1150
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.24242424242424243,
+                "iou": 0.7575757575757576,
+                "photo_px": 9949,
+                "render_px": 9307
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.16855174759758484,
+                "iou": 0.8314482524024152,
+                "photo_px": 11345,
+                "render_px": 10191
+              }
+            }
+          ],
+          "fascia_median_iou": 0.296448087431694,
+          "rail_median_iou": 0.8186235620785403,
+          "mixed_median_iou": 0.8314482524024152,
+          "slab_changed": true
+        },
+        "deeper": {
+          "scores": [
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.6763052208835341,
+                "iou": 0.3236947791164659,
+                "photo_px": 3624,
+                "render_px": 1320
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.15397547468354433,
+                "iou": 0.8460245253164557,
+                "photo_px": 9949,
+                "render_px": 8718
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.18373913043478263,
+                "iou": 0.8162608695652174,
+                "photo_px": 11345,
+                "render_px": 9542
+              }
+            },
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.6488257782632441,
+                "iou": 0.3511742217367559,
+                "photo_px": 3624,
+                "render_px": 1324
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.16836686052054528,
+                "iou": 0.8316331394794547,
+                "photo_px": 9949,
+                "render_px": 9263
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.14612736660929437,
+                "iou": 0.8538726333907056,
+                "photo_px": 11345,
+                "render_px": 10197
+              }
+            },
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.6363882863340564,
+                "iou": 0.3636117136659436,
+                "photo_px": 3624,
+                "render_px": 1405
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.31124702684335714,
+                "iou": 0.6887529731566429,
+                "photo_px": 9949,
+                "render_px": 9931
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.24448123620309048,
+                "iou": 0.7555187637969095,
+                "photo_px": 11345,
+                "render_px": 10922
+              }
+            }
+          ],
+          "fascia_median_iou": 0.3511742217367559,
+          "rail_median_iou": 0.8316331394794547,
+          "mixed_median_iou": 0.8162608695652174,
+          "slab_changed": true
+        },
+        "rail_only": {
+          "scores": [
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.7161548731642189,
+                "iou": 0.28384512683578106,
+                "photo_px": 3624,
+                "render_px": 1184
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.3480481576067129,
+                "iou": 0.6519518423932871,
+                "photo_px": 9949,
+                "render_px": 12691
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.35865201079444486,
+                "iou": 0.6413479892055551,
+                "photo_px": 11345,
+                "render_px": 13592
+              }
+            },
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.6725034199726403,
+                "iou": 0.32749658002735976,
+                "photo_px": 3624,
+                "render_px": 1228
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.2919068817047362,
+                "iou": 0.7080931182952638,
+                "photo_px": 9949,
+                "render_px": 13457
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.288989602772594,
+                "iou": 0.711010397227406,
+                "photo_px": 11345,
+                "render_px": 14327
+              }
+            },
+            {
+              "deck_fascia": {
+                "status": "scored",
+                "loss": 0.6524473612250479,
+                "iou": 0.3475526387749521,
+                "photo_px": 3624,
+                "render_px": 1304
+              },
+              "guardrail": {
+                "status": "scored",
+                "loss": 0.317774536361742,
+                "iou": 0.682225463638258,
+                "photo_px": 9949,
+                "render_px": 14270
+              },
+              "mixed": {
+                "status": "scored",
+                "loss": 0.2713430504945341,
+                "iou": 0.7286569495054659,
+                "photo_px": 11345,
+                "render_px": 15221
+              }
+            }
+          ],
+          "fascia_median_iou": 0.32749658002735976,
+          "rail_median_iou": 0.682225463638258,
+          "mixed_median_iou": 0.711010397227406,
+          "slab_changed": false
+        }
+      },
+      "wood_deck_depth_selected": null,
+      "why": "P3 has a possible return but only approximate perspective; opposite beam and contact are not independently aligned."
+    },
+    "main_side_aspect": {
+      "source": "P2 reviewed extrapolation; base on sloped ground is not a horizontal datum",
+      "ratio_interval": {
+        "low": 0.7575817333562859,
+        "center": 1.2062047467021422,
+        "high": 2.605585277740031
+      },
+      "pinhole_sensitivity": {
+        "accepted": 287,
+        "trials": 455,
+        "max_nonorthogonality_cosine": 0.09922157742016358,
+        "nominal_accepted": 6
+      },
+      "conditional_side_depth_m": 7.869660115655307,
+      "geometry_changed": false,
+      "reason": "The ground edge and eave contact are not the two edges of an established rectangle."
+    }
+  },
+  "render_revisions": {
+    "00-fdb843e": {
+      "scene_sha256": "875afd164a5f290b5e11fac302a57dc69452beacdd91c62e0d40b80729249453",
+      "views": {
+        "facade": "977c78db7c0724b718be1eae3a22074885f91c7112710b19b38c29ef38ea2a5a",
+        "terrasse": "312ae104e15204621946c4a799aba2fd15367f3214e2d8cb6362aa24edc287fa",
+        "rue": "e4174da65f5c2f4331221eaea36ed5644d7ed78109165aee88f3f9a4256482bd",
+        "arriere": "712f7957ab93b95072b5b99fb304459ba13463e33ada52c32b3bbc5be75cef2f",
+        "passage": "6da3b9c2576e92c86fc9666aab99a8528056284ec95f0977fc05a99f0b0b2d09"
+      }
+    },
+    "01-openings": {
+      "scene_sha256": "b9703369b575ab8987fc8a975c200691389e90ec425af74ac8b0af85593c7efa",
+      "views": {
+        "facade": "977c78db7c0724b718be1eae3a22074885f91c7112710b19b38c29ef38ea2a5a",
+        "terrasse": "312ae104e15204621946c4a799aba2fd15367f3214e2d8cb6362aa24edc287fa",
+        "rue": "aa8076eed49380832dd913c4d03c66c42cf9480fedcdf39c19be6d5acbffc5fe",
+        "arriere": "712f7957ab93b95072b5b99fb304459ba13463e33ada52c32b3bbc5be75cef2f",
+        "passage": "6da3b9c2576e92c86fc9666aab99a8528056284ec95f0977fc05a99f0b0b2d09"
+      }
+    },
+    "02-open-mouth": {
+      "scene_sha256": "42f228f448633643b0d69d1edeb4f0c72c5902463fa2c09a23efcb4715f58aca",
+      "views": {
+        "facade": "092465c283af1e52a0c951292427304f4fd552add76de3a8a2c705ed0c60ec7b",
+        "terrasse": "47dcc0cf234972cc871d56bfc5e21e364302a65f118115d9e1623c381e682249",
+        "rue": "aa8076eed49380832dd913c4d03c66c42cf9480fedcdf39c19be6d5acbffc5fe",
+        "arriere": "cae5b18760dc1debc7ba0aee319e39e4c50af53923f1e930819b9f4d411088a5",
+        "passage": "8cb42fec258baa71cbf61cf15c142e4a0397b09b03e2c9987e6756aa5a7f198f"
+      }
+    },
+    "03-stair-fit-only": {
+      "scene_sha256": "3d617f8e65529db5bc6842b9ece2c97d3d8c928f6f7df6ebf65e4225f9894f43",
+      "views": {
+        "facade": "900dcf9ae1e8520e847a887cac62843e7b9257cdfce802d47f3cae5e9ca7ab25",
+        "terrasse": "249373dadac42360efd7e2f0b34cdcf579ada8cc6ecab502aa07041a0e071948",
+        "rue": "aa8076eed49380832dd913c4d03c66c42cf9480fedcdf39c19be6d5acbffc5fe",
+        "arriere": "4c52178a6564f93cb3ec4af02c511085dd50948d64c81ee8feb03179e10bda9e",
+        "passage": "cbbfe3ce26d8d8f1c2bfeeecae85c995dad708017ce209c7d65495a4ae18480a"
+      }
+    }
+  },
+  "major_attention": [
+    {
+      "component": "building",
+      "metric": "roof",
+      "view_id": "P3-0",
+      "section": "global",
+      "status": "suspected_error"
+    },
+    {
+      "component": "building",
+      "metric": "roof",
+      "view_id": "P3-1",
+      "section": "global",
+      "status": "suspected_error"
+    },
+    {
+      "component": "building",
+      "metric": "roof",
+      "view_id": "P3-2",
+      "section": "global",
+      "status": "suspected_error"
+    },
+    {
+      "component": "building",
+      "metric": "walls",
+      "view_id": "P3-2",
+      "section": "global",
+      "status": "suspected_error"
+    },
+    {
+      "component": "building",
+      "metric": "walls",
+      "view_id": "P3-1",
+      "section": "global",
+      "status": "suspected_error"
+    },
+    {
+      "component": "building",
+      "metric": "walls",
+      "view_id": "P3-0",
+      "section": "global",
+      "status": "suspected_error"
+    },
+    {
+      "component": "building",
+      "metric": "building_position",
+      "view_id": "P2",
+      "section": "global",
+      "status": "unknown"
+    },
+    {
+      "component": "building",
+      "metric": "massing",
+      "view_id": "P4",
+      "section": "global",
+      "status": "unknown"
+    },
+    {
+      "component": "building",
+      "metric": "orientation",
+      "view_id": "P5",
+      "section": "global",
+      "status": "unknown"
+    },
+    {
+      "component": "roof/walls",
+      "metric": "roof_wall_continuity",
+      "view_id": "P3-1",
+      "section": "relations",
+      "status": "suspected_error"
+    },
+    {
+      "component": "roof/walls",
+      "metric": "roof_wall_continuity",
+      "view_id": "P3-2",
+      "section": "relations",
+      "status": "suspected_error"
+    },
+    {
+      "component": "roof/walls",
+      "metric": "roof_wall_continuity",
+      "view_id": "P3-0",
+      "section": "relations",
+      "status": "suspected_error"
+    },
+    {
+      "component": "chimney",
+      "metric": "chimney_roof_contact",
+      "view_id": "P1",
+      "section": "relations",
+      "status": "unknown"
+    },
+    {
+      "component": "chimney",
+      "metric": "opening_host",
+      "view_id": "P5",
+      "section": "relations",
+      "status": "unknown"
+    },
+    {
+      "component": "terrace",
+      "metric": "support_contact",
+      "view_id": "P3",
+      "section": "relations",
+      "status": "unknown"
+    },
+    {
+      "component": "stair",
+      "metric": "stair_direction",
+      "view_id": "P3-0",
+      "section": "primary",
+      "status": "suspected_error"
+    },
+    {
+      "component": "stair",
+      "metric": "stair_direction",
+      "view_id": "P3-1",
+      "section": "primary",
+      "status": "suspected_error"
+    },
+    {
+      "component": "stair",
+      "metric": "stair_direction",
+      "view_id": "P3-2",
+      "section": "primary",
+      "status": "suspected_error"
+    },
+    {
+      "component": "garden-low-openings",
+      "metric": "opening_presence",
+      "view_id": "P3",
+      "section": "primary",
+      "status": "unknown"
+    },
+    {
+      "component": "terrace",
+      "metric": "deck_depth",
+      "view_id": "P4",
+      "section": "primary",
+      "status": "unknown"
+    },
+    {
+      "component": "terrace",
+      "metric": "deck_footprint",
+      "view_id": "P3",
+      "section": "primary",
+      "status": "unknown"
+    },
+    {
+      "component": "terrace",
+      "metric": "deck_height",
+      "view_id": "P3",
+      "section": "primary",
+      "status": "unknown"
+    },
+    {
+      "component": "terrace",
+      "metric": "deck_position",
+      "view_id": "deck-checklist",
+      "section": "primary",
+      "status": "unknown"
+    },
+    {
+      "component": "terrace",
+      "metric": "deck_width",
+      "view_id": "P3",
+      "section": "primary",
+      "status": "unknown"
+    },
+    {
+      "component": "terrace",
+      "metric": "support_position",
+      "view_id": "P3",
+      "section": "primary",
+      "status": "unknown"
+    },
+    {
+      "component": "terrain",
+      "metric": "terrain_levels",
+      "view_id": "P2",
+      "section": "primary",
+      "status": "unknown"
+    },
+    {
+      "component": "terrace",
+      "metric": "guardrail",
+      "view_id": "P3-2",
+      "section": "secondary",
+      "status": "suspected_error"
+    },
+    {
+      "component": "terrace",
+      "metric": "guardrail",
+      "view_id": "P3-0",
+      "section": "secondary",
+      "status": "suspected_error"
+    },
+    {
+      "component": "terrace",
+      "metric": "deck_fascia",
+      "view_id": "P3-0",
+      "section": "symptoms",
+      "status": "suspected_error"
+    },
+    {
+      "component": "terrace",
+      "metric": "deck_fascia",
+      "view_id": "P3-1",
+      "section": "symptoms",
+      "status": "suspected_error"
+    },
+    {
+      "component": "terrace",
+      "metric": "deck_fascia",
+      "view_id": "P3-2",
+      "section": "symptoms",
+      "status": "suspected_error"
+    },
+    {
+      "component": "terrace",
+      "metric": "terrace_coverage",
+      "view_id": "P3-0",
+      "section": "symptoms",
+      "status": "suspected_error"
+    },
+    {
+      "component": "terrace",
+      "metric": "terrace",
+      "view_id": "P3-2",
+      "section": "symptoms",
+      "status": "suspected_error"
+    },
+    {
+      "component": "terrace",
+      "metric": "terrace_coverage",
+      "view_id": "P3-1",
+      "section": "symptoms",
+      "status": "suspected_error"
+    },
+    {
+      "component": "terrace",
+      "metric": "terrace",
+      "view_id": "P3-0",
+      "section": "symptoms",
+      "status": "suspected_error"
+    }
+  ],
+  "scene_component_geometry": {
+    "walls": {
+      "width_m": null,
+      "depth_m": null,
+      "vertical_extent_m": 7.337142977947695,
+      "bottom_z_m": 0.0,
+      "top_z_m": 7.337142977947695,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": null,
+      "width_axis_xy": null,
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "width_m": "semantic_width_axis_not_declared",
+        "depth_m": "semantic_width_axis_not_declared",
+        "top_above_datum_m": "vertical_datum_not_established",
+        "highest_horizontal_patch_area_m2": "no_horizontal_patch_at_top"
+      }
+    },
+    "roof": {
+      "width_m": null,
+      "depth_m": null,
+      "vertical_extent_m": 0.8128276515724915,
+      "bottom_z_m": 6.524315326375204,
+      "top_z_m": 7.337142977947695,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": null,
+      "width_axis_xy": null,
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "width_m": "semantic_width_axis_not_declared",
+        "depth_m": "semantic_width_axis_not_declared",
+        "top_above_datum_m": "vertical_datum_not_established",
+        "highest_horizontal_patch_area_m2": "no_horizontal_patch_at_top"
+      }
+    },
+    "wood_deck": {
+      "width_m": 5.41096875,
+      "depth_m": 1.761565138121305,
+      "vertical_extent_m": 0.11743767587475373,
+      "bottom_z_m": 2.035586381829064,
+      "top_z_m": 2.1530240577038176,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": 9.531773913463816,
+      "width_axis_xy": [
+        0.0,
+        1.0
+      ],
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "top_above_datum_m": "vertical_datum_not_established"
+      }
+    },
+    "wood_support": {
+      "width_m": null,
+      "depth_m": null,
+      "vertical_extent_m": 2.035586381829064,
+      "bottom_z_m": 0.0,
+      "top_z_m": 2.035586381829064,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": 0.013791607714863662,
+      "width_axis_xy": null,
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "width_m": "semantic_width_axis_not_declared",
+        "depth_m": "semantic_width_axis_not_declared",
+        "top_above_datum_m": "vertical_datum_not_established"
+      }
+    },
+    "wood_brace": {
+      "width_m": null,
+      "depth_m": null,
+      "vertical_extent_m": 0.7136602996598636,
+      "bottom_z_m": 1.352540465680372,
+      "top_z_m": 2.0662007653402354,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": null,
+      "width_axis_xy": null,
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "width_m": "semantic_width_axis_not_declared",
+        "depth_m": "semantic_width_axis_not_declared",
+        "top_above_datum_m": "vertical_datum_not_established",
+        "highest_horizontal_patch_area_m2": "no_horizontal_patch_at_top"
+      }
+    },
+    "guardrail": {
+      "width_m": 5.472949745600564,
+      "depth_m": 1.8235461337218695,
+      "vertical_extent_m": 1.1515416551052238,
+      "bottom_z_m": 2.1530240577038176,
+      "top_z_m": 3.3045657128090413,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": null,
+      "width_axis_xy": [
+        0.0,
+        1.0
+      ],
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "top_above_datum_m": "vertical_datum_not_established",
+        "highest_horizontal_patch_area_m2": "overlapping_horizontal_top_triangles"
+      }
+    },
+    "masonry": {
+      "width_m": 1.761565138121305,
+      "depth_m": 1.361250000000001,
+      "vertical_extent_m": 2.172597003682943,
+      "bottom_z_m": 0.0,
+      "top_z_m": 2.172597003682943,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": 0.4487438749615253,
+      "width_axis_xy": [
+        1.0,
+        0.0
+      ],
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "top_above_datum_m": "vertical_datum_not_established"
+      }
+    },
+    "landing": {
+      "width_m": 1.761565138121305,
+      "depth_m": 1.361250000000001,
+      "vertical_extent_m": 0.17615651381213038,
+      "bottom_z_m": 2.172597003682943,
+      "top_z_m": 2.3487535174950733,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": 2.3979305442676284,
+      "width_axis_xy": [
+        1.0,
+        0.0
+      ],
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "top_above_datum_m": "vertical_datum_not_established"
+      }
+    },
+    "stair": {
+      "width_m": null,
+      "depth_m": null,
+      "vertical_extent_m": 2.3487535174950733,
+      "bottom_z_m": 0.0,
+      "top_z_m": 2.3487535174950733,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": null,
+      "width_axis_xy": null,
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "width_m": "semantic_width_axis_not_declared",
+        "depth_m": "semantic_width_axis_not_declared",
+        "top_above_datum_m": "vertical_datum_not_established",
+        "highest_horizontal_patch_area_m2": "no_horizontal_patch_at_top"
+      }
+    },
+    "parapets": {
+      "width_m": null,
+      "depth_m": null,
+      "vertical_extent_m": 3.0664282033963457,
+      "bottom_z_m": 0.0,
+      "top_z_m": 3.0664282033963457,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": 0.19538693323662165,
+      "width_axis_xy": null,
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "width_m": "semantic_width_axis_not_declared",
+        "depth_m": "semantic_width_axis_not_declared",
+        "top_above_datum_m": "vertical_datum_not_established"
+      }
+    },
+    "chimney": {
+      "width_m": null,
+      "depth_m": null,
+      "vertical_extent_m": null,
+      "bottom_z_m": null,
+      "top_z_m": null,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": null,
+      "unknown": {
+        "width_m": "component_not_modeled",
+        "depth_m": "component_not_modeled",
+        "vertical_extent_m": "component_not_modeled",
+        "bottom_z_m": "component_not_modeled",
+        "top_z_m": "component_not_modeled",
+        "top_above_datum_m": "component_not_modeled",
+        "highest_horizontal_patch_area_m2": "component_not_modeled"
+      },
+      "width_axis_xy": null,
+      "vertical_datum_z_m": null
+    },
+    "terrain": {
+      "width_m": null,
+      "depth_m": null,
+      "vertical_extent_m": null,
+      "bottom_z_m": null,
+      "top_z_m": null,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": null,
+      "unknown": {
+        "width_m": "component_not_modeled",
+        "depth_m": "component_not_modeled",
+        "vertical_extent_m": "component_not_modeled",
+        "bottom_z_m": "component_not_modeled",
+        "top_z_m": "component_not_modeled",
+        "top_above_datum_m": "component_not_modeled",
+        "highest_horizontal_patch_area_m2": "component_not_modeled"
+      },
+      "width_axis_xy": null,
+      "vertical_datum_z_m": null
+    },
+    "facing_high_aperture": {
+      "width_m": null,
+      "depth_m": null,
+      "vertical_extent_m": 1.6313479362060237,
+      "bottom_z_m": 4.396916008721631,
+      "top_z_m": 6.028263944927654,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": null,
+      "width_axis_xy": null,
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "width_m": "semantic_width_axis_not_declared",
+        "depth_m": "semantic_width_axis_not_declared",
+        "top_above_datum_m": "vertical_datum_not_established",
+        "highest_horizontal_patch_area_m2": "no_horizontal_patch_at_top"
+      }
+    },
+    "facing_low_aperture": {
+      "width_m": null,
+      "depth_m": null,
+      "vertical_extent_m": 1.0201203640465275,
+      "bottom_z_m": 0.15556229871892296,
+      "top_z_m": 1.1756826627654504,
+      "top_above_datum_m": null,
+      "highest_horizontal_patch_area_m2": null,
+      "width_axis_xy": null,
+      "vertical_datum_z_m": null,
+      "unknown": {
+        "width_m": "semantic_width_axis_not_declared",
+        "depth_m": "semantic_width_axis_not_declared",
+        "top_above_datum_m": "vertical_datum_not_established",
+        "highest_horizontal_patch_area_m2": "no_horizontal_patch_at_top"
+      }
+    }
+  },
+  "scene_relation_evidence": {
+    "wood_post_under_deck": {
+      "id": "wood_post_under_deck",
+      "source": "wood_support",
+      "target": "wood_deck",
+      "max_gap_m": 0.025,
+      "scope": "sampled_modeled_surfaces_only",
+      "status": "coincident_at_samples",
+      "samples": [
+        {
+          "xyz_m": [
+            -1.5658356783300489,
+            2.5183125,
+            2.0355863818290634
+          ],
+          "distance_to_source_m": 4.440892098500626e-16,
+          "distance_to_target_m": 4.440892098500626e-16,
+          "closest_points_separation_m": 0.0,
+          "within_tolerance": true
+        }
+      ]
+    },
+    "stair_arrives_at_landing": {
+      "id": "stair_arrives_at_landing",
+      "source": "stair",
+      "target": "landing",
+      "max_gap_m": 0.025,
+      "scope": "sampled_modeled_surfaces_only",
+      "status": "coincident_at_samples",
+      "samples": [
+        {
+          "xyz_m": [
+            -1.1091336054837848,
+            7.078500000000001,
+            2.3487535174950733
+          ],
+          "distance_to_source_m": 0.0,
+          "distance_to_target_m": 0.0,
+          "closest_points_separation_m": 0.0,
+          "within_tolerance": true
+        }
+      ]
+    },
+    "nominal_jamb_at_slab": {
+      "id": "nominal_jamb_at_slab",
+      "source": "masonry",
+      "target": "landing",
+      "max_gap_m": 0.025,
+      "scope": "sampled_modeled_surfaces_only",
+      "status": "coincident_at_samples",
+      "samples": [
+        {
+          "xyz_m": [
+            -0.3914589195825122,
+            7.000208216083498,
+            2.1725970036829425
+          ],
+          "distance_to_source_m": 0.0,
+          "distance_to_target_m": 4.440892098500626e-16,
+          "closest_points_separation_m": 4.440892098500626e-16,
+          "within_tolerance": true
+        }
+      ]
+    },
+    "support_reaches_local_grade": {
+      "id": "support_reaches_local_grade",
+      "source": "wood_support",
+      "target": "terrain",
+      "max_gap_m": 0.025,
+      "scope": "sampled_modeled_surfaces_only",
+      "status": "unknown",
+      "reason": "nominal_joint_samples_not_established"
+    },
+    "chimney_has_roof_host": {
+      "id": "chimney_has_roof_host",
+      "source": "chimney",
+      "target": "roof",
+      "max_gap_m": 0.025,
+      "scope": "sampled_modeled_surfaces_only",
+      "status": "unknown",
+      "reason": "nominal_joint_samples_not_established"
+    }
+  },
+  "inquiry": {
+    "examined": 51,
+    "open": 34,
+    "paths": [
+      {
+        "id": "deck_plan_depth",
+        "family": "terrace",
+        "quantity": "terrace_depth",
+        "mode": "relative_geometry",
+        "status": "unresolved",
+        "unknown": [
+          "terrace.surface_outline",
+          "terrace.depth_edges",
+          "terrace.depth_transfer"
+        ],
+        "contradicted": [],
+        "source_ids": [],
+        "estimate": null
+      },
+      {
+        "id": "deck_plan_width",
+        "family": "terrace",
+        "quantity": "terrace_width",
+        "mode": "relative_geometry",
+        "status": "unresolved",
+        "unknown": [
+          "terrace.surface_outline",
+          "terrace.width_edges",
+          "terrace.width_transfer"
+        ],
+        "contradicted": [],
+        "source_ids": [],
+        "estimate": null
+      },
+      {
+        "id": "deck_datum_height",
+        "family": "terrace",
+        "quantity": "terrace_deck_height",
+        "mode": "relative_geometry",
+        "status": "unresolved",
+        "unknown": [
+          "terrace.surface_outline",
+          "terrace.threshold_contact",
+          "terrace.height_transfer"
+        ],
+        "contradicted": [],
+        "source_ids": [],
+        "estimate": null
+      },
+      {
+        "id": "deck_independent_depth",
+        "family": "terrace",
+        "quantity": "terrace_depth",
+        "mode": "conditional_metric",
+        "status": "unresolved",
+        "unknown": [
+          "terrace.surface_outline",
+          "terrace.depth_edges",
+          "terrace.depth_transfer",
+          "terrace.confirmed_ruler"
+        ],
+        "contradicted": [],
+        "source_ids": [],
+        "estimate": null
+      },
+      {
+        "id": "chimney_product_transfer",
+        "family": "chimney",
+        "quantity": "building_width",
+        "mode": "conditional_metric",
+        "status": "unresolved",
+        "unknown": [
+          "chimney.host_roof_confirmed",
+          "chimney.base_contact",
+          "chimney.exact_model",
+          "chimney.visible_catalogue_axis",
+          "chimney.metric_transfer"
+        ],
+        "contradicted": [],
+        "source_ids": [
+          "poujoulat-roof-outlets"
+        ],
+        "estimate": null
+      },
+      {
+        "id": "masonry_module_transfer",
+        "family": "masonry",
+        "quantity": "building_width",
+        "mode": "conditional_metric",
+        "status": "unresolved",
+        "unknown": [
+          "masonry.corner_return",
+          "masonry.module_repetition",
+          "masonry.exact_module",
+          "masonry.visible_pitch_compatible",
+          "masonry.metric_transfer"
+        ],
+        "contradicted": [],
+        "source_ids": [
+          "fabemi-concrete-blocks"
+        ],
+        "estimate": null
+      },
+      {
+        "id": "stair_count_and_rise",
+        "family": "stair",
+        "quantity": "stair_total_rise",
+        "mode": "conditional_metric",
+        "status": "unresolved",
+        "unknown": [
+          "stair.tread_identity",
+          "stair.continuous_run",
+          "stair.metric_depth_relation",
+          "stair.dimension_prior_applicable"
+        ],
+        "contradicted": [],
+        "source_ids": [],
+        "estimate": null
+      },
+      {
+        "id": "terrain_signed_order",
+        "family": "terrain",
+        "quantity": "relative_grade_levels",
+        "mode": "relative_geometry",
+        "status": "unresolved",
+        "unknown": [
+          "terrain.shared_vertical_datum",
+          "terrain.separate_grade_levels"
+        ],
+        "contradicted": [],
+        "source_ids": [],
+        "estimate": null
+      }
+    ]
+  }
+}
