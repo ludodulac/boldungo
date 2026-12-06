@@ -1,0 +1,144 @@
+{
+  "geometry": {
+    "front_height_interval_width_units": [
+      0.5190179610145119,
+      0.9537585672890301
+    ],
+    "prior_eave_width_units": 0.902401188095886,
+    "proposed_eave_width_units": 0.8198464275162738,
+    "proposed_ridge_width_units": 0.9313953318041913,
+    "proposed_ridge_observed_x_not_applied": 0.5133504822601361,
+    "protected_z_at_annex_width_units": 0.42948978029658974,
+    "depth_retained_width_units": 1.0038541534565721,
+    "arrival": [
+      -0.158,
+      1.0798541534565722,
+      0.29212960208220684
+    ],
+    "provenance": {
+      "upper_envelope": "P1 rectangle aspect and visible ridge; P2 near seam cropped; P3 is challenge",
+      "terrain_context": "P2 visibly separate wall-side strip, curb and road. Widths and grade not verified."
+    },
+    "preserved_uncertainty": [
+      "relative depth",
+      "rear shape",
+      "chimney ownership",
+      "absolute grade",
+      "all metric dimensions"
+    ]
+  },
+  "architecture_metrically_validated": false,
+  "owner_dimensions_used": 0,
+  "canonical_scene_changed": false,
+  "outcome": "provisional_visual_challenger_only",
+  "street_context_excluded_from_shape_scores": true,
+  "annex_geometry_identical": true,
+  "access_before": {
+    "sample_count": 25,
+    "blocked": 0,
+    "below_deck_lintel_retained": true,
+    "scope": "Above-floor portal blocks at the modeled seam only; not full-route or regulatory clearance"
+  },
+  "access_after": {
+    "sample_count": 25,
+    "blocked": 0,
+    "below_deck_lintel_retained": true,
+    "scope": "Above-floor portal blocks at the modeled seam only; not full-route or regulatory clearance"
+  },
+  "holdout_scope": "P3 is a frozen proxy-camera challenge of the P1 height alternative, not a calibrated view",
+  "p3_median_delta": 0.0,
+  "p3_worst_delta": 0.0,
+  "delta_against_reference": {
+    "height": {
+      "P1-0": 0.05304090544452977,
+      "P3-0": 0.0,
+      "P3-1": 0.0,
+      "P3-2": 0.0012186907318653128
+    },
+    "context": {
+      "P1-0": 0.05304090544452977,
+      "P3-0": 0.0,
+      "P3-1": 0.0,
+      "P3-2": 0.0012186907318653128
+    }
+  },
+  "proxy_measurements": {
+    "reference": {
+      "P1-0": {
+        "silhouette_iou": 0.882009979090376,
+        "scene_sha": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2"
+      },
+      "P3-0": {
+        "silhouette_iou": 0.9014157116231114,
+        "scene_sha": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2",
+        "deck_fascia_iou": 0.12837257260697715,
+        "guardrail_iou": 0.5353052711414487
+      },
+      "P3-1": {
+        "silhouette_iou": 0.9014157116231114,
+        "scene_sha": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2",
+        "deck_fascia_iou": 0.0,
+        "guardrail_iou": 0.3748485766202302
+      },
+      "P3-2": {
+        "silhouette_iou": 0.8078277492705503,
+        "scene_sha": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2",
+        "deck_fascia_iou": 0.0,
+        "guardrail_iou": 0.013258182283994108
+      }
+    },
+    "height": {
+      "P1-0": {
+        "silhouette_iou": 0.9350508845349058,
+        "scene_sha": "c6311432889e42ef1d961e107a9c09dc2497757c2cf0660a87b6d668f861248d"
+      },
+      "P3-0": {
+        "silhouette_iou": 0.9014157116231114,
+        "scene_sha": "c6311432889e42ef1d961e107a9c09dc2497757c2cf0660a87b6d668f861248d",
+        "deck_fascia_iou": 0.12837257260697715,
+        "guardrail_iou": 0.5353052711414487
+      },
+      "P3-1": {
+        "silhouette_iou": 0.9014157116231114,
+        "scene_sha": "c6311432889e42ef1d961e107a9c09dc2497757c2cf0660a87b6d668f861248d",
+        "deck_fascia_iou": 0.0,
+        "guardrail_iou": 0.3748485766202302
+      },
+      "P3-2": {
+        "silhouette_iou": 0.8090464400024157,
+        "scene_sha": "c6311432889e42ef1d961e107a9c09dc2497757c2cf0660a87b6d668f861248d",
+        "deck_fascia_iou": 0.0,
+        "guardrail_iou": 0.013258182283994108
+      }
+    },
+    "context": {
+      "P1-0": {
+        "silhouette_iou": 0.9350508845349058,
+        "scene_sha": "64380d4c23e8933f76b734f2e3edcab2116b4e010f054f824862c272af0539ee"
+      },
+      "P3-0": {
+        "silhouette_iou": 0.9014157116231114,
+        "scene_sha": "64380d4c23e8933f76b734f2e3edcab2116b4e010f054f824862c272af0539ee",
+        "deck_fascia_iou": 0.12837257260697715,
+        "guardrail_iou": 0.5353052711414487
+      },
+      "P3-1": {
+        "silhouette_iou": 0.9014157116231114,
+        "scene_sha": "64380d4c23e8933f76b734f2e3edcab2116b4e010f054f824862c272af0539ee",
+        "deck_fascia_iou": 0.0,
+        "guardrail_iou": 0.3748485766202302
+      },
+      "P3-2": {
+        "silhouette_iou": 0.8090464400024157,
+        "scene_sha": "64380d4c23e8933f76b734f2e3edcab2116b4e010f054f824862c272af0539ee",
+        "deck_fascia_iou": 0.0,
+        "guardrail_iou": 0.013258182283994108
+      }
+    }
+  },
+  "scene_sha": {
+    "reference": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2",
+    "height": "c6311432889e42ef1d961e107a9c09dc2497757c2cf0660a87b6d668f861248d",
+    "context": "64380d4c23e8933f76b734f2e3edcab2116b4e010f054f824862c272af0539ee"
+  }
+}
