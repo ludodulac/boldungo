@@ -60,3 +60,14 @@ def test_real_shape_loop_does_not_promote_shorter_shell_or_uncertain_peak():
     assert r["rake"]["status"]=="retain_as_unconfirmed_alternative"
     assert r["length"]["status"]=="rejected_keep_for_audit"
     assert not any(v["canonical_replacement_authorized"] for v in r.values())
+
+
+def test_material_winner_requires_prompt_crop_stability_and_is_not_certification():
+    from scripts.audit_architectural_materials import LABELS,summarize
+    out=np.zeros((4,len(LABELS)))
+    out[:,0]=2
+    assert summarize(out)["stable_top_across_four_trials"]=="bois"
+    out[2,1]=3
+    r=summarize(out)
+    assert r["stable_top_across_four_trials"] is None
+    assert not r["material_certified"]

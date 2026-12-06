@@ -1,0 +1,24 @@
+{
+  "scope": "herz",
+  "source": "https://huggingface.co/openai/clip-vit-base-patch32/tree/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "checkpoint_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+  "owner_dimensions_used": 0,
+  "protocol": "reviewed patch proposals, two crop margins and two text prompts; no validated material labels",
+  "results": {
+    "parement public": {
+      "first_rankings": [
+        "pierre",
+        "pierre",
+        "pierre",
+        "vitrage"
+      ],
+      "alternatives_top2": [
+        "pierre",
+        "vitrage"
+      ],
+      "stable_top_across_four_trials": null,
+      "smallest_raw_margin": 0.36104583740234375,
+      "material_certified": false
+    }
+  }
+}

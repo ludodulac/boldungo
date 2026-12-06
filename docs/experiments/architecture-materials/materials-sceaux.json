@@ -1,0 +1,26 @@
+{
+  "scope": "sceaux",
+  "source": "https://huggingface.co/openai/clip-vit-base-patch32/tree/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "checkpoint_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+  "owner_dimensions_used": 0,
+  "protocol": "reviewed patch proposals, two crop margins and two text prompts; no validated material labels",
+  "results": {
+    "parement public": {
+      "first_rankings": [
+        "pierre",
+        "pierre",
+        "métal",
+        "vitrage"
+      ],
+      "alternatives_top2": [
+        "enduit",
+        "métal",
+        "pierre",
+        "vitrage"
+      ],
+      "stable_top_across_four_trials": null,
+      "smallest_raw_margin": 0.6557579040527344,
+      "material_certified": false
+    }
+  }
+}

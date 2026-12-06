@@ -1,0 +1,127 @@
+{
+  "scope": "house",
+  "source": "https://huggingface.co/openai/clip-vit-base-patch32/tree/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "checkpoint_sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+  "owner_dimensions_used": 0,
+  "protocol": "reviewed patch proposals, two crop margins and two text prompts; no validated material labels",
+  "results": {
+    "garde-corps jardin": {
+      "first_rankings": [
+        "bois",
+        "bois",
+        "bois",
+        "bois"
+      ],
+      "alternatives_top2": [
+        "bois",
+        "enduit",
+        "indéterminé",
+        "métal"
+      ],
+      "stable_top_across_four_trials": "bois",
+      "smallest_raw_margin": 0.5250797271728516,
+      "material_certified": false
+    },
+    "mur haut côté rue": {
+      "first_rankings": [
+        "métal",
+        "enduit",
+        "métal",
+        "métal"
+      ],
+      "alternatives_top2": [
+        "béton",
+        "enduit",
+        "indéterminé",
+        "métal"
+      ],
+      "stable_top_across_four_trials": null,
+      "smallest_raw_margin": 0.0881805419921875,
+      "material_certified": false
+    },
+    "soubassement côté rue": {
+      "first_rankings": [
+        "enduit",
+        "enduit",
+        "métal",
+        "métal"
+      ],
+      "alternatives_top2": [
+        "béton",
+        "enduit",
+        "métal"
+      ],
+      "stable_top_across_four_trials": null,
+      "smallest_raw_margin": 1.70526123046875,
+      "material_certified": false
+    },
+    "mur du palier": {
+      "first_rankings": [
+        "indéterminé",
+        "enduit",
+        "métal",
+        "métal"
+      ],
+      "alternatives_top2": [
+        "béton",
+        "enduit",
+        "indéterminé",
+        "métal"
+      ],
+      "stable_top_across_four_trials": null,
+      "smallest_raw_margin": 0.2801170349121094,
+      "material_certified": false
+    },
+    "zone de rive incertaine": {
+      "first_rankings": [
+        "indéterminé",
+        "enduit",
+        "indéterminé",
+        "métal"
+      ],
+      "alternatives_top2": [
+        "enduit",
+        "indéterminé",
+        "métal",
+        "pierre",
+        "vitrage"
+      ],
+      "stable_top_across_four_trials": null,
+      "smallest_raw_margin": 0.1492767333984375,
+      "material_certified": false
+    },
+    "baie avant": {
+      "first_rankings": [
+        "vitrage",
+        "vitrage",
+        "métal",
+        "métal"
+      ],
+      "alternatives_top2": [
+        "indéterminé",
+        "métal",
+        "vitrage"
+      ],
+      "stable_top_across_four_trials": null,
+      "smallest_raw_margin": 0.035961151123046875,
+      "material_certified": false
+    },
+    "surface de la rue": {
+      "first_rankings": [
+        "indéterminé",
+        "voirie",
+        "indéterminé",
+        "voirie"
+      ],
+      "alternatives_top2": [
+        "béton",
+        "indéterminé",
+        "métal",
+        "voirie"
+      ],
+      "stable_top_across_four_trials": null,
+      "smallest_raw_margin": 0.07181167602539062,
+      "material_certified": false
+    }
+  }
+}
