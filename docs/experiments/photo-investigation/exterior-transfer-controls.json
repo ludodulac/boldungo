@@ -1,0 +1,228 @@
+{
+  "source": "ETH3D public high-resolution dataset preview thumbnails only",
+  "rgb_tile_size_wh": [
+    158,
+    107
+  ],
+  "opencv_version": "5.1.0",
+  "protocol": "Decode each official montage, crop each RGB tile separately, run detect_exterior_cues with defaults. No target annotations, no retuning.",
+  "meaning": "Transfer and clutter controls: geometric edge pairs are not semantic identifications. Thumbnail resolution limits recognition, this is not a full reconstruction benchmark.",
+  "data": {
+    "eth-courtyard": {
+      "montage_sha256": "ecaf48bd94121a2905214d8b748cdb6cf2764dc84023e7af491e54aa45dd653b",
+      "tiles": [
+        {
+          "crop_x0_x1": [
+            0,
+            158
+          ],
+          "stable_edges": {
+            "upright_shaft": 10,
+            "foreground_edge": 0,
+            "base_band_edge": 10,
+            "roof_edge": 10,
+            "structure_edge": 10
+          },
+          "pairs": {
+            "utility_pole_or_pipe": 2,
+            "curb_or_paving_seam": 0,
+            "paint_or_material_transition": 4,
+            "gutter_or_fascia": 4,
+            "terrace_edge_or_parapet": 10
+          },
+          "shaft_repeat_count": 0,
+          "balustrade_repeat_count": 0
+        },
+        {
+          "crop_x0_x1": [
+            161,
+            319
+          ],
+          "stable_edges": {
+            "upright_shaft": 10,
+            "foreground_edge": 0,
+            "base_band_edge": 10,
+            "roof_edge": 10,
+            "structure_edge": 10
+          },
+          "pairs": {
+            "utility_pole_or_pipe": 10,
+            "curb_or_paving_seam": 0,
+            "paint_or_material_transition": 2,
+            "gutter_or_fascia": 2,
+            "terrace_edge_or_parapet": 9
+          },
+          "shaft_repeat_count": 0,
+          "balustrade_repeat_count": 0
+        },
+        {
+          "crop_x0_x1": [
+            322,
+            480
+          ],
+          "stable_edges": {
+            "upright_shaft": 10,
+            "foreground_edge": 0,
+            "base_band_edge": 10,
+            "roof_edge": 10,
+            "structure_edge": 10
+          },
+          "pairs": {
+            "utility_pole_or_pipe": 1,
+            "curb_or_paving_seam": 0,
+            "paint_or_material_transition": 6,
+            "gutter_or_fascia": 3,
+            "terrace_edge_or_parapet": 10
+          },
+          "shaft_repeat_count": 0,
+          "balustrade_repeat_count": 0
+        }
+      ],
+      "preview_url": "https://www.eth3d.net/img/dslr_courtyard.jpg"
+    },
+    "eth-facade": {
+      "montage_sha256": "55db372c90bed2bfb9c451ade12ac98b6960865d25032d251139347dd7a45cc7",
+      "tiles": [
+        {
+          "crop_x0_x1": [
+            0,
+            158
+          ],
+          "stable_edges": {
+            "upright_shaft": 10,
+            "foreground_edge": 0,
+            "base_band_edge": 10,
+            "roof_edge": 10,
+            "structure_edge": 10
+          },
+          "pairs": {
+            "utility_pole_or_pipe": 2,
+            "curb_or_paving_seam": 0,
+            "paint_or_material_transition": 4,
+            "gutter_or_fascia": 1,
+            "terrace_edge_or_parapet": 10
+          },
+          "shaft_repeat_count": 0,
+          "balustrade_repeat_count": 0
+        },
+        {
+          "crop_x0_x1": [
+            161,
+            319
+          ],
+          "stable_edges": {
+            "upright_shaft": 10,
+            "foreground_edge": 0,
+            "base_band_edge": 10,
+            "roof_edge": 10,
+            "structure_edge": 10
+          },
+          "pairs": {
+            "utility_pole_or_pipe": 5,
+            "curb_or_paving_seam": 0,
+            "paint_or_material_transition": 5,
+            "gutter_or_fascia": 4,
+            "terrace_edge_or_parapet": 10
+          },
+          "shaft_repeat_count": 0,
+          "balustrade_repeat_count": 0
+        },
+        {
+          "crop_x0_x1": [
+            322,
+            480
+          ],
+          "stable_edges": {
+            "upright_shaft": 10,
+            "foreground_edge": 0,
+            "base_band_edge": 10,
+            "roof_edge": 10,
+            "structure_edge": 10
+          },
+          "pairs": {
+            "utility_pole_or_pipe": 8,
+            "curb_or_paving_seam": 0,
+            "paint_or_material_transition": 4,
+            "gutter_or_fascia": 1,
+            "terrace_edge_or_parapet": 10
+          },
+          "shaft_repeat_count": 0,
+          "balustrade_repeat_count": 0
+        }
+      ],
+      "preview_url": "https://www.eth3d.net/img/dslr_facade.jpg"
+    },
+    "eth-terrace": {
+      "montage_sha256": "05b647326b1ec7799f5af5f0289032087a5bee63a3927702d75ebe36ae275a57",
+      "tiles": [
+        {
+          "crop_x0_x1": [
+            0,
+            158
+          ],
+          "stable_edges": {
+            "upright_shaft": 10,
+            "foreground_edge": 0,
+            "base_band_edge": 10,
+            "roof_edge": 6,
+            "structure_edge": 10
+          },
+          "pairs": {
+            "utility_pole_or_pipe": 4,
+            "curb_or_paving_seam": 0,
+            "paint_or_material_transition": 7,
+            "gutter_or_fascia": 1,
+            "terrace_edge_or_parapet": 10
+          },
+          "shaft_repeat_count": 0,
+          "balustrade_repeat_count": 0
+        },
+        {
+          "crop_x0_x1": [
+            161,
+            319
+          ],
+          "stable_edges": {
+            "upright_shaft": 10,
+            "foreground_edge": 1,
+            "base_band_edge": 10,
+            "roof_edge": 10,
+            "structure_edge": 10
+          },
+          "pairs": {
+            "utility_pole_or_pipe": 1,
+            "curb_or_paving_seam": 0,
+            "paint_or_material_transition": 2,
+            "gutter_or_fascia": 0,
+            "terrace_edge_or_parapet": 9
+          },
+          "shaft_repeat_count": 0,
+          "balustrade_repeat_count": 0
+        },
+        {
+          "crop_x0_x1": [
+            322,
+            480
+          ],
+          "stable_edges": {
+            "upright_shaft": 10,
+            "foreground_edge": 1,
+            "base_band_edge": 10,
+            "roof_edge": 7,
+            "structure_edge": 10
+          },
+          "pairs": {
+            "utility_pole_or_pipe": 8,
+            "curb_or_paving_seam": 0,
+            "paint_or_material_transition": 2,
+            "gutter_or_fascia": 8,
+            "terrace_edge_or_parapet": 9
+          },
+          "shaft_repeat_count": 0,
+          "balustrade_repeat_count": 0
+        }
+      ],
+      "preview_url": "https://www.eth3d.net/img/dslr_terrace.jpg"
+    }
+  }
+}

@@ -54,6 +54,7 @@ def test_bounded_inquiry_reports_deferred_questions_and_preserves_known_observat
     result = investigate({"gutter": {"eave_line": True}}, max_rounds=1)
     assert len(result["events"]) == 1
     assert result["deferred"] == [
+        {"key": "gutter.roof_upright_candidate", "reason": "round_limit"},
         {"key": "gutter.downpipe_junction", "reason": "round_limit"},
         {"key": "gutter.section_visible", "reason": "round_limit"},
     ]

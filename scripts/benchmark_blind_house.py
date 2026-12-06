@@ -130,7 +130,7 @@ def side_depth():
     return Interval(p.min_m,p.center_m,p.max_m).divided_by(fraction),fraction,p.id
 
 
-def model(wall,regions,annex=False,rail=False):
+def model(wall,regions,annex=False,rail=False,*,annex_variant=None):
     """Build only colour-coded volumes; omit unobserved metrics and furnishings."""
     w,d,h,r=map(wall.__getitem__,("width","depth","height","rise_fraction"))
     side=lambda side,ops:{"side":side,"facade_id":side,"openings":ops}
@@ -159,10 +159,13 @@ def model(wall,regions,annex=False,rail=False):
                   (.01,d*.945,h*.91),(.01,d*.815,h*.91)),(73,88,102)))
         # Priors for placeholder thickness and clearance, scaling with facade
         # rather than transferring any canonical house coordinate.
-        x0=-.27*h; walk=h*.36; timber=h*.33; tail=d*.84; end=d*1.04
+        variant = annex_variant or {}
+        x0=-variant.get("outreach", .27)*h; walk=h*.36
+        timber=h*variant.get("deck_height", .33); tail=d*.84; end=d*1.04
+        start = d*variant.get("start", .045)
         def block(key,coords,color):
             mesh.append(MeshObject(key,_box(*coords),color))
-        block("wood-deck",(x0,0,d*.045,tail,timber-.018*h,timber),(156,108,63))
+        block("wood-deck",(x0,0,start,tail,timber-.018*h,timber),(156,108,63))
         # P3 distinguishes a single clearly visible post with diagonal braces.
         # It is one symbolic location, not a count of the real supports.
         x=x0+h*.03; y=d*.37
@@ -172,11 +175,16 @@ def model(wall,regions,annex=False,rail=False):
             for i,dy in enumerate((-d*.10,d*.10)):
                 mesh.append(MeshObject("wood-brace-proxy-"+str(i),
                     _beam((x,y,beam_z-h*.10),(x,y+dy,beam_z),h*.013),(148,97,51)))
-            rail_z=timber+h*.14
-            mesh.append(MeshObject("wood-rail-visible-proxy",_beam((x0,d*.05,rail_z),(x0,tail,rail_z),h*.013),(151,98,57)))
-            for i,p in enumerate(np.linspace(d*.05,tail,7)):
+            rail_z=timber+h*variant.get("rail_height", .14)
+            mesh.append(MeshObject("wood-rail-visible-proxy",_beam((x0,(d*.05 if not annex_variant else start),rail_z),(x0,tail,rail_z),h*.013),(151,98,57)))
+            if variant.get("return_rail"):
+                mesh.append(MeshObject("wood-rail-return",_beam((x0,start,rail_z),(0,start,rail_z),h*.013),(151,98,57)))
+                for i,p in enumerate(np.linspace(x0,0,9)[1:]):
+                    mesh.append(MeshObject("wood-rail-return-upright-"+str(i),
+                        _beam((p,start,timber),(p,start,rail_z),h*.006),(151,98,57)))
+            for i,p in enumerate(np.linspace((d*.05 if not annex_variant else start),tail,variant.get("balusters",7))):
                 mesh.append(MeshObject("wood-rail-symbolic-upright-"+str(i),
-                    _beam((x0,p,timber),(x0,p,rail_z),h*.008),(151,98,57)))
+                    _beam((x0,p,timber),(x0,p,rail_z),h*(.006 if variant else .008)),(151,98,57)))
         block("landing-slab",(x0,0,tail,end,walk-h*.027,walk),(210,201,181))
         block("landing-outer-return",(x0,x0+h*.022,tail,end,0,walk-h*.027),(212,205,185))
         block("landing-parapet",(x0,x0+h*.022,tail,end,walk,walk+h*.11),(220,211,186))
@@ -187,6 +195,20 @@ def model(wall,regions,annex=False,rail=False):
             mesh.append(MeshObject("symbolic-stair-run-"+str(j),
                 _quad((a[0]-ox,a[1]-oy,a[2]),(b[0]-ox,b[1]-oy,b[2]),
                       (b[0]+ox,b[1]+oy,b[2]),(a[0]+ox,a[1]+oy,a[2])),(184,173,149)))
+            if variant.get("stair_parapets") and j == 0:
+                # The photo supports sloped side walls but not a tread count.
+                # Thin closed prisms flank rather than overlap the route.
+                for side in (-1, 1):
+                    thickness, height = .021*h, .125*h
+                    yy = a[1] + side * oy
+                    far = yy + side * thickness
+                    l=(a[0],yy,a[2]); r=(b[0],yy,b[2])
+                    ll=(a[0],far,a[2]); rr=(b[0],far,b[2])
+                    up=lambda p:(p[0],p[1],p[2]+height)
+                    tris=(_quad(l,r,up(r),up(l))+_quad(ll,rr,up(rr),up(ll))
+                          +_quad(l,ll,up(ll),up(l))+_quad(r,rr,up(rr),up(r))
+                          +_quad(up(l),up(ll),up(rr),up(r))+_quad(l,ll,rr,r))
+                    mesh.append(MeshObject("stair-parapet-proxy-"+str(side),tris,(216,210,194)))
     return tuple(mesh),omitted
 
 

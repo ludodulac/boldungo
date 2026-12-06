@@ -1,0 +1,469 @@
+{
+  "owner_measurements_used": 0,
+  "canonical_scene_changed": false,
+  "inquiry_counts": {
+    "asked": 27,
+    "confirmed_pixel_clues": 11,
+    "unresolved": 16,
+    "depth": 3
+  },
+  "visual": {
+    "provenance": "reviewed P3 2D polygons and ordered stair cue; no metric pose",
+    "auto_p3_rail_span": {
+      "rail_candidate_px": 431.64,
+      "roof_candidate_px": 543.67,
+      "apparent_span_ratio": 0.7939374988504057,
+      "status": "same-P3 corroboration only; candidates independently extracted, not independent metric evidence"
+    },
+    "median_terrace_loss": {
+      "initial": 0.3221683561040106,
+      "small_test": 0.7296606434552666,
+      "rail_return": 0.29434526426875385,
+      "rail_return_taller": 0.1908695652173913,
+      "rail_return_lower": 0.4148082855883649,
+      "rail_return_raised_deck": 0.3586938504889773,
+      "rail_return_short": 0.35522256500661087,
+      "rail_return_inset": 0.3085632810534261,
+      "rail_return_outboard": 0.28959634157066216
+    },
+    "preferred_fit_only": "rail_return_taller",
+    "width_height_depth_unchanged": {
+      "width": 7.667026140462297,
+      "height": 6.524315326375204,
+      "depth": 6.80625,
+      "rise_fraction": 0.12458436033686987
+    },
+    "holdout": {
+      "projection": "unknown",
+      "partition": "holdout",
+      "view_id": "P5",
+      "alignment_id": null,
+      "photo_sha256": null,
+      "photo_source_id": "690b83c1af13f7a68a31e5a30a1d14d9967c565c647661743ac8d46732874093",
+      "configuration": {
+        "terrace_fraction_threshold": 0.2,
+        "coverage_tolerance": 0.03
+      },
+      "metrics": {
+        "silhouette": {
+          "status": "unknown",
+          "reason": "projection_not_established"
+        },
+        "terrace": {
+          "status": "unknown",
+          "reason": "projection_not_established"
+        },
+        "roof": {
+          "status": "unknown",
+          "reason": "projection_not_established"
+        },
+        "walls": {
+          "status": "unknown",
+          "reason": "projection_not_established"
+        },
+        "proportions": {
+          "status": "unknown",
+          "reason": "projection_not_established"
+        },
+        "terrace_coverage": {
+          "status": "unknown",
+          "reason": "projection_not_established"
+        },
+        "roof_wall_continuity": {
+          "status": "unknown",
+          "reason": "projection_not_established"
+        },
+        "opening_positions": {
+          "status": "unknown",
+          "reason": "projection_not_established"
+        },
+        "stair_direction": {
+          "status": "unknown",
+          "reason": "projection_not_established"
+        }
+      }
+    },
+    "gate": {
+      "decision": "insufficient",
+      "regressions": [],
+      "improvements": [],
+      "lost_metrics": [],
+      "newly_measurable": []
+    },
+    "stair_direction_remaining": {
+      "status": "scored",
+      "loss": 0.21910034185276572,
+      "angle_deg": 39.43806153349783,
+      "reversed_direction": false
+    },
+    "parapets": "P5 shows side walls independently of terrace fit; schematic, no tread count",
+    "unresolved": [
+      "alignment across all photos",
+      "true side wall plan and ground elevation",
+      "shared camera for P5",
+      "stair turn orientation and height",
+      "openings behind plants or railing",
+      "exact wall/roof interfaces"
+    ]
+  },
+  "frozen_blind_scale": {
+    "low": 6.566489430820984,
+    "center": 7.667026140462297,
+    "high": 8.318414049708373
+  },
+  "metric_scale": {
+    "quantity": "building_width",
+    "eligible_group_count": 1,
+    "groups": [
+      {
+        "members": [
+          {
+            "family": "opening",
+            "object_id": "front-opening-group",
+            "reference_id": "residential-openings-FR",
+            "metric_chain": "rectified-P1-height-and-aspect",
+            "estimate": {
+              "low": 6.566489430820984,
+              "center": 7.667026140462297,
+              "high": 8.318414049708373
+            },
+            "requirements_met": true,
+            "quantity": "building_width",
+            "shared_assumptions": []
+          }
+        ],
+        "families": [
+          "opening"
+        ],
+        "interval": {
+          "low": 6.566489430820984,
+          "center": 7.667026140462297,
+          "high": 8.318414049708373
+        }
+      }
+    ],
+    "rejected": [],
+    "estimate": {
+      "low": 6.566489430820984,
+      "center": 7.667026140462297,
+      "high": 8.318414049708373
+    },
+    "agreement_core": null,
+    "agreement_regions": [
+      [
+        6.566489430820984,
+        8.318414049708373
+      ]
+    ],
+    "status": "single_dependency_group"
+  },
+  "terrace_camera_median": {
+    "initial": {
+      "status": "scored",
+      "loss": 0.09206731392875106,
+      "photo_fraction": 0.24458865125905485,
+      "render_fraction": 0.1525213373303038,
+      "flag": "too_small",
+      "tolerance": 0.048917730251810974
+    },
+    "small_test": {
+      "status": "scored",
+      "loss": 0.18358393508850895,
+      "photo_fraction": 0.24458865125905485,
+      "render_fraction": 0.06100471617054589,
+      "flag": "too_small",
+      "tolerance": 0.048917730251810974
+    },
+    "rail_return_taller": {
+      "status": "scored",
+      "loss": 0.05443341860100587,
+      "photo_fraction": 0.24458865125905485,
+      "render_fraction": 0.19015523265804898,
+      "flag": "too_small",
+      "tolerance": 0.048917730251810974
+    }
+  },
+  "rendered_scenes": {
+    "00-ee55c3f": {
+      "scene_sha256": "3a5c0db7ecf11654df4402507d5ae42fb6121d757faf1895df55d461d27dd29e",
+      "views": {
+        "facade": "c8ec471b2d9a8bb4039cf405b2fd6af2fc1e06c8419ee4efc1bf5df0c50f1dab",
+        "terrasse": "a0b42b7e83d164f19df21adf2b4e1ab76d7ab789ea5639df39b0c222b688d2cb",
+        "rue": "44171a6c89cc80c1ddb8b953546179c5d53c1a63ca074e1445be498b17df4d15",
+        "arriere": "346cd6c8f45220428b5971038dc39adff533da170d23d1496394f4931bd7fd2c"
+      },
+      "visible_parapets_by_view": {
+        "facade": 0,
+        "terrasse": 0,
+        "rue": 0,
+        "arriere": 0
+      }
+    },
+    "01-terrace-variant": {
+      "scene_sha256": "60b6ad76c6b13c3bfa0de532d8ba032a7b021bf981eb48910c771f635f4084df",
+      "views": {
+        "facade": "a12046b98caf2274a71d5a34a6c75e28cf04b64808e23663180fd45702367e8f",
+        "terrasse": "9a715fd9923c26d3c3e7d55d785cce57fcce3d6c71be8a545660a5c6c8831fb7",
+        "rue": "82f7389bb21090eeca64f0d9c6809ea627d594d20f8c5954192244c5c1a7f7df",
+        "arriere": "b8e98a4741cb49ff3c77a0e4c4c53f62525ebe486950d984947787068a95edf0"
+      },
+      "visible_parapets_by_view": {
+        "facade": 0,
+        "terrasse": 0,
+        "rue": 0,
+        "arriere": 0
+      }
+    },
+    "02-parapet-variant": {
+      "scene_sha256": "875afd164a5f290b5e11fac302a57dc69452beacdd91c62e0d40b80729249453",
+      "views": {
+        "facade": "adf2df6a529610c8a8e4ecbed49ef78217765e0b52c1c6d3d6138369a2e52001",
+        "terrasse": "cfbbb6bf193f22b1fae01de6a1a6d3cca35eeb6164278d6548d8a323607cb93f",
+        "rue": "82f7389bb21090eeca64f0d9c6809ea627d594d20f8c5954192244c5c1a7f7df",
+        "arriere": "7e9c4e57bb13b387f77fc6b69644187083d7850adf325aaf0d7e2fb1e4867951"
+      },
+      "visible_parapets_by_view": {
+        "facade": 1,
+        "terrasse": 2,
+        "rue": 0,
+        "arriere": 2
+      }
+    }
+  },
+  "eth3d_tests": {
+    "eth-courtyard-tile-0": {
+      "sha256": "5f6aea17cfa568f1189801b2f3fb1b523914112b88be93c4cca6e2901367ed15",
+      "width_height_px": [
+        158,
+        107
+      ],
+      "aperture_proposals": 2,
+      "candidate_counts": {
+        "upright_shaft": 10,
+        "foreground_edge": 0,
+        "base_band_edge": 10,
+        "roof_edge": 10,
+        "structure_edge": 10,
+        "roof_upright_junctions": 3
+      },
+      "retained_shaft_repetitions": 0,
+      "retained_picket_repetitions": 0,
+      "paired_candidates": {
+        "utility_pole_or_pipe": 2,
+        "curb_or_paving_seam": 0,
+        "paint_or_material_transition": 4,
+        "gutter_or_fascia": 4,
+        "terrace_edge_or_parapet": 10
+      },
+      "blind_metric_reconstruction_validated": false
+    },
+    "eth-courtyard-tile-161": {
+      "sha256": "fe86db6dce209f6376ec73c44962dc8b44e310fcd05c7c1304d795984727a520",
+      "width_height_px": [
+        158,
+        107
+      ],
+      "aperture_proposals": 8,
+      "candidate_counts": {
+        "upright_shaft": 10,
+        "foreground_edge": 0,
+        "base_band_edge": 10,
+        "roof_edge": 10,
+        "structure_edge": 10,
+        "roof_upright_junctions": 3
+      },
+      "retained_shaft_repetitions": 0,
+      "retained_picket_repetitions": 0,
+      "paired_candidates": {
+        "utility_pole_or_pipe": 10,
+        "curb_or_paving_seam": 0,
+        "paint_or_material_transition": 2,
+        "gutter_or_fascia": 2,
+        "terrace_edge_or_parapet": 9
+      },
+      "blind_metric_reconstruction_validated": false
+    },
+    "eth-courtyard-tile-322": {
+      "sha256": "46140762585cde4d66f26bbfabf794e1a193732113d1b80d7504de05914338bc",
+      "width_height_px": [
+        158,
+        107
+      ],
+      "aperture_proposals": 10,
+      "candidate_counts": {
+        "upright_shaft": 10,
+        "foreground_edge": 0,
+        "base_band_edge": 10,
+        "roof_edge": 10,
+        "structure_edge": 10,
+        "roof_upright_junctions": 3
+      },
+      "retained_shaft_repetitions": 0,
+      "retained_picket_repetitions": 0,
+      "paired_candidates": {
+        "utility_pole_or_pipe": 1,
+        "curb_or_paving_seam": 0,
+        "paint_or_material_transition": 6,
+        "gutter_or_fascia": 3,
+        "terrace_edge_or_parapet": 10
+      },
+      "blind_metric_reconstruction_validated": false
+    },
+    "eth-facade-tile-0": {
+      "sha256": "df5a3b53a4d3b82b83fa7688db99199f255ca2c2cd9018de9d04b9506e012ffa",
+      "width_height_px": [
+        158,
+        107
+      ],
+      "aperture_proposals": 7,
+      "candidate_counts": {
+        "upright_shaft": 10,
+        "foreground_edge": 0,
+        "base_band_edge": 10,
+        "roof_edge": 10,
+        "structure_edge": 10,
+        "roof_upright_junctions": 3
+      },
+      "retained_shaft_repetitions": 0,
+      "retained_picket_repetitions": 0,
+      "paired_candidates": {
+        "utility_pole_or_pipe": 2,
+        "curb_or_paving_seam": 0,
+        "paint_or_material_transition": 4,
+        "gutter_or_fascia": 1,
+        "terrace_edge_or_parapet": 10
+      },
+      "blind_metric_reconstruction_validated": false
+    },
+    "eth-facade-tile-161": {
+      "sha256": "ecca03d1c23007dc6481f887e07437e67b745c52f6437948f9dbc1f959d5f758",
+      "width_height_px": [
+        158,
+        107
+      ],
+      "aperture_proposals": 10,
+      "candidate_counts": {
+        "upright_shaft": 10,
+        "foreground_edge": 0,
+        "base_band_edge": 10,
+        "roof_edge": 10,
+        "structure_edge": 10,
+        "roof_upright_junctions": 6
+      },
+      "retained_shaft_repetitions": 0,
+      "retained_picket_repetitions": 0,
+      "paired_candidates": {
+        "utility_pole_or_pipe": 5,
+        "curb_or_paving_seam": 0,
+        "paint_or_material_transition": 5,
+        "gutter_or_fascia": 4,
+        "terrace_edge_or_parapet": 10
+      },
+      "blind_metric_reconstruction_validated": false
+    },
+    "eth-facade-tile-322": {
+      "sha256": "601b063588fa37057f2bdca33d901a39b31443e46e397bf41d05188047aab363",
+      "width_height_px": [
+        158,
+        107
+      ],
+      "aperture_proposals": 3,
+      "candidate_counts": {
+        "upright_shaft": 10,
+        "foreground_edge": 0,
+        "base_band_edge": 10,
+        "roof_edge": 10,
+        "structure_edge": 10,
+        "roof_upright_junctions": 8
+      },
+      "retained_shaft_repetitions": 0,
+      "retained_picket_repetitions": 0,
+      "paired_candidates": {
+        "utility_pole_or_pipe": 8,
+        "curb_or_paving_seam": 0,
+        "paint_or_material_transition": 4,
+        "gutter_or_fascia": 1,
+        "terrace_edge_or_parapet": 10
+      },
+      "blind_metric_reconstruction_validated": false
+    },
+    "eth-terrace-tile-0": {
+      "sha256": "5aa4bc286149ff36da4639ef05257b5fcac8bf45cf25527525d807b1d5469601",
+      "width_height_px": [
+        158,
+        107
+      ],
+      "aperture_proposals": 7,
+      "candidate_counts": {
+        "upright_shaft": 10,
+        "foreground_edge": 0,
+        "base_band_edge": 10,
+        "roof_edge": 6,
+        "structure_edge": 10,
+        "roof_upright_junctions": 1
+      },
+      "retained_shaft_repetitions": 0,
+      "retained_picket_repetitions": 0,
+      "paired_candidates": {
+        "utility_pole_or_pipe": 4,
+        "curb_or_paving_seam": 0,
+        "paint_or_material_transition": 7,
+        "gutter_or_fascia": 1,
+        "terrace_edge_or_parapet": 10
+      },
+      "blind_metric_reconstruction_validated": false
+    },
+    "eth-terrace-tile-161": {
+      "sha256": "bfc6188a9827c81a1bb74bf21127297a2b4507eca779431d75ecc5deb10c26fb",
+      "width_height_px": [
+        158,
+        107
+      ],
+      "aperture_proposals": 1,
+      "candidate_counts": {
+        "upright_shaft": 10,
+        "foreground_edge": 1,
+        "base_band_edge": 10,
+        "roof_edge": 10,
+        "structure_edge": 10,
+        "roof_upright_junctions": 5
+      },
+      "retained_shaft_repetitions": 0,
+      "retained_picket_repetitions": 0,
+      "paired_candidates": {
+        "utility_pole_or_pipe": 1,
+        "curb_or_paving_seam": 0,
+        "paint_or_material_transition": 2,
+        "gutter_or_fascia": 0,
+        "terrace_edge_or_parapet": 9
+      },
+      "blind_metric_reconstruction_validated": false
+    },
+    "eth-terrace-tile-322": {
+      "sha256": "ae9b3b1b764d6064f0a0dfbdcde9527c89b871f01a11c317417b439f42d5263e",
+      "width_height_px": [
+        158,
+        107
+      ],
+      "aperture_proposals": 5,
+      "candidate_counts": {
+        "upright_shaft": 10,
+        "foreground_edge": 1,
+        "base_band_edge": 10,
+        "roof_edge": 7,
+        "structure_edge": 10,
+        "roof_upright_junctions": 0
+      },
+      "retained_shaft_repetitions": 0,
+      "retained_picket_repetitions": 0,
+      "paired_candidates": {
+        "utility_pole_or_pipe": 8,
+        "curb_or_paving_seam": 0,
+        "paint_or_material_transition": 2,
+        "gutter_or_fascia": 8,
+        "terrace_edge_or_parapet": 9
+      },
+      "blind_metric_reconstruction_validated": false
+    }
+  }
+}
