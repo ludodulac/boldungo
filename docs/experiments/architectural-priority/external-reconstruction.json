@@ -1,0 +1,623 @@
+{
+  "Herz-Jesu-P8": {
+    "system": "calibrated_sparse_stereo_closed_coarse_exterior",
+    "photo_authors": "C. Strecha et al. CVPR 2008",
+    "data": "https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/denseMVS.html",
+    "views": [
+      {
+        "file": "0000.png",
+        "sha256": "44e40b7d25d142a7f776b84f672ba2669ce91c6948b79c86b3097700a6a56dcf",
+        "camera_sha256": "5c12bec6bd7ac9da3ed81a2fc0cdd06392845516b14aed4adcf0881083e0519f"
+      },
+      {
+        "file": "0001.png",
+        "sha256": "64c2b3828c5afceb153c2c4682e75b3fe79db55e122a41876cb3913389c9c0c3",
+        "camera_sha256": "c47a4ad531271041d7a4039df2e1b893aede36c6d4fb1213362cef4a8d66548f"
+      },
+      {
+        "file": "0002.png",
+        "sha256": "1c68b2eeb971d53d746de7e8877b561442e281980a1aadcc446f2339ed85d193",
+        "camera_sha256": "9631d243eea7c0cb19b4d2c7e826aeefa1190a8ee470573414f7d90fb0ffb412"
+      },
+      {
+        "file": "0003.png",
+        "sha256": "c1fc02367b0f167d4353605d028a3e38ddbe7f4bddcae96541cea4094728ca17",
+        "camera_sha256": "dcf9e7d80d00c3605c0e66025fed91e954e91b142a23cba4e7d2bebb78094bb4"
+      },
+      {
+        "file": "0004.png",
+        "sha256": "1b717edfc8cdf52c1c9ca9b083cc488c842c8a8cddfa1cd2583251da0b693e74",
+        "camera_sha256": "4c730dce7a9797dfb70d88913b15d721f346820c629365ef0b814e40525daae5"
+      },
+      {
+        "file": "0005.png",
+        "sha256": "336552c42c239a069303614470264079d51acfa05a31473c2144a787862172c3",
+        "camera_sha256": "0a73f9dfdb406ad7d7937f64c40e1ed80c4bf9a33e94481a31fbb5baee30ca00"
+      },
+      {
+        "file": "0006.png",
+        "sha256": "6f5351c1d0ab94dd35db11a94fcc92d0c69e76cb5da12923a53391e5d79dd548",
+        "camera_sha256": "057709a091d2ba24e81c2d66bb7dfc7a973f97008779844e450908a0f849b146"
+      },
+      {
+        "file": "0007.png",
+        "sha256": "80019741ff7d6e19ba4aef068df3846fd5f7a2a1a0091c9dd19fbb883ba45c89",
+        "camera_sha256": "9f40040d783d76c4a91abe646214cd00af7daf223db688ec225305b8d28c99e6"
+      }
+    ],
+    "fit_views": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "holdout_views": [
+      1,
+      5
+    ],
+    "fit_pairs": [
+      {
+        "fit_views": [
+          0,
+          2
+        ],
+        "retained": 570
+      },
+      {
+        "fit_views": [
+          0,
+          3
+        ],
+        "retained": 295
+      },
+      {
+        "fit_views": [
+          0,
+          4
+        ],
+        "retained": 100
+      },
+      {
+        "fit_views": [
+          0,
+          6
+        ],
+        "retained": 21
+      },
+      {
+        "fit_views": [
+          0,
+          7
+        ],
+        "retained": 12
+      },
+      {
+        "fit_views": [
+          2,
+          3
+        ],
+        "retained": 1903
+      },
+      {
+        "fit_views": [
+          2,
+          4
+        ],
+        "retained": 952
+      },
+      {
+        "fit_views": [
+          2,
+          6
+        ],
+        "retained": 198
+      },
+      {
+        "fit_views": [
+          2,
+          7
+        ],
+        "retained": 89
+      },
+      {
+        "fit_views": [
+          3,
+          4
+        ],
+        "retained": 1663
+      },
+      {
+        "fit_views": [
+          3,
+          6
+        ],
+        "retained": 449
+      },
+      {
+        "fit_views": [
+          3,
+          7
+        ],
+        "retained": 174
+      },
+      {
+        "fit_views": [
+          4,
+          6
+        ],
+        "retained": 1161
+      },
+      {
+        "fit_views": [
+          4,
+          7
+        ],
+        "retained": 574
+      },
+      {
+        "fit_views": [
+          6,
+          7
+        ],
+        "retained": 2214
+      }
+    ],
+    "fit_voxels": 6390,
+    "holdout_points": 69,
+    "holdout_median_pair_reprojection_px_at_1024": 0.13571564034583955,
+    "maximum_view_separation_deg_around_fit_median": 65.74613986415741,
+    "unseen_closure_status": "hypothesis_only",
+    "architectural_semantics_or_roof_completeness_validated": false,
+    "metric_scale_claimed": false,
+    "owner_dimensions_used": false,
+    "known_camera_calibration_used": true,
+    "bounds": {
+      "min": [
+        -9.471637910721507,
+        -3.0634991768006876,
+        -3.826979986540835
+      ],
+      "max": [
+        7.792038616559791,
+        4.027226778604805,
+        5.065116239305815
+      ],
+      "axes_from_camera_gravity_hint": [
+        [
+          0.36057460905184197,
+          0.9194298351679481,
+          -0.15695454600027053
+        ],
+        [
+          0.932729496226788,
+          -0.35520164667853604,
+          0.0620280345116521
+        ],
+        [
+          0.001279912353861959,
+          -0.16876186891562966,
+          -0.9856560218577626
+        ]
+      ],
+      "facade_fit": {
+        "inliers": 1690,
+        "trimmed_fit_samples": 6128,
+        "rear_closure": "unsupported_completion",
+        "wall_normal": [
+          -0.7152310374726383,
+          0.6810821746750448,
+          0.15675341902403692
+        ]
+      }
+    },
+    "variants": {
+      "box": {
+        "vertices": 8,
+        "faces": 12,
+        "closed_edge_pairing": true,
+        "holdout": {
+          "median_abs_plane_residual_diag": 0.0686136633948529,
+          "p90_abs_plane_residual_diag": 0.14176144606898147,
+          "near_surface_at_2pct_diag": 0.11594202898550725,
+          "points_outside": 0
+        },
+        "vs_box": "baseline"
+      },
+      "convex": {
+        "vertices": 64,
+        "faces": 124,
+        "closed_edge_pairing": true,
+        "holdout": {
+          "median_abs_plane_residual_diag": 0.05995290779963093,
+          "p90_abs_plane_residual_diag": 0.09600537135955421,
+          "near_surface_at_2pct_diag": 0.07246376811594203,
+          "points_outside": 0
+        },
+        "vs_box": "no_nonregressing_improvement"
+      },
+      "facade_guided": {
+        "vertices": 8,
+        "faces": 12,
+        "closed_edge_pairing": true,
+        "holdout": {
+          "median_abs_plane_residual_diag": 0.02712270027006536,
+          "p90_abs_plane_residual_diag": 0.04186880798417215,
+          "near_surface_at_2pct_diag": 0.3188405797101449,
+          "points_outside": 56
+        },
+        "vs_box": "better_on_measured_points_only"
+      }
+    },
+    "observed_surface": {
+      "vertices": 3244,
+      "faces": 8894,
+      "status": "open_parts_only",
+      "median_holdout_nearest_vertex_diag": 0.0006439725046146753,
+      "not_comparable_to_closed_plane_metric": true
+    }
+  },
+  "entry-P10": {
+    "system": "calibrated_sparse_stereo_closed_coarse_exterior",
+    "photo_authors": "C. Strecha et al. CVPR 2008",
+    "data": "https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/denseMVS.html",
+    "views": [
+      {
+        "file": "0000.png",
+        "sha256": "4a3af0e108ed0748052e0075b138878acc2fce98771548896f9e2d862b6b4ebe",
+        "camera_sha256": "0b99a72a22908a96fbb37015daa4140d445e3e03365e4c39c5a2d5b6b80c06ed"
+      },
+      {
+        "file": "0001.png",
+        "sha256": "bb701226fdcffd46500bba9068b1b702b2b134fd5695e6def3d440733092029e",
+        "camera_sha256": "7619be9a9662f2d60171eae3dce6ea0eea4408e30b7357f081318ac4cae30bc2"
+      },
+      {
+        "file": "0002.png",
+        "sha256": "b673a2afb965bc4f286b8eadaab43f5681d905a8273778ae97a8c586336fd93c",
+        "camera_sha256": "3b4f8aec591a4073271ce97da2cccd533b4a60c33854b5e3ec39714bf7eacb21"
+      },
+      {
+        "file": "0003.png",
+        "sha256": "37ccd8cd6b87914a964a4daa189cda979e1b6c6d5c43edcc783e1e76aae36748",
+        "camera_sha256": "a251968533fe3c91d8b98687dd42f3640bd0f2282b45add0c696da63e5a5db9a"
+      },
+      {
+        "file": "0004.png",
+        "sha256": "c25cb307324cb73da3959801b4acde9c14365817c47cf1a916c89d74dbbffd88",
+        "camera_sha256": "c41d318a691cf7e408764fbe80a147a67a206a975f6b26558f7f66eac3ea35be"
+      },
+      {
+        "file": "0005.png",
+        "sha256": "0c53957992936285a4f8f8e62d189fa483bf47377be39afb9a779e1560b177fd",
+        "camera_sha256": "58340075ff8923a79908ac745c490aab894f9a60e77b8230c5a7e52f370b140d"
+      },
+      {
+        "file": "0006.png",
+        "sha256": "87226ea268bc4eb607612accf795f9798451cbce89bac7ddf0cbbb0ea0cafc5d",
+        "camera_sha256": "7472895071954eecc9a9ddecc703fc726271c83085d0f0c7731683ceba8736b7"
+      },
+      {
+        "file": "0007.png",
+        "sha256": "e1d17e33119ad6d9e69a88ed982c0c5cc5b2da60d33652a37d3c8d489823f3e0",
+        "camera_sha256": "a353ae17908b244fd5338c7bbc6f134b1f8e47776aa0d5963f68fa87b3161132"
+      },
+      {
+        "file": "0008.png",
+        "sha256": "1de06faa1a93edc0ba8c1c8ebd73e32eac40548f5f5105083819e1f027ef42bb",
+        "camera_sha256": "fea2df1d7740e97a5abbfc6ce2f13ab18bfcdaa3aa258a72d4b62672c5153c55"
+      },
+      {
+        "file": "0009.png",
+        "sha256": "e38f4cea63d4084b00a90c6c92533e9551974b506b88e4146154592088238ca7",
+        "camera_sha256": "c55e09194d780ce7346f1c1d7c53979d7016f942e7c2c3268cf5fd88a8f4601a"
+      }
+    ],
+    "fit_views": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "holdout_views": [
+      2,
+      6
+    ],
+    "fit_pairs": [
+      {
+        "fit_views": [
+          0,
+          1
+        ],
+        "retained": 2701
+      },
+      {
+        "fit_views": [
+          0,
+          3
+        ],
+        "retained": 1162
+      },
+      {
+        "fit_views": [
+          0,
+          4
+        ],
+        "retained": 593
+      },
+      {
+        "fit_views": [
+          0,
+          5
+        ],
+        "retained": 578
+      },
+      {
+        "fit_views": [
+          0,
+          7
+        ],
+        "retained": 184
+      },
+      {
+        "fit_views": [
+          0,
+          8
+        ],
+        "retained": 83
+      },
+      {
+        "fit_views": [
+          0,
+          9
+        ],
+        "retained": 50
+      },
+      {
+        "fit_views": [
+          1,
+          3
+        ],
+        "retained": 1430
+      },
+      {
+        "fit_views": [
+          1,
+          4
+        ],
+        "retained": 720
+      },
+      {
+        "fit_views": [
+          1,
+          5
+        ],
+        "retained": 688
+      },
+      {
+        "fit_views": [
+          1,
+          7
+        ],
+        "retained": 254
+      },
+      {
+        "fit_views": [
+          1,
+          8
+        ],
+        "retained": 133
+      },
+      {
+        "fit_views": [
+          1,
+          9
+        ],
+        "retained": 78
+      },
+      {
+        "fit_views": [
+          3,
+          4
+        ],
+        "retained": 1679
+      },
+      {
+        "fit_views": [
+          3,
+          5
+        ],
+        "retained": 1374
+      },
+      {
+        "fit_views": [
+          3,
+          7
+        ],
+        "retained": 508
+      },
+      {
+        "fit_views": [
+          3,
+          8
+        ],
+        "retained": 306
+      },
+      {
+        "fit_views": [
+          3,
+          9
+        ],
+        "retained": 157
+      },
+      {
+        "fit_views": [
+          4,
+          5
+        ],
+        "retained": 1595
+      },
+      {
+        "fit_views": [
+          4,
+          7
+        ],
+        "retained": 336
+      },
+      {
+        "fit_views": [
+          4,
+          8
+        ],
+        "retained": 92
+      },
+      {
+        "fit_views": [
+          4,
+          9
+        ],
+        "retained": 54
+      },
+      {
+        "fit_views": [
+          5,
+          7
+        ],
+        "retained": 867
+      },
+      {
+        "fit_views": [
+          5,
+          8
+        ],
+        "retained": 341
+      },
+      {
+        "fit_views": [
+          5,
+          9
+        ],
+        "retained": 151
+      },
+      {
+        "fit_views": [
+          7,
+          8
+        ],
+        "retained": 1558
+      },
+      {
+        "fit_views": [
+          7,
+          9
+        ],
+        "retained": 468
+      },
+      {
+        "fit_views": [
+          8,
+          9
+        ],
+        "retained": 1371
+      }
+    ],
+    "fit_voxels": 10438,
+    "holdout_points": 629,
+    "holdout_median_pair_reprojection_px_at_1024": 0.07779567444568286,
+    "maximum_view_separation_deg_around_fit_median": 80.99955444718789,
+    "unseen_closure_status": "hypothesis_only",
+    "architectural_semantics_or_roof_completeness_validated": false,
+    "metric_scale_claimed": false,
+    "owner_dimensions_used": false,
+    "known_camera_calibration_used": true,
+    "bounds": {
+      "min": [
+        -15.801199321655952,
+        -3.269908519652612,
+        -6.743018971103166
+      ],
+      "max": [
+        10.94449738356763,
+        2.965399764991734,
+        6.474378001505358
+      ],
+      "axes_from_camera_gravity_hint": [
+        [
+          0.956269383273545,
+          -0.2848141791441582,
+          0.06655636687855747
+        ],
+        [
+          -0.29242185916832286,
+          -0.9357899405935765,
+          0.19694324909580435
+        ],
+        [
+          0.006190548778204577,
+          -0.20779333589484975,
+          -0.9781531611478412
+        ]
+      ],
+      "facade_fit": {
+        "inliers": 2475,
+        "trimmed_fit_samples": 9824,
+        "rear_closure": "unsupported_completion",
+        "wall_normal": [
+          0.16660353654199644,
+          0.9643708673342883,
+          0.20550448133462185
+        ]
+      }
+    },
+    "variants": {
+      "box": {
+        "vertices": 8,
+        "faces": 12,
+        "closed_edge_pairing": true,
+        "holdout": {
+          "median_abs_plane_residual_diag": 0.06065706736974006,
+          "p90_abs_plane_residual_diag": 0.09137073151072542,
+          "near_surface_at_2pct_diag": 0.09062003179650238,
+          "points_outside": 19
+        },
+        "vs_box": "baseline"
+      },
+      "convex": {
+        "vertices": 52,
+        "faces": 100,
+        "closed_edge_pairing": true,
+        "holdout": {
+          "median_abs_plane_residual_diag": 0.06810426965170716,
+          "p90_abs_plane_residual_diag": 0.10159456290651679,
+          "near_surface_at_2pct_diag": 0.022257551669316374,
+          "points_outside": 7
+        },
+        "vs_box": "no_nonregressing_improvement"
+      },
+      "facade_guided": {
+        "vertices": 8,
+        "faces": 12,
+        "closed_edge_pairing": true,
+        "holdout": {
+          "median_abs_plane_residual_diag": 0.016817391747285606,
+          "p90_abs_plane_residual_diag": 0.04948035538411636,
+          "near_surface_at_2pct_diag": 0.5453100158982512,
+          "points_outside": 406
+        },
+        "vs_box": "better_on_measured_points_only"
+      }
+    },
+    "observed_surface": {
+      "vertices": 4205,
+      "faces": 10399,
+      "status": "open_parts_only",
+      "median_holdout_nearest_vertex_diag": 0.0011937555565351957,
+      "not_comparable_to_closed_plane_metric": true
+    }
+  }
+}
