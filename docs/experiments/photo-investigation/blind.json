@@ -1,0 +1,1755 @@
+{
+  "mode": "no_owner_dimensions",
+  "blind_inputs": [
+    "manifest.json",
+    "accepted-survey-v0.1.json",
+    "front-width-scale-evidence.json",
+    "front-height-scale-evidence.json",
+    "01-original.jpg",
+    "02-original.jpg",
+    "03-original.jpg",
+    "04-original.jpg",
+    "05-original.jpg"
+  ],
+  "owner_measurements_used": 0,
+  "photo_sha256": [
+    "81f064aa642f3e51c284473583e9c48016535177510b2cddde8f60676f87fa07",
+    "490a9058e9de9b689860256e4b9bb22f16111256106cc48fd90612c5ae3c6ec3",
+    "4b53ec191f74a9c9b4c29a960eb15af60c3ad3337e8c8b19b2bab8ffe797e0dc",
+    "ca8488a165ecbd687c4c2c6b42b989e57becca0c2684c01b2dd6b6bcc9c02733",
+    "690b83c1af13f7a68a31e5a30a1d14d9967c565c647661743ac8d46732874093"
+  ],
+  "prior_estimates": {
+    "width": {
+      "estimate": {
+        "resolved": true,
+        "value_m": 6.624807035346909,
+        "min_m": 6.415898407246535,
+        "max_m": 7.699078088695842,
+        "confidence": 0.3154666666666666,
+        "source": {
+          "kind": "inferred",
+          "confidence": 0.3154666666666666
+        },
+        "supporting_cue_ids": [
+          "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+          "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+          "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+          "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+          "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width",
+          "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width"
+        ],
+        "rejected_cue_ids": [],
+        "supporting_families": [
+          "front_glazed_door_width",
+          "front_repeated_window_width",
+          "front_small_window_width"
+        ],
+        "votes": [
+          {
+            "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_repeated_window_width",
+            "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+            "center_m": 7.519441790102333,
+            "min_m": 6.835856172820303,
+            "max_m": 8.203027407384363,
+            "weight": 0.44639999999999996
+          },
+          {
+            "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_repeated_window_width",
+            "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+            "center_m": 6.980659677691253,
+            "min_m": 6.346054252446593,
+            "max_m": 7.615265102935911,
+            "weight": 0.44639999999999996
+          },
+          {
+            "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_repeated_window_width",
+            "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+            "center_m": 7.134316818251125,
+            "min_m": 6.485742562046476,
+            "max_m": 7.7828910744557716,
+            "weight": 0.44639999999999996
+          },
+          {
+            "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_repeated_window_width",
+            "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+            "center_m": 6.447492853087722,
+            "min_m": 5.861357139170655,
+            "max_m": 7.0336285670047864,
+            "weight": 0.44639999999999996
+          },
+          {
+            "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_small_window_width",
+            "prior_id": "fr-opening-priors-0.1:window-1leaf:width",
+            "center_m": 6.819938202315498,
+            "min_m": 4.546625468210332,
+            "max_m": 9.093250936420665,
+            "weight": 0.36
+          },
+          {
+            "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_glazed_door_width",
+            "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:width",
+            "center_m": 4.743406225174262,
+            "min_m": 3.1622708167828417,
+            "max_m": 9.486812450348523,
+            "weight": 0.13999999999999999
+          }
+        ],
+        "diagnostic": "Resolved from 6 cues across 3 independent families; uncertainty aggregated at family level; rejected 0 non-consensus cue(s)."
+      },
+      "leave_one_family_out": {
+        "front_glazed_door_width": {
+          "resolved": true,
+          "value_m": 6.951439120446326,
+          "min_m": 6.415898407246535,
+          "max_m": 7.699078088695842,
+          "confidence": 0.3696,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.3696
+          },
+          "supporting_cue_ids": [
+            "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width"
+          ],
+          "rejected_cue_ids": [],
+          "supporting_families": [
+            "front_repeated_window_width",
+            "front_small_window_width"
+          ],
+          "votes": [
+            {
+              "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+              "center_m": 7.519441790102333,
+              "min_m": 6.835856172820303,
+              "max_m": 8.203027407384363,
+              "weight": 0.44639999999999996
+            },
+            {
+              "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+              "center_m": 6.980659677691253,
+              "min_m": 6.346054252446593,
+              "max_m": 7.615265102935911,
+              "weight": 0.44639999999999996
+            },
+            {
+              "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+              "center_m": 7.134316818251125,
+              "min_m": 6.485742562046476,
+              "max_m": 7.7828910744557716,
+              "weight": 0.44639999999999996
+            },
+            {
+              "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+              "center_m": 6.447492853087722,
+              "min_m": 5.861357139170655,
+              "max_m": 7.0336285670047864,
+              "weight": 0.44639999999999996
+            },
+            {
+              "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_small_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-1leaf:width",
+              "center_m": 6.819938202315498,
+              "min_m": 4.546625468210332,
+              "max_m": 9.093250936420665,
+              "weight": 0.36
+            }
+          ],
+          "diagnostic": "Resolved from 5 cues across 2 independent families; uncertainty aggregated at family level; rejected 0 non-consensus cue(s)."
+        },
+        "front_repeated_window_width": {
+          "resolved": true,
+          "value_m": 6.2385092487159515,
+          "min_m": 4.546625468210332,
+          "max_m": 9.093250936420665,
+          "confidence": 0.22916666666666666,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.22916666666666666
+          },
+          "supporting_cue_ids": [
+            "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width"
+          ],
+          "rejected_cue_ids": [],
+          "supporting_families": [
+            "front_glazed_door_width",
+            "front_small_window_width"
+          ],
+          "votes": [
+            {
+              "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_small_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-1leaf:width",
+              "center_m": 6.819938202315498,
+              "min_m": 4.546625468210332,
+              "max_m": 9.093250936420665,
+              "weight": 0.36
+            },
+            {
+              "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_glazed_door_width",
+              "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:width",
+              "center_m": 4.743406225174262,
+              "min_m": 3.1622708167828417,
+              "max_m": 9.486812450348523,
+              "weight": 0.13999999999999999
+            }
+          ],
+          "diagnostic": "Resolved from 2 cues across 2 independent families; uncertainty aggregated at family level; rejected 0 non-consensus cue(s)."
+        },
+        "front_small_window_width": {
+          "resolved": true,
+          "value_m": 6.505013003783654,
+          "min_m": 6.415898407246535,
+          "max_m": 7.699078088695842,
+          "confidence": 0.2687666666666666,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.2687666666666666
+          },
+          "supporting_cue_ids": [
+            "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width"
+          ],
+          "rejected_cue_ids": [],
+          "supporting_families": [
+            "front_glazed_door_width",
+            "front_repeated_window_width"
+          ],
+          "votes": [
+            {
+              "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+              "center_m": 7.519441790102333,
+              "min_m": 6.835856172820303,
+              "max_m": 8.203027407384363,
+              "weight": 0.44639999999999996
+            },
+            {
+              "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+              "center_m": 6.980659677691253,
+              "min_m": 6.346054252446593,
+              "max_m": 7.615265102935911,
+              "weight": 0.44639999999999996
+            },
+            {
+              "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+              "center_m": 7.134316818251125,
+              "min_m": 6.485742562046476,
+              "max_m": 7.7828910744557716,
+              "weight": 0.44639999999999996
+            },
+            {
+              "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:width",
+              "center_m": 6.447492853087722,
+              "min_m": 5.861357139170655,
+              "max_m": 7.0336285670047864,
+              "weight": 0.44639999999999996
+            },
+            {
+              "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_glazed_door_width",
+              "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:width",
+              "center_m": 4.743406225174262,
+              "min_m": 3.1622708167828417,
+              "max_m": 9.486812450348523,
+              "weight": 0.13999999999999999
+            }
+          ],
+          "diagnostic": "Resolved from 5 cues across 2 independent families; uncertainty aggregated at family level; rejected 0 non-consensus cue(s)."
+        }
+      }
+    },
+    "height": {
+      "estimate": {
+        "resolved": true,
+        "value_m": 6.524315326375204,
+        "min_m": 5.680623281939986,
+        "max_m": 6.8702355453039665,
+        "confidence": 0.2915,
+        "source": {
+          "kind": "inferred",
+          "confidence": 0.2915
+        },
+        "supporting_cue_ids": [
+          "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+          "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+          "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+          "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height"
+        ],
+        "rejected_cue_ids": [
+          "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height",
+          "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height"
+        ],
+        "supporting_families": [
+          "front_repeated_window_height",
+          "front_small_window_height"
+        ],
+        "votes": [
+          {
+            "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_repeated_window_height",
+            "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+            "center_m": 5.742951013615965,
+            "min_m": 5.02508213691397,
+            "max_m": 6.4608198903179614,
+            "weight": 0.41759999999999997
+          },
+          {
+            "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_repeated_window_height",
+            "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+            "center_m": 4.693377813136875,
+            "min_m": 4.106705586494766,
+            "max_m": 5.280050039778985,
+            "weight": 0.41759999999999997
+          },
+          {
+            "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_repeated_window_height",
+            "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+            "center_m": 6.484922402998291,
+            "min_m": 5.674307102623505,
+            "max_m": 7.2955377033730775,
+            "weight": 0.41759999999999997
+          },
+          {
+            "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_repeated_window_height",
+            "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+            "center_m": 6.470801066924419,
+            "min_m": 5.661950933558867,
+            "max_m": 7.279651200289972,
+            "weight": 0.41759999999999997
+          },
+          {
+            "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_small_window_height",
+            "prior_id": "fr-opening-priors-0.1:window-1leaf:height",
+            "center_m": 7.1007791024249824,
+            "min_m": 5.680623281939986,
+            "max_m": 11.834631837374971,
+            "weight": 0.3024
+          },
+          {
+            "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_glazed_door_height",
+            "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:height",
+            "center_m": 7.671829330409505,
+            "min_m": 6.95817078804583,
+            "max_m": 8.028658601591342,
+            "weight": 0.16799999999999998
+          }
+        ],
+        "diagnostic": "Resolved from 4 cues across 2 independent families; uncertainty aggregated at family level; rejected 2 non-consensus cue(s)."
+      },
+      "leave_one_family_out": {
+        "front_glazed_door_height": {
+          "resolved": true,
+          "value_m": 6.524315326375204,
+          "min_m": 5.680623281939986,
+          "max_m": 6.8702355453039665,
+          "confidence": 0.32999999999999996,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.32999999999999996
+          },
+          "supporting_cue_ids": [
+            "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height"
+          ],
+          "rejected_cue_ids": [
+            "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height"
+          ],
+          "supporting_families": [
+            "front_repeated_window_height",
+            "front_small_window_height"
+          ],
+          "votes": [
+            {
+              "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+              "center_m": 5.742951013615965,
+              "min_m": 5.02508213691397,
+              "max_m": 6.4608198903179614,
+              "weight": 0.41759999999999997
+            },
+            {
+              "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+              "center_m": 4.693377813136875,
+              "min_m": 4.106705586494766,
+              "max_m": 5.280050039778985,
+              "weight": 0.41759999999999997
+            },
+            {
+              "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+              "center_m": 6.484922402998291,
+              "min_m": 5.674307102623505,
+              "max_m": 7.2955377033730775,
+              "weight": 0.41759999999999997
+            },
+            {
+              "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+              "center_m": 6.470801066924419,
+              "min_m": 5.661950933558867,
+              "max_m": 7.279651200289972,
+              "weight": 0.41759999999999997
+            },
+            {
+              "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_small_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-1leaf:height",
+              "center_m": 7.1007791024249824,
+              "min_m": 5.680623281939986,
+              "max_m": 11.834631837374971,
+              "weight": 0.3024
+            }
+          ],
+          "diagnostic": "Resolved from 4 cues across 2 independent families; uncertainty aggregated at family level; rejected 1 non-consensus cue(s)."
+        },
+        "front_repeated_window_height": {
+          "resolved": true,
+          "value_m": 7.304725612419455,
+          "min_m": 6.95817078804583,
+          "max_m": 8.028658601591342,
+          "confidence": 0.21559999999999999,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.21559999999999999
+          },
+          "supporting_cue_ids": [
+            "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height"
+          ],
+          "rejected_cue_ids": [],
+          "supporting_families": [
+            "front_glazed_door_height",
+            "front_small_window_height"
+          ],
+          "votes": [
+            {
+              "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_small_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-1leaf:height",
+              "center_m": 7.1007791024249824,
+              "min_m": 5.680623281939986,
+              "max_m": 11.834631837374971,
+              "weight": 0.3024
+            },
+            {
+              "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_glazed_door_height",
+              "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:height",
+              "center_m": 7.671829330409505,
+              "min_m": 6.95817078804583,
+              "max_m": 8.028658601591342,
+              "weight": 0.16799999999999998
+            }
+          ],
+          "diagnostic": "Resolved from 2 cues across 2 independent families; uncertainty aggregated at family level; rejected 0 non-consensus cue(s)."
+        },
+        "front_small_window_height": {
+          "resolved": false,
+          "value_m": null,
+          "min_m": null,
+          "max_m": null,
+          "confidence": 0.0,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.0
+          },
+          "supporting_cue_ids": [],
+          "rejected_cue_ids": [
+            "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height"
+          ],
+          "supporting_families": [],
+          "votes": [
+            {
+              "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+              "center_m": 5.742951013615965,
+              "min_m": 5.02508213691397,
+              "max_m": 6.4608198903179614,
+              "weight": 0.41759999999999997
+            },
+            {
+              "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+              "center_m": 4.693377813136875,
+              "min_m": 4.106705586494766,
+              "max_m": 5.280050039778985,
+              "weight": 0.41759999999999997
+            },
+            {
+              "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+              "center_m": 6.484922402998291,
+              "min_m": 5.674307102623505,
+              "max_m": 7.2955377033730775,
+              "weight": 0.41759999999999997
+            },
+            {
+              "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-2leaf:height",
+              "center_m": 6.470801066924419,
+              "min_m": 5.661950933558867,
+              "max_m": 7.279651200289972,
+              "weight": 0.41759999999999997
+            },
+            {
+              "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_glazed_door_height",
+              "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:height",
+              "center_m": 7.671829330409505,
+              "min_m": 6.95817078804583,
+              "max_m": 8.028658601591342,
+              "weight": 0.16799999999999998
+            }
+          ],
+          "diagnostic": "Independent cue families do not overlap on a defensible scale interval."
+        }
+      }
+    }
+  },
+  "unknown_leaf_sensitivity": {
+    "width": {
+      "estimate": {
+        "resolved": true,
+        "value_m": 7.115214001530881,
+        "min_m": 4.546625468210332,
+        "max_m": 7.699078088695842,
+        "confidence": 0.17146666666666666,
+        "source": {
+          "kind": "inferred",
+          "confidence": 0.17146666666666666
+        },
+        "supporting_cue_ids": [
+          "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+          "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+          "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+          "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+          "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width",
+          "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width"
+        ],
+        "rejected_cue_ids": [],
+        "supporting_families": [
+          "front_glazed_door_width",
+          "front_repeated_window_width",
+          "front_small_window_width"
+        ],
+        "votes": [
+          {
+            "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_repeated_window_width",
+            "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+            "center_m": 6.152270555538273,
+            "min_m": 2.734342469128121,
+            "max_m": 8.203027407384363,
+            "weight": 0.1872
+          },
+          {
+            "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_repeated_window_width",
+            "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+            "center_m": 5.7114488272019335,
+            "min_m": 2.5384217009786374,
+            "max_m": 7.615265102935911,
+            "weight": 0.1872
+          },
+          {
+            "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_repeated_window_width",
+            "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+            "center_m": 5.837168305841829,
+            "min_m": 2.594297024818591,
+            "max_m": 7.7828910744557716,
+            "weight": 0.1872
+          },
+          {
+            "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_repeated_window_width",
+            "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+            "center_m": 5.27522142525359,
+            "min_m": 2.3445428556682626,
+            "max_m": 7.0336285670047864,
+            "weight": 0.1872
+          },
+          {
+            "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_small_window_width",
+            "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+            "center_m": 10.229907303473247,
+            "min_m": 4.546625468210332,
+            "max_m": 13.639876404630996,
+            "weight": 0.1872
+          },
+          {
+            "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "cue_family": "front_glazed_door_width",
+            "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:width",
+            "center_m": 4.743406225174262,
+            "min_m": 3.1622708167828417,
+            "max_m": 9.486812450348523,
+            "weight": 0.13999999999999999
+          }
+        ],
+        "diagnostic": "Resolved from 6 cues across 3 independent families; uncertainty aggregated at family level; rejected 0 non-consensus cue(s)."
+      },
+      "leave_one_family_out": {
+        "front_glazed_door_width": {
+          "resolved": true,
+          "value_m": 7.699078088695842,
+          "min_m": 4.546625468210332,
+          "max_m": 7.699078088695842,
+          "confidence": 0.1716,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.1716
+          },
+          "supporting_cue_ids": [
+            "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width"
+          ],
+          "rejected_cue_ids": [],
+          "supporting_families": [
+            "front_repeated_window_width",
+            "front_small_window_width"
+          ],
+          "votes": [
+            {
+              "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+              "center_m": 6.152270555538273,
+              "min_m": 2.734342469128121,
+              "max_m": 8.203027407384363,
+              "weight": 0.1872
+            },
+            {
+              "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+              "center_m": 5.7114488272019335,
+              "min_m": 2.5384217009786374,
+              "max_m": 7.615265102935911,
+              "weight": 0.1872
+            },
+            {
+              "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+              "center_m": 5.837168305841829,
+              "min_m": 2.594297024818591,
+              "max_m": 7.7828910744557716,
+              "weight": 0.1872
+            },
+            {
+              "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+              "center_m": 5.27522142525359,
+              "min_m": 2.3445428556682626,
+              "max_m": 7.0336285670047864,
+              "weight": 0.1872
+            },
+            {
+              "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_small_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+              "center_m": 10.229907303473247,
+              "min_m": 4.546625468210332,
+              "max_m": 13.639876404630996,
+              "weight": 0.1872
+            }
+          ],
+          "diagnostic": "Resolved from 5 cues across 2 independent families; uncertainty aggregated at family level; rejected 0 non-consensus cue(s)."
+        },
+        "front_repeated_window_width": {
+          "resolved": true,
+          "value_m": 7.882382392220625,
+          "min_m": 4.546625468210332,
+          "max_m": 9.486812450348523,
+          "confidence": 0.14996666666666666,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.14996666666666666
+          },
+          "supporting_cue_ids": [
+            "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width"
+          ],
+          "rejected_cue_ids": [],
+          "supporting_families": [
+            "front_glazed_door_width",
+            "front_small_window_width"
+          ],
+          "votes": [
+            {
+              "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_small_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+              "center_m": 10.229907303473247,
+              "min_m": 4.546625468210332,
+              "max_m": 13.639876404630996,
+              "weight": 0.1872
+            },
+            {
+              "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_glazed_door_width",
+              "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:width",
+              "center_m": 4.743406225174262,
+              "min_m": 3.1622708167828417,
+              "max_m": 9.486812450348523,
+              "weight": 0.13999999999999999
+            }
+          ],
+          "diagnostic": "Resolved from 2 cues across 2 independent families; uncertainty aggregated at family level; rejected 0 non-consensus cue(s)."
+        },
+        "front_small_window_width": {
+          "resolved": true,
+          "value_m": 5.333213432693437,
+          "min_m": 3.1622708167828417,
+          "max_m": 7.699078088695842,
+          "confidence": 0.14996666666666666,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.14996666666666666
+          },
+          "supporting_cue_ids": [
+            "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+            "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width"
+          ],
+          "rejected_cue_ids": [],
+          "supporting_families": [
+            "front_glazed_door_width",
+            "front_repeated_window_width"
+          ],
+          "votes": [
+            {
+              "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+              "center_m": 6.152270555538273,
+              "min_m": 2.734342469128121,
+              "max_m": 8.203027407384363,
+              "weight": 0.1872
+            },
+            {
+              "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+              "center_m": 5.7114488272019335,
+              "min_m": 2.5384217009786374,
+              "max_m": 7.615265102935911,
+              "weight": 0.1872
+            },
+            {
+              "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+              "center_m": 5.837168305841829,
+              "min_m": 2.594297024818591,
+              "max_m": 7.7828910744557716,
+              "weight": 0.1872
+            },
+            {
+              "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_repeated_window_width",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:width",
+              "center_m": 5.27522142525359,
+              "min_m": 2.3445428556682626,
+              "max_m": 7.0336285670047864,
+              "weight": 0.1872
+            },
+            {
+              "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:width",
+              "cue_family": "front_glazed_door_width",
+              "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:width",
+              "center_m": 4.743406225174262,
+              "min_m": 3.1622708167828417,
+              "max_m": 9.486812450348523,
+              "weight": 0.13999999999999999
+            }
+          ],
+          "diagnostic": "Resolved from 5 cues across 2 independent families; uncertainty aggregated at family level; rejected 0 non-consensus cue(s)."
+        }
+      }
+    },
+    "height": {
+      "estimate": {
+        "resolved": true,
+        "value_m": 6.8702355453039665,
+        "min_m": 5.680623281939986,
+        "max_m": 6.8702355453039665,
+        "confidence": 0.13991999999999996,
+        "source": {
+          "kind": "inferred",
+          "confidence": 0.13991999999999996
+        },
+        "supporting_cue_ids": [
+          "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+          "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+          "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+          "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height"
+        ],
+        "rejected_cue_ids": [
+          "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height",
+          "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height"
+        ],
+        "supporting_families": [
+          "front_repeated_window_height",
+          "front_small_window_height"
+        ],
+        "votes": [
+          {
+            "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_repeated_window_height",
+            "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+            "center_m": 5.02508213691397,
+            "min_m": 2.8714755068079825,
+            "max_m": 6.4608198903179614,
+            "weight": 0.17279999999999998
+          },
+          {
+            "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_repeated_window_height",
+            "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+            "center_m": 4.106705586494766,
+            "min_m": 2.3466889065684375,
+            "max_m": 5.280050039778985,
+            "weight": 0.17279999999999998
+          },
+          {
+            "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_repeated_window_height",
+            "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+            "center_m": 5.674307102623505,
+            "min_m": 3.2424612014991454,
+            "max_m": 7.2955377033730775,
+            "weight": 0.17279999999999998
+          },
+          {
+            "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_repeated_window_height",
+            "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+            "center_m": 5.661950933558867,
+            "min_m": 3.2354005334622093,
+            "max_m": 7.279651200289972,
+            "weight": 0.17279999999999998
+          },
+          {
+            "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_small_window_height",
+            "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+            "center_m": 9.941090743394977,
+            "min_m": 5.680623281939986,
+            "max_m": 12.78140238436497,
+            "weight": 0.17279999999999998
+          },
+          {
+            "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "cue_family": "front_glazed_door_height",
+            "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:height",
+            "center_m": 7.671829330409505,
+            "min_m": 6.95817078804583,
+            "max_m": 8.028658601591342,
+            "weight": 0.16799999999999998
+          }
+        ],
+        "diagnostic": "Resolved from 4 cues across 2 independent families; uncertainty aggregated at family level; rejected 2 non-consensus cue(s)."
+      },
+      "leave_one_family_out": {
+        "front_glazed_door_height": {
+          "resolved": true,
+          "value_m": 6.8702355453039665,
+          "min_m": 5.680623281939986,
+          "max_m": 6.8702355453039665,
+          "confidence": 0.15839999999999999,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.15839999999999999
+          },
+          "supporting_cue_ids": [
+            "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height"
+          ],
+          "rejected_cue_ids": [
+            "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height"
+          ],
+          "supporting_families": [
+            "front_repeated_window_height",
+            "front_small_window_height"
+          ],
+          "votes": [
+            {
+              "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+              "center_m": 5.02508213691397,
+              "min_m": 2.8714755068079825,
+              "max_m": 6.4608198903179614,
+              "weight": 0.17279999999999998
+            },
+            {
+              "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+              "center_m": 4.106705586494766,
+              "min_m": 2.3466889065684375,
+              "max_m": 5.280050039778985,
+              "weight": 0.17279999999999998
+            },
+            {
+              "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+              "center_m": 5.674307102623505,
+              "min_m": 3.2424612014991454,
+              "max_m": 7.2955377033730775,
+              "weight": 0.17279999999999998
+            },
+            {
+              "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+              "center_m": 5.661950933558867,
+              "min_m": 3.2354005334622093,
+              "max_m": 7.279651200289972,
+              "weight": 0.17279999999999998
+            },
+            {
+              "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_small_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+              "center_m": 9.941090743394977,
+              "min_m": 5.680623281939986,
+              "max_m": 12.78140238436497,
+              "weight": 0.17279999999999998
+            }
+          ],
+          "diagnostic": "Resolved from 4 cues across 2 independent families; uncertainty aggregated at family level; rejected 1 non-consensus cue(s)."
+        },
+        "front_repeated_window_height": {
+          "resolved": true,
+          "value_m": 8.028658601591342,
+          "min_m": 6.95817078804583,
+          "max_m": 8.028658601591342,
+          "confidence": 0.15619999999999998,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.15619999999999998
+          },
+          "supporting_cue_ids": [
+            "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height"
+          ],
+          "rejected_cue_ids": [],
+          "supporting_families": [
+            "front_glazed_door_height",
+            "front_small_window_height"
+          ],
+          "votes": [
+            {
+              "cue_id": "front-opening-5-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_small_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+              "center_m": 9.941090743394977,
+              "min_m": 5.680623281939986,
+              "max_m": 12.78140238436497,
+              "weight": 0.17279999999999998
+            },
+            {
+              "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_glazed_door_height",
+              "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:height",
+              "center_m": 7.671829330409505,
+              "min_m": 6.95817078804583,
+              "max_m": 8.028658601591342,
+              "weight": 0.16799999999999998
+            }
+          ],
+          "diagnostic": "Resolved from 2 cues across 2 independent families; uncertainty aggregated at family level; rejected 0 non-consensus cue(s)."
+        },
+        "front_small_window_height": {
+          "resolved": false,
+          "value_m": null,
+          "min_m": null,
+          "max_m": null,
+          "confidence": 0.0,
+          "source": {
+            "kind": "inferred",
+            "confidence": 0.0
+          },
+          "supporting_cue_ids": [],
+          "rejected_cue_ids": [
+            "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+            "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height"
+          ],
+          "supporting_families": [],
+          "votes": [
+            {
+              "cue_id": "front-opening-1-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+              "center_m": 5.02508213691397,
+              "min_m": 2.8714755068079825,
+              "max_m": 6.4608198903179614,
+              "weight": 0.17279999999999998
+            },
+            {
+              "cue_id": "front-opening-2-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+              "center_m": 4.106705586494766,
+              "min_m": 2.3466889065684375,
+              "max_m": 5.280050039778985,
+              "weight": 0.17279999999999998
+            },
+            {
+              "cue_id": "front-opening-3-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+              "center_m": 5.674307102623505,
+              "min_m": 3.2424612014991454,
+              "max_m": 7.2955377033730775,
+              "weight": 0.17279999999999998
+            },
+            {
+              "cue_id": "front-opening-4-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_repeated_window_height",
+              "prior_id": "fr-opening-priors-0.1:window-leaves-unknown:height",
+              "center_m": 5.661950933558867,
+              "min_m": 3.2354005334622093,
+              "max_m": 7.279651200289972,
+              "weight": 0.17279999999999998
+            },
+            {
+              "cue_id": "front-opening-6-frame-v1@real-house-5-front-wall-plane-v1:height",
+              "cue_family": "front_glazed_door_height",
+              "prior_id": "fr-opening-priors-0.1:glazed-door-leaves-unknown:height",
+              "center_m": 7.671829330409505,
+              "min_m": 6.95817078804583,
+              "max_m": 8.028658601591342,
+              "weight": 0.16799999999999998
+            }
+          ],
+          "diagnostic": "Independent cue families do not overlap on a defensible scale interval."
+        }
+      }
+    }
+  },
+  "aspect": {
+    "interval": {
+      "low": 1.1559452378575026,
+      "center": 1.1751464723765832,
+      "high": 1.210790226165431
+    },
+    "assumptions": {
+      "accepted": 455,
+      "trials": 455,
+      "max_nonorthogonality_cosine": 0.07749046035394115,
+      "nominal_accepted": 7
+    }
+  },
+  "depth": {
+    "interval": {
+      "low": 2.421052631578948,
+      "center": 6.80625,
+      "high": 11.723076923076922
+    },
+    "photo3_window_fraction": {
+      "low": 0.10236220472440945,
+      "center": 0.1322314049586777,
+      "high": 0.16521739130434782
+    },
+    "prior": "fr-opening-priors-0.1:window-leaves-unknown:width",
+    "status": "low_certainty_display_only",
+    "review": {
+      "roof_span_px": [
+        242,
+        484
+      ],
+      "window_span_px": [
+        258,
+        290
+      ],
+      "edge_tolerance_px": [
+        6,
+        3
+      ],
+      "near_frontal_assumption": true,
+      "window_leaf_count": null
+    }
+  },
+  "roof": {
+    "front_rise_wall_fraction": 0.12458436033686987,
+    "individual_proxies": [
+      0.1602520151332172,
+      0.08891670554052254
+    ],
+    "status": "rough_front_profile_not_a_pitch_measurement"
+  },
+  "cycles": {
+    "initial": {
+      "wall": {
+        "width": 6.624807035346909,
+        "height": 6.524315326375204,
+        "depth": 6.80625,
+        "rise_fraction": 0.12458436033686987
+      },
+      "omissions": [],
+      "review_visibility": {
+        "gable_visible": true,
+        "front_opening_markers_visible": false,
+        "wood_deck_visible": false,
+        "wood_support_visible": false,
+        "wood_rail_visible": false,
+        "wood_brace_visible": false,
+        "masonry_landing_visible": false,
+        "stair_route_visible": false
+      },
+      "scene_sha256": "cb7fe9fabd49f37922464b3b37575c1442088efe011126589e9bcc24341c91ea",
+      "views": {
+        "facade": "4ffd2da3cdea2d55615ebb8e3b4ad259777b4e710624f525b984b15fcd88abaa",
+        "terrasse": "a771abb1f62805cff53e4db2c2f5adbd66024d9a552435c1488aeb06f3ea8592",
+        "rue": "bcecee0ee46339d33e746ef927df8efded8edb822c063a58fa0317cbdbded191",
+        "arriere": "90f6ad121233e5f6ecb2a9470de696f6e9a518c322d37f656e550a38695fafd1"
+      },
+      "visible_parts": {
+        "facade": 2,
+        "terrasse": 4,
+        "rue": 4,
+        "arriere": 4
+      }
+    },
+    "revised": {
+      "wall": {
+        "width": 7.667026140462297,
+        "height": 6.524315326375204,
+        "depth": 6.80625,
+        "rise_fraction": 0.12458436033686987
+      },
+      "omissions": [],
+      "review_visibility": {
+        "gable_visible": true,
+        "front_opening_markers_visible": true,
+        "wood_deck_visible": false,
+        "wood_support_visible": false,
+        "wood_rail_visible": false,
+        "wood_brace_visible": false,
+        "masonry_landing_visible": false,
+        "stair_route_visible": false
+      },
+      "scene_sha256": "c563045e95c8c552dc0012dd948ee82f6ca7ff6c27f603c1231f422d628c1cf8",
+      "views": {
+        "facade": "dba7ec04234b7fead36da205d68ad4e9c36a15e3548743f629571abffd58fcce",
+        "terrasse": "64a26bce08cfb100c9442299db6bb48daaa3e7bb77c73d7e3f49d13f6b7f80db",
+        "rue": "2a663b71862b5278fcde351ee3147cd5a7b57c0ddd18e825d93d0fe8994ae5ce",
+        "arriere": "6d165ed702e3163dade1ca5b5bde75b1b12f34f32ba3c11105a7d397c92e9bac"
+      },
+      "visible_parts": {
+        "facade": 8,
+        "terrasse": 4,
+        "rue": 12,
+        "arriere": 4
+      }
+    },
+    "whole": {
+      "wall": {
+        "width": 7.667026140462297,
+        "height": 6.524315326375204,
+        "depth": 6.80625,
+        "rise_fraction": 0.12458436033686987
+      },
+      "omissions": [],
+      "review_visibility": {
+        "gable_visible": true,
+        "front_opening_markers_visible": true,
+        "wood_deck_visible": true,
+        "wood_support_visible": true,
+        "wood_rail_visible": false,
+        "wood_brace_visible": false,
+        "masonry_landing_visible": true,
+        "stair_route_visible": true
+      },
+      "scene_sha256": "49011349c07db65f4efd71d0824526c85e6058e7d3735bab255671202d08c89c",
+      "views": {
+        "facade": "f7413e8e247e978c541062a9de4d6578fe150eecba49ab34a5d0484843d171da",
+        "terrasse": "823715efffaec1bbb6fb480a03cf521a077ab68c7b5be39ec136b45c1a6ec304",
+        "rue": "c347c2487494a0284b0982694d75fc83d30e72d264cf468881e3dd83633fd729",
+        "arriere": "5a67d89343209e07fd28aea32bc842f39e8479109255478c5b1c1479a0126811"
+      },
+      "visible_parts": {
+        "facade": 15,
+        "terrasse": 13,
+        "rue": 14,
+        "arriere": 13
+      }
+    },
+    "reviewed": {
+      "wall": {
+        "width": 7.667026140462297,
+        "height": 6.524315326375204,
+        "depth": 6.80625,
+        "rise_fraction": 0.12458436033686987
+      },
+      "omissions": [],
+      "review_visibility": {
+        "gable_visible": true,
+        "front_opening_markers_visible": true,
+        "wood_deck_visible": true,
+        "wood_support_visible": true,
+        "wood_rail_visible": true,
+        "wood_brace_visible": true,
+        "masonry_landing_visible": true,
+        "stair_route_visible": true
+      },
+      "scene_sha256": "3a5c0db7ecf11654df4402507d5ae42fb6121d757faf1895df55d461d27dd29e",
+      "views": {
+        "facade": "c8ec471b2d9a8bb4039cf405b2fd6af2fc1e06c8419ee4efc1bf5df0c50f1dab",
+        "terrasse": "a0b42b7e83d164f19df21adf2b4e1ab76d7ab789ea5639df39b0c222b688d2cb",
+        "rue": "44171a6c89cc80c1ddb8b953546179c5d53c1a63ca074e1445be498b17df4d15",
+        "arriere": "346cd6c8f45220428b5971038dc39adff533da170d23d1496394f4931bd7fd2c"
+      },
+      "visible_parts": {
+        "facade": 25,
+        "terrasse": 23,
+        "rue": 17,
+        "arriere": 23
+      }
+    }
+  },
+  "aspect_fit_residual": {
+    "before": 0.1597438279695207,
+    "after": 0.0,
+    "status": "training_criterion_not_independent"
+  },
+  "revised_width": {
+    "low": 6.566489430820984,
+    "center": 7.667026140462297,
+    "high": 8.318414049708373
+  },
+  "front_regions": [
+    [
+      0.1945636208945706,
+      0.05298690551778881,
+      0.34085107556280203,
+      0.2619387139443137
+    ],
+    [
+      0.655128097958894,
+      0.0048370950241332245,
+      0.8127063284971013,
+      0.26051649007329625
+    ],
+    [
+      0.19003570022386831,
+      0.3803464953183085,
+      0.34422005003939127,
+      0.5653911150419281
+    ],
+    [
+      0.6652717710574496,
+      0.37649446223938604,
+      0.8358807232601972,
+      0.5619429078937912
+    ],
+    [
+      0.23595324101028536,
+      0.7943607335621532,
+      0.3239305777838486,
+      0.8999829461646925
+    ],
+    [
+      0.6416021462125777,
+      0.7178646524666032,
+      0.8945849064980759,
+      0.9981107199172771
+    ]
+  ],
+  "survey_promoted": false,
+  "visible_detail_loop": {
+    "initial_missing": [
+      "wood_brace_visible",
+      "wood_rail_visible"
+    ],
+    "remaining_missing": [],
+    "provenance": "photo3 review, not metric or automatically classified"
+  },
+  "investigation": {
+    "street": {
+      "schema": "boldungo.street-photo-investigation.v1",
+      "source": "image_only_semi_automatic",
+      "opencv_version": "5.1.0",
+      "reviewed_photo_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "image_angle_convention": "x right, y down; negative corresponds to upward toward image right",
+      "scope": "Road strip in photos 1–2. Photos 3–5 document a distinct yard, stairs and deck; no validated street-to-deck spatial tie.",
+      "views": {
+        "1": {
+          "photo_sha256": "81f064aa642f3e51c284473583e9c48016535177510b2cddde8f60676f87fa07",
+          "tracks": {
+            "base_paint": {
+              "seed_px": [
+                [
+                  225.0,
+                  994.0
+                ],
+                [
+                  376.0,
+                  998.0
+                ]
+              ],
+              "search_half_width_px": 12.0,
+              "endpoint_fit_px": [
+                [
+                  225.07,
+                  991.4
+                ],
+                [
+                  376.02,
+                  997.15
+                ]
+              ],
+              "screen_angle_deg": 2.18,
+              "holdout_median_residual_px": 0.85,
+              "samples_within_3px": 18,
+              "samples": 21,
+              "median_normal_jump_rgb": [
+                -25.0,
+                -27.5,
+                -29.5
+              ],
+              "locally_supported": true,
+              "segment_count": 1,
+              "covered_fraction_union": 1.0
+            },
+            "curb": {
+              "seed_px": [
+                [
+                  152.0,
+                  1370.0
+                ],
+                [
+                  568.0,
+                  1131.0
+                ]
+              ],
+              "search_half_width_px": 12.0,
+              "endpoint_fit_px": [
+                [
+                  151.78,
+                  1369.61
+                ],
+                [
+                  570.76,
+                  1135.8
+                ]
+              ],
+              "screen_angle_deg": -29.16,
+              "holdout_median_residual_px": 1.82,
+              "samples_within_3px": 10,
+              "samples": 21,
+              "median_normal_jump_rgb": [
+                25.0,
+                27.0,
+                28.0
+              ],
+              "locally_supported": false,
+              "segment_count": 3,
+              "covered_fraction_union": 0.485
+            }
+          }
+        },
+        "2": {
+          "photo_sha256": "490a9058e9de9b689860256e4b9bb22f16111256106cc48fd90612c5ae3c6ec3",
+          "tracks": {
+            "base_paint": {
+              "seed_px": [
+                [
+                  233.0,
+                  794.0
+                ],
+                [
+                  579.0,
+                  849.0
+                ]
+              ],
+              "search_half_width_px": 12.0,
+              "endpoint_fit_px": [
+                [
+                  233.89,
+                  788.4
+                ],
+                [
+                  579.57,
+                  845.44
+                ]
+              ],
+              "screen_angle_deg": 9.37,
+              "holdout_median_residual_px": 1.68,
+              "samples_within_3px": 14,
+              "samples": 21,
+              "median_normal_jump_rgb": [
+                -4.0,
+                -5.0,
+                -7.0
+              ],
+              "locally_supported": true,
+              "segment_count": 0,
+              "covered_fraction_union": 0.0
+            },
+            "curb": {
+              "seed_px": [
+                [
+                  305.0,
+                  1196.0
+                ],
+                [
+                  568.0,
+                  1085.0
+                ]
+              ],
+              "search_half_width_px": 12.0,
+              "endpoint_fit_px": [
+                [
+                  302.21,
+                  1189.38
+                ],
+                [
+                  570.51,
+                  1090.95
+                ]
+              ],
+              "screen_angle_deg": -20.15,
+              "holdout_median_residual_px": 2.1,
+              "samples_within_3px": 10,
+              "samples": 21,
+              "median_normal_jump_rgb": [
+                -16.0,
+                -13.5,
+                -16.5
+              ],
+              "locally_supported": false,
+              "segment_count": 2,
+              "covered_fraction_union": 0.547
+            },
+            "side_roof_eave": {
+              "seed_px": [
+                [
+                  165.0,
+                  39.0
+                ],
+                [
+                  553.0,
+                  382.0
+                ]
+              ],
+              "search_half_width_px": 12.0,
+              "endpoint_fit_px": [
+                [
+                  166.78,
+                  36.99
+                ],
+                [
+                  553.75,
+                  381.15
+                ]
+              ],
+              "screen_angle_deg": 41.65,
+              "holdout_median_residual_px": 1.07,
+              "samples_within_3px": 19,
+              "samples": 21,
+              "median_normal_jump_rgb": [
+                -19.0,
+                -17.0,
+                -16.0
+              ],
+              "locally_supported": true,
+              "segment_count": 3,
+              "covered_fraction_union": 0.698
+            }
+          },
+          "pole": {
+            "endpoints_approximate_px": [
+              [
+                605,
+                106
+              ],
+              [
+                649,
+                1045
+              ]
+            ],
+            "visible_axis_span_px": 940.03,
+            "segment_count": 10,
+            "covered_fraction_union": 0.678,
+            "tip_visible": true,
+            "ground_contact_confirmed": false,
+            "observed": "Ladder-like recesses in a utility pole; exact model and installation unknown.",
+            "scale_status": "abstain",
+            "metric_height_m": null,
+            "reason": "The base meets clutter/ground ambiguously, and class, installation depth, and depth relative to the walls are not calibrated."
+          }
+        }
+      },
+      "facade_band_corner_continuity": "unverified: appearance on separate walls is not a matched corner feature",
+      "street_grade_status": "abstain",
+      "street_grade_pct": null,
+      "grade_reason": "Image-space direction changes under perspective and camera rotation; there is no independently calibrated street plane or depth correspondence.",
+      "terrace_height_status": "abstain",
+      "terrace_height_m": null,
+      "terrain_geometry_promoted": false
+    },
+    "aperture_counts_local": {
+      "1": 8,
+      "2": 11,
+      "3": 15,
+      "4": 13,
+      "5": 16
+    },
+    "front_grid_visual_cross_check_abs_x": [
+      0.0027205527650971395,
+      7.789437302185842e-05,
+      0.013537427452513351,
+      0.004870293286464045
+    ],
+    "observations": [
+      {
+        "photos": [
+          1
+        ],
+        "elements": [
+          "fenêtres",
+          "porte vitrée",
+          "pignon",
+          "bande de peinture"
+        ],
+        "status": "visual_review+local_proposals"
+      },
+      {
+        "photos": [
+          2
+        ],
+        "elements": [
+          "poteau",
+          "trottoir",
+          "rue",
+          "gouttière",
+          "bande latérale",
+          "fenêtre"
+        ],
+        "status": "mixed_identity"
+      },
+      {
+        "photos": [
+          3
+        ],
+        "elements": [
+          "terrasse",
+          "poteaux bois",
+          "fenêtre",
+          "bâtiment adjacent"
+        ],
+        "status": "reviewed_pixels"
+      },
+      {
+        "photos": [
+          4,
+          5
+        ],
+        "elements": [
+          "palier",
+          "vide",
+          "parapets",
+          "escalier",
+          "raccord de terrasse"
+        ],
+        "status": "rough_layout_only"
+      }
+    ],
+    "scale_gates": [
+      {
+        "family": "opening",
+        "eligible_for_scale": false,
+        "missing": [
+          "dimension_type_compatible"
+        ],
+        "next_question": "Le bord mesuré est-il bien le même que celui du catalogue, et combien de vantaux sont visibles ?"
+      },
+      {
+        "family": "utility_pole",
+        "eligible_for_scale": false,
+        "missing": [
+          "support_type",
+          "height_above_grade_or_certified_mark",
+          "metric_depth_relation"
+        ],
+        "next_question": "Peut-on identifier le type, voir le vrai pied et la tête ou un repère certifié, et relier le poteau au mur en 3D ?"
+      },
+      {
+        "family": "curb",
+        "eligible_for_scale": false,
+        "missing": [
+          "curb_profile",
+          "both_ends_visible",
+          "same_metric_plane"
+        ],
+        "next_question": "Est-ce une bordure haute, abaissée ou une transition ? Les deux arêtes et le même plan de référence sont-ils visibles ?"
+      },
+      {
+        "family": "stair",
+        "eligible_for_scale": false,
+        "missing": [
+          "tread_identity",
+          "continuous_run",
+          "metric_depth_relation"
+        ],
+        "next_question": "Les nez de marche et les niveaux de départ et d’arrivée sont-ils identifiables dans deux vues ?"
+      },
+      {
+        "family": "neighbor",
+        "eligible_for_scale": false,
+        "missing": [
+          "host_identity",
+          "dimension_type_compatible",
+          "metric_depth_relation"
+        ],
+        "next_question": "Le bâtiment est-il le même hôte ? Un élément étalon est-il identifié sans transférer ses dimensions au voisin ?"
+      }
+    ],
+    "references": {
+      "openings": [
+        "https://www.wibaie.fr/nos-conseils/dimensions-standard-des-baies-et-fenetres",
+        "https://www.prefal.fr/quelle-est-la-dimension-dune-fenetre-standard/"
+      ],
+      "pole": [
+        "https://www.enedis.fr/media/4053/download#page=27"
+      ],
+      "roof": [
+        "https://www.vmzinc.com/fr-fr/support-et-service/principes-de-base/criteres-de-pente"
+      ],
+      "curbs": [
+        "https://app-nc.cerema.fr/accessibilite_standard_cnig_profils_usagers/"
+      ]
+    },
+    "next_reference_search": [
+      {
+        "family": "opening",
+        "query_terms": "dimensions manufacturer window standard custom retrofit",
+        "country_context": "FR",
+        "confirm": "frame vs rough opening",
+        "source_preference": "operator, public technical guidance, manufacturer",
+        "must_not_assume": "catalogue dimension equals photographed dimension"
+      },
+      {
+        "family": "utility_pole",
+        "query_terms": "electric distribution operator support classes nominal and exposed height",
+        "country_context": "FR",
+        "confirm": "identification and embedment",
+        "source_preference": "operator, public technical guidance, manufacturer",
+        "must_not_assume": "catalogue dimension equals photographed dimension"
+      },
+      {
+        "family": "curb",
+        "query_terms": "road authority curb profiles flush raised dropped",
+        "country_context": "FR",
+        "confirm": "installed visible rise vs cross-section",
+        "source_preference": "operator, public technical guidance, manufacturer",
+        "must_not_assume": "catalogue dimension equals photographed dimension"
+      },
+      {
+        "family": "stair",
+        "query_terms": "building authority stair riser tread dimension guidance",
+        "country_context": "FR",
+        "confirm": "counted riser vs overall grade",
+        "source_preference": "operator, public technical guidance, manufacturer",
+        "must_not_assume": "catalogue dimension equals photographed dimension"
+      }
+    ]
+  },
+  "review": [
+    {
+      "trigger": "Width and height estimated from different prior families",
+      "change": "Test combined front ratio with an orthogonality gate on the visible wall.",
+      "open": "Focal length and oblique eaves remain uncertain."
+    },
+    {
+      "trigger": "Bare mass omits openings, lateral structures and access",
+      "change": "Fit front openings in the reviewed normalized plane. Lay out coarse exterior from P3–5.",
+      "open": "Stair tread counts, annex dimensions, neighboring ownership and metric depth unresolved."
+    },
+    {
+      "trigger": "Photograph P3 shows rail and braces; the initial rendered deck lacks both",
+      "change": "Add simple rail and knee-brace proxies; re-render and measure their visibility.",
+      "open": "Actual sections, rail heights and fixings remain unknown."
+    },
+    {
+      "trigger": "Curbs and pole show strong projective changes, with photo-side band weak",
+      "change": "Keep terrain and service pole out of metric reconstruction.",
+      "open": "Find same grade datum across two photos, identify pole class and its 3D plane."
+    }
+  ]
+}

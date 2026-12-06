@@ -244,3 +244,13 @@ passage séparés dans une coupe de maquette. Les matériaux génèrent des
 alternatives d'assemblage sans inventer des cotes. Suite : comparer une
 seconde coupe et vérifier hauteur, pente du terrain et jambages séparément.
 Scène source inchangée ; aucune fusion, aucun déploiement.
+
+## 2026-12-06 : séparation estimation autonome et vérification (`da2be91`)
+
+[Quatre cycles, maquette entière et comparaison assistée](docs/blind-photo-investigation.md).
+Sans cote propriétaire, les ouvertures puis le rapport de façade donnent
+6,62 → 7,67 m (6,57–8,32 m). Les 9,30 m connus restent hors intervalle et ne
+sont lus qu'après gel du résultat. Le garde-corps et les renforts observés
+déclenchent un nouveau rendu. Bande, rue et poteau étudiés en pixels ; pas de
+conversion sans profondeur et identité. Suite : mieux contrôler la profondeur
+et éprouver la méthode sur d'autres bâtiments. Aucun changement de scène source.

@@ -1,0 +1,48 @@
+{
+  "mode": "post_hoc_assisted",
+  "blind_report_sha256": "671b2d88542a978119fcaaa8d2dc292b5137cf5f1b863698fdf572adb5e1220e",
+  "width_owner_m": 9.3,
+  "width_only_is_known": true,
+  "blind_error_m": {
+    "before": 2.6751929646530916,
+    "after": 1.632973859537704
+  },
+  "blind_error_percent_of_reference": {
+    "before": 28.76551574895797,
+    "after": 17.55885870470649
+  },
+  "revised_interval_covers_width": false,
+  "assisted": {
+    "wall": {
+      "width": 9.3,
+      "height": 6.524315326375204,
+      "depth": 6.80625,
+      "rise_fraction": 0.12458436033686987
+    },
+    "omissions": [],
+    "review_visibility": {
+      "gable_visible": true,
+      "front_opening_markers_visible": true,
+      "wood_deck_visible": true,
+      "wood_support_visible": true,
+      "wood_rail_visible": true,
+      "wood_brace_visible": true,
+      "masonry_landing_visible": true,
+      "stair_route_visible": true
+    },
+    "scene_sha256": "22687e5731e262fa70b92ed80433c426d20e59ce12e37c5aad8ed52c5d22cdc2",
+    "views": {
+      "facade": "da942aa09e957ae24f0269e82626fee678ef7a99a9d38e9053fcd92eac77aace",
+      "terrasse": "7ebb5aec52844fb6d599af26fa000765f2e188ea8cbb104082efd6df426c57bf",
+      "rue": "d78be10217ba42d278f32b671cf34198d69e6783dd8a528b303242ea35cc94fc",
+      "arriere": "f9ef8433469e6e0be4ba24ba4cecb2cbc91ab85e71a1a4918a235d9dbc40d64d"
+    },
+    "visible_parts": {
+      "facade": 26,
+      "terrasse": 23,
+      "rue": 16,
+      "arriere": 23
+    }
+  },
+  "not_a_validation_of_assisted_height_depth_or_roof": true
+}
