@@ -58,3 +58,15 @@ def test_preprocessing_keeps_landscape_and_portrait(tmp_path:Path):
     image = read_frame(p)
     assert image.shape == (224,64,3)
     assert image[0,0].tolist()==[18,45,139]
+
+
+def test_shared_images_do_not_certify_an_architectural_component():
+    from brickhouse.scene.learned_guidance import PhotoInquiry, ViewOverlap, prioritize_inquiries
+
+    deck = PhotoInquiry("deck",(1,3,5),"Are these fascia profiles on the same plane?")
+    r = prioritize_inquiries([deck],[ViewOverlap("one",1,3,True),ViewOverlap("two",1,3,True),
+                                    ViewOverlap("one",3,5,False),ViewOverlap("two",1,5,True)])[0]
+    assert len(r["candidate_pairs"]) == 2
+    assert len(r["candidate_pairs"][0]["supporting_methods"]) == 2
+    assert not r["geometry_update_authorized"]
+    assert not r["independent_metric_support"]

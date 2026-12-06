@@ -10,6 +10,7 @@ from argparse import Namespace
 import hashlib
 from itertools import combinations
 import json
+import os
 from pathlib import Path
 import sys
 import time
@@ -128,8 +129,16 @@ def challenge(x, y, shape_x, shape_y, threshold=1.5):
                           for cell in np.unique(c[fit],axis=0)
                           if len(g:=np.flatnonzero(fit & (c==cell).all(axis=1)))])
     cv.setRNGSeed(7)
-    f,_ = cv.findFundamentalMat(x[idx],y[idx],cv.USAC_MAGSAC,threshold,.999,10000)
-    h,_ = cv.findHomography(x[idx],y[idx],cv.USAC_MAGSAC,threshold,maxIters=10000)
+    try:
+        f,_ = cv.findFundamentalMat(x[idx],y[idx],cv.USAC_MAGSAC,threshold,.999,10000)
+    except cv.error:
+        f = None
+        info["fundamental_fit_error"] = "degenerate_opencv_fit"
+    try:
+        h,_ = cv.findHomography(x[idx],y[idx],cv.USAC_MAGSAC,threshold,maxIters=10000)
+    except cv.error:
+        h = None
+        info["homography_fit_error"] = "degenerate_opencv_fit"
     info.update(fit_selected=len(idx), reserve=int(sum(held)))
     if f is None or f.shape!=(3,3):
         return info, (x[:0],y[:0])
@@ -174,6 +183,11 @@ def closed_tracks(edges, n, tolerance=2):
     return rows
 
 
+def deny_python_network(event, _):
+    if event in {"socket.connect", "socket.getaddrinfo", "socket.gethostbyname"}:
+        raise PermissionError("DUSt3R inference is local only")
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--upstream",type=Path,required=True)
@@ -185,7 +199,10 @@ def main():
     args = p.parse_args()
     if not 3<=len(args.photos)<=8 or not 1<=args.threads<=4:
         p.error("Expected 3-8 ordered photos and 1-4 CPU threads")
+    os.environ.update(HF_HUB_OFFLINE="1", HF_HUB_DISABLE_TELEMETRY="1")
+    sys.addaudithook(deny_python_network)
     import torch
+    torch.set_num_interop_threads(1)
     torch.set_num_threads(args.threads)
     cv.setNumThreads(args.threads)
     images = [read_frame(p) for p in args.photos]
