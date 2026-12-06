@@ -149,13 +149,9 @@ def _axis(points):
     return float(np.degrees(np.arctan2(-(b-a)[1],(b-a)[0])))
 
 
-def _flight(objects, name, start, end, width, n, *, terminal_face=None):
-    """Build symbolic treads, optionally mitering them to a landing face.
-
-    The landing is kept fixed. A straight seam is allowed only if both ends
-    fit within the receiving slab, and every tread stays forward in plan.
-    """
-    a,b=map(np.asarray,(start,end)); d=b-a
+def _stair_edges(direction,end,width,terminal_face):
+    d=np.asarray(direction,dtype=float)
+    b=np.asarray(end,dtype=float)
     unit=np.r_[-d[1],d[0],0.]; unit*=width/2/np.linalg.norm(unit)
     final=unit.copy()
     if terminal_face is not None:
@@ -172,6 +168,17 @@ def _flight(objects, name, start, end, width, n, *, terminal_face=None):
         # Include the symbolic parapet thickness in the envelope check.
         if not lo<=b[transverse]-abs(final[transverse])*1.24<=b[transverse]+abs(final[transverse])*1.24<=hi:
             raise ValueError("Miter does not fit inside the receiving slab")
+    return unit,final
+
+
+def _flight(objects, name, start, end, width, n, *, terminal_face=None):
+    """Build symbolic treads, optionally mitering them to a landing face.
+
+    The landing is kept fixed. A straight seam is allowed only if both ends
+    fit within the receiving slab, and every tread stays forward in plan.
+    """
+    a,b=map(np.asarray,(start,end)); d=b-a
+    unit,final=_stair_edges(d,b,width,terminal_face)
     tris=[]
     def side(t):
         return unit if terminal_face is None else unit+(final-unit)*t
@@ -205,10 +212,12 @@ def _beam_between(objects, name, p, q, thickness, color):
     objects.append(MeshObject(name,tri,color))
 
 
-def build(paths, style="visual", *, miter_landing=False):
+def build(paths, style="visual", *, miter_landing=False, open_landing_access=False):
     """Build fresh photo hypotheses in units of a reviewed front wall width."""
     if style not in {"visual","constructive"}:
         raise ValueError("Choose visual or constructive.")
+    if open_landing_access and not miter_landing:
+        raise ValueError("Access aperture requires an aligned endpoint")
     photos=_paths(paths)
     front, street, garden, _near, rear=OBSERVATIONS
     fp=_ratio(front["wall"])
@@ -274,16 +283,30 @@ def build(paths, style="visual", *, miter_landing=False):
     _block(objs,"landing-deck",(masonry_x,0.,turn_y,masonry_end,floor_z-.043,floor_z),CONCRETE)
     _block(objs,"portal-side-return",(masonry_x,masonry_x+.023,turn_y,masonry_end,-.041,floor_z+.086),CONCRETE)
     _block(objs,"portal-wall-jamb",(-.037,.0,masonry_end-.034,masonry_end,-.041,floor_z),CONCRETE)
-    _block(objs,"portal-lintel",(masonry_x+.023,-.037,masonry_end-.034,masonry_end,floor_z-.066,floor_z+.086),CONCRETE)
     # Both traces are plausible rail/flight readings of the same P3/P5 overlap:
     # diagonal traverse vs orthogonal first run with a return to the landing.
     start_y=depth+(.145 if grown else .18)
     start=((-.56 if grown else -.53), start_y, garden_ground(start_y))
     turn=(-.252,depth+.155,floor_z*.47) if not grown else (-.235,depth+.145,floor_z*.48)
     end=(-.158,masonry_end,floor_z)
+    lintel_left, lintel_right = masonry_x+.023, -.037
+    lintel_span=(masonry_end-.034,masonry_end)
+    terminal=(1,masonry_x,0.) if miter_landing else None
+    if open_landing_access:
+        _,edge=_stair_edges(np.asarray(end)-turn,end,.097,terminal)
+        left,right=end[0]-abs(edge[0]),end[0]+abs(edge[0])
+        if not lintel_left<left<right<lintel_right:
+            raise ValueError("Access aperture does not fit between modeled jambs")
+        # A lintel below walking level and two remaining side upstands.
+        # This hypothesizes an entry, not removal of the load-bearing lintel.
+        _block(objs,"portal-lintel",(lintel_left,lintel_right,*lintel_span,floor_z-.066,floor_z),CONCRETE)
+        for tag,lx,rx in (("left",lintel_left,left),("right",right,lintel_right)):
+            _block(objs,f"portal-upstand-{tag}",(lx,rx,*lintel_span,floor_z,floor_z+.086),CONCRETE)
+    else:
+        _block(objs,"portal-lintel",(lintel_left,lintel_right,*lintel_span,floor_z-.066,floor_z+.086),CONCRETE)
     _flight(objs,"stair-lower",start,turn,.103,6 if grown else 5)
     _flight(objs,"stair-upper",turn,end,.097,6 if grown else 5,
-            terminal_face=(1,masonry_x,0.) if miter_landing else None)
+            terminal_face=terminal)
     _block(objs,"stair-turn-landing",(turn[0]-.054,turn[0]+.054,turn[1]-.051,
             turn[1]+.051,turn[2]-.016,turn[2]),CONCRETE)
     # One obscured return is represented as a landing strip, with a precise
@@ -333,7 +356,8 @@ def build(paths, style="visual", *, miter_landing=False):
                 "deck":{"span_y_units":turn_y-front_y,"projection_x_units":by,
                         "level_units":deck,"post":"one visible, other supports unknown"},
                 "portal":{"depth_y_units":masonry_end-turn_y,"clear_mouth_units":-masonry_x-.060,
-                          "local_level_units":floor_z},
+                          "local_level_units":floor_z,
+                          **({"entry_above_lintel":"provisional opening"} if open_landing_access else {})},
                 "stair":{"hypothesis":"return with supported turn" if grown else "diagonal route",
                          "flight_points":(start,turn,end),"treads_are_symbolic":True,
                          **({"landing_seam":"mitered provisional hypothesis"} if miter_landing else {})},

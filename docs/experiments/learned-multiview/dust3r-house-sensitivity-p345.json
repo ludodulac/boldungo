@@ -1,0 +1,118 @@
+{
+  "runtime": {
+    "torch": "2.15.0+cpu",
+    "device": "CPU",
+    "threads": 2
+  },
+  "checkpoint_sha256": "b568afecd51e1e7642f897e91090b43007fb324cb15d8f9395d191a9326a4725",
+  "dimensions_wh": [
+    [
+      336,
+      144
+    ],
+    [
+      144,
+      336
+    ],
+    [
+      144,
+      336
+    ]
+  ],
+  "owner_dimensions_used": 0,
+  "human_annotations_used": 0,
+  "pairs": [
+    {
+      "views": [
+        1,
+        2
+      ],
+      "dust_forwards_seconds": 6.91,
+      "dust_direction_counts": [
+        0,
+        0
+      ],
+      "network_confidence_medians": [
+        [
+          1.0002062320709229,
+          1.0000004768371582
+        ],
+        [
+          1.065750241279602,
+          1.0000287294387817
+        ]
+      ],
+      "dust3r": {
+        "proposed": 0,
+        "status": "insufficient_spatial_support"
+      },
+      "sift_same_resolution": {
+        "proposed": 1,
+        "status": "insufficient_spatial_support"
+      }
+    },
+    {
+      "views": [
+        1,
+        3
+      ],
+      "dust_forwards_seconds": 7.5,
+      "dust_direction_counts": [
+        0,
+        0
+      ],
+      "network_confidence_medians": [
+        [
+          1.0000851154327393,
+          1.0000007152557373
+        ],
+        [
+          1.1609547138214111,
+          1.0000072717666626
+        ]
+      ],
+      "dust3r": {
+        "proposed": 0,
+        "status": "insufficient_spatial_support"
+      },
+      "sift_same_resolution": {
+        "proposed": 2,
+        "status": "insufficient_spatial_support"
+      }
+    },
+    {
+      "views": [
+        2,
+        3
+      ],
+      "dust_forwards_seconds": 10.28,
+      "dust_direction_counts": [
+        2367,
+        1178
+      ],
+      "network_confidence_medians": [
+        [
+          1.8028184175491333,
+          1.5064753293991089
+        ],
+        [
+          1.9720065593719482,
+          1.6495795249938965
+        ]
+      ],
+      "dust3r": {
+        "proposed": 6,
+        "status": "insufficient_spatial_support"
+      },
+      "sift_same_resolution": {
+        "proposed": 13,
+        "status": "insufficient_spatial_support"
+      }
+    }
+  ],
+  "closed_tracks": {
+    "dust3r": [],
+    "sift_same_resolution": []
+  },
+  "scope": "Image-space hypothesis checks only; no metric scale, subject segmentation, or independent truth labels."
+}

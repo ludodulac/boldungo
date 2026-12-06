@@ -70,3 +70,15 @@ def test_shared_images_do_not_certify_an_architectural_component():
     assert len(r["candidate_pairs"][0]["supporting_methods"]) == 2
     assert not r["geometry_update_authorized"]
     assert not r["independent_metric_support"]
+
+
+def test_joint_contact_without_access_fails_independent_clearance_probe():
+    from scripts.benchmark_learned_architecture import build, open_access, probe_access
+    from scripts.benchmark_independent_house import PHOTOS
+
+    old, seam, first, second = build(PHOTOS)
+    candidate, third = open_access(PHOTOS,seam)
+    probes = [probe_access(mesh,r["geometry"]["stair"]["flight_points"][-1])
+              for mesh,r in ((old,first),(seam,second),(candidate,third))]
+    assert [r["blocked"] for r in probes] == [25,25,0]
+    assert all(r["below_deck_lintel_retained"] for r in probes)

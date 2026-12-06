@@ -14,23 +14,23 @@
       }
     },
     "alternative": {
-      "scene_sha": "1b372df5a718b362c9cbb229b4db6585e334f218b2752c16472a3dee2887e915",
+      "scene_sha": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2",
       "bounds_clipped": [],
       "frames": {
-        "avant": "76ea70abfa983949140c1b5c373a7796f1508ef826935c531922fef2c42c69da",
+        "avant": "ff070ab8d3c80d4c80827d7ed1dad168bab9d1bd9832591713109b402753dd51",
         "rue": "f689b89d7e9392e8ef61dd66414bc73911394c7de7ed72ef1b07aad15a7fee41",
-        "jardin": "61c910d05e62d02d9dc45f23420c6ca74a1558da438bc6a2d98bf3ac020c9eb7",
-        "vers-escalier": "1ce69f3ecbb7f9b81b5ae817bb780b0cf933a827b344c11b45b274095d66d376"
+        "jardin": "06d862a7dcdbeec77d9a3cfd9e900025f85f29a57ae6d768732ee567011152ca",
+        "vers-escalier": "f0eb7a4a0c00ccd306dcbec3f4c674c14bf8edbe039336e7b2777b9b5757b700"
       }
     },
     "lego-preview": {
-      "scene_sha": "aef3a6f668d8a8cd929e81d33bfa878a5b9558942715c290724a8d98bc73f745",
+      "scene_sha": "d724c68f6a4d50bdf0f398da3c957bc1c2f10170e5a54c57dd053e6a6f62e574",
       "bounds_clipped": [],
       "frames": {
-        "avant": "53bd24c70ba535ddacfb6f749ffe9008897d30a125c6b4f47406567bf8420271",
+        "avant": "7467d3f3e1fbb599a778e66200736c9bc22ab678014c8287759648548f62be7d",
         "rue": "39c4ac5f1e57b2a1065f4a995c2123db6c0816b89de339d860838413877522a4",
-        "jardin": "684ae2efe7c08531b777c8a09fb38e4f601dd024909a4287d59f185ca33bf8e1",
-        "vers-escalier": "1538159f8388e2f64b79ca706ad4a736790d64152abe06118502d1b9aa989e45"
+        "jardin": "9e383bbaeda6638ac3b4aad197c72c63a5678c3451e489cbbf1aa026bc583e04",
+        "vers-escalier": "88aeb2d37e62e23062b9d93c7379e8f3088553e608731a1e4e0b2cf590340e09"
       }
     }
   },
@@ -387,9 +387,15 @@
             }
           ]
         }
+      },
+      "landing_access": {
+        "sample_count": 25,
+        "blocked": 25,
+        "below_deck_lintel_retained": true,
+        "scope": "Above-floor portal blocks at the modeled seam only; not full-route or regulatory clearance"
       }
     },
-    "alternative": {
+    "seam_only_rejected": {
       "unit": "one_front_eave_width_dimensionless_v1",
       "geometric_checks_only": true,
       "scene_sha256": "1b372df5a718b362c9cbb229b4db6585e334f218b2752c16472a3dee2887e915",
@@ -741,6 +747,374 @@
             }
           ]
         }
+      },
+      "landing_access": {
+        "sample_count": 25,
+        "blocked": 25,
+        "below_deck_lintel_retained": true,
+        "scope": "Above-floor portal blocks at the modeled seam only; not full-route or regulatory clearance"
+      }
+    },
+    "alternative": {
+      "unit": "one_front_eave_width_dimensionless_v1",
+      "geometric_checks_only": true,
+      "scene_sha256": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2",
+      "dimension_scope": "model_only",
+      "components": {
+        "slab": {
+          "object_ids": [
+            "timber-deck",
+            "timber-deck-fascia"
+          ],
+          "status": "modeled",
+          "model_dimensions": {
+            "width_front_width_units": 0.9223713636626589,
+            "depth_front_width_units": 0.276,
+            "vertical_extent_front_width_units": 0.03699999999999998,
+            "bottom_z_front_width_units": 0.25212960208220686,
+            "top_z_front_width_units": 0.28912960208220684,
+            "top_above_datum_front_width_units": null,
+            "highest_horizontal_patch_area_front_width_units_squared": 0.010146085000289257,
+            "width_axis_xy": [
+              0.0,
+              1.0
+            ],
+            "vertical_datum_z_front_width_units": null,
+            "unknown": {
+              "top_above_datum_front_width_units": "vertical_datum_not_established"
+            }
+          },
+          "views": {}
+        },
+        "rail": {
+          "object_ids": [
+            "guardrail-rail-0",
+            "guardrail-post-0-0",
+            "guardrail-post-0-1",
+            "guardrail-post-0-2",
+            "guardrail-post-0-3",
+            "guardrail-post-0-4",
+            "guardrail-post-0-5",
+            "guardrail-post-0-6",
+            "guardrail-post-0-7",
+            "guardrail-post-0-8",
+            "guardrail-post-0-9",
+            "guardrail-post-0-10",
+            "guardrail-post-0-11",
+            "guardrail-post-0-12",
+            "guardrail-post-0-13",
+            "guardrail-post-0-14",
+            "guardrail-post-0-15",
+            "guardrail-post-0-16",
+            "guardrail-post-0-17",
+            "guardrail-post-0-18",
+            "guardrail-post-0-19",
+            "guardrail-post-0-20",
+            "guardrail-post-0-21",
+            "guardrail-post-0-22",
+            "guardrail-post-0-23",
+            "guardrail-post-0-24",
+            "guardrail-post-0-25",
+            "guardrail-post-0-26",
+            "guardrail-post-0-27",
+            "guardrail-rail-1",
+            "guardrail-post-1-0",
+            "guardrail-post-1-1",
+            "guardrail-post-1-2",
+            "guardrail-post-1-3",
+            "guardrail-post-1-4",
+            "guardrail-post-1-5",
+            "guardrail-post-1-6",
+            "guardrail-post-1-7"
+          ],
+          "status": "modeled",
+          "model_dimensions": {
+            "width_front_width_units": 0.9323713636626589,
+            "depth_front_width_units": 0.28,
+            "vertical_extent_front_width_units": 0.1413601782143829,
+            "bottom_z_front_width_units": 0.28812960208220684,
+            "top_z_front_width_units": 0.42948978029658974,
+            "top_above_datum_front_width_units": null,
+            "highest_horizontal_patch_area_front_width_units_squared": null,
+            "width_axis_xy": [
+              0.0,
+              1.0
+            ],
+            "vertical_datum_z_front_width_units": null,
+            "unknown": {
+              "top_above_datum_front_width_units": "vertical_datum_not_established",
+              "highest_horizontal_patch_area_front_width_units_squared": "overlapping_horizontal_top_triangles"
+            }
+          },
+          "views": {}
+        },
+        "post": {
+          "object_ids": [
+            "timber-post-witness"
+          ],
+          "status": "modeled",
+          "model_dimensions": {
+            "width_front_width_units": null,
+            "depth_front_width_units": null,
+            "vertical_extent_front_width_units": 0.3042383247363055,
+            "bottom_z_front_width_units": -0.042108722654098714,
+            "top_z_front_width_units": 0.2621296020822068,
+            "top_above_datum_front_width_units": null,
+            "highest_horizontal_patch_area_front_width_units_squared": 0.0003610000000000001,
+            "width_axis_xy": null,
+            "vertical_datum_z_front_width_units": null,
+            "unknown": {
+              "width_front_width_units": "semantic_width_axis_not_declared",
+              "depth_front_width_units": "semantic_width_axis_not_declared",
+              "top_above_datum_front_width_units": "vertical_datum_not_established"
+            }
+          },
+          "views": {}
+        },
+        "landing": {
+          "object_ids": [
+            "landing-deck"
+          ],
+          "status": "modeled",
+          "model_dimensions": {
+            "width_front_width_units": null,
+            "depth_front_width_units": null,
+            "vertical_extent_front_width_units": 0.04299999999999998,
+            "bottom_z_front_width_units": 0.24912960208220686,
+            "top_z_front_width_units": 0.29212960208220684,
+            "top_above_datum_front_width_units": null,
+            "highest_horizontal_patch_area_front_width_units_squared": 0.03623400000000004,
+            "width_axis_xy": null,
+            "vertical_datum_z_front_width_units": null,
+            "unknown": {
+              "width_front_width_units": "semantic_width_axis_not_declared",
+              "depth_front_width_units": "semantic_width_axis_not_declared",
+              "top_above_datum_front_width_units": "vertical_datum_not_established"
+            }
+          },
+          "views": {}
+        },
+        "stair": {
+          "object_ids": [
+            "stair-lower",
+            "stair-upper",
+            "stair-turn-landing",
+            "stair-turn-support"
+          ],
+          "status": "modeled",
+          "model_dimensions": {
+            "width_front_width_units": null,
+            "depth_front_width_units": null,
+            "vertical_extent_front_width_units": 0.33946286854134083,
+            "bottom_z_front_width_units": -0.04733326645913397,
+            "top_z_front_width_units": 0.29212960208220684,
+            "top_above_datum_front_width_units": null,
+            "highest_horizontal_patch_area_front_width_units_squared": 0.001671511375306137,
+            "width_axis_xy": null,
+            "vertical_datum_z_front_width_units": null,
+            "unknown": {
+              "width_front_width_units": "semantic_width_axis_not_declared",
+              "depth_front_width_units": "semantic_width_axis_not_declared",
+              "top_above_datum_front_width_units": "vertical_datum_not_established"
+            }
+          },
+          "views": {}
+        },
+        "portal": {
+          "object_ids": [
+            "portal-side-return",
+            "portal-wall-jamb",
+            "portal-lintel",
+            "portal-upstand-left",
+            "portal-upstand-right"
+          ],
+          "status": "modeled",
+          "model_dimensions": {
+            "width_front_width_units": null,
+            "depth_front_width_units": null,
+            "vertical_extent_front_width_units": 0.4191296020822068,
+            "bottom_z_front_width_units": -0.041,
+            "top_z_front_width_units": 0.3781296020822068,
+            "top_above_datum_front_width_units": null,
+            "highest_horizontal_patch_area_front_width_units_squared": 0.005922140281703635,
+            "width_axis_xy": null,
+            "vertical_datum_z_front_width_units": null,
+            "unknown": {
+              "width_front_width_units": "semantic_width_axis_not_declared",
+              "depth_front_width_units": "semantic_width_axis_not_declared",
+              "top_above_datum_front_width_units": "vertical_datum_not_established"
+            }
+          },
+          "views": {}
+        },
+        "terrain": {
+          "object_ids": [
+            "terrain-street",
+            "terrain-front",
+            "terrain-garden"
+          ],
+          "status": "modeled",
+          "model_dimensions": {
+            "width_front_width_units": null,
+            "depth_front_width_units": null,
+            "vertical_extent_front_width_units": 0.05996733892351071,
+            "bottom_z_front_width_units": -0.048,
+            "top_z_front_width_units": 0.01196733892351071,
+            "top_above_datum_front_width_units": null,
+            "highest_horizontal_patch_area_front_width_units_squared": null,
+            "width_axis_xy": null,
+            "vertical_datum_z_front_width_units": null,
+            "unknown": {
+              "width_front_width_units": "semantic_width_axis_not_declared",
+              "depth_front_width_units": "semantic_width_axis_not_declared",
+              "top_above_datum_front_width_units": "vertical_datum_not_established",
+              "highest_horizontal_patch_area_front_width_units_squared": "no_horizontal_patch_at_top"
+            }
+          },
+          "views": {}
+        },
+        "stack": {
+          "object_ids": [
+            "candidate-stack-front-left"
+          ],
+          "status": "modeled",
+          "model_dimensions": {
+            "width_front_width_units": null,
+            "depth_front_width_units": null,
+            "vertical_extent_front_width_units": 0.10999999999999999,
+            "bottom_z_front_width_units": 0.9088682013074928,
+            "top_z_front_width_units": 1.0188682013074928,
+            "top_above_datum_front_width_units": null,
+            "highest_horizontal_patch_area_front_width_units_squared": 0.0038859999999999993,
+            "width_axis_xy": null,
+            "vertical_datum_z_front_width_units": null,
+            "unknown": {
+              "width_front_width_units": "semantic_width_axis_not_declared",
+              "depth_front_width_units": "semantic_width_axis_not_declared",
+              "top_above_datum_front_width_units": "vertical_datum_not_established"
+            }
+          },
+          "views": {}
+        },
+        "roof": {
+          "object_ids": [
+            "roof-slope-0",
+            "roof-slope-1"
+          ],
+          "status": "modeled",
+          "model_dimensions": {
+            "width_front_width_units": null,
+            "depth_front_width_units": null,
+            "vertical_extent_front_width_units": 0.12629646385274396,
+            "bottom_z_front_width_units": 0.910401188095886,
+            "top_z_front_width_units": 1.03669765194863,
+            "top_above_datum_front_width_units": null,
+            "highest_horizontal_patch_area_front_width_units_squared": null,
+            "width_axis_xy": null,
+            "vertical_datum_z_front_width_units": null,
+            "unknown": {
+              "width_front_width_units": "semantic_width_axis_not_declared",
+              "depth_front_width_units": "semantic_width_axis_not_declared",
+              "top_above_datum_front_width_units": "vertical_datum_not_established",
+              "highest_horizontal_patch_area_front_width_units_squared": "no_horizontal_patch_at_top"
+            }
+          },
+          "views": {}
+        }
+      },
+      "relations": {
+        "post_top_to_slab": {
+          "id": "post_top_to_slab",
+          "source": "post",
+          "target": "slab",
+          "max_gap_front_width_units": 0.007,
+          "scope": "sampled_modeled_surfaces_only",
+          "status": "coincident_at_samples",
+          "samples": [
+            {
+              "distance_to_source_front_width_units": 1.1102230246251565e-16,
+              "distance_to_target_front_width_units": 1.1102230246251565e-16,
+              "closest_points_separation_front_width_units": 0.0,
+              "within_tolerance": true
+            }
+          ]
+        },
+        "post_foot_to_local_ground": {
+          "id": "post_foot_to_local_ground",
+          "source": "post",
+          "target": "terrain",
+          "max_gap_front_width_units": 0.009,
+          "scope": "sampled_modeled_surfaces_only",
+          "status": "coincident_at_samples",
+          "samples": [
+            {
+              "distance_to_source_front_width_units": 0.0,
+              "distance_to_target_front_width_units": 3.0357660829594124e-18,
+              "closest_points_separation_front_width_units": 0.0,
+              "within_tolerance": true
+            }
+          ]
+        },
+        "arrival_center_to_landing": {
+          "id": "arrival_center_to_landing",
+          "source": "stair",
+          "target": "landing",
+          "max_gap_front_width_units": 0.01,
+          "scope": "sampled_modeled_surfaces_only",
+          "status": "coincident_at_samples",
+          "samples": [
+            {
+              "distance_to_source_front_width_units": 0.0,
+              "distance_to_target_front_width_units": 0.0,
+              "closest_points_separation_front_width_units": 0.0,
+              "within_tolerance": true
+            }
+          ]
+        },
+        "arrival_outer_edges_to_landing": {
+          "id": "arrival_outer_edges_to_landing",
+          "source": "stair",
+          "target": "landing",
+          "max_gap_front_width_units": 0.01,
+          "scope": "sampled_modeled_surfaces_only",
+          "status": "coincident_at_samples",
+          "samples": [
+            {
+              "distance_to_source_front_width_units": 0.0,
+              "distance_to_target_front_width_units": 0.0,
+              "closest_points_separation_front_width_units": 0.0,
+              "within_tolerance": true
+            },
+            {
+              "distance_to_source_front_width_units": 0.0,
+              "distance_to_target_front_width_units": 0.0,
+              "closest_points_separation_front_width_units": 0.0,
+              "within_tolerance": true
+            }
+          ]
+        },
+        "stack_foot_to_roof": {
+          "id": "stack_foot_to_roof",
+          "source": "stack",
+          "target": "roof",
+          "max_gap_front_width_units": 0.033,
+          "scope": "sampled_modeled_surfaces_only",
+          "status": "coincident_at_samples",
+          "samples": [
+            {
+              "distance_to_source_front_width_units": 1.1102230246251565e-16,
+              "distance_to_target_front_width_units": 0.02889017948554062,
+              "closest_points_separation_front_width_units": 0.028890179485540717,
+              "within_tolerance": true
+            }
+          ]
+        }
+      },
+      "landing_access": {
+        "sample_count": 25,
+        "blocked": 0,
+        "below_deck_lintel_retained": true,
+        "scope": "Above-floor portal blocks at the modeled seam only; not full-route or regulatory clearance"
       }
     }
   },
@@ -769,7 +1143,7 @@
         "guardrail_iou": 0.013258182283994108
       }
     },
-    "alternative": {
+    "seam_only_rejected": {
       "P1-0": {
         "silhouette_iou": 0.8843664605206386,
         "scene_sha": "1b372df5a718b362c9cbb229b4db6585e334f218b2752c16472a3dee2887e915"
@@ -792,6 +1166,30 @@
         "deck_fascia_iou": 0.0,
         "guardrail_iou": 0.013258182283994108
       }
+    },
+    "alternative": {
+      "P1-0": {
+        "silhouette_iou": 0.882009979090376,
+        "scene_sha": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2"
+      },
+      "P3-0": {
+        "silhouette_iou": 0.9014157116231114,
+        "scene_sha": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2",
+        "deck_fascia_iou": 0.12837257260697715,
+        "guardrail_iou": 0.5353052711414487
+      },
+      "P3-1": {
+        "silhouette_iou": 0.9014157116231114,
+        "scene_sha": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2",
+        "deck_fascia_iou": 0.0,
+        "guardrail_iou": 0.3748485766202302
+      },
+      "P3-2": {
+        "silhouette_iou": 0.8078277492705503,
+        "scene_sha": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2",
+        "deck_fascia_iou": 0.0,
+        "guardrail_iou": 0.013258182283994108
+      }
     }
   },
   "unchanged_families": [
@@ -800,14 +1198,14 @@
     "terrain",
     "timber deck",
     "timber post",
-    "masonry landing and portal"
+    "masonry landing slab and below-floor lintel"
   ],
-  "hypothesis": "mitered seam: width and centreline retained; nominal contact, no new photo calibration",
+  "hypothesis": "mitered seam plus provisional above-floor access; modeled fit, no metric or load verification",
   "lego_preview": {
     "profile": "independent-house-owner-v1",
-    "mesh_count": 80,
-    "architecture_sha256": "1b372df5a718b362c9cbb229b4db6585e334f218b2752c16472a3dee2887e915",
-    "display_sha256": "aef3a6f668d8a8cd929e81d33bfa878a5b9558942715c290724a8d98bc73f745",
+    "mesh_count": 82,
+    "architecture_sha256": "d4bd64f1e904e442c2a6a12f00b57c52a683c352689ebc00e87142723c0084c2",
+    "display_sha256": "d724c68f6a4d50bdf0f398da3c957bc1c2f10170e5a54c57dd053e6a6f62e574",
     "architectural_evidence": false,
     "assembly_validated": false,
     "edits": {

@@ -1,0 +1,135 @@
+{
+  "runtime": {
+    "torch": "2.15.0+cpu",
+    "device": "CPU",
+    "threads": 2
+  },
+  "checkpoint_sha256": "b568afecd51e1e7642f897e91090b43007fb324cb15d8f9395d191a9326a4725",
+  "dimensions_wh": [
+    [
+      224,
+      96
+    ],
+    [
+      96,
+      224
+    ],
+    [
+      96,
+      224
+    ]
+  ],
+  "owner_dimensions_used": 0,
+  "human_annotations_used": 0,
+  "pairs": [
+    {
+      "views": [
+        1,
+        2
+      ],
+      "dust_forwards_seconds": 5.38,
+      "dust_direction_counts": [
+        729,
+        193
+      ],
+      "network_confidence_medians": [
+        [
+          2.111825466156006,
+          3.3643016815185547
+        ],
+        [
+          2.9268550872802734,
+          1.189988613128662
+        ]
+      ],
+      "dust3r": {
+        "proposed": 0,
+        "status": "insufficient_spatial_support"
+      },
+      "sift_same_resolution": {
+        "proposed": 1,
+        "status": "insufficient_spatial_support"
+      }
+    },
+    {
+      "views": [
+        1,
+        3
+      ],
+      "dust_forwards_seconds": 8.79,
+      "dust_direction_counts": [
+        0,
+        216
+      ],
+      "network_confidence_medians": [
+        [
+          1.0129568576812744,
+          1.000008225440979
+        ],
+        [
+          2.5744876861572266,
+          1.1631696224212646
+        ]
+      ],
+      "dust3r": {
+        "proposed": 0,
+        "status": "insufficient_spatial_support"
+      },
+      "sift_same_resolution": {
+        "proposed": 4,
+        "status": "insufficient_spatial_support"
+      }
+    },
+    {
+      "views": [
+        2,
+        3
+      ],
+      "dust_forwards_seconds": 7.73,
+      "dust_direction_counts": [
+        2017,
+        787
+      ],
+      "network_confidence_medians": [
+        [
+          2.6670897006988525,
+          1.6551731824874878
+        ],
+        [
+          1.4015508890151978,
+          1.3702539205551147
+        ]
+      ],
+      "dust3r": {
+        "proposed": 233,
+        "status": "epipolar_candidate",
+        "fit_selected": 127,
+        "reserve": 106,
+        "separate_sift_native_raster_check": {
+          "reserve": 45,
+          "supported": 23,
+          "support_cells": 8,
+          "median_px": 1.487
+        },
+        "reserve_F_inliers": 104,
+        "reserve_F_median_px": 0.37,
+        "reserve_H_inliers": 63,
+        "reserve_F_only_over_3px": 3,
+        "reserve_F_only_cells": 3,
+        "reserve_cells": [
+          8,
+          6
+        ]
+      },
+      "sift_same_resolution": {
+        "proposed": 10,
+        "status": "insufficient_spatial_support"
+      }
+    }
+  ],
+  "closed_tracks": {
+    "dust3r": [],
+    "sift_same_resolution": []
+  },
+  "scope": "Image-space hypothesis checks only; no metric scale, subject segmentation, or independent truth labels."
+}

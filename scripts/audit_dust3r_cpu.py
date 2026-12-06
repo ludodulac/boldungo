@@ -21,11 +21,11 @@ from PIL import Image, ImageOps
 from scipy.spatial import cKDTree
 
 
-def read_frame(path, size=224):
+def read_frame(path, size=224, patch=16):
     with Image.open(path) as src:
         im = ImageOps.exif_transpose(src).convert("RGB")
         w, h = im.size
-        target = tuple(max(16, 16 * round(v * size / max(w, h) / 16)) for v in (w, h))
+        target = tuple(max(patch, patch * round(v * size / max(w, h) / patch)) for v in (w, h))
         # Deliberately keep the complete image (no center crop). At most 8px
         # axis rounding per image; errors below are in this processed frame.
         return np.asarray(im.resize(target, Image.Resampling.LANCZOS)).copy()
@@ -114,7 +114,7 @@ def sampson(x, y, f):
                              out=np.full(len(x),np.inf),where=normal>1e-14))
 
 
-def challenge(x, y, shape_x, shape_y, threshold=1.5):
+def challenge(x, y, shape_x, shape_y, threshold=1.5, independent=None):
     """Disjoint source cells, plus capped fit density, challenge an F against H."""
     info = {"proposed":len(x),"status":"insufficient_spatial_support"}
     if not len(x):
@@ -142,6 +142,16 @@ def challenge(x, y, shape_x, shape_y, threshold=1.5):
     info.update(fit_selected=len(idx), reserve=int(sum(held)))
     if f is None or f.shape!=(3,3):
         return info, (x[:0],y[:0])
+    if independent is not None:
+        ix, iy = independent
+        ie = sampson(ix,iy,f)
+        ir = cells(ix,shape_x).sum(axis=1)%2==1
+        supported = ir & (ie<=threshold)
+        info["separate_sift_native_raster_check"] = {
+            "reserve":int(ir.sum()), "supported":int(supported.sum()),
+            "support_cells":len(np.unique(cells(ix[supported],shape_x),axis=0)),
+            "median_px":round(float(np.median(ie[ir])),3) if ir.any() and np.isfinite(ie[ir]).all() else None,
+        }
     e = sampson(x,y,f)
     info["reserve_F_inliers"] = int(np.sum((e<=threshold)&held))
     finite = e[held & np.isfinite(e)]
@@ -194,6 +204,8 @@ def main():
     p.add_argument("--checkpoint",type=Path,required=True)
     p.add_argument("--sha256",required=True)
     p.add_argument("--threads",type=int,default=2)
+    p.add_argument("--edge",type=int,choices=(224,336),default=224)
+    p.add_argument("--check-native-sift",action="store_true")
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("photos",type=Path,nargs="+")
     args = p.parse_args()
@@ -205,7 +217,9 @@ def main():
     torch.set_num_interop_threads(1)
     torch.set_num_threads(args.threads)
     cv.setNumThreads(args.threads)
-    images = [read_frame(p) for p in args.photos]
+    images = [read_frame(p,args.edge) for p in args.photos]
+    tolerance_scale = args.edge/224
+    native = ([read_frame(p,1536,patch=1) for p in args.photos] if args.check_native_sift else None)
     model = load_weights(args.checkpoint, args.upstream, args.sha256)
     trials = {key: {} for key in ("dust3r","sift_same_resolution")}
     rows = []
@@ -214,18 +228,25 @@ def main():
         start = time.perf_counter()
         x,y,conf = model_matches(model,a,b)
         ry,rx,rconf = model_matches(model,b,a)
-        p_x,p_y = mutual_directions(x,y,rx,ry)
+        p_x,p_y = mutual_directions(x,y,rx,ry,2*tolerance_scale)
         print(f"views {i+1}/{j+1}: {len(x)} forward, {len(p_x)} bidirectional",flush=True)
         s_x,s_y = sift_matches(a,b)
+        external = None
+        if native is not None:
+            xa,yb = sift_matches(native[i],native[j])
+            def to_processed(coords, orig, reduced):
+                return (coords+.5)*np.array(reduced.shape[1::-1])/np.array(orig.shape[1::-1])-.5
+            external = to_processed(xa,native[i],a),to_processed(yb,native[j],b)
         row = {"views":[i+1,j+1],"dust_forwards_seconds":round(time.perf_counter()-start,2),
                "dust_direction_counts":[len(x),len(rx)],"network_confidence_medians":[conf,rconf]}
         for k,m1,m2 in (("dust3r",p_x,p_y),("sift_same_resolution",s_x,s_y)):
-            row[k],trials[k][i,j] = challenge(m1,m2,a.shape,b.shape)
+            row[k],trials[k][i,j] = challenge(m1,m2,a.shape,b.shape,1.5*tolerance_scale,
+                                               independent=external if k=="dust3r" else None)
         rows.append(row)
     result = {"runtime":{"torch":torch.__version__,"device":"CPU","threads":args.threads},
               "checkpoint_sha256":args.sha256,"dimensions_wh":[list(im.shape[1::-1]) for im in images],
               "owner_dimensions_used":0,"human_annotations_used":0,"pairs":rows,
-              "closed_tracks":{k:closed_tracks(v,len(images)) for k,v in trials.items()},
+              "closed_tracks":{k:closed_tracks(v,len(images),2*tolerance_scale) for k,v in trials.items()},
               "scope":"Image-space hypothesis checks only; no metric scale, subject segmentation, or independent truth labels."}
     args.output.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
 
