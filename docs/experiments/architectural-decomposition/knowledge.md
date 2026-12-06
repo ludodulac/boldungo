@@ -1,0 +1,17 @@
+# Graphe d'hypothèses architecturales
+
+Le graphe lit des observations et des relations proposées, pas des gabarits métriques. Les familles mur, baie, porte, toiture, rive, parapet, marche, palier, garde-corps, platelage, poteau, renfort, trottoir et terrain ont chacune une description de forme, des matériaux possibles, une fonction, une orientation attendue et les dimensions à contrôler.
+
+- **Rôle et matériau restent distincts.** Un alignement de zones claires peut désigner des enduits ou un effet de lumière. L'orientation des marches vient d'une succession cohérente de surfaces sur un trajet, pas d'un unique motif d'ombre. Le graphe accepte les indices de `functional_knowledge.py` (par exemple `walkthrough_threshold`) mais conserve l'alternative « fenêtre » si le passage n'est pas attesté.
+- **Les relations sont des hypothèses.** Une rive/couverture, un seuil/palier ou un poteau/platelage se contrôlent séparément. La proximité ne donne ni rattachement à la bonne maison, ni identité, ni fonction porteuse. Un conflit d'appartenance n'est jamais résolu en copiant l'étiquette du voisin. Les scores ne sont pas des probabilités.
+- **Révision.** En passant le rapport précédent à `decompose`, le graphe relève les nouveaux indices, ceux retirés et les liens modifiés, puis rouvre les questions sur les éléments liés. Une relation « adjacent » ou « identité possible » ne se propage pas comme un raccord. Deux méthodes issues de la même photo doivent utiliser la même clé source pour éviter un vote artificiellement renforcé.
+- **Dimensions usuelles.** En mode explicitement demandé `FR_residential_openings`, certaines baies peuvent porter un intervalle de catalogue large et révisable, via le module de références français existant. Une porte non reconnue comme vitrée n'en hérite pas. Aucun intervalle n'entre dans le score ou la géométrie ; orientation, épaisseur de mur, dimensions des volées et cotes réelles restent ouvertes.
+
+## Pistes documentaires, pas de cotes pour le bâtiment
+
+- Le [guide FCBA et partenaires sur les terrasses bois, domaine et mise en œuvre](https://www.fnbois.com/wp-content/uploads/2020/06/Guide_Terrasse-FNB-LCB-ATB-ARBUST-FCBA_avec_liens_BD.pdf) sépare le revêtement de la structure. Ce vocabulaire prépare les hypothèses « appui », « platelage », « palier » et « contreventement » ; n'en déduire aucun nombre ni section de poteau. Les cas surélevés ou particuliers demandent une vérification distincte.
+- Le [profil de cheminement publié par le Cerema](https://app-nc.cerema.fr/accessibilite_standard_cnig_profils_usagers/) distingue chemins, pentes et abaissements locaux. Deux bords parallèles ne garantissent pas la continuité d'un trottoir sur l'ensemble d'une pente.
+- L'[AQC sur les mouvements des fondations](https://qualiteconstruction.com/ressource/fiches-pathologie-batiment/mouvements-fondations-maisons-individuelles-partie-2-tassements-mouvements-exceptionnels-sols-sensibles/) rappelle que pente de terrain et drainage concernent des effets différents : la couleur du sol ne permet pas de déduire l'altitude ni un drainage caché.
+- Pour les ouvertures, le catalogue existant cite des dimensions commerciales WIBAIE et Préfal. Un usage plausible de la baie et une configuration de vantaux inconnue justifient un intervalle révisable, jamais un standard unique imposé à une maison ancienne.
+
+Les familles et contraintes aident une inspection d'images et la comparaison de variantes. Elles ne constituent ni un calcul de structure, ni un avis sur la conformité, ni une validation des dimensions de la maison.
