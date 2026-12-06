@@ -123,3 +123,70 @@ def test_enedis_nominal_length_generates_scenarios_without_guessing_an_exposed_l
     known_candidate = pole_exposure_hypotheses(10, identified_profile="heavy_concrete_alignment", extra_embedment_m=.25)
     assert known_candidate[0]["conditional_above_ground_m"] == 7.95
     assert known_candidate[0]["status"] == "documentary_hypothesis"
+
+
+def test_terrace_rail_does_not_clear_deck_width_depth_height_or_scale():
+    result = investigate({"terrace": {"platform_candidate": True,
+                                       "rail_only_candidate": True,
+                                       "surface_outline": False}})
+    assert any(e["key"] == "terrace.fascia_only" for e in result["events"])
+    paths = {r["id"]: r for r in result["dimensional_paths"]}
+    assert set(paths) == {"deck_plan_depth", "deck_plan_width", "deck_datum_height",
+                         "deck_independent_depth"}
+    assert all(r["status"] == "contradicted" and r["estimate"] is None
+               for r in paths.values())
+    result = investigate({"terrace": {"platform_candidate": True,
+                                       "surface_outline": True,
+                                       "depth_edges": True, "depth_transfer": True}})
+    paths = {r["id"]: r for r in result["dimensional_paths"]}
+    assert paths["deck_plan_depth"]["status"] == "prerequisites_met_relative"
+    assert paths["deck_plan_width"]["status"] == "unresolved"
+    assert paths["deck_independent_depth"]["unknown"] == ["terrace.confirmed_ruler"]
+
+
+def test_rejected_chimney_and_masonry_catalogue_probes_trigger_shape_alternatives():
+    def search(family, key):
+        return {("chimney", "shape_signature"): True,
+                ("chimney", "exact_model"): False,
+                ("masonry", "module_repetition"): True,
+                ("masonry", "exact_module"): False}.get((family, key))
+
+    result = investigate({"chimney": {"roof_protrusion": True},
+                          "masonry": {"solid_volume_candidate": True}}, probe=search)
+    events = {e["key"]: e for e in result["events"]}
+    assert events["chimney.silhouette_only"]["trigger"] == "chimney.exact_model"
+    assert "masonry.plaster_or_stone_alternative" in events
+    assert {r["status"] for r in result["dimensional_paths"] if r["family"] in {"chimney", "masonry"}} == {"contradicted"}
+    assert lookup_references("masonry")[0].id == "fabemi-concrete-blocks"
+
+
+def test_documented_transfer_requires_correct_reference_and_scale_prerequisites():
+    from brickhouse.scene.recursive_photo_inquiry import transfer_documented_dimension
+
+    family = {"corner_return": True, "module_repetition": True, "exact_module": True,
+              "visible_pitch_compatible": True, "metric_transfer": True}
+    args = {"source_id": "fabemi-concrete-blocks", "object_id": "wall-module-1",
+            "metric_chain": "rectified-wall", "shared_assumptions": ("camera-calibration-a",)}
+    length, ratio = Interval(.19, .20, .21), Interval(35, 40, 45)
+    metric = lambda observations, kwargs: transfer_documented_dimension(
+        investigate({"masonry": observations}), "masonry_module_transfer", length, ratio, **kwargs)
+    vote = metric(family, args)
+    assert vote.requirements_met and vote.estimate.center == 8
+    assert vote.estimate.low == pytest.approx(6.65)
+    assert vote.estimate.high == pytest.approx(9.45)
+    missing = metric({**family, "exact_module": None}, args)
+    assert not missing.requirements_met
+    assert fuse_scale([missing])["status"] == "no_eligible"
+    with pytest.raises(ValueError, match="source"):
+        metric(family, {**args, "source_id": "wibaie-openings"})
+
+
+def test_opening_host_and_terrain_ordering_stay_unknown_when_only_candidates_are_seen():
+    result = investigate({"opening": {"missing_render_candidate": True},
+                          "terrain": {"ground_contact_candidate": True},
+                          "stair": {"route_candidate": True}})
+    assert "opening.frame_depth" in result["open_questions"]
+    assert "opening.occlusion_alternative" in result["open_questions"]
+    assert "terrain.relative_order_only" in result["open_questions"]
+    assert "stair.turn_landing" in result["open_questions"]
+    assert not result["scale_gates"]["opening"]["eligible_for_scale"]

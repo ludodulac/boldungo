@@ -44,11 +44,22 @@ REFERENCES = (
               ("gutter",), "Variantes demi-rondes, régionales et profils ou développés usuels.",
               "Le développé de la tôle n'est pas le diamètre apparent en photo."),
     Reference("fcba-deck", "FCBA", "https://www.fcba.fr/ressources/guide-de-conception-et-de-realisation-des-terrasses-en-bois/",
-              ("construction",), "Platelage, ossature et alternatives de mise en œuvre.",
+              ("construction", "terrace"), "Platelage, ossature et alternatives de mise en œuvre.",
               "Un exemple de structure ne prouve ni le matériau ni la section d'une pièce."),
     Reference("housing-stairs", "Légifrance", "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000031692481",
               ("stair",), "Vocabulaire des girons et contremarches; dispositions d'accessibilité.",
               "Prescription de portée limitée, pas cote constatée ni distribution statistique."),
+    Reference("aqc-roof-penetrations", "Agence Qualité Construction",
+              "https://qualiteconstruction.com/ressource/fiches-pathologie-batiment/infiltrations-couvertures-tuile/",
+              ("chimney",), "Reconnaître les pénétrations de couverture et leurs raccords au versant.",
+              "Un contact de silhouette ne prouve ni le versant porteur, ni l'usage, ni l'étanchéité."),
+    Reference("poujoulat-roof-outlets", "Cheminées Poujoulat",
+              "https://www.poujoulat.fr/fr/nos-solutions/maison-individuelle/creer/sorties-de-toit",
+              ("chimney",), "Alternatives de coiffe, souche et sortie de ventilation.",
+              "Une forme ressemblante ne suffit pas à reconnaître un modèle ou une cote extérieure."),
+    Reference("fabemi-concrete-blocks", "Fabemi", "https://www.fabemi.fr/produit/bloc-coffrage-beton-15-20/",
+              ("masonry",), "Axes des dimensions et variantes d'une famille de blocs de coffrage.",
+              "Un motif peint, un joint d'enduit ou un mur en pierre n'identifie aucun module de catalogue."),
 )
 
 
@@ -100,6 +111,8 @@ def pole_exposure_hypotheses(nominal_height_m, *, identified_profile=None, extra
 class Lead:
     question: str
     yes: tuple[str, ...] = ()
+    no: tuple[str, ...] = ()
+    unknown: tuple[str, ...] = ()
 
 
 # A new clue opens specific investigations, including in other photo families.
@@ -193,13 +206,89 @@ LEADS = {
     "stair.dimension_prior_applicable": Lead("Une distribution ou un produit identifié fournit-il une plage applicable, plutôt qu'une limite réglementaire ?"),
     "stair.metric_depth_relation": Lead("Le palier et la volée se rejoignent-ils sur un plan et à un niveau compatibles ?",
                                         ("construction.support_contact",)),
+    "opening.missing_render_candidate": Lead("Un rectangle visible dans la photo mais absent du rendu correspond-il au même hôte ?",
+       ("opening.frame_depth", "opening.aperture_candidate"),
+       unknown=("opening.occlusion_alternative",)),
+    "opening.frame_depth": Lead("Tableau, linteau, vitrage ou lumière arrière distinguent-ils une ouverture d'un panneau ?",
+       ("opening.host_identity",), no=("opening.occlusion_alternative",), unknown=("opening.occlusion_alternative",)),
+    "opening.occlusion_alternative": Lead("Le manque apparent vient-il d'un masque, de l'angle de vue ou d'une surface rapportée ?"),
+    "chimney.roof_protrusion": Lead("Une émergence est-elle liée au toit du bâtiment ou à un toit voisin ?",
+       ("chimney.host_roof_confirmed", "chimney.shape_signature")),
+    "chimney.host_roof_confirmed": Lead("Deux vues associent-elles l'émergence à ce toit, sans superposition avec le voisin ?",
+       ("chimney.base_contact",), no=("neighbor.host_identity",), unknown=("neighbor.host_identity",)),
+    "chimney.base_contact": Lead("La base coïncide-t-elle avec un versant, le faîtage ou un mur de pignon ?",
+       ("construction.wall_roof_contact", "chimney.metric_transfer")),
+    "chimney.shape_signature": Lead("Une coiffe, un corps ou une embase visible distingue-t-il une souche d'une ventilation ou d'un équipement ?",
+       ("chimney.exact_model",), no=("chimney.silhouette_only",), unknown=("chimney.silhouette_only",)),
+    "chimney.exact_model": Lead("La référence exacte et la cote extérieure correspondante sont-elles établies ?",
+       ("chimney.visible_catalogue_axis",), no=("chimney.silhouette_only",), unknown=("chimney.silhouette_only",)),
+    "chimney.visible_catalogue_axis": Lead("Les bords comparés mesurent-ils le même axe du corps, et non le chapeau ou le conduit intérieur ?",
+       ("chimney.metric_transfer",)),
+    "chimney.metric_transfer": Lead("Les points sont-ils sur un plan rectifié ou reliés au volume par un calage multi-vues ?"),
+    "chimney.silhouette_only": Lead("Peut-on garder uniquement position et silhouette relatives sans attribuer d'usage ni de taille ?"),
+    "masonry.solid_volume_candidate": Lead("Contrefort, palier plein, mur de soutènement ou simple parapet : les faces adjacentes sont-elles distinctes ?",
+       ("masonry.corner_return", "masonry.module_repetition"), unknown=("masonry.separate_mass_topology",)),
+    "masonry.corner_return": Lead("Le retour visible délimite-t-il une masse indépendante plutôt qu'une ligne d'enduit ?",
+       ("masonry.separate_mass_topology", "construction.support_contact")),
+    "masonry.separate_mass_topology": Lead("Quelles relations au palier, au vide sous-jacent et à la façade restent visibles ?",
+       ("terrain.ground_contact_candidate", "stair.route_candidate")),
+    "masonry.module_repetition": Lead("Des joints réels et réguliers délimitent-ils des blocs entiers dans une même face ?",
+       ("masonry.exact_module", "masonry.plaster_or_stone_alternative"),
+       no=("masonry.corner_return",), unknown=("masonry.corner_return",)),
+    "masonry.exact_module": Lead("Matériau, produit et orientation de pose sont-ils établis, sans confondre hauteur, largeur et épaisseur ?",
+       ("masonry.visible_pitch_compatible",), no=("masonry.plaster_or_stone_alternative",), unknown=("masonry.plaster_or_stone_alternative",)),
+    "masonry.visible_pitch_compatible": Lead("Plusieurs modules entiers avec leur joint expliquent-ils la portée mesurée ?",
+       ("masonry.metric_transfer",)),
+    "masonry.metric_transfer": Lead("Une face rectifiée ou un calage indépendant relie-t-il les modules à la dimension à estimer ?"),
+    "masonry.plaster_or_stone_alternative": Lead("Le motif est-il décoratif, ou s'agit-il d'éléments irréguliers ? Garder l'enveloppe sans étalon."),
+    "terrain.ground_contact_candidate": Lead("Des pieds d'objets distincts peuvent-ils être comparés au même repère de terrain ?",
+       ("terrain.shared_vertical_datum", "terrain.separate_terrace_grade")),
+    "terrain.shared_vertical_datum": Lead("Dispose-t-on d'un axe vertical et du même repère dans plusieurs vues ?",
+       ("terrain.separate_grade_levels", "terrain.ground_break"),
+       unknown=("terrain.relative_order_only",)),
+    "terrain.separate_grade_levels": Lead("Les départs de volée, pieds de poteau et seuils sont-ils à des niveaux différents ?"),
+    "terrain.relative_order_only": Lead("Peut-on observer une succession de niveaux sans supposer de pente ou de hauteurs ?"),
+    "stair.route_candidate": Lead("Reconnaît-on une liaison accessible avec départ, arrivée et changement éventuel de direction ?",
+       ("stair.turn_landing", "stair.tread_identity", "stair.lower_ground_contact")),
+    "stair.turn_landing": Lead("Le changement de direction s'appuie-t-il sur un palier ou correspond-il à une volée tournante ?",
+       ("stair.landing_deck_tie", "stair.route_endpoints")),
+    "stair.route_endpoints": Lead("Les deux extrémités et les obstacles restent-ils cohérents dans une vue réservée ?"),
+    "stair.landing_deck_tie": Lead("Le palier rejoint-il un seuil ou le platelage sans ressaut supposé ni vide ?",
+       ("terrace.threshold_contact",)),
+    "stair.lower_ground_contact": Lead("Le départ touche-t-il le même plan de sol que le voisinage visible ?",
+       ("terrain.ground_contact_candidate",)),
+    "terrace.platform_candidate": Lead("Le plateau visible est-il un platelage, un balcon en dalle, un palier ou seulement un garde-corps ?",
+       ("terrace.surface_outline", "terrace.support_dependency", "terrace.rail_only_candidate")),
+    "terrace.surface_outline": Lead("Les limites du platelage ou de la dalle, distinctes de la lisse, sont-elles visibles ?",
+       ("terrace.depth_edges", "terrace.width_edges", "terrace.threshold_contact"),
+       no=("terrace.fascia_only",), unknown=("terrace.fascia_only",)),
+    "terrace.depth_edges": Lead("Les deux bords homologues perpendiculaires au mur sont-ils identifiés dans le plan du plateau ?",
+       ("terrace.depth_transfer",), no=("terrace.support_dependency",), unknown=("terrace.depth_viewpoint_alternative",)),
+    "terrace.width_edges": Lead("Les deux extrémités parallèles au mur appartiennent-elles au plateau et non à la lisse ?",
+       ("terrace.width_transfer",)),
+    "terrace.depth_transfer": Lead("Un calage rectifie-t-il le plan horizontal ou triangule-t-il le débord sans étalon de lisse ?",
+       ("terrace.confirmed_ruler",)),
+    "terrace.width_transfer": Lead("Le transfert dans le plan porteur conserve-t-il la largeur, distincte du débord ?"),
+    "terrace.threshold_contact": Lead("Le plan porteur rejoint-il le seuil ou le palier, et à quel niveau relatif ?",
+       ("terrain.separate_terrace_grade", "terrace.height_transfer")),
+    "terrace.height_transfer": Lead("Établit-on un repère vertical reliant le vrai sol au niveau du plancher, hors garde-corps ?"),
+    "terrace.support_dependency": Lead("Sous-face, poteau, console ou encastrement : les contacts avec la structure et le sol sont-ils contrôlables ?",
+       ("construction.support_contact", "masonry.separate_mass_topology")),
+    "terrace.rail_only_candidate": Lead("Les bords détectés sont-ils seulement ceux de la lisse et des montants ?",
+       ("terrace.fascia_only",)),
+    "terrace.fascia_only": Lead("Une rive ou un bandeau est visible : le noter sans en déduire une surface ni la profondeur."),
+    "terrace.depth_viewpoint_alternative": Lead("Un angle oblique ou une deuxième vue révèle-t-il le bord arrière occulté ?"),
+    "terrace.confirmed_ruler": Lead("Une source indépendante établit-elle une longueur sur le plan du plateau, sans garde-corps ni convention arbitraire ?"),
 }
 
 
 ROOT_LEADS = {
     "utility_pole": ("vertical_candidate",), "curb": ("parallel_edges",), "paint_band": ("color_edge",),
-    "terrain": ("street_wall_tie","foreground_edge"), "opening": ("aperture_candidate",), "gutter": ("eave_line",),
-    "construction": ("raised_platform", "wall_roof_contact", "linear_edge"), "stair": ("tread_identity",),
+    "terrain": ("street_wall_tie", "foreground_edge", "ground_contact_candidate"),
+    "opening": ("aperture_candidate", "missing_render_candidate"), "gutter": ("eave_line",),
+    "construction": ("raised_platform", "wall_roof_contact", "linear_edge"),
+    "stair": ("tread_identity", "route_candidate"), "terrace": ("platform_candidate",),
+    "chimney": ("roof_protrusion",), "masonry": ("solid_volume_candidate",),
     "neighbor": ("host_identity",),
 }
 
@@ -215,7 +304,9 @@ HYPOTHESES = {
                    ("shadow_or_appearance_only", (), ("persistent_material_boundary",))),
     "terrain": (("grade_break", ("ground_break",), ()), ("continuous_grade", (), ("ground_break",))),
     "opening": (("catalogue_comparable_opening", ("host_identity", "dimension_type_compatible"), ()),
-                ("other_aperture_or_nonstandard_opening", (), ("dimension_type_compatible",))),
+                ("other_aperture_or_nonstandard_opening", (), ("dimension_type_compatible",)),
+                ("missing_model_opening", ("missing_render_candidate", "frame_depth", "host_identity"), ()),
+                ("occluded_or_surface_panel", ("occlusion_alternative",), ())),
     "neighbor": (("separately_located_host", ("host_identity", "metric_depth_relation"), ()),
                  ("ambiguous_host", (), ("host_identity",))),
     "gutter": (("rainwater_gutter", ("downpipe_junction", "section_visible"), ()),
@@ -225,7 +316,14 @@ HYPOTHESES = {
                      ("guardrail_with_visible_pickets", ("repeated_pickets_below_edge","raised_platform"), ()),
                      ("fence_louvers_or_repeated_cladding", ("repeated_pickets_below_edge",), ("raised_platform",))),
     "stair": (("continuous_stairs", ("tread_identity", "continuous_run"), ()),
-              ("unconfirmed_stair_or_nonwalkable_surface", (), ("continuous_run",))),
+              ("unconfirmed_stair_or_nonwalkable_surface", (), ("continuous_run",)),
+              ("return_via_landing", ("route_candidate", "turn_landing", "landing_deck_tie"), ())),
+    "chimney": (("roof_hosted_stack", ("host_roof_confirmed", "shape_signature", "base_contact"), ()),
+                ("adjacent_roof_or_ambiguous_protrusion", ("roof_protrusion",), ("host_roof_confirmed",))),
+    "masonry": (("separate_returning_solid", ("corner_return", "separate_mass_topology"), ()),
+                ("surface_pattern_or_irregular_masonry", ("plaster_or_stone_alternative",), ())),
+    "terrace": (("bounded_deck_or_slab", ("surface_outline", "width_edges", "depth_edges"), ()),
+                ("rail_or_fascia_only", ("rail_only_candidate",), ("surface_outline",))),
 }
 
 _EXTRA_GATES = (
@@ -238,6 +336,79 @@ _EXTRA_GATES = (
     CueGate("construction", LEADS["construction.board_model_confirmed"].question,
             ("board_repetition", "board_model_confirmed", "board_metric_plane")),
 )
+
+
+@dataclass(frozen=True)
+class DimensionalPath:
+    id: str
+    family: str
+    quantity: str
+    mode: str
+    requirements: tuple[str, ...]
+    sources: tuple[str, ...] = ()
+
+
+DIMENSIONAL_PATHS = (
+    DimensionalPath("deck_plan_depth", "terrace", "terrace_depth", "relative_geometry",
+        ("terrace.surface_outline", "terrace.depth_edges", "terrace.depth_transfer")),
+    DimensionalPath("deck_plan_width", "terrace", "terrace_width", "relative_geometry",
+        ("terrace.surface_outline", "terrace.width_edges", "terrace.width_transfer")),
+    DimensionalPath("deck_datum_height", "terrace", "terrace_deck_height", "relative_geometry",
+        ("terrace.surface_outline", "terrace.threshold_contact", "terrace.height_transfer")),
+    DimensionalPath("deck_independent_depth", "terrace", "terrace_depth", "conditional_metric",
+        ("terrace.surface_outline", "terrace.depth_edges", "terrace.depth_transfer",
+         "terrace.confirmed_ruler")),
+    DimensionalPath("chimney_product_transfer", "chimney", "building_width", "conditional_metric",
+        ("chimney.host_roof_confirmed", "chimney.base_contact", "chimney.exact_model",
+         "chimney.visible_catalogue_axis", "chimney.metric_transfer"), ("poujoulat-roof-outlets",)),
+    DimensionalPath("masonry_module_transfer", "masonry", "building_width", "conditional_metric",
+        ("masonry.corner_return", "masonry.module_repetition", "masonry.exact_module",
+         "masonry.visible_pitch_compatible", "masonry.metric_transfer"), ("fabemi-concrete-blocks",)),
+    DimensionalPath("stair_count_and_rise", "stair", "stair_total_rise", "conditional_metric",
+        ("stair.tread_identity", "stair.continuous_run", "stair.metric_depth_relation",
+         "stair.dimension_prior_applicable")),
+    DimensionalPath("terrain_signed_order", "terrain", "relative_grade_levels", "relative_geometry",
+        ("terrain.shared_vertical_datum", "terrain.separate_grade_levels")),
+)
+
+
+def _path_status(path, values):
+    missing = [key for key in path.requirements if values.get(key) is None]
+    contradicted = [key for key in path.requirements if values.get(key) is False]
+    status = ("contradicted" if contradicted else "unresolved" if missing else
+              "prerequisites_met_relative" if path.mode == "relative_geometry" else
+              "prerequisites_met_metric")
+    return {"id": path.id, "family": path.family, "quantity": path.quantity,
+            "mode": path.mode, "status": status, "unknown": missing,
+            "contradicted": contradicted, "source_ids": list(path.sources),
+            "estimate": None}
+
+
+def _evaluate_dimensional_paths(values, active_families):
+    return [_path_status(path, values) for path in DIMENSIONAL_PATHS
+            if path.family in active_families]
+
+
+def transfer_documented_dimension(inquiry, path_id, reference_length, target_to_reference_ratio,
+                                  *, source_id, object_id, metric_chain, shared_assumptions=()):
+    """Combine explicit external interval and rectified/triangulated ratio.
+
+    No catalogue value resides in a path, and a relative ratio is not a
+    measurement. Callers must verify both intervals refer to the same axis
+    and supply shared calibration assumptions for dependence checks.
+    """
+    path = next((p for p in DIMENSIONAL_PATHS if p.id == path_id), None)
+    if path is None or path.mode != "conditional_metric":
+        raise ValueError("An explicit metric path is required")
+    proved = any(row["id"] == path_id and row["status"] == "prerequisites_met_metric"
+                 for row in inquiry["dimensional_paths"])
+    if path.sources and source_id not in path.sources:
+        raise ValueError("Reference source does not match the path")
+    if not isinstance(reference_length, Interval) or not isinstance(target_to_reference_ratio, Interval):
+        raise ValueError("Source length and target-to-reference ratio need positive bounded intervals")
+    return ScaleEvidence(path.family, object_id, source_id, metric_chain,
+                         reference_length.times(target_to_reference_ratio), proved,
+                         path.quantity, shared_assumptions)
 
 
 def investigate(observations, *, probe=None, max_rounds=4, max_questions=64):
@@ -284,8 +455,8 @@ def investigate(observations, *, probe=None, max_rounds=4, max_questions=64):
                 origin = "probe"
         events.append({"key": node, "round": depth, "trigger": trigger, "question": lead.question,
                        "answer": value, "origin": origin})
-        if value is True:
-            queue.extend((child, depth + 1, node) for child in lead.yes)
+        children = lead.yes if value is True else lead.no if value is False else lead.unknown
+        queue.extend((child, depth + 1, node) for child in children)
     active_families = set(observations) | {event["key"].split(".")[0] for event in events}
     gate_reports, hypotheses = {}, {}
     docs = {}
@@ -302,7 +473,8 @@ def investigate(observations, *, probe=None, max_rounds=4, max_questions=64):
         docs[family] = [asdict(reference) for reference in lookup_references(family)]
     return {"events": events, "open_questions": [event["key"] for event in events if event["answer"] is None],
             "deferred": [value for key, value in deferred.items() if key not in visited],
-            "hypotheses": hypotheses, "scale_gates": gate_reports, "references": docs}
+            "hypotheses": hypotheses, "scale_gates": gate_reports, "references": docs,
+            "dimensional_paths": _evaluate_dimensional_paths(values, active_families)}
 
 
 def _check_clue(value):
