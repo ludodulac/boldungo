@@ -1,0 +1,447 @@
+{
+  "input": "https://github.com/openMVG/ImageDataset_SceauxCastle",
+  "source_commit": "fde7f5faba555e3c54700477c304488613346a19",
+  "fit": [
+    "100_7100.JPG",
+    "100_7101.JPG",
+    "100_7102.JPG",
+    "100_7104.JPG",
+    "100_7106.JPG",
+    "100_7107.JPG",
+    "100_7108.JPG",
+    "100_7109.JPG",
+    "100_7110.JPG"
+  ],
+  "holdout": [
+    "100_7103.JPG",
+    "100_7105.JPG"
+  ],
+  "source_sha256": {
+    "100_7100.JPG": "b475a1f74cd54536b6fe186fb165431ef0ee502f56b0d9895d6da576e364ee1e",
+    "100_7101.JPG": "05de696ef02054a3d22af94f48fa3cb88df801cfe48561ad82010a130f408723",
+    "100_7102.JPG": "9c25103cf8411909773a189d524eb959a0f8a9ac74a1632b3ca343b605b7e034",
+    "100_7103.JPG": "eebf00b09b773aff229e53c4d8c744c5f64f3c004fa8edece0f3d8c917a19411",
+    "100_7104.JPG": "3b18d6112bb68aa15e1e20d3be234ea4fa88ecf349f42d89bd7830d75ebe4fc6",
+    "100_7105.JPG": "e67d29ccf210fab3227fec99e5a32862d3266f81bf4694eeb30cbe984a0b309f",
+    "100_7106.JPG": "83a977d2a1b5eb733c88bde10646e649ff87f75a94faa240354907920c070cda",
+    "100_7107.JPG": "7719235b80e88646ae8dfd8fddfcfcb4a03d4ef9133a62a551004cd5ccfd86c5",
+    "100_7108.JPG": "f1e6fd28a291337d578488a70c713f580d53f4d5073a66659a0d2401ff7071b2",
+    "100_7109.JPG": "64ae29fe51d7f45f81edec73d9004d6c99e1c198192487aa9e3d00ff4cd3d433",
+    "100_7110.JPG": "cdc7bd37efaf04e6c84f7cc3cafdf5e6890b01756c936d60faae53dab95bf8e9"
+  },
+  "source_intrinsics_sha256": "78bd7084ce90963768e7a714ecbb8aa68293741c37c729b49c819f76efb5d4aa",
+  "supplied_intrinsics_only": true,
+  "used_pose_priors": false,
+  "owner_dimensions_used": false,
+  "scale_metric": false,
+  "topology_status": "visible_front_only_rear_closure_unsupported",
+  "results": {
+    "exhaustive": {
+      "components": [
+        {
+          "registered": 9,
+          "points": 5669,
+          "mean_reprojection_px": 0.8933876703539088
+        }
+      ],
+      "verified_edges": 36,
+      "heldout_localization": [
+        {
+          "name": "100_7103.JPG",
+          "matched": 2802,
+          "pose_points": 1470,
+          "check_points": 1332,
+          "pose_status": "registered",
+          "pose_inliers": 1417,
+          "check_front_points": 1332,
+          "check_median_px": 0.6163059054774302,
+          "check_p90_px": 1.8392632427782412,
+          "check_fraction_within_3px": 0.9542042042042042
+        },
+        {
+          "name": "100_7105.JPG",
+          "matched": 2611,
+          "pose_points": 1376,
+          "check_points": 1235,
+          "pose_status": "registered",
+          "pose_inliers": 1287,
+          "check_front_points": 1235,
+          "check_median_px": 0.6897158556630207,
+          "check_p90_px": 1.879346928456019,
+          "check_fraction_within_3px": 0.9530364372469635
+        }
+      ],
+      "holdout_fresh_stereo_points": 371,
+      "holdout_fresh_stereo_median_reprojection_px": 0.12537591856207297,
+      "fresh_stereo_shell_distance": {
+        "box": {
+          "median_abs_plane_residual_diag": 0.036326151490986475,
+          "p90_abs_plane_residual_diag": 0.14209392308781538,
+          "near_surface_at_2pct_diag": 0.33962264150943394,
+          "points_outside": 84
+        },
+        "convex": {
+          "median_abs_plane_residual_diag": 0.018169363393245982,
+          "p90_abs_plane_residual_diag": 0.08205605075548122,
+          "near_surface_at_2pct_diag": 0.5148247978436657,
+          "points_outside": 32
+        },
+        "facade_guided": {
+          "median_abs_plane_residual_diag": 0.044515237391172344,
+          "p90_abs_plane_residual_diag": 0.20734387796218634,
+          "near_surface_at_2pct_diag": 0.2695417789757412,
+          "points_outside": 233
+        }
+      }
+    },
+    "overlap_guided": {
+      "components": [
+        {
+          "registered": 9,
+          "points": 4761,
+          "mean_reprojection_px": 0.8957464162053039
+        }
+      ],
+      "verified_edges": 10,
+      "heldout_localization": [
+        {
+          "name": "100_7103.JPG",
+          "matched": 2423,
+          "pose_points": 1278,
+          "check_points": 1145,
+          "pose_status": "registered",
+          "pose_inliers": 1216,
+          "check_front_points": 1145,
+          "check_median_px": 0.6279337278768572,
+          "check_p90_px": 2.007711555223444,
+          "check_fraction_within_3px": 0.9510917030567686
+        },
+        {
+          "name": "100_7105.JPG",
+          "matched": 2181,
+          "pose_points": 1149,
+          "check_points": 1032,
+          "pose_status": "registered",
+          "pose_inliers": 1064,
+          "check_front_points": 1032,
+          "check_median_px": 0.7495973339541189,
+          "check_p90_px": 2.083202169374836,
+          "check_fraction_within_3px": 0.935077519379845
+        }
+      ],
+      "holdout_fresh_stereo_points": 503,
+      "holdout_fresh_stereo_median_reprojection_px": 0.11712548875423046,
+      "fresh_stereo_shell_distance": {
+        "box": {
+          "median_abs_plane_residual_diag": 0.05676915194380861,
+          "p90_abs_plane_residual_diag": 0.15497775424942864,
+          "near_surface_at_2pct_diag": 0.27634194831013914,
+          "points_outside": 92
+        },
+        "convex": {
+          "median_abs_plane_residual_diag": 0.019010090102940653,
+          "p90_abs_plane_residual_diag": 0.08186543465399072,
+          "near_surface_at_2pct_diag": 0.510934393638171,
+          "points_outside": 43
+        },
+        "facade_guided": {
+          "median_abs_plane_residual_diag": 0.04230325615255888,
+          "p90_abs_plane_residual_diag": 0.2001020809453702,
+          "near_surface_at_2pct_diag": 0.294234592445328,
+          "points_outside": 303
+        }
+      },
+      "open_mesh_faces": 10804
+    }
+  },
+  "overlap_edges": [
+    {
+      "views": [
+        "100_7101.JPG",
+        "100_7102.JPG"
+      ],
+      "inliers": 3260,
+      "kept": true
+    },
+    {
+      "views": [
+        "100_7101.JPG",
+        "100_7104.JPG"
+      ],
+      "inliers": 1616,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7101.JPG",
+        "100_7100.JPG"
+      ],
+      "inliers": 2518,
+      "kept": true
+    },
+    {
+      "views": [
+        "100_7101.JPG",
+        "100_7106.JPG"
+      ],
+      "inliers": 728,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7101.JPG",
+        "100_7107.JPG"
+      ],
+      "inliers": 521,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7101.JPG",
+        "100_7108.JPG"
+      ],
+      "inliers": 306,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7101.JPG",
+        "100_7109.JPG"
+      ],
+      "inliers": 148,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7101.JPG",
+        "100_7110.JPG"
+      ],
+      "inliers": 88,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7102.JPG",
+        "100_7104.JPG"
+      ],
+      "inliers": 2338,
+      "kept": true
+    },
+    {
+      "views": [
+        "100_7102.JPG",
+        "100_7100.JPG"
+      ],
+      "inliers": 1451,
+      "kept": true
+    },
+    {
+      "views": [
+        "100_7102.JPG",
+        "100_7106.JPG"
+      ],
+      "inliers": 1143,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7102.JPG",
+        "100_7107.JPG"
+      ],
+      "inliers": 746,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7102.JPG",
+        "100_7108.JPG"
+      ],
+      "inliers": 446,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7102.JPG",
+        "100_7109.JPG"
+      ],
+      "inliers": 222,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7102.JPG",
+        "100_7110.JPG"
+      ],
+      "inliers": 117,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7104.JPG",
+        "100_7100.JPG"
+      ],
+      "inliers": 679,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7104.JPG",
+        "100_7106.JPG"
+      ],
+      "inliers": 1997,
+      "kept": true
+    },
+    {
+      "views": [
+        "100_7104.JPG",
+        "100_7107.JPG"
+      ],
+      "inliers": 1387,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7104.JPG",
+        "100_7108.JPG"
+      ],
+      "inliers": 837,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7104.JPG",
+        "100_7109.JPG"
+      ],
+      "inliers": 356,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7104.JPG",
+        "100_7110.JPG"
+      ],
+      "inliers": 138,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7100.JPG",
+        "100_7106.JPG"
+      ],
+      "inliers": 340,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7100.JPG",
+        "100_7107.JPG"
+      ],
+      "inliers": 267,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7100.JPG",
+        "100_7108.JPG"
+      ],
+      "inliers": 184,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7100.JPG",
+        "100_7109.JPG"
+      ],
+      "inliers": 104,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7100.JPG",
+        "100_7110.JPG"
+      ],
+      "inliers": 73,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7106.JPG",
+        "100_7107.JPG"
+      ],
+      "inliers": 2813,
+      "kept": true
+    },
+    {
+      "views": [
+        "100_7106.JPG",
+        "100_7108.JPG"
+      ],
+      "inliers": 1688,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7106.JPG",
+        "100_7109.JPG"
+      ],
+      "inliers": 720,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7106.JPG",
+        "100_7110.JPG"
+      ],
+      "inliers": 256,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7107.JPG",
+        "100_7108.JPG"
+      ],
+      "inliers": 3005,
+      "kept": true
+    },
+    {
+      "views": [
+        "100_7107.JPG",
+        "100_7109.JPG"
+      ],
+      "inliers": 1194,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7107.JPG",
+        "100_7110.JPG"
+      ],
+      "inliers": 557,
+      "kept": false
+    },
+    {
+      "views": [
+        "100_7108.JPG",
+        "100_7109.JPG"
+      ],
+      "inliers": 2353,
+      "kept": true
+    },
+    {
+      "views": [
+        "100_7108.JPG",
+        "100_7110.JPG"
+      ],
+      "inliers": 1070,
+      "kept": true
+    },
+    {
+      "views": [
+        "100_7109.JPG",
+        "100_7110.JPG"
+      ],
+      "inliers": 1343,
+      "kept": true
+    }
+  ]
+}
