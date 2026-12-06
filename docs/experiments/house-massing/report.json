@@ -1,0 +1,588 @@
+{
+  "source_sha256": "07fc2318c5055cfd4d8a25150704e3ed0c0d7ae15689ec6d8724296f9fe05e90",
+  "review_order": [
+    "envelope_and_proportions",
+    "organisation_and_use",
+    "materials_and_assemblies",
+    "interfaces_and_bearing",
+    "geometry_and_photos",
+    "secondary_detail"
+  ],
+  "cameras": [
+    {
+      "view_id": "avant",
+      "eye": [
+        4.4,
+        -26,
+        4.6
+      ],
+      "target": [
+        4.4,
+        4.5,
+        4.2
+      ],
+      "span": 13,
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "focal_px": 865
+    },
+    {
+      "view_id": "cote-terrasse",
+      "eye": [
+        -27,
+        4.3,
+        5
+      ],
+      "target": [
+        2,
+        4.3,
+        4.2
+      ],
+      "span": 13,
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "focal_px": 865
+    },
+    {
+      "view_id": "arriere-oblique",
+      "eye": [
+        -19,
+        26,
+        8
+      ],
+      "target": [
+        2,
+        4.6,
+        3.9
+      ],
+      "span": 13,
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "focal_px": 915
+    },
+    {
+      "view_id": "cote-rue",
+      "eye": [
+        22,
+        -21,
+        7
+      ],
+      "target": [
+        3,
+        4.1,
+        4.0
+      ],
+      "span": 13,
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "focal_px": 900
+    }
+  ],
+  "provenance": {
+    "communicated_width_m": 9.3,
+    "canonical_width_confidence": "low/inferred",
+    "photo_1": "broad front organisation; not a calibrated ratio",
+    "photo_2": "long street elevation and eave; depth/grade not measured",
+    "photo_3": "board/rail/post and side adjacency used for candidates",
+    "photo_4": "white outer return and opening used for candidates",
+    "photo_5": "qualitative check of ordering and aperture; known beforehand, no blind or metric guarantee",
+    "regional_prior": "not used to infer material, pitch or dimension",
+    "photos_registered_to_renders": false
+  },
+  "assembly_reasoning": {
+    "cover": {
+      "cues": [
+        "owner-zinc-description",
+        "photos-1-2-eaves"
+      ],
+      "material": "metal",
+      "name": "thin_cover_over_separate_structure",
+      "alternatives": [
+        "folded_sheet_or_standing_seam",
+        "another_metal_cover"
+      ],
+      "seek": [
+        "repeat_pattern_along_slope",
+        "folded_eave",
+        "roof_plane_wall_contact"
+      ],
+      "unknown": [
+        "alloy",
+        "gauge",
+        "pitch",
+        "framing",
+        "fasteners"
+      ]
+    },
+    "raised_deck": {
+      "cues": [
+        "photo-3-boards",
+        "photo-4-braces"
+      ],
+      "material": "timber",
+      "name": "deck_over_distinct_bearing_system",
+      "alternatives": [
+        "wall_side_bearing_with_outer_posts",
+        "independent_frame"
+      ],
+      "seek": [
+        "beam_under_board_edge",
+        "post_head_contact",
+        "brace_endpoints",
+        "wall_interface"
+      ],
+      "unknown": [
+        "board_thickness",
+        "member_sections",
+        "fasteners",
+        "footing"
+      ]
+    },
+    "landing_over_void": {
+      "cues": [
+        "photo-4-white-return-over-void"
+      ],
+      "material": "masonry",
+      "name": "walking_slab_preserves_void",
+      "alternatives": [
+        "jambs_and_header",
+        "slab_with_separate_wall_or_columns"
+      ],
+      "seek": [
+        "both_jambs",
+        "soffit",
+        "unblocked_route",
+        "stair_and_deck_contacts"
+      ],
+      "unknown": [
+        "slab_thickness",
+        "reinforcement",
+        "support_capacity",
+        "hidden_connections"
+      ]
+    }
+  },
+  "trials": {
+    "00-reference-proxy": {
+      "settings": {
+        "label": "00-reference-proxy",
+        "shell": "source",
+        "annex": "source"
+      },
+      "shell": {
+        "front_width_m": 7.2,
+        "wall_height_m": 6.5243,
+        "reference_wall_height_m": 6.5243,
+        "wall_width_to_height": 1.10357,
+        "roof_rise_fraction_of_wall_height": 0.1687,
+        "gable_pitch_deg_assumed": 17,
+        "depth_m": 9,
+        "floors_described_not_measured": 3
+      },
+      "annex": {
+        "transfer": {
+          "max_part_plan_overlap_m2": 2.52,
+          "longest_shared_edge_m": 0.0,
+          "model_step_m": 0.2,
+          "status": "plan_conflict",
+          "walkability_verified": false
+        },
+        "open_passage_probe_blocked": 0,
+        "end_of_stair_landing_coverage": 0.7,
+        "portal_end_projected_width_m": 2.2,
+        "stair_portal_plan_overlap_at_end_m": 0.7,
+        "full_3d_through_clearance_verified": false,
+        "timber_bearing": "post touches proxy; actual bearing and feet unverified",
+        "photo_5_layout_check": {
+          "timber_toward_front_of_masonry": false,
+          "opening_probe_clear_at_end": true,
+          "joint_conditions_met": false
+        },
+        "terrace_footprints_m": [
+          {
+            "x0": -1.4,
+            "x1": 0.0,
+            "y0": 6,
+            "y1": 9
+          },
+          {
+            "x0": -2.8,
+            "x1": -1.4,
+            "y0": 6,
+            "y1": 7.8
+          }
+        ],
+        "landing_footprint_m": {
+          "x0": -2.2,
+          "x1": 0.0,
+          "y0": 5.5,
+          "y1": 7.8
+        }
+      },
+      "render_consistent": true,
+      "mesh_sha256": "f78936aba0b1e28fecadea01a04dc42b4f7d994f00b5e5bbe2e786dda3c2a5c9",
+      "frames_sha256": {
+        "avant": "4aa459a3e2e79106d76c69f2e5834e69367bfe379bfbb99a729cbe820e6bb702",
+        "cote-terrasse": "e374c44fecf2403c954e2580d21a6e8590d864a0fb8fcee2345b42c5c0109a06",
+        "arriere-oblique": "72ac460e8054854171f82ce6cb82998b0f8f8559c6dda36f8a065a457f5926af",
+        "cote-rue": "d27c592afae8a190279e1306011e1309420414a975dfbbe590ff5881c2ca06ab"
+      },
+      "omissions": [
+        "opaque opening markers, not modelled joinery",
+        "chimney not in proxy",
+        "terrain unresolved",
+        "building ownership at rear unresolved"
+      ]
+    },
+    "01-width-only": {
+      "settings": {
+        "label": "01-width-only",
+        "shell": "width",
+        "annex": "source"
+      },
+      "shell": {
+        "front_width_m": 9.3,
+        "wall_height_m": 6.5243,
+        "reference_wall_height_m": 6.5243,
+        "wall_width_to_height": 1.42544,
+        "roof_rise_fraction_of_wall_height": 0.1687,
+        "gable_pitch_deg_assumed": 13.31654,
+        "depth_m": 9,
+        "floors_described_not_measured": 3
+      },
+      "annex": {
+        "transfer": {
+          "max_part_plan_overlap_m2": 2.52,
+          "longest_shared_edge_m": 0.0,
+          "model_step_m": 0.2,
+          "status": "plan_conflict",
+          "walkability_verified": false
+        },
+        "open_passage_probe_blocked": 0,
+        "end_of_stair_landing_coverage": 0.7,
+        "portal_end_projected_width_m": 2.2,
+        "stair_portal_plan_overlap_at_end_m": 0.7,
+        "full_3d_through_clearance_verified": false,
+        "timber_bearing": "post touches proxy; actual bearing and feet unverified",
+        "photo_5_layout_check": {
+          "timber_toward_front_of_masonry": false,
+          "opening_probe_clear_at_end": true,
+          "joint_conditions_met": false
+        },
+        "terrace_footprints_m": [
+          {
+            "x0": -1.4,
+            "x1": 0.0,
+            "y0": 6,
+            "y1": 9
+          },
+          {
+            "x0": -2.8,
+            "x1": -1.4,
+            "y0": 6,
+            "y1": 7.8
+          }
+        ],
+        "landing_footprint_m": {
+          "x0": -2.2,
+          "x1": 0.0,
+          "y0": 5.5,
+          "y1": 7.8
+        }
+      },
+      "render_consistent": true,
+      "mesh_sha256": "5f2023f18160f56caed1ce8d4b73f82a2919c79a015835737d8bb489fe32b24b",
+      "frames_sha256": {
+        "avant": "d2c7150eefded29b4bbfb2b6fc4915b03ab0a366060a3187b1fedb9ba598c1e7",
+        "cote-terrasse": "5fb68591dae306fb1ea46ea5e22c795c9b3d5e258365a95c2506d9c6c11f24d8",
+        "arriere-oblique": "d59b62735418f083a6857377290cb381de1bb34143f366eef8f89b19e01bb7b1",
+        "cote-rue": "3ccd072f57ccb5af5a5ece6b3fe742e50a1a830b5c7e545b9b458fa407974c55"
+      },
+      "omissions": [
+        "opaque opening markers, not modelled joinery",
+        "chimney not in proxy",
+        "terrain unresolved",
+        "building ownership at rear unresolved"
+      ]
+    },
+    "02-proportion-preserved": {
+      "settings": {
+        "label": "02-proportion-preserved",
+        "shell": "front-ratio",
+        "annex": "source"
+      },
+      "shell": {
+        "front_width_m": 9.3,
+        "wall_height_m": 8.427220833333335,
+        "reference_wall_height_m": 6.5243,
+        "wall_width_to_height": 1.10357,
+        "roof_rise_fraction_of_wall_height": 0.1687,
+        "gable_pitch_deg_assumed": 17,
+        "depth_m": 9,
+        "floors_described_not_measured": 3
+      },
+      "annex": {
+        "transfer": {
+          "max_part_plan_overlap_m2": 2.52,
+          "longest_shared_edge_m": 0.0,
+          "model_step_m": 0.2,
+          "status": "plan_conflict",
+          "walkability_verified": false
+        },
+        "open_passage_probe_blocked": 0,
+        "end_of_stair_landing_coverage": 0.7,
+        "portal_end_projected_width_m": 2.2,
+        "stair_portal_plan_overlap_at_end_m": 0.7,
+        "full_3d_through_clearance_verified": false,
+        "timber_bearing": "post touches proxy; actual bearing and feet unverified",
+        "photo_5_layout_check": {
+          "timber_toward_front_of_masonry": false,
+          "opening_probe_clear_at_end": true,
+          "joint_conditions_met": false
+        },
+        "terrace_footprints_m": [
+          {
+            "x0": -1.4,
+            "x1": 0.0,
+            "y0": 6,
+            "y1": 9
+          },
+          {
+            "x0": -2.8,
+            "x1": -1.4,
+            "y0": 6,
+            "y1": 7.8
+          }
+        ],
+        "landing_footprint_m": {
+          "x0": -2.2,
+          "x1": 0.0,
+          "y0": 5.5,
+          "y1": 7.8
+        }
+      },
+      "render_consistent": true,
+      "mesh_sha256": "ec16c50eb24dbf12373f4ca9cb132b7800b368a96e59c3437efbf0a49b967a87",
+      "frames_sha256": {
+        "avant": "77f36d9e8c77d306773751acc8893973343b60ebae69f66dfb7b70dac21e2cd8",
+        "cote-terrasse": "9015af7d73f35583518b1cd0d4ed66a43b3b22bb2d9ba0be8ad76d0eff5d7f92",
+        "arriere-oblique": "052a6b2abb0dec10a77400e7b731eca3ed7b28df2f1dc53ace9d3c55c4232543",
+        "cote-rue": "802a403e7e9d5c44f8dae152ccb3f5a387d00fd7ab3ba6b79120bff6b9de019d"
+      },
+      "omissions": [
+        "opaque opening markers, not modelled joinery",
+        "chimney not in proxy",
+        "terrain unresolved",
+        "building ownership at rear unresolved"
+      ]
+    },
+    "03-separated-annex": {
+      "settings": {
+        "label": "03-separated-annex",
+        "shell": "source",
+        "annex": "front-adjacent"
+      },
+      "shell": {
+        "front_width_m": 7.2,
+        "wall_height_m": 6.5243,
+        "reference_wall_height_m": 6.5243,
+        "wall_width_to_height": 1.10357,
+        "roof_rise_fraction_of_wall_height": 0.1687,
+        "gable_pitch_deg_assumed": 17,
+        "depth_m": 9,
+        "floors_described_not_measured": 3
+      },
+      "annex": {
+        "transfer": {
+          "max_part_plan_overlap_m2": 0.0,
+          "longest_shared_edge_m": 2.2,
+          "model_step_m": 0.2,
+          "status": "candidate_interface_only",
+          "walkability_verified": false
+        },
+        "open_passage_probe_blocked": 0,
+        "end_of_stair_landing_coverage": 0.7,
+        "portal_end_projected_width_m": 2.2,
+        "stair_portal_plan_overlap_at_end_m": 0.7,
+        "full_3d_through_clearance_verified": false,
+        "timber_bearing": "post touches proxy; actual bearing and feet unverified",
+        "photo_5_layout_check": {
+          "timber_toward_front_of_masonry": true,
+          "opening_probe_clear_at_end": true,
+          "joint_conditions_met": true
+        },
+        "terrace_footprints_m": [
+          {
+            "x0": -2.8,
+            "x1": 0.0,
+            "y0": 2.5,
+            "y1": 5.5
+          }
+        ],
+        "landing_footprint_m": {
+          "x0": -2.2,
+          "x1": 0.0,
+          "y0": 5.5,
+          "y1": 7.8
+        }
+      },
+      "render_consistent": true,
+      "mesh_sha256": "c2d2e4f7f124151395f09ba3d862ee4e18771a65f8fa64998f42512fd3355ff4",
+      "frames_sha256": {
+        "avant": "c941ee078eb09245715760afd751c1615ecde442dd4b8630a8551b8ade67e84c",
+        "cote-terrasse": "e9484fb485448a17649f5c23bf11db91eca05dd3943462a124417e7a8e219252",
+        "arriere-oblique": "80c12eb21fd20978059fff9b57d01895891b1b1488f1ef721a6c26bdf6b639e8",
+        "cote-rue": "26d37fe7ee084cf484d7093be2741d6e82294cef413b4ed6a35ab416e6c58845"
+      },
+      "omissions": [
+        "opaque opening markers, not modelled joinery",
+        "chimney not in proxy",
+        "terrain unresolved",
+        "building ownership at rear unresolved"
+      ]
+    },
+    "04-mirrored-control": {
+      "settings": {
+        "label": "04-mirrored-control",
+        "shell": "source",
+        "annex": "rear-adjacent"
+      },
+      "shell": {
+        "front_width_m": 7.2,
+        "wall_height_m": 6.5243,
+        "reference_wall_height_m": 6.5243,
+        "wall_width_to_height": 1.10357,
+        "roof_rise_fraction_of_wall_height": 0.1687,
+        "gable_pitch_deg_assumed": 17,
+        "depth_m": 9,
+        "floors_described_not_measured": 3
+      },
+      "annex": {
+        "transfer": {
+          "max_part_plan_overlap_m2": 0.0,
+          "longest_shared_edge_m": 2.2,
+          "model_step_m": 0.2,
+          "status": "candidate_interface_only",
+          "walkability_verified": false
+        },
+        "open_passage_probe_blocked": 0,
+        "end_of_stair_landing_coverage": 0.7,
+        "portal_end_projected_width_m": 2.2,
+        "stair_portal_plan_overlap_at_end_m": 0.7,
+        "full_3d_through_clearance_verified": false,
+        "timber_bearing": "post touches proxy; actual bearing and feet unverified",
+        "photo_5_layout_check": {
+          "timber_toward_front_of_masonry": false,
+          "opening_probe_clear_at_end": true,
+          "joint_conditions_met": false
+        },
+        "terrace_footprints_m": [
+          {
+            "x0": -2.8,
+            "x1": 0.0,
+            "y0": 7.8,
+            "y1": 10.8
+          }
+        ],
+        "landing_footprint_m": {
+          "x0": -2.2,
+          "x1": 0.0,
+          "y0": 5.5,
+          "y1": 7.8
+        }
+      },
+      "render_consistent": true,
+      "mesh_sha256": "258ea4ef7fea4bbc5e3fd880baae35f121161375961f6a757d8cb6d38995647a",
+      "frames_sha256": {
+        "avant": "e3f0f8a008e8d2333db05e45039237014fcecca446641e2328c72f41e057b509",
+        "cote-terrasse": "a44561092563ac20e0c4d49cb4a802c3ab3d8d8a074a2f600aac9f77e2e60d7b",
+        "arriere-oblique": "58e307edf9d2b7e1cd325ff4b881b8bf10bd0166c07c628206fa5b12295974eb",
+        "cote-rue": "d27c592afae8a190279e1306011e1309420414a975dfbbe590ff5881c2ca06ab"
+      },
+      "omissions": [
+        "opaque opening markers, not modelled joinery",
+        "chimney not in proxy",
+        "terrain unresolved",
+        "building ownership at rear unresolved"
+      ]
+    },
+    "05-split-stair-passage": {
+      "settings": {
+        "label": "05-split-stair-passage",
+        "shell": "source",
+        "annex": "split-routes"
+      },
+      "shell": {
+        "front_width_m": 7.2,
+        "wall_height_m": 6.5243,
+        "reference_wall_height_m": 6.5243,
+        "wall_width_to_height": 1.10357,
+        "roof_rise_fraction_of_wall_height": 0.1687,
+        "gable_pitch_deg_assumed": 17,
+        "depth_m": 9,
+        "floors_described_not_measured": 3
+      },
+      "annex": {
+        "transfer": {
+          "max_part_plan_overlap_m2": 0.0,
+          "longest_shared_edge_m": 2.2,
+          "model_step_m": 0.2,
+          "status": "candidate_interface_only",
+          "walkability_verified": false
+        },
+        "open_passage_probe_blocked": 0,
+        "end_of_stair_landing_coverage": 1.0,
+        "portal_end_projected_width_m": 0.94,
+        "stair_portal_plan_overlap_at_end_m": 0.0,
+        "full_3d_through_clearance_verified": false,
+        "timber_bearing": "post touches proxy; actual bearing and feet unverified",
+        "photo_5_layout_check": {
+          "timber_toward_front_of_masonry": true,
+          "opening_probe_clear_at_end": true,
+          "joint_conditions_met": true
+        },
+        "terrace_footprints_m": [
+          {
+            "x0": -2.8,
+            "x1": 0.0,
+            "y0": 2.5,
+            "y1": 5.5
+          }
+        ],
+        "landing_footprint_m": {
+          "x0": -2.2,
+          "x1": 0.0,
+          "y0": 5.5,
+          "y1": 7.8
+        }
+      },
+      "render_consistent": true,
+      "mesh_sha256": "ef2b095e67bdea00f704de7ba7cdff48bf784f5e5a75b3b32764493783bb146b",
+      "frames_sha256": {
+        "avant": "02e8c3654f0c3256b640e278c274bd968bc1c3852b6ce354f7d49fecd433812c",
+        "cote-terrasse": "a1e6aa342d9df0141fa1d026439d8958ddb6c6f92fbc00c10b8ac21ee81d7339",
+        "arriere-oblique": "fdb773063efa4e90c0fe30619505298e1188e919841c32509b32444cfade88a0",
+        "cote-rue": "26d37fe7ee084cf484d7093be2741d6e82294cef413b4ed6a35ab416e6c58845"
+      },
+      "omissions": [
+        "opaque opening markers, not modelled joinery",
+        "chimney not in proxy",
+        "terrain unresolved",
+        "building ownership at rear unresolved"
+      ]
+    }
+  },
+  "promoted_to_canonical": []
+}

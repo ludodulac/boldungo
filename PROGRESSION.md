@@ -234,3 +234,13 @@ avec rendus à caméras fixes. Un témoin ferme le passage et échoue au contrô
 Suite : verrouiller la profondeur avec des repères sur plusieurs faces,
 puis séparer les hypothèses de débord du palier et de support bois.
 Scène source inchangée, pas de fusion ni publication.
+
+## 2026-12-06 : repartir des grands volumes (`f57e24f`)
+
+[Six variantes et comparatifs de la maison entière](docs/house-massing-cycle.md).
+La largeur communiquée ne suffit pas à arbitrer entre deux hypothèses de hauteur.
+Le palier et la terrasse sont distingués ; variante miroir écartée, volée et
+passage séparés dans une coupe de maquette. Les matériaux génèrent des
+alternatives d'assemblage sans inventer des cotes. Suite : comparer une
+seconde coupe et vérifier hauteur, pente du terrain et jambages séparément.
+Scène source inchangée ; aucune fusion, aucun déploiement.
