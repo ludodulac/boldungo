@@ -130,7 +130,11 @@ function renderPlatforms() {
     const geometry = new THREE.BoxGeometry(width, thickness, depth);
     const mesh = new THREE.Mesh(geometry, exteriorMaterial(platform.material));
     addEdges(mesh);
-    mesh.position.set(Number(p.x) + width / 2, Number(p.z) + thickness / 2, Number(p.y) + depth / 2);
+    // ArchitecturalScene.position.z is the walking surface, not the soffit.
+    // Match the stair endpoint and the domain connectivity check.
+    mesh.position.set(Number(p.x) + width / 2, Number(p.z) - thickness / 2, Number(p.y) + depth / 2);
+    mesh.userData.platformSurface = {id: platform.id, top:mesh.position.y+thickness/2,
+      bottom:mesh.position.y-thickness/2};
     mesh.userData.architecturalObjectId = platform.id;
     group.add(mesh);
     // edge_treatment may say that a railing exists, but without explicit edge geometry
@@ -522,6 +526,7 @@ if (!currentScene) {
       drawCalls: renderer.info.render.calls,
       cameraPosition: camera.position.toArray(), cameraTarget: controls.target.toArray(),
       sourceNotes: currentScene.notes ?? '', roofNote: roofNote.textContent, terrainNotes, displayedParapets, roofJunctions,
+      platformSurfaces:group.children.map(obj=>obj.userData.platformSurface).filter(Boolean),
       // These classes are preserved in Scene v0.2 but not drawn by this viewer.
       omittedClasses: Object.fromEntries(['chimneys', 'equipment', 'visibility', 'relations']
         .map(name => [name, currentScene[name]?.length ?? 0]).filter(([, count]) => count)),

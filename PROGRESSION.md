@@ -222,3 +222,15 @@ source, sa largeur, son escalier et ses supports n'ont pas changé.
 Suite : rechercher des repères sur plusieurs plans autour du palier et
 de la terrasse, et valider sur un objet entier gardé à part. Aucune fusion
 ni publication.
+
+## 2026-12-06 : profondeur réelle et raccords du palier (suite de 815a772)
+
+[Suivi des variantes 3D et reproductions](docs/exterior-spatial-cycle.md).
+Six poses perspectives rejetées sur la rive tenue à part ; variantes non
+promues. Correction vérifiée du visualiseur : le dessus de la dalle rejoint
+l'arrivée de l'escalier (décalage de maquette 0,18 m → 0). Deux variantes
+provisoires montrent marches, palier, terrasse, poteau et jambes de force,
+avec rendus à caméras fixes. Un témoin ferme le passage et échoue au contrôle.
+Suite : verrouiller la profondeur avec des repères sur plusieurs faces,
+puis séparer les hypothèses de débord du palier et de support bois.
+Scène source inchangée, pas de fusion ni publication.

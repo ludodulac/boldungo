@@ -87,6 +87,10 @@ def test_real_house_structural_before_after(tmp_path):
                 assert a["cameraPosition"]==b["cameraPosition"] and a["cameraTarget"]==b["cameraTarget"]
                 assert a["geometrySha256"]!=b["geometrySha256"]
             assert rows["front-before"]["meshes"]==rows["front-after"]["meshes"]
+            platforms={r["id"]:r for r in rows["rear-before"]["platformSurfaces"]}
+            assert platforms["platform-massive-1"]["top"]==pytest.approx(2.30)
+            assert platforms["platform-massive-1"]["bottom"]==pytest.approx(2.12)
+            assert platforms["platform-timber-1"]["top"]==pytest.approx(2.10)
             assert len(rows["rear-after"]["displayedParapets"])==4
             assert rows["rear-before"]["sceneSha256"]==rows["rear-after"]["sceneSha256"]
             from scripts.benchmark_functional_junctions import experiment as junctions
