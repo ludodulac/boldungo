@@ -37,6 +37,7 @@ class Camera:
     target: Point
     span: float
     up: Point = (0, 0, 1)
+    focal_px: float | None = None  # optional pinhole camera; span stays orthographic otherwise
 
 
 @dataclass(frozen=True)
@@ -104,6 +105,8 @@ def _camera_basis(camera: Camera):
     if (any(p.shape != (3,) or not np.isfinite(p).all() for p in (eye, target, up))
         or not math.isfinite(camera.span) or not 1e-6 <= camera.span <= 1e6):
         raise ValueError("camera needs finite vectors and a bounded positive span")
+    if camera.focal_px is not None and (not math.isfinite(camera.focal_px) or not 1<=camera.focal_px<=1e5):
+        raise ValueError("Pinhole focal length must be positive and bounded.")
     forward = target - eye
     n = np.linalg.norm(forward)
     up_n = np.linalg.norm(up)
@@ -118,7 +121,7 @@ def _camera_basis(camera: Camera):
     return eye, target, forward, right, np.cross(right, forward)
 
 
-def _screen_triangle(triangle, basis, span, width, height):
+def _screen_triangle(triangle, basis, span, width, height, focal_px=None):
     eye, target, forward, right, up = basis
     points = np.asarray(triangle)
     facing = (points - eye) @ forward
@@ -137,14 +140,18 @@ def _screen_triangle(triangle, basis, span, width, height):
         return
     points = np.asarray(clipped)
     scale = height / span
-    projected = np.column_stack((((points - target) @ right) * scale + width / 2,
-                                 -((points - target) @ up) * scale + height / 2,
-                                 (points - eye) @ forward))
+    depth = (points - eye) @ forward
+    if focal_px is None:
+        projected = np.column_stack((((points - target) @ right) * scale + width / 2,
+                                    -((points - target) @ up) * scale + height / 2, depth))
+    else:
+        projected = np.column_stack((((points-eye) @ right) * focal_px / depth + width/2,
+                                    -((points-eye) @ up) * focal_px / depth + height/2, depth))
     for i in range(1, len(projected) - 1):
         yield projected[[0, i, i + 1]]
 
 
-def _samples(triangle, width, height):
+def _samples(triangle, width, height, *, perspective=False):
     a, b, c = triangle
     x0 = max(0, math.floor(min(a[0], b[0], c[0])))
     x1 = min(width, math.ceil(max(a[0], b[0], c[0])))
@@ -158,7 +165,11 @@ def _samples(triangle, width, height):
     u = (x * (c[1] - a[1]) - y * (c[0] - a[0])) / det
     v = (y * (b[0] - a[0]) - x * (b[1] - a[1])) / det
     inside = (u >= -1e-9) & (v >= -1e-9) & (u + v <= 1 + 1e-9)
-    z = a[2] + u * (b[2] - a[2]) + v * (c[2] - a[2])
+    if perspective:
+        inverse_z = (1-u-v)/a[2] + u/b[2] + v/c[2]
+        z = np.divide(1.,inverse_z,out=np.full_like(inverse_z,np.inf),where=inverse_z>0)
+    else:
+        z = a[2] + u * (b[2] - a[2]) + v * (c[2] - a[2])
     return np.s_[y0:y1, x0:x1], inside, z
 
 
@@ -177,11 +188,18 @@ def _render(objects, camera, digest, width, height, *, include_pixels=False):
     depth = np.full((height, width), np.inf)
     counts = []
     silhouette = np.zeros((height, width), dtype=bool)
+    lit = None if camera.focal_px is None else np.full((height,width,3),_BACKGROUND,dtype=np.uint8)
+    light=np.asarray((-.65,-.4,.75))
+    light/=np.linalg.norm(light)
     for index, obj in enumerate(objects, 1):
         silhouette.fill(False)
         for t in obj.triangles:
-            for projected in _screen_triangle(t, basis, camera.span, width, height):
-                sample = _samples(projected, width, height)
+            if lit is not None:
+                normal=np.cross(np.asarray(t[1])-t[0],np.asarray(t[2])-t[0])
+                shade=.52+.48*abs(normal@light)/np.linalg.norm(normal)
+                color=np.asarray(obj.rgb)*shade
+            for projected in _screen_triangle(t, basis, camera.span, width, height, camera.focal_px):
+                sample = _samples(projected, width, height, perspective=camera.focal_px is not None)
                 if sample is None:
                     continue
                 region, inside, z = sample
@@ -191,6 +209,8 @@ def _render(objects, camera, digest, width, height, *, include_pixels=False):
                 write = inside & (z < depths - 1e-9)
                 depths[write] = z[write]
                 labels[region][write] = index
+                if lit is not None:
+                    lit[region][write]=color
         counts.append(int(silhouette.sum()))
     palette = np.asarray([_BACKGROUND, *(o.rgb for o in objects)], dtype=np.uint8)
     metrics = []
@@ -204,7 +224,7 @@ def _render(objects, camera, digest, width, height, *, include_pixels=False):
             distances = (float(z.min()), float(z.max()))
         metrics.append(ObjectPixels(obj.object_id, projected_count, len(xx), bounds, distances))
     mask_hash = hashlib.sha256(labels.astype("<i4", copy=False).tobytes()).hexdigest()
-    rgb = palette[labels]
+    rgb = palette[labels] if lit is None else lit
     rendered = RenderedView(camera, digest, _png(rgb), tuple(metrics), width, height, mask_hash)
     return (rendered, rgb, labels) if include_pixels else rendered
 
@@ -281,7 +301,7 @@ def _read_input(path):
     objects = tuple(MeshObject(obj["object_id"], obj["triangles"], obj.get("rgb", (110, 125, 140)))
                     for obj in raw["objects"])
     cameras = tuple(Camera(c["view_id"], tuple(c["eye"]), tuple(c["target"]),
-                           c["span"], tuple(c.get("up", (0, 0, 1)))) for c in raw["cameras"])
+                           c["span"], tuple(c.get("up", (0, 0, 1))), c.get("focal_px")) for c in raw["cameras"])
     return objects, cameras, raw.get("width", 480), raw.get("height", 360)
 
 
@@ -325,7 +345,7 @@ def _read_bundle(path):
             raise ValueError("render image exceeds size budget")
         data = item["camera"]
         camera = Camera(data["view_id"], tuple(data["eye"]), tuple(data["target"]),
-                        data["span"], tuple(data["up"]))
+                        data["span"], tuple(data["up"]), data.get("focal_px"))
         metrics = tuple(ObjectPixels(m["object_id"], m["projected_pixels"], m["visible_pixels"],
                                     tuple(m["bounds_px"]) if m["bounds_px"] is not None else None,
                                     tuple(m["depth_m"]) if m["depth_m"] is not None else None)

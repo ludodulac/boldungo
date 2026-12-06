@@ -69,6 +69,10 @@ def diagnostic_mesh(scene):
         tris=[]
         for a,c in zip(xs,xs[1:]):
             for lo,hi in zip(zs,zs[1:]):
+                # Equivalent opening edges can differ by one floating-point
+                # increment (e.g. 2.15 + 1.25 vs 2.20 + 1.20).
+                if c-a<1e-8 or hi-lo<1e-8:
+                    continue
                 xm,zm=(a+c)/2,(lo+hi)/2
                 if any(x<xm<y and b<zm<t for x,y,b,t in holes):
                     continue
