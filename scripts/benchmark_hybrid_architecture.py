@@ -124,8 +124,8 @@ PALETTE={"wall_candidate":(130,152,159),"ground_candidate":(166,153,117),
          "upright_plane_unclassified":(200,179,128),"other":(182,185,173)}
 
 
-def plane_mesh(report, up, a):
-    """Render the local bank in camera-level axes, without metrifying it."""
+def plane_display_reference(report, up, a):
+    """Fixed plotting frame derived from one witness, not physical scale."""
     u=np.array(up if up is not None else -a["rt"][0,1,:3])
     x=a["rt"][0,0,:3]
     x=x-x.dot(u)*u
@@ -134,8 +134,12 @@ def plane_mesh(report, up, a):
     axes=np.stack((x,y,u),axis=1)
     all_points=np.concatenate([np.asarray(s["vertices"])@axes for s in report["surfaces"]])
     lo,hi=np.quantile(all_points,[.05,.95],axis=0)
-    anchor=(lo+hi)/2
-    span=float(max(hi-lo))
+    return axes,(lo+hi)/2,float(max(hi-lo))
+
+
+def plane_mesh(report, up, a, *, display_reference=None):
+    """Render a bank in camera-level axes, with shared cameras if requested."""
+    axes,anchor,span=display_reference if display_reference is not None else plane_display_reference(report,up,a)
     meshes=[]
     for s in report["surfaces"]:
         rgb=PALETTE.get(s["role"],PALETTE["other"])
@@ -161,7 +165,7 @@ def sanitized_surface(report):
                 unknown=report["unknown"])
 
 
-def layout_preview(records, path):
+def layout_preview(records, path, *, shared_frame=False):
     if not records:
         return
     width=max(1600,800*len(records))
@@ -171,8 +175,10 @@ def layout_preview(records, path):
     l=ImageFont.truetype("DejaVuSans.ttf",34)
     s=ImageFont.truetype("DejaVuSans.ttf",23)
     draw.text((30,20),"BOLDÜNGO : surfaces 3D locales, sans fermeture inventée",fill="#243241",font=l)
-    draw.text((30,78),"Les fragments sont dans des repères locaux différents. Les couleurs décrivent des rôles possibles.",
-              fill="#243241",font=s)
+    note = ("Même repère local, mêmes caméras. Les couleurs décrivent des rôles architecturaux possibles."
+            if shared_frame else
+            "Les fragments sont dans des repères locaux différents. Les couleurs décrivent des rôles possibles.")
+    draw.text((30,78),note,fill="#243241",font=s)
     for i,(tag,mesh,cameras) in enumerate(records):
         draw.text((25+i*tile,135),tag,fill="#243241",font=s)
         for j,frame in enumerate(render_views(mesh,cameras,width=tile-36,height=520)):
@@ -416,9 +422,11 @@ def main():
                                       "decisions":compound["assembly_decisions"],"matched_frontage_checks":checks}
                 if compound["surfaces"]:
                     up,_=visual_up(b)
-                    layout_preview([("Groupe P3/P4/P5",*plane_mesh(bb,up,b)),
-                                    ("Assemblage testé, non promu" if not safe else "Assemblage provisoire",*plane_mesh(compound,up,b))],
-                                   args.out/"surfaces-assembled.webp")
+                    display_ref=plane_display_reference(bb,up,b)
+                    layout_preview([("Groupe P3/P4/P5",*plane_mesh(bb,up,b,display_reference=display_ref)),
+                                    ("Assemblage testé, non promu" if not safe else "Assemblage provisoire",
+                                     *plane_mesh(compound,up,b,display_reference=display_ref))],
+                                   args.out/"surfaces-assembled.webp",shared_frame=True)
                     poly_overlays(rgb,b,g,compound,args.out,"hybride-local")
 
         # Keep conflicting branches even if one robust relative transform fits.
