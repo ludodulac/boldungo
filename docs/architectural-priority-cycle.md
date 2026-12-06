@@ -55,6 +55,10 @@ Sources primaires : le [guide collectif des terrasses bois, FCBA et partenaires]
 
 La largeur à l'aveugle demeure **7,67 m [6,57–8,32]**. La commande d'évaluation lit ensuite **9,30 m**, hors de l'intervalle (écart 1,63 m). Ce résultat ne valide pas les dimensions restantes.
 
+### Transfert à d'autres bâtiments
+
+Deux extérieurs EPFL reconstruits sous forme de maquettes fermées provisoires, avec deux vues de contrôle chacun. Les façades principales sont mieux approchées mais les faces non vues ne sont pas validées. Sur un troisième bâtiment photographié tout autour par drone, 16 images vérifiées, deux méthodes de recalage et deux vues de contrôle : aucun modèle à 360° fiable n'est obtenu, faute de recouvrement et de poses cohérentes dans le sous-échantillon. Le [rapport de transfert](experiments/architectural-priority/external-method.md) conserve les données mesurées, les plans et les limites.
+
 ## Reproduire et continuer
 
 ```sh
