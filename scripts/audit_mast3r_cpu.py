@@ -201,7 +201,7 @@ def version(path):
     return subprocess.check_output(["git", "-C", str(path), "rev-parse", "HEAD"], text=True).strip()
 
 
-def infer(args):
+def infer(args, *, inspect_reserved=None):
     os.environ["HF_HUB_OFFLINE"] = "1"
     os.environ["TRANSFORMERS_OFFLINE"] = "1"
     os.environ["HF_HUB_DISABLE_TELEMETRY"] = "1"
@@ -274,6 +274,10 @@ def infer(args):
                 u, v = fast_reciprocal_NNs(da, db, subsample_or_initxy1=8, device="cpu",
                                             dist="dot", block_size=2048)
             ms[i, j] = audit_pair(np.column_stack((u, v)), shapes[a], shapes[b], i * 31 + j)
+            if inspect_reserved is not None and ms[i,j][0]["edge_supported"]:
+                # In-process hook for testing a separate geometry solver
+                # with frozen feature matches; never serialized by this tool.
+                inspect_reserved(name,i,j,shapes[a],shapes[b],ms[i,j][2].copy())
             ss[i, j] = audit_pair(sift_matches(sf[a], sf[b]), shapes[a], shapes[b], i * 31 + j)
             if masks is not None:
                 row, agreed, reserved = ms[i, j]
