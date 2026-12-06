@@ -8,6 +8,7 @@ export function gableRoofTriangles({
   pitchDegrees,
   overhang = 0,
   ridgeDirection,
+  joinWalls = false,
 }) {
   const values = [x, y, z, width, depth, height, pitchDegrees, overhang].map(Number);
   if (!values.every(Number.isFinite)) return null;
@@ -49,19 +50,30 @@ export function gableRoofTriangles({
     eaveB1 = [x1, y1];
   }
 
-  const ridgeZ = top + Math.tan((pitch * Math.PI) / 180) * halfRun;
+  const tangent = Math.tan((pitch * Math.PI) / 180);
+  // In junction mode, mirror backend roof_geometry.py: the support line
+  // is on the wall, not at the outside end of the overhang.
+  const ridgeZ = top + tangent * (joinWalls ? halfRun - oh : halfRun);
+  const eaveZ = joinWalls ? top - tangent * oh : top;
   const v = ([vx, vy], vz) => [vx, vz, vy]; // architectural x/y/z -> THREE x/y/z
-  const a0 = v(eaveA0, top);
-  const a1 = v(eaveA1, top);
-  const b0 = v(eaveB0, top);
-  const b1 = v(eaveB1, top);
+  const a0 = v(eaveA0, eaveZ);
+  const a1 = v(eaveA1, eaveZ);
+  const b0 = v(eaveB0, eaveZ);
+  const b1 = v(eaveB1, eaveZ);
   const r0 = v(ridgeA, ridgeZ);
   const r1 = v(ridgeB, ridgeZ);
 
+  const gableVertices = !joinWalls ? [] : ridgeDirection === 'depth'
+    ? [...v([px,py],top),...v([px+w,py],top),...v([px+w/2,py],ridgeZ),
+       ...v([px+w,py+d],top),...v([px,py+d],top),...v([px+w/2,py+d],ridgeZ)]
+    : [...v([px,py+d],top),...v([px,py],top),...v([px,py+d/2],ridgeZ),
+       ...v([px+w,py],top),...v([px+w,py+d],top),...v([px+w,py+d/2],ridgeZ)];
   return {
     ridgeDirection,
     topElevation: top,
     ridgeElevation: ridgeZ,
+    outerEaveElevation: eaveZ,
+    gableVertices,
     vertices: [
       ...a0, ...a1, ...r1,
       ...a0, ...r1, ...r0,

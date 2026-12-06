@@ -15,6 +15,8 @@ const localSceneInput = document.querySelector('#scene-json-local');
 const viewerParams = new URLSearchParams(location.search);
 const comparisonMode = viewerParams.get('mode') === 'photo-comparison';
 const structurePreview = comparisonMode && viewerParams.get('structure') === '1';
+const roofJunctionPreview = comparisonMode && viewerParams.get('roofJunction') === '1';
+const roofJunctions = [];
 document.body.classList.toggle('architecture-comparison-embed', comparisonMode);
 let comparisonSourceHash = null;
 let comparisonReferenceFrame = null;
@@ -84,6 +86,7 @@ function renderVolumes() {
     if (![width, depth, height].every(Number.isFinite)) continue;
     const geometry = new THREE.BoxGeometry(width, height, depth);
     const mesh = new THREE.Mesh(geometry, wallMaterial);
+    mesh.userData.architecturalVolumeId = volume.id;
     addEdges(mesh);
     const p = volume.position ?? { x: 0, y: 0, z: 0 };
     mesh.position.set(Number(p.x) + width / 2, Number(p.z) + height / 2, Number(p.y) + depth / 2);
@@ -276,7 +279,7 @@ function shedRoofPlane(volume, roof, degrees, material) {
   return mesh;
 }
 
-function gableRoofMesh(volume, roof, material) {
+function gableRoofMesh(volume, roof, material, joinWalls = false) {
   const width = metric(volume.width), depth = metric(volume.depth), height = metric(volume.height);
   const p = volume.position ?? { x: 0, y: 0, z: 0 };
   if (![width, depth, height, Number(p.x), Number(p.y), Number(p.z)].every(Number.isFinite)) return null;
@@ -291,6 +294,7 @@ function gableRoofMesh(volume, roof, material) {
     pitchDegrees: Number(roof.pitch_degrees),
     overhang: Number(roof.overhang ?? 0),
     ridgeDirection: roof.ridge_direction,
+    joinWalls,
   });
   if (!data) return null;
   const geometry = new THREE.BufferGeometry();
@@ -301,12 +305,26 @@ function gableRoofMesh(volume, roof, material) {
   mesh.userData.ridgeDirection = data.ridgeDirection;
   mesh.userData.ridgeElevation = data.ridgeElevation;
   addEdges(mesh);
+  if (joinWalls && data.gableVertices.length) {
+    const geometry = new THREE.BufferGeometry();
+    geometry.setAttribute('position',new THREE.Float32BufferAttribute(data.gableVertices,3));
+    geometry.computeVertexNormals();
+    const material = wallMaterial.clone();
+    material.side = THREE.DoubleSide;
+    material.transparent = false;
+    const gables = new THREE.Mesh(geometry,material);
+    gables.userData.architecturalObjectId = roof.id+':gable-wall-closures';
+    mesh.add(gables);
+    roofJunctions.push({id:roof.id,wallZ:data.topElevation,ridgeZ:data.ridgeElevation,
+      outerEaveZ:data.outerEaveElevation,closedWallFaces:data.gableVertices.length/9});
+  }
   return mesh;
 }
 
-function renderRoofs() {
+function renderRoofs(joinWalls = false) {
   const notes = [];
   for (const roof of currentScene.roofs ?? []) {
+    if(joinWalls && roof.type !== 'gable') continue;
     const volume = volumeById(roof.volume_id);
     if (!volume) continue;
     if (roof.type === 'flat') {
@@ -321,10 +339,10 @@ function renderRoofs() {
       continue;
     }
     if (roof.type === 'gable') {
-      const mesh = gableRoofMesh(volume, roof, exactRoofMaterial);
+      const mesh = gableRoofMesh(volume, roof, exactRoofMaterial, joinWalls);
       if (mesh) {
         group.add(mesh);
-        notes.push(`${roof.id} : toit à deux pans, faîtage ${roof.ridge_direction}, pente ${roof.pitch_degrees}°.`);
+        notes.push(`${roof.id} : toit à deux pans, faîtage ${roof.ridge_direction}, pente ${roof.pitch_degrees}°.${joinWalls ? ' Pignons prolongés jusqu’aux pans du modèle ; pente non recalibrée.' : ''}`);
       } else {
         const unknowns = [];
         if (!knownNumber(roof.pitch_degrees)) unknowns.push('pente');
@@ -453,7 +471,26 @@ if (!currentScene) {
   const requested = viewerParams.get('view');
   const view = comparisonMode && Object.hasOwn(comparisonCameras, requested) ? requested : 'perspective';
   renderVolumes(); renderOpenings(); renderPlatforms(); renderPartialWallSegments(); renderStairs(); renderTerrain(); renderRoofs();
-  if (structurePreview) comparisonReferenceFrame = modelFrame();
+  if (structurePreview || roofJunctionPreview) comparisonReferenceFrame = modelFrame();
+  if (roofJunctionPreview) {
+    // The historic envelope frames both variants, so a change in roof
+    // extent cannot shift the camera and masquerade as an improvement.
+    for (const mesh of group.children.filter(item =>
+      (currentScene.roofs ?? []).some(roof=>roof.id===item.userData.architecturalObjectId && roof.type==='gable'))) {
+      group.remove(mesh);
+      mesh.traverse(obj => obj.geometry?.dispose());
+    }
+    // Only the gables are reconstructed; don't duplicate shed/flat meshes.
+    renderRoofs(true);
+    // Closed gables should not show through the front wall from the rear.
+    const closedHosts=new Set(roofJunctions.map(j=>(currentScene.roofs ?? []).find(r=>r.id===j.id)?.volume_id));
+    for (const mesh of group.children) {
+      if (!mesh.userData.architecturalVolumeId || !closedHosts.has(mesh.userData.architecturalVolumeId)) continue;
+      mesh.material=wallMaterial.clone();
+      mesh.material.transparent=false;
+      mesh.material.opacity=1;
+    }
+  }
   const displayedParapets = structurePreview ? renderKnownParapetSides() : [];
   updateSummary(); frame(view);
   const exteriorCount = (currentScene.platforms?.length ?? 0) + (currentScene.partial_wall_segments?.length ?? 0) + (currentScene.stairs?.length ?? 0);
@@ -484,7 +521,7 @@ if (!currentScene) {
       sceneId: currentScene.id, sceneSha256: comparisonSourceHash, geometrySha256, view, meshes, triangles,
       drawCalls: renderer.info.render.calls,
       cameraPosition: camera.position.toArray(), cameraTarget: controls.target.toArray(),
-      sourceNotes: currentScene.notes ?? '', roofNote: roofNote.textContent, terrainNotes, displayedParapets,
+      sourceNotes: currentScene.notes ?? '', roofNote: roofNote.textContent, terrainNotes, displayedParapets, roofJunctions,
       // These classes are preserved in Scene v0.2 but not drawn by this viewer.
       omittedClasses: Object.fromEntries(['chimneys', 'equipment', 'visibility', 'relations']
         .map(name => [name, currentScene[name]?.length ?? 0]).filter(([, count]) => count)),

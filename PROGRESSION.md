@@ -208,3 +208,17 @@ mesurer la hauteur ni les raccords. Source et photos préservées.
 Prochaine expérience : repères parapet–palier et rive–support sur plusieurs
 plans et dans plusieurs vues. L'écart de largeur et le fragment de terrasse
 déconnecté restent ouverts. Aucune fusion ni publication.
+
+## 2026-12-06 : jonctions fonctionnelles et raccord des pignons (suite de 4ab51ae)
+
+[Rapport et reproduction](docs/functional-junctions-roof-cycle.md).
+Neuf jonctions ciblées retrouvées sur les originaux, dont un coin
+initialement ambigu rétabli grâce à son linteau commun. Trois associations
+plausibles entre les vues 4 et 5, sans calibration. Nouvelle pente refusée :
+les deux pans donnent 16,5° et 8,0° par extrapolation de la façade. Aperçu
+rectifié sur la vraie maison : les murs des pignons rejoignent désormais
+le toit du modèle, avec le même cadrage de face et de biais. La scène
+source, sa largeur, son escalier et ses supports n'ont pas changé.
+Suite : rechercher des repères sur plusieurs plans autour du palier et
+de la terrasse, et valider sur un objet entier gardé à part. Aucune fusion
+ni publication.

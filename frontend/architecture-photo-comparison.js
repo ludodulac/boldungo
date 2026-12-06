@@ -132,6 +132,7 @@ async function start() {
       target.search = new URLSearchParams({
         mode: 'photo-comparison', scene: sceneUrl.href, sha256: config.scene.sha256, view: view.preset, request,
       });
+      if (params.get('roofJunction') === '1') target.searchParams.set('roofJunction','1');
       selected = view;
       timer = setTimeout(() => {
         if (request !== generation || status.dataset.state !== 'loading') return;

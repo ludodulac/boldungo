@@ -68,10 +68,13 @@ def test_real_house_structural_before_after(tmp_path):
             base=f"http://127.0.0.1:{server.server_port}"
             page.goto(base+"/architecture-photo-comparison.html")
             rows={}
-            for name,scene_sha,src,view,detail in (
-                        ("front-before",h0,original,"front",False),("front-after",h1,"/candidate-landmarks.json","front",False),
-                        ("rear-before",h0,original,"left-oblique",False),("rear-after",h0,original,"left-oblique",True)):
-                params=urlencode(dict(mode="photo-comparison",scene=src,sha256=scene_sha,view=view,structure=int(detail)))
+            for name,scene_sha,src,view,detail,roof in (
+                        ("front-before",h0,original,"front",False,False),("front-after",h1,"/candidate-landmarks.json","front",False,False),
+                        ("rear-before",h0,original,"left-oblique",False,False),("rear-after",h0,original,"left-oblique",True,False),
+                        ("gable-before",h0,original,"front",False,False),("gable-after",h0,original,"front",False,True),
+                        ("gable-oblique-before",h0,original,"perspective",False,False),
+                        ("gable-oblique-after",h0,original,"perspective",False,True)):
+                params=urlencode(dict(mode="photo-comparison",scene=src,sha256=scene_sha,view=view,structure=int(detail),roofJunction=int(roof)))
                 page.evaluate("""url=>{document.body.innerHTML='';const f=document.createElement('iframe');
                   f.style='width:880px;height:660px;border:0';f.src=url; document.body.append(f);window.latest=null;}""",
                   "/scene-viewer.html?"+params)
@@ -79,13 +82,26 @@ def test_real_house_structural_before_after(tmp_path):
                 rows[name]=page.evaluate("window.latest")
                 png=page.frame_locator("iframe").locator("canvas").screenshot(path=output/f"{name}.png")
                 assert len(png)>1600
-            for view in ("front","rear"):
+            for view in ("front","rear","gable","gable-oblique"):
                 a,b=(rows[view+"-"+phase] for phase in ("before","after"))
                 assert a["cameraPosition"]==b["cameraPosition"] and a["cameraTarget"]==b["cameraTarget"]
                 assert a["geometrySha256"]!=b["geometrySha256"]
             assert rows["front-before"]["meshes"]==rows["front-after"]["meshes"]
             assert len(rows["rear-after"]["displayedParapets"])==4
             assert rows["rear-before"]["sceneSha256"]==rows["rear-after"]["sceneSha256"]
+            from scripts.benchmark_functional_junctions import experiment as junctions
+            expected=junctions()["roof_mesh_check"]
+            for view in ("gable","gable-oblique"):
+                a,b=(rows[view+"-"+phase] for phase in ("before","after"))
+                assert a["sceneSha256"]==b["sceneSha256"]==h0
+                assert not a["roofJunctions"] and b["roofJunctions"][0]["closedWallFaces"]==2
+                assert b["triangles"]==a["triangles"]+2
+                r=b["roofJunctions"][0]
+                assert r["wallZ"]==pytest.approx(expected["wall_z"])
+                assert r["ridgeZ"]==pytest.approx(expected["ridge_z"])
+                assert r["outerEaveZ"]==pytest.approx(expected["outer_eave_z"])
+            page.goto(base+"/architecture-photo-comparison.html?roofJunction=1")
+            page.wait_for_function("window.latest?.roofJunctions?.length===1",timeout=20000)
             (output/"renders.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2))
             browser.close()
     finally:
