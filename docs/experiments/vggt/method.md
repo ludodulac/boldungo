@@ -27,3 +27,23 @@ OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=2 OMP_NUM_THREADS=2 \
 ### Première exécution
 
 Le [test court](sceaux-smoke.json) utilise les images 7100 et 7102 à 168 px. Le réseau pré-entraîné produit les deux cartes de profondeur et estimations caméra en **8,72 s** (temps d'inférence, poids déjà chargés) et culmine à environ **1,4 Gio de RSS** pendant l'exécution concurrente. Cela ne représente pas la taille du fichier de poids mappé (5,03 Go) ni le coût du téléchargement. Parmi 47 appariements vérifiés dans des cellules réparties, le résidu de Sampson médian est de **2,91 px** et l'écart de reprojection médian du relief prédit de **7,89 px** ; un seul contrôle est à moins de 3 px. Ce premier essai confirme la faisabilité CPU, pas la précision 3D.
+
+### Sceaux : cinq vues d'ajustement, deux vues inédites
+
+À 252 px, **33,26 s** d’inférence. Les dix paires sont vérifiables par SIFT. La médiane des dix écarts médians de reprojection du relief est **17,52 px** (étendue **5,00 à 55,76 px**). La scène contient donc un relief utilisable comme piste, mais ses propres couples de caméras et profondeurs ne sont pas suffisamment cohérents pour une validation métrique.
+
+| Vue exclue de l'ajustement | Contrôles distincts | Erreur médiane sur les contrôles | Fraction ≤ 3 px |
+| --- | ---: | ---: | ---: |
+| 7103 | 252 | 3,77 px | 33,3 % |
+| 7105 | 214 | 4,04 px | 36,9 % |
+
+Le [rapport brut](sceaux.json) conserve les hypothèses et les tests. Les vues inédites ont été recalées séparément sans réajuster le relief. Les résultats ne sont pas comparables pixel pour pixel au précédent PyCOLMAP : celui-ci avait davantage de vues d’ajustement, des images plus grandes et une focale publiée fournie au départ. Le nuage neutre montre des panneaux de recouvrement, mais aussi des feuillets séparés : il ne s’agit pas d’une enveloppe propre, encore moins d’une façade arrière validée.
+
+### Maison : cinq clichés, mêmes poids, aucune annotation
+
+**29,69 s** d’inférence pour cinq entrées à 252 px et 142 380 valeurs de profondeur non rembourrées. Le nuage issu de ces sorties présente plusieurs feuillets non raccordés. Aucun calage de la maison entière, même si les cinq caméras ont une sortie numérique.
+
+- [Premier contrôle à 252 px](house.json) : aucune paire ne dépasse cinq appariements mutuels. Ne pas traiter une prédiction comme un lien de recouvrement.
+- [Contrôle indépendant à 1 536 px](house-high-audit.json) : SIFT calculé sur les originaux, puis conversion à la grille VGGT en respectant les marges et les centres de pixels. Les caméras et profondeurs ne sont pas recalculées. Sur P4/P5, **22 correspondances** vérifiées réparties dans six cellules de chaque vue ; **13,05 px** de résidu de Sampson médian et **23,69 px** d’erreur médiane de transfert du relief à l’échelle de 252 px. Aucune correspondance à 3 px ou moins. P2/P5 donne 17 matches mutuels mais seulement neuf compatibles avec une géométrie commune ; toutes les autres paires restent insuffisantes.
+
+Le résultat P4/P5 contredit concrètement le calage VGGT, au-delà de l’absence de contrôle sur les petites images. Il est cohérent avec le choix de garder indépendant le sous-ensemble P4/P5 calculé par l’ancien essai PyCOLMAP, plutôt que de fusionner sa géométrie avec les prédictions VGGT. Rien ici ne valide les proportions, le terrain, l’escalier, le béton ou la terrasse de la maison.

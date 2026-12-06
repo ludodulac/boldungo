@@ -53,6 +53,17 @@ def sift_features(frames, masks):
     return rows
 
 
+def rebase_features(features,source_bounds,target_bounds):
+    """Preserve pixel centres across independent audit and inference grids."""
+    rebased = []
+    for (points,desc), source, target in zip(features,source_bounds,target_bounds):
+        src, dst = np.asarray(source,dtype=float), np.asarray(target,dtype=float)
+        scale=(dst[2:]-dst[:2])/(src[2:]-src[:2])
+        points = ((points-src[:2]+.5)*scale) + dst[:2] - .5
+        rebased.append((points,desc))
+    return rebased
+
+
 def mutual_sift(da,db):
     if da is None or db is None or min(len(da),len(db))<2:
         return []
@@ -112,6 +123,32 @@ def held_out(depth,k,rt,fit_features,hold_feature,edge):
     return row
 
 
+def projection_checks(depth, k, rt, i, j, x, y, edge):
+    """Use frozen 2D correspondences to score a tested camera/shape pair."""
+    Rj_i = rt[j,:,:3] @ rt[i,:,:3].T
+    Tj_i = rt[j,:,3] - Rj_i @ rt[i,:,3]
+    if np.linalg.norm(Tj_i) < 1e-8:
+        return {"status":"collapsed_translation"}
+    tx,ty,tz = Tj_i
+    txmat = np.array([[0,-tz,ty],[tz,0,-tx],[-ty,tx,0]])
+    f = np.linalg.inv(k[j]).T @ txmat @ Rj_i @ np.linalg.inv(k[i])
+    xh,yh = (np.c_[xy,np.ones(len(xy))].T for xy in (x,y))
+    fx,fty = f@xh,f.T@yh
+    epi = np.abs(np.sum(yh*fx,axis=0)) / np.sqrt(
+        np.maximum(1e-30,np.sum(fx[:2]**2+fty[:2]**2,axis=0)))
+    sample = np.clip(np.round(x).astype(int),0,edge-1)
+    zi = depth[i,sample[:,1],sample[:,0]]
+    target_cam = (Rj_i @ np.linalg.solve(k[i],xh))*zi[None] + Tj_i[:,None]
+    target_px = k[j] @ target_cam
+    front = (target_cam[2] > 1e-6) & np.all(np.isfinite(target_px),axis=0)
+    err = np.full(len(x),np.inf)
+    err[front] = np.linalg.norm((target_px[:2,front]/target_px[2,front]).T-y[front],axis=1)
+    return dict(status="checked_reference",sampson_median_px=float(np.median(epi)),
+               depth_median_px=float(np.median(err)) if np.isfinite(np.median(err)) else None,
+               depth_within_3px=float(np.mean(err<=3)),
+               depth_front_count=int(front.sum()))
+
+
 def diagnostics(depth, k, rt, features, edge):
     rows = []
     for i, j in combinations(range(len(features)), 2):
@@ -129,7 +166,7 @@ def diagnostics(depth, k, rt, features, edge):
         ii,jj = np.array(mutual).T
         x,y = np.asarray(a)[ii],np.asarray(b)[jj]
         try:
-            _, inliers = cv.findFundamentalMat(x,y,cv.USAC_MAGSAC,1.25,0.999,10000)
+            _, inliers = cv.findFundamentalMat(x,y,cv.USAC_MAGSAC,1.25*edge/252,0.999,10000)
         except cv.error:
             row.update(status="degenerate_epipolar_reference")
             continue
@@ -144,29 +181,7 @@ def diagnostics(depth, k, rt, features, edge):
         row.update(occupied_cells=[bins_x,bins_y])
         if len(x) < 16 or min(bins_x,bins_y)<3:
             continue
-        Rj_i = rt[j,:,:3] @ rt[i,:,:3].T
-        Tj_i = rt[j,:,3] - Rj_i @ rt[i,:,3]
-        if np.linalg.norm(Tj_i) < 1e-8:
-            row.update(status="collapsed_translation")
-            continue
-        tx,ty,tz = Tj_i
-        txmat = np.array([[0,-tz,ty],[tz,0,-tx],[-ty,tx,0]])
-        f = np.linalg.inv(k[j]).T @ txmat @ Rj_i @ np.linalg.inv(k[i])
-        xh,yh = (np.c_[xy,np.ones(len(xy))].T for xy in (x,y))
-        fx,fty = f@xh,f.T@yh
-        epi = np.abs(np.sum(yh*fx,axis=0)) / np.sqrt(
-            np.maximum(1e-30,np.sum(fx[:2]**2+fty[:2]**2,axis=0)))
-        sample = np.clip(np.round(x).astype(int),0,edge-1)
-        zi = depth[i,sample[:,1],sample[:,0]]
-        target_cam = (Rj_i @ np.linalg.solve(k[i],xh))*zi[None] + Tj_i[:,None]
-        target_px = k[j] @ target_cam
-        front = (target_cam[2] > 1e-6) & np.all(np.isfinite(target_px),axis=0)
-        err = np.full(len(x),np.inf)
-        err[front] = np.linalg.norm((target_px[:2,front]/target_px[2,front]).T-y[front],axis=1)
-        row.update(status="checked_reference",sampson_median_px=float(np.median(epi)),
-                   depth_median_px=float(np.median(err)) if np.isfinite(np.median(err)) else None,
-                   depth_within_3px=float(np.mean(err<=3)),
-                   depth_front_count=int(front.sum()))
+        row.update(projection_checks(depth,k,rt,i,j,x,y,edge))
     return rows
 
 
@@ -228,6 +243,8 @@ def main():
     parser.add_argument("--upstream",type=Path,required=True)
     parser.add_argument("--weights",type=Path,required=True,help="Local official research checkpoint")
     parser.add_argument("--edge",type=int,default=252)
+    parser.add_argument("--audit-edge",type=int,
+                        help="Separately sample audit RGB at higher resolution; never an input to VGGT")
     parser.add_argument("--output",type=Path,required=True)
     parser.add_argument("--held-out",type=Path,action="append",default=[],
                         help="Entire unseen photograph, from the same camera as model inputs")
@@ -237,6 +254,12 @@ def main():
     args = parser.parse_args()
     if args.edge < 112 or args.edge % 14 or not 2 <= len(args.images) <= 11:
         parser.error("Use an edge of at least 112, divisible by 14, and 2–11 images.")
+    audit_edge = args.audit_edge or args.edge
+    if not args.edge <= audit_edge <= 1800:
+        parser.error("Audit edge must be between inference edge and 1800.")
+    paths = args.images + args.held_out
+    if len({p.resolve() for p in paths}) != len(paths):
+        parser.error("The fitting and unseen image files must all be distinct.")
     print("Verifying local research checkpoint",flush=True)
     with args.weights.open("rb") as f:
         checkpoint_sha = sha256()
@@ -287,18 +310,28 @@ def main():
     if not all(np.isfinite(arr).all() for arr in (depth,conf,k,rt)):
         raise ValueError("Nonfinite VGGT result")
 
-    feature_rows = sift_features(frames,masks)
+    def audit_features(paths, low_frames, low_masks):
+        if audit_edge==args.edge:
+            return sift_features(low_frames,low_masks)
+        frames_hi, masks_hi = pixel_batch(paths,audit_edge)
+        return rebase_features(sift_features(frames_hi,masks_hi),masks_hi,low_masks)
+
+    feature_rows = audit_features(args.images,frames,masks)
     rows = diagnostics(depth,k,rt,feature_rows,args.edge)
     hold_rows = []
     if args.held_out:
         hold_frames,hold_masks = pixel_batch(args.held_out,args.edge)
-        for h,feature in enumerate(sift_features(hold_frames,hold_masks),1):
+        fingerprints = {sha256(frame).digest() for frame in frames}
+        if any(sha256(frame).digest() in fingerprints for frame in hold_frames):
+            raise ValueError("An unseen image duplicates a fitting image after preprocessing.")
+        features_hold=audit_features(args.held_out,hold_frames,hold_masks)
+        for h,feature in enumerate(features_hold,1):
             hold_rows.append(dict(view=h,**held_out(depth,k,rt,feature_rows,feature,args.edge)))
     # Independent checks use original RGB but model has seen all these views;
     # neither high predicted confidence nor self-projected depth is a holdout.
     valid = np.concatenate([depth[i,t:b,l:r].ravel() for i,(l,t,r,b) in enumerate(masks)])
     report = dict(backend="VGGT-1B research",upstream=rev,checkpoint_sha256=WEIGHTS_SHA,
-                  input_view_count=len(frames),input_edge=args.edge,threads=2,
+                  input_view_count=len(frames),input_edge=args.edge,audit_edge=audit_edge,threads=2,
                   fit_uses_owner_dimensions=False,fit_uses_manual_annotations=False,
                   inference_seconds=round(elapsed,2),
                   peak_rss_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,1),
