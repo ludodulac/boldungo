@@ -1,0 +1,324 @@
+{
+  "source_sha256": "07fc2318c5055cfd4d8a25150704e3ed0c0d7ae15689ec6d8724296f9fe05e90",
+  "variants": {
+    "before": {
+      "parameters": {
+        "name": "before",
+        "fixed_slab_top": false,
+        "tread_count": null,
+        "timber_support_fraction": null,
+        "seal_passage": false,
+        "portal_face": "end",
+        "landing_extension_outward_m": 0.0
+      },
+      "inspection": {
+        "landing_stair_step_m": 0.18000000000000016,
+        "terminal_width_coverage_fraction": 0.7,
+        "passage_probe_blocked": 0,
+        "passage_probe_total": 9,
+        "covered_passage_clearance": "opening_not_filled",
+        "stairs_turn_landing": "unresolved",
+        "tread_count": "not_inferred",
+        "timber_support": null,
+        "timber_fragment_bearing": "unresolved",
+        "structural_certification": false
+      },
+      "mesh_sha256": "640f60a49c4963dc311e1a07fa8767cd55b0a62196a1cab1f81061b224c00c01",
+      "render_consistent": true,
+      "visible_objects": {
+        "passage-oblique": 14,
+        "timber-side": 10
+      },
+      "image_sha256": {
+        "passage-oblique": "82620a6ad47e5169744eea79b2669a5eafede18627eb323d7987d119f02b7ebe",
+        "timber-side": "8222b6aae9801a7b3e763ea57c111fccd66b0a5ff03c7b6bd064f0669f48d8ae"
+      }
+    },
+    "contact": {
+      "parameters": {
+        "name": "contact",
+        "fixed_slab_top": true,
+        "tread_count": null,
+        "timber_support_fraction": null,
+        "seal_passage": false,
+        "portal_face": "end",
+        "landing_extension_outward_m": 0.0
+      },
+      "inspection": {
+        "landing_stair_step_m": 0.0,
+        "terminal_width_coverage_fraction": 0.7,
+        "passage_probe_blocked": 0,
+        "passage_probe_total": 9,
+        "covered_passage_clearance": "opening_not_filled",
+        "stairs_turn_landing": "unresolved",
+        "tread_count": "not_inferred",
+        "timber_support": null,
+        "timber_fragment_bearing": "unresolved",
+        "structural_certification": false
+      },
+      "mesh_sha256": "d6cbf0d339c761fcc74967d49ca1224563b4379db2dcaddd9cf32853922e79ad",
+      "render_consistent": true,
+      "visible_objects": {
+        "passage-oblique": 14,
+        "timber-side": 10
+      },
+      "image_sha256": {
+        "passage-oblique": "df11aaa232164d2430e4e0d44d1e81b317cb4cd68a6bba0f2064c8182353de11",
+        "timber-side": "5f588a4a533bfa497c1219d25b8368e271221adb3eb7fc9d80cc89418a17b383"
+      }
+    },
+    "steps-support-a": {
+      "parameters": {
+        "name": "steps-support-a",
+        "fixed_slab_top": true,
+        "tread_count": 6,
+        "timber_support_fraction": 0.45,
+        "seal_passage": false,
+        "portal_face": "end",
+        "landing_extension_outward_m": 0.0
+      },
+      "inspection": {
+        "landing_stair_step_m": 0.0,
+        "terminal_width_coverage_fraction": 0.7,
+        "passage_probe_blocked": 0,
+        "passage_probe_total": 9,
+        "covered_passage_clearance": "opening_not_filled",
+        "stairs_turn_landing": "unresolved",
+        "tread_count": "provisional_not_measured",
+        "timber_support": {
+          "platform": "platform-timber-1-outer-front-fragment",
+          "top_contact_delta_m": 0.0,
+          "foot": "display grade only"
+        },
+        "timber_fragment_bearing": "unresolved",
+        "structural_certification": false
+      },
+      "mesh_sha256": "ad46263ec5ac33ccee3f61085346a44d0d3578689a265c11538e12d05407e952",
+      "render_consistent": true,
+      "visible_objects": {
+        "passage-oblique": 24,
+        "timber-side": 20
+      },
+      "image_sha256": {
+        "passage-oblique": "97d69eb07af4d498f6772520b7628515e367dd333c2bd59cb355a3285879afa3",
+        "timber-side": "bf351d01f09e1745a39719b5651cd6041e08e329dad9c8cdf060ed3dadc4a6ed"
+      }
+    },
+    "steps-support-b": {
+      "parameters": {
+        "name": "steps-support-b",
+        "fixed_slab_top": true,
+        "tread_count": 8,
+        "timber_support_fraction": 0.65,
+        "seal_passage": false,
+        "portal_face": "outer",
+        "landing_extension_outward_m": 0.3
+      },
+      "inspection": {
+        "landing_stair_step_m": 0.0,
+        "terminal_width_coverage_fraction": 1.0,
+        "passage_probe_blocked": 0,
+        "passage_probe_total": 9,
+        "covered_passage_clearance": "opening_not_filled",
+        "stairs_turn_landing": "unresolved",
+        "tread_count": "provisional_not_measured",
+        "timber_support": {
+          "platform": "platform-timber-1-outer-front-fragment",
+          "top_contact_delta_m": 0.0,
+          "foot": "display grade only"
+        },
+        "timber_fragment_bearing": "unresolved",
+        "structural_certification": false
+      },
+      "mesh_sha256": "39fbd37993b0f9e7a59f7105fbb7df7297ef80aaaa9657dfe0a769f44e1da27d",
+      "render_consistent": true,
+      "visible_objects": {
+        "passage-oblique": 24,
+        "timber-side": 20
+      },
+      "image_sha256": {
+        "passage-oblique": "0c2a94859ab42e24519f2dbaeb026d6ab7fa445401967764362b8a3853b4ec12",
+        "timber-side": "32729ea7b8cb784c4c3f5dc06483ceb71f0c967e5daaa3aa58cae770f573e31f"
+      }
+    },
+    "sealed-negative-control": {
+      "parameters": {
+        "name": "sealed-negative-control",
+        "fixed_slab_top": true,
+        "tread_count": 6,
+        "timber_support_fraction": 0.45,
+        "seal_passage": true,
+        "portal_face": "end",
+        "landing_extension_outward_m": 0.0
+      },
+      "inspection": {
+        "landing_stair_step_m": 0.0,
+        "terminal_width_coverage_fraction": 0.7,
+        "passage_probe_blocked": 9,
+        "passage_probe_total": 9,
+        "covered_passage_clearance": "blocked_by_hypothesis",
+        "stairs_turn_landing": "unresolved",
+        "tread_count": "provisional_not_measured",
+        "timber_support": {
+          "platform": "platform-timber-1-outer-front-fragment",
+          "top_contact_delta_m": 0.0,
+          "foot": "display grade only"
+        },
+        "timber_fragment_bearing": "unresolved",
+        "structural_certification": false
+      },
+      "mesh_sha256": "cc699f967f48dcca8179352ea28f588b063f07fe4ff7e12c7bf560b9a64fed8d",
+      "render_consistent": true,
+      "visible_objects": {
+        "passage-oblique": 25,
+        "timber-side": 21
+      },
+      "image_sha256": {
+        "passage-oblique": "f9db0bd392c28dc70757f4d8cf9cfcf139618bfd15c7e72040b73057e037a9cd",
+        "timber-side": "25c982977b7000d696c1408457fa71f23476d85850253fbc377e04dbe1108799"
+      }
+    }
+  },
+  "cameras": [
+    {
+      "view_id": "passage-oblique",
+      "eye": [
+        -11,
+        16,
+        5.0
+      ],
+      "target": [
+        -1.7,
+        7.0,
+        2.4
+      ],
+      "span": 6,
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "focal_px": 880
+    },
+    {
+      "view_id": "timber-side",
+      "eye": [
+        -14,
+        4.7,
+        4.4
+      ],
+      "target": [
+        -1.4,
+        6.6,
+        2.15
+      ],
+      "span": 6,
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "focal_px": 880
+    }
+  ],
+  "independent_photo_checks": {
+    "photos": [
+      {
+        "photo": 4,
+        "focal_px": 650.0,
+        "training_window_rms_px": 3.3390448611604064,
+        "orientation_reversed": true,
+        "independent_eave_px": 70.38930745743411,
+        "excluded_passage_rms_px": {
+          "before": 398.3564440643005,
+          "contact": 391.0999077753295,
+          "steps-support-a": 391.0999077753295,
+          "steps-support-b": 402.8785350801529,
+          "sealed-negative-control": 391.0999077753295
+        },
+        "status": "rejected_pose"
+      },
+      {
+        "photo": 4,
+        "focal_px": 900.0,
+        "training_window_rms_px": 2.0741161567966904,
+        "orientation_reversed": true,
+        "independent_eave_px": 124.6599234863378,
+        "excluded_passage_rms_px": {
+          "before": 513.9436916450951,
+          "contact": 504.7294047641299,
+          "steps-support-a": 504.7294047641299,
+          "steps-support-b": 263.4313587946693,
+          "sealed-negative-control": 504.7294047641299
+        },
+        "status": "rejected_pose"
+      },
+      {
+        "photo": 4,
+        "focal_px": 1200.0,
+        "training_window_rms_px": 1.2517368539765772,
+        "orientation_reversed": true,
+        "independent_eave_px": 120.54084713942932,
+        "excluded_passage_rms_px": {
+          "before": 459.51330671693466,
+          "contact": 449.6215260265154,
+          "steps-support-a": 449.6215260265154,
+          "steps-support-b": 253.1090598204242,
+          "sealed-negative-control": 449.6215260265154
+        },
+        "status": "rejected_pose"
+      },
+      {
+        "photo": 5,
+        "focal_px": 650.0,
+        "training_window_rms_px": 1.01359924936838,
+        "orientation_reversed": true,
+        "independent_eave_px": 87.78731948624385,
+        "excluded_passage_rms_px": {
+          "before": 292.55101519846124,
+          "contact": 284.2629514896481,
+          "steps-support-a": 284.2629514896481,
+          "steps-support-b": 120.0855391103032,
+          "sealed-negative-control": 284.2629514896481
+        },
+        "status": "rejected_pose"
+      },
+      {
+        "photo": 5,
+        "focal_px": 900.0,
+        "training_window_rms_px": 0.7323338571345385,
+        "orientation_reversed": true,
+        "independent_eave_px": 85.6684421206576,
+        "excluded_passage_rms_px": {
+          "before": 275.81298733677926,
+          "contact": 267.2256626946675,
+          "steps-support-a": 267.2256626946675,
+          "steps-support-b": 139.7515747899767,
+          "sealed-negative-control": 267.2256626946675
+        },
+        "status": "rejected_pose"
+      },
+      {
+        "photo": 5,
+        "focal_px": 1200.0,
+        "training_window_rms_px": 0.7930940700942214,
+        "orientation_reversed": true,
+        "independent_eave_px": 84.00666158685634,
+        "excluded_passage_rms_px": {
+          "before": 268.5590211091057,
+          "contact": 260.1060072862388,
+          "steps-support-a": 260.1060072862388,
+          "steps-support-b": 151.02090023448133,
+          "sealed-negative-control": 260.1060072862388
+        },
+        "status": "rejected_pose"
+      }
+    ],
+    "pose_status": "not_calibrated",
+    "allow_geometry_promotion": false,
+    "note": "Known wall model itself is inferred. No independent multi-plane camera solution."
+  },
+  "shell_omissions": [],
+  "accepted_as_model_fact": [],
+  "contact_render_convention_verified": true
+}
