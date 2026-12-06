@@ -1,0 +1,270 @@
+{
+  "dataset": "private-house",
+  "local_only": true,
+  "annotated_input_used": false,
+  "owner_dimensions_used": false,
+  "reviewed_polygons_are_broad_search_regions_not_ground_truth": true,
+  "semantic_checkpoint": {
+    "repository": "nvidia/segformer-b0-finetuned-ade-512-512",
+    "revision": "489d5cd81a0b59fab9b7ea758d3548ebe99677da",
+    "weights_sha256": "6ae39addd01de6b1b8bde2cf677d43a5cd733424b8d186de3f95d1c51fee23f9",
+    "config_sha256": "209caa9091e4632f7c8883c11170cd08ad29af68b23c09590aa4a5befb1a2a7f"
+  },
+  "views": [
+    {
+      "view": 1,
+      "methods": {
+        "line_color": {
+          "proposal_status": "line_color_candidate",
+          "heuristic_confidence": 0.5111,
+          "subject_frame_fraction": 0.40148,
+          "ground_frame_fraction": 0.22091,
+          "context_frame_fraction": 0.22109,
+          "sky_frame_fraction": 0.37744,
+          "protected_crop": {
+            "frame_fraction": 0.78711,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 0.80844,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "focus_crop": {
+            "frame_fraction": 1.0,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 1.0,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "subject_fraction_inside_reviewed_region": 0.71551,
+          "reviewed_region_fraction_inside_subject": 0.75749,
+          "context_fraction_inside_reviewed_region": 0.0
+        },
+        "semantic": {
+          "proposal_status": "semantic_candidate",
+          "heuristic_confidence": 0.85,
+          "subject_frame_fraction": 0.35827,
+          "ground_frame_fraction": 0.29997,
+          "context_frame_fraction": 0.33111,
+          "sky_frame_fraction": 0.31062,
+          "protected_crop": {
+            "frame_fraction": 0.67448,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 0.56767,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "focus_crop": {
+            "frame_fraction": 0.55143,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 0.37885,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "subject_fraction_inside_reviewed_region": 0.97745,
+          "reviewed_region_fraction_inside_subject": 0.92343,
+          "context_fraction_inside_reviewed_region": 0.05317
+        }
+      }
+    },
+    {
+      "view": 2,
+      "methods": {
+        "line_color": {
+          "proposal_status": "subject_present_full_frame",
+          "heuristic_confidence": 0.5271,
+          "subject_frame_fraction": 0.40321,
+          "ground_frame_fraction": 0.17188,
+          "context_frame_fraction": 0.17189,
+          "sky_frame_fraction": 0.42489,
+          "protected_crop": {
+            "frame_fraction": 1.0,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 1.0,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "focus_crop": {
+            "frame_fraction": 0.91602,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 0.51136,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "subject_fraction_inside_reviewed_region": 0.52363,
+          "reviewed_region_fraction_inside_subject": 0.38444,
+          "context_fraction_inside_reviewed_region": 1e-05
+        },
+        "semantic": {
+          "proposal_status": "subject_present_full_frame",
+          "heuristic_confidence": 0.85,
+          "subject_frame_fraction": 0.65009,
+          "ground_frame_fraction": 0.24352,
+          "context_frame_fraction": 0.25393,
+          "sky_frame_fraction": 0.09598,
+          "protected_crop": {
+            "frame_fraction": 1.0,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 1.0,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "focus_crop": {
+            "frame_fraction": 0.86654,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 0.45194,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "subject_fraction_inside_reviewed_region": 0.82934,
+          "reviewed_region_fraction_inside_subject": 0.98168,
+          "context_fraction_inside_reviewed_region": 0.01199
+        }
+      }
+    },
+    {
+      "view": 3,
+      "methods": {
+        "line_color": {
+          "proposal_status": "subject_present_full_frame",
+          "heuristic_confidence": 0.577,
+          "subject_frame_fraction": 0.80382,
+          "ground_frame_fraction": 0.1438,
+          "context_frame_fraction": 0.16594,
+          "sky_frame_fraction": 0.03024,
+          "protected_crop": {
+            "frame_fraction": 1.0,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 1.0,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "focus_crop": {
+            "frame_fraction": 0.93693,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 0.61658,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "subject_fraction_inside_reviewed_region": 0.46603,
+          "reviewed_region_fraction_inside_subject": 0.96516,
+          "context_fraction_inside_reviewed_region": 0.03484
+        },
+        "semantic": {
+          "proposal_status": "subject_present_full_frame",
+          "heuristic_confidence": 0.85,
+          "subject_frame_fraction": 0.6557,
+          "ground_frame_fraction": 0.01649,
+          "context_frame_fraction": 0.12682,
+          "sky_frame_fraction": 0.21748,
+          "protected_crop": {
+            "frame_fraction": 1.0,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 1.0,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "focus_crop": {
+            "frame_fraction": 1.0,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 1.0,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "subject_fraction_inside_reviewed_region": 0.53621,
+          "reviewed_region_fraction_inside_subject": 0.90589,
+          "context_fraction_inside_reviewed_region": 0.09011
+        }
+      }
+    },
+    {
+      "view": 4,
+      "methods": {
+        "line_color": {
+          "proposal_status": "line_color_candidate",
+          "heuristic_confidence": 0.577,
+          "subject_frame_fraction": 0.58093,
+          "ground_frame_fraction": 0.23441,
+          "context_frame_fraction": 0.23486,
+          "sky_frame_fraction": 0.18421,
+          "protected_crop": {
+            "frame_fraction": 0.93099,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 0.7056,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "focus_crop": {
+            "frame_fraction": 0.81315,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 0.3612,
+            "reviewed_region_fraction_retained": 0.99327
+          },
+          "subject_fraction_inside_reviewed_region": 0.92851,
+          "reviewed_region_fraction_inside_subject": 0.92046,
+          "context_fraction_inside_reviewed_region": 0.07954
+        },
+        "semantic": {
+          "proposal_status": "subject_present_full_frame",
+          "heuristic_confidence": 0.8463,
+          "subject_frame_fraction": 0.5134,
+          "ground_frame_fraction": 0.19778,
+          "context_frame_fraction": 0.27775,
+          "sky_frame_fraction": 0.20884,
+          "protected_crop": {
+            "frame_fraction": 1.0,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 1.0,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "focus_crop": {
+            "frame_fraction": 0.83789,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 0.45406,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "subject_fraction_inside_reviewed_region": 0.98149,
+          "reviewed_region_fraction_inside_subject": 0.85989,
+          "context_fraction_inside_reviewed_region": 0.13288
+        }
+      }
+    },
+    {
+      "view": 5,
+      "methods": {
+        "line_color": {
+          "proposal_status": "line_color_candidate",
+          "heuristic_confidence": 0.577,
+          "subject_frame_fraction": 0.57109,
+          "ground_frame_fraction": 0.16776,
+          "context_frame_fraction": 0.17152,
+          "sky_frame_fraction": 0.25739,
+          "protected_crop": {
+            "frame_fraction": 0.9388,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 1.0,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "focus_crop": {
+            "frame_fraction": 0.76367,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 0.5149,
+            "reviewed_region_fraction_retained": 0.98541
+          },
+          "subject_fraction_inside_reviewed_region": 0.76239,
+          "reviewed_region_fraction_inside_subject": 0.97495,
+          "context_fraction_inside_reviewed_region": 0.00658
+        },
+        "semantic": {
+          "proposal_status": "subject_present_full_frame",
+          "heuristic_confidence": 0.85,
+          "subject_frame_fraction": 0.50131,
+          "ground_frame_fraction": 0.18713,
+          "context_frame_fraction": 0.23856,
+          "sky_frame_fraction": 0.26012,
+          "protected_crop": {
+            "frame_fraction": 1.0,
+            "subject_fraction_retained": 1.0,
+            "ground_fraction_retained": 1.0,
+            "reviewed_region_fraction_retained": 1.0
+          },
+          "focus_crop": {
+            "frame_fraction": 0.75586,
+            "subject_fraction_retained": 0.99563,
+            "ground_fraction_retained": 0.39495,
+            "reviewed_region_fraction_retained": 0.99625
+          },
+          "subject_fraction_inside_reviewed_region": 0.82874,
+          "reviewed_region_fraction_inside_subject": 0.93031,
+          "context_fraction_inside_reviewed_region": 0.04872
+        }
+      }
+    }
+  ]
+}
