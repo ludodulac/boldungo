@@ -1,0 +1,42 @@
+[
+  {
+    "photo": 1,
+    "status": "semantic_candidate",
+    "confidence": 0.85,
+    "crop_fraction": 0.5514322916666666,
+    "subject_fraction": 0.3582688886878919,
+    "context_fraction": 0.3311107468041486
+  },
+  {
+    "photo": 2,
+    "status": "subject_present_full_frame",
+    "confidence": 0.85,
+    "crop_fraction": 0.8665364583333334,
+    "subject_fraction": 0.6500881874095513,
+    "context_fraction": 0.25393357302219005
+  },
+  {
+    "photo": 3,
+    "status": "subject_present_full_frame",
+    "confidence": 0.85,
+    "crop_fraction": 1.0,
+    "subject_fraction": 0.6557025973830197,
+    "context_fraction": 0.12682027858176556
+  },
+  {
+    "photo": 4,
+    "status": "subject_present_full_frame",
+    "confidence": 0.8463,
+    "crop_fraction": 0.837890625,
+    "subject_fraction": 0.5134042978171732,
+    "context_fraction": 0.27775265315967196
+  },
+  {
+    "photo": 5,
+    "status": "subject_present_full_frame",
+    "confidence": 0.85,
+    "crop_fraction": 0.755859375,
+    "subject_fraction": 0.501313389411481,
+    "context_fraction": 0.23856390195369032
+  }
+]

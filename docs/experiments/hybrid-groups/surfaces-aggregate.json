@@ -1,0 +1,1255 @@
+{
+  "method": "multiview depth intersection, context bank, robust patches and view-disjoint comparison",
+  "metric_validated": false,
+  "owner_dimensions_used": 0,
+  "canonical_or_lego_changed": false,
+  "runs": {
+    "p45-504-full": {
+      "depth_consistency": [
+        {
+          "view": 4,
+          "positive_and_in_frame": 5554,
+          "two_view_consistent": 3234,
+          "building": 2585,
+          "ground_context": 639,
+          "other_context": 10
+        },
+        {
+          "view": 5,
+          "positive_and_in_frame": 5190,
+          "two_view_consistent": 1402,
+          "building": 1244,
+          "ground_context": 151,
+          "other_context": 7
+        }
+      ],
+      "up_proxy_radial_spread_deg": 1.081732153892517,
+      "planes": {
+        "metric_validated": false,
+        "input_points": 4636,
+        "up_hint_scope": "camera-up proxy only; not gravity or an elevation datum",
+        "surfaces": [
+          {
+            "id": "plane-01",
+            "role": "wall_candidate",
+            "unresolved_role_alternatives": [
+              "facade",
+              "parapet",
+              "masonry_side",
+              "neighbor_leakage"
+            ],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 680,
+            "reserve_points": 231,
+            "fit_cells": 19,
+            "reserve_cells": 9,
+            "reserve_views": 2,
+            "extent_provisional": true,
+            "polygon_vertices": 20
+          },
+          {
+            "id": "plane-02",
+            "role": "inclined_plane_unclassified",
+            "unresolved_role_alternatives": [],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 531,
+            "reserve_points": 158,
+            "fit_cells": 28,
+            "reserve_cells": 12,
+            "reserve_views": 2,
+            "extent_provisional": true,
+            "polygon_vertices": 16
+          },
+          {
+            "id": "plane-03",
+            "role": "wall_candidate",
+            "unresolved_role_alternatives": [
+              "facade",
+              "parapet",
+              "masonry_side",
+              "neighbor_leakage"
+            ],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 357,
+            "reserve_points": 128,
+            "fit_cells": 17,
+            "reserve_cells": 6,
+            "reserve_views": 2,
+            "extent_provisional": true,
+            "polygon_vertices": 16
+          },
+          {
+            "id": "plane-04",
+            "role": "wall_candidate",
+            "unresolved_role_alternatives": [
+              "facade",
+              "parapet",
+              "masonry_side",
+              "neighbor_leakage"
+            ],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 235,
+            "reserve_points": 92,
+            "fit_cells": 14,
+            "reserve_cells": 7,
+            "reserve_views": 2,
+            "extent_provisional": true,
+            "polygon_vertices": 20
+          },
+          {
+            "id": "plane-05",
+            "role": "ground_candidate",
+            "unresolved_role_alternatives": [
+              "terrain",
+              "road_surface",
+              "paving"
+            ],
+            "region": "context",
+            "status": "supported_relative_plane",
+            "fit_points": 473,
+            "reserve_points": 310,
+            "fit_cells": 11,
+            "reserve_cells": 6,
+            "reserve_views": 2,
+            "extent_provisional": true,
+            "polygon_vertices": 17
+          }
+        ],
+        "relations": [
+          {
+            "first": "plane-01",
+            "second": "plane-02",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.7592223995926021,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-01",
+            "second": "plane-03",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": "wall_corner_candidate",
+            "absolute_normal_cosine": 0.18253540464446524,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-01",
+            "second": "plane-04",
+            "status": "parallel_offsets_distinct_or_conflicting",
+            "architectural_inquiry": "test_duplicate_depth_or_parallel_facades",
+            "absolute_normal_cosine": 0.9867528677740852,
+            "overlap_if_parallel": true,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-01",
+            "second": "plane-05",
+            "status": "junction_unresolved",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.17369558187590706,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-02",
+            "second": "plane-03",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.7312499185361485,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-02",
+            "second": "plane-04",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.8546263268957112,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-02",
+            "second": "plane-05",
+            "status": "junction_unresolved",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.3678879815810424,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-03",
+            "second": "plane-04",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.32477049028560456,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-03",
+            "second": "plane-05",
+            "status": "junction_unresolved",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.02249374960218141,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-04",
+            "second": "plane-05",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": "grade_to_wall_junction_candidate",
+            "absolute_normal_cosine": 0.23733352722043113,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          }
+        ],
+        "unknown": [
+          "material",
+          "openings",
+          "supports",
+          "stairs",
+          "hidden_extent",
+          "watertight_structure"
+        ]
+      },
+      "architectural_inquiries": {
+        "murs et angles": {
+          "status": "provisional",
+          "reason": "verified oriented plane support does not name a particular facade",
+          "observed_surface_groups": 5
+        },
+        "terrain": {
+          "status": "provisional",
+          "reason": "separate context planes; road level must not be extrapolated to garden",
+          "observed_surface_groups": 5
+        },
+        "palier et platelage": {
+          "status": "provisional",
+          "reason": "near-horizontal elevated plane alone cannot distinguish deck, landing, another surface",
+          "observed_surface_groups": 5
+        },
+        "marches et parapets": {
+          "status": "provisional",
+          "reason": "do not infer count, orientation or guard dimensions from a convex hull",
+          "observed_surface_groups": 5
+        },
+        "ouvertures et supports": {
+          "status": "provisional",
+          "reason": "occlusion is not a closed wall or proof of a structural support",
+          "observed_surface_groups": 5
+        }
+      },
+      "single_plane_links_to_P3": [
+        {
+          "surface_id": "plane-01",
+          "possible_role": "wall_candidate",
+          "P3_links": [
+            34,
+            36
+          ],
+          "checks": [
+            {
+              "status": "insufficient_cross_view_support",
+              "fit_view": "P4",
+              "challenge_view": "P5",
+              "fit": 8,
+              "reserve": 24,
+              "fit_tiles": 3,
+              "reserve_tiles": 3
+            },
+            {
+              "status": "insufficient_cross_view_support",
+              "fit_view": "P5",
+              "challenge_view": "P4",
+              "fit": 12,
+              "reserve": 26,
+              "fit_tiles": 2,
+              "reserve_tiles": 3
+            }
+          ],
+          "status": "not_safe_to_link",
+          "whole_scene_or_other_surfaces_transferred": false
+        },
+        {
+          "surface_id": "plane-02",
+          "possible_role": "inclined_plane_unclassified",
+          "P3_links": [
+            12,
+            11
+          ],
+          "checks": [
+            {
+              "status": "insufficient_cross_view_support",
+              "fit_view": "P4",
+              "challenge_view": "P5",
+              "fit": 4,
+              "reserve": 6,
+              "fit_tiles": 3,
+              "reserve_tiles": 2
+            },
+            {
+              "status": "insufficient_cross_view_support",
+              "fit_view": "P5",
+              "challenge_view": "P4",
+              "fit": 5,
+              "reserve": 8,
+              "fit_tiles": 1,
+              "reserve_tiles": 2
+            }
+          ],
+          "status": "not_safe_to_link",
+          "whole_scene_or_other_surfaces_transferred": false
+        },
+        {
+          "surface_id": "plane-03",
+          "possible_role": "wall_candidate",
+          "P3_links": [
+            7,
+            2
+          ],
+          "checks": [
+            {
+              "status": "insufficient_cross_view_support",
+              "fit_view": "P4",
+              "challenge_view": "P5",
+              "fit": 2,
+              "reserve": 2,
+              "fit_tiles": 1,
+              "reserve_tiles": 1
+            },
+            {
+              "status": "insufficient_cross_view_support",
+              "fit_view": "P5",
+              "challenge_view": "P4",
+              "fit": 0,
+              "reserve": 5,
+              "fit_tiles": 0,
+              "reserve_tiles": 2
+            }
+          ],
+          "status": "not_safe_to_link",
+          "whole_scene_or_other_surfaces_transferred": false
+        },
+        {
+          "surface_id": "plane-04",
+          "possible_role": "wall_candidate",
+          "P3_links": [
+            12,
+            6
+          ],
+          "checks": [
+            {
+              "status": "insufficient_cross_view_support",
+              "fit_view": "P4",
+              "challenge_view": "P5",
+              "fit": 4,
+              "reserve": 4,
+              "fit_tiles": 2,
+              "reserve_tiles": 2
+            },
+            {
+              "status": "insufficient_cross_view_support",
+              "fit_view": "P5",
+              "challenge_view": "P4",
+              "fit": 2,
+              "reserve": 8,
+              "fit_tiles": 2,
+              "reserve_tiles": 3
+            }
+          ],
+          "status": "not_safe_to_link",
+          "whole_scene_or_other_surfaces_transferred": false
+        }
+      ]
+    },
+    "p345-504-full": {
+      "depth_consistency": [
+        {
+          "view": 3,
+          "positive_and_in_frame": 5471,
+          "two_view_consistent": 1043,
+          "building": 1008,
+          "ground_context": 35,
+          "other_context": 0
+        },
+        {
+          "view": 4,
+          "positive_and_in_frame": 5554,
+          "two_view_consistent": 3838,
+          "building": 2999,
+          "ground_context": 802,
+          "other_context": 37
+        },
+        {
+          "view": 5,
+          "positive_and_in_frame": 5190,
+          "two_view_consistent": 2053,
+          "building": 1913,
+          "ground_context": 133,
+          "other_context": 7
+        }
+      ],
+      "up_proxy_radial_spread_deg": 6.500561714172363,
+      "planes": {
+        "metric_validated": false,
+        "input_points": 6934,
+        "up_hint_scope": "camera-up proxy only; not gravity or an elevation datum",
+        "surfaces": [
+          {
+            "id": "plane-01",
+            "role": "sloped_plane_candidate",
+            "unresolved_role_alternatives": [
+              "roof",
+              "ramp",
+              "occlusion_artifact"
+            ],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 849,
+            "reserve_points": 394,
+            "fit_cells": 38,
+            "reserve_cells": 17,
+            "reserve_views": 3,
+            "extent_provisional": true,
+            "polygon_vertices": 15
+          },
+          {
+            "id": "plane-02",
+            "role": "wall_candidate",
+            "unresolved_role_alternatives": [
+              "facade",
+              "parapet",
+              "masonry_side",
+              "neighbor_leakage"
+            ],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 752,
+            "reserve_points": 211,
+            "fit_cells": 24,
+            "reserve_cells": 15,
+            "reserve_views": 3,
+            "extent_provisional": true,
+            "polygon_vertices": 16
+          },
+          {
+            "id": "plane-03",
+            "role": "inclined_plane_unclassified",
+            "unresolved_role_alternatives": [],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 614,
+            "reserve_points": 192,
+            "fit_cells": 26,
+            "reserve_cells": 11,
+            "reserve_views": 3,
+            "extent_provisional": true,
+            "polygon_vertices": 11
+          },
+          {
+            "id": "plane-04",
+            "role": "wall_candidate",
+            "unresolved_role_alternatives": [
+              "facade",
+              "parapet",
+              "masonry_side",
+              "neighbor_leakage"
+            ],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 443,
+            "reserve_points": 151,
+            "fit_cells": 19,
+            "reserve_cells": 9,
+            "reserve_views": 3,
+            "extent_provisional": true,
+            "polygon_vertices": 17
+          },
+          {
+            "id": "plane-05",
+            "role": "ground_candidate",
+            "unresolved_role_alternatives": [
+              "terrain",
+              "road_surface",
+              "paving"
+            ],
+            "region": "context",
+            "status": "supported_relative_plane",
+            "fit_points": 609,
+            "reserve_points": 335,
+            "fit_cells": 11,
+            "reserve_cells": 6,
+            "reserve_views": 2,
+            "extent_provisional": true,
+            "polygon_vertices": 20
+          }
+        ],
+        "relations": [
+          {
+            "first": "plane-01",
+            "second": "plane-02",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.9055574851917624,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-01",
+            "second": "plane-03",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.7242276325078071,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-01",
+            "second": "plane-04",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.9176555146922651,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-01",
+            "second": "plane-05",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.5518034265534018,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-02",
+            "second": "plane-03",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.5564649191742236,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-02",
+            "second": "plane-04",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.950296331000303,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-02",
+            "second": "plane-05",
+            "status": "junction_unresolved",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.21545578446715197,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-03",
+            "second": "plane-04",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.7807959548096349,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-03",
+            "second": "plane-05",
+            "status": "junction_unresolved",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.23449807561107036,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-04",
+            "second": "plane-05",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": "grade_to_wall_junction_candidate",
+            "absolute_normal_cosine": 0.17852282697910968,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          }
+        ],
+        "unknown": [
+          "material",
+          "openings",
+          "supports",
+          "stairs",
+          "hidden_extent",
+          "watertight_structure"
+        ]
+      },
+      "architectural_inquiries": {
+        "murs et angles": {
+          "status": "provisional",
+          "reason": "verified oriented plane support does not name a particular facade",
+          "observed_surface_groups": 5
+        },
+        "terrain": {
+          "status": "provisional",
+          "reason": "separate context planes; road level must not be extrapolated to garden",
+          "observed_surface_groups": 5
+        },
+        "palier et platelage": {
+          "status": "provisional",
+          "reason": "near-horizontal elevated plane alone cannot distinguish deck, landing, another surface",
+          "observed_surface_groups": 5
+        },
+        "marches et parapets": {
+          "status": "provisional",
+          "reason": "do not infer count, orientation or guard dimensions from a convex hull",
+          "observed_surface_groups": 5
+        },
+        "ouvertures et supports": {
+          "status": "provisional",
+          "reason": "occlusion is not a closed wall or proof of a structural support",
+          "observed_surface_groups": 5
+        }
+      },
+      "single_plane_links_to_P3": []
+    },
+    "p345-504-automatic": {
+      "depth_consistency": [
+        {
+          "view": 3,
+          "positive_and_in_frame": 5471,
+          "two_view_consistent": 985,
+          "building": 958,
+          "ground_context": 27,
+          "other_context": 0
+        },
+        {
+          "view": 4,
+          "positive_and_in_frame": 5844,
+          "two_view_consistent": 4173,
+          "building": 3520,
+          "ground_context": 615,
+          "other_context": 38
+        },
+        {
+          "view": 5,
+          "positive_and_in_frame": 5917,
+          "two_view_consistent": 2318,
+          "building": 2202,
+          "ground_context": 110,
+          "other_context": 6
+        }
+      ],
+      "up_proxy_radial_spread_deg": 6.540439128875732,
+      "planes": {
+        "metric_validated": false,
+        "input_points": 7476,
+        "up_hint_scope": "camera-up proxy only; not gravity or an elevation datum",
+        "surfaces": [
+          {
+            "id": "plane-01",
+            "role": "wall_candidate",
+            "unresolved_role_alternatives": [
+              "facade",
+              "parapet",
+              "masonry_side",
+              "neighbor_leakage"
+            ],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 1085,
+            "reserve_points": 374,
+            "fit_cells": 29,
+            "reserve_cells": 16,
+            "reserve_views": 3,
+            "extent_provisional": true,
+            "polygon_vertices": 14
+          },
+          {
+            "id": "plane-02",
+            "role": "wall_candidate",
+            "unresolved_role_alternatives": [
+              "facade",
+              "parapet",
+              "masonry_side",
+              "neighbor_leakage"
+            ],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 785,
+            "reserve_points": 253,
+            "fit_cells": 20,
+            "reserve_cells": 13,
+            "reserve_views": 3,
+            "extent_provisional": true,
+            "polygon_vertices": 16
+          },
+          {
+            "id": "plane-03",
+            "role": "inclined_plane_unclassified",
+            "unresolved_role_alternatives": [],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 670,
+            "reserve_points": 311,
+            "fit_cells": 33,
+            "reserve_cells": 13,
+            "reserve_views": 3,
+            "extent_provisional": true,
+            "polygon_vertices": 17
+          },
+          {
+            "id": "plane-04",
+            "role": "sloped_plane_candidate",
+            "unresolved_role_alternatives": [
+              "roof",
+              "ramp",
+              "occlusion_artifact"
+            ],
+            "region": "subject",
+            "status": "supported_relative_plane",
+            "fit_points": 423,
+            "reserve_points": 141,
+            "fit_cells": 22,
+            "reserve_cells": 7,
+            "reserve_views": 3,
+            "extent_provisional": true,
+            "polygon_vertices": 10
+          },
+          {
+            "id": "plane-05",
+            "role": "ground_candidate",
+            "unresolved_role_alternatives": [
+              "terrain",
+              "road_surface",
+              "paving"
+            ],
+            "region": "context",
+            "status": "supported_relative_plane",
+            "fit_points": 497,
+            "reserve_points": 240,
+            "fit_cells": 11,
+            "reserve_cells": 6,
+            "reserve_views": 2,
+            "extent_provisional": true,
+            "polygon_vertices": 16
+          }
+        ],
+        "relations": [
+          {
+            "first": "plane-01",
+            "second": "plane-02",
+            "status": "junction_unresolved",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.9746742049869225,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-01",
+            "second": "plane-03",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.9551049258918322,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-01",
+            "second": "plane-04",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.6818511225493638,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-01",
+            "second": "plane-05",
+            "status": "junction_unresolved",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.27637215311782937,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-02",
+            "second": "plane-03",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.9105270970355758,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-02",
+            "second": "plane-04",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.8008661955832697,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-02",
+            "second": "plane-05",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": "grade_to_wall_junction_candidate",
+            "absolute_normal_cosine": 0.15873614746461678,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-03",
+            "second": "plane-04",
+            "status": "junction_unresolved",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.7097260785031595,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-03",
+            "second": "plane-05",
+            "status": "possible_boundary_junction",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.5413281089469766,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          },
+          {
+            "first": "plane-04",
+            "second": "plane-05",
+            "status": "junction_unresolved",
+            "architectural_inquiry": null,
+            "absolute_normal_cosine": 0.2202983717629625,
+            "overlap_if_parallel": null,
+            "geometry_only": true
+          }
+        ],
+        "unknown": [
+          "material",
+          "openings",
+          "supports",
+          "stairs",
+          "hidden_extent",
+          "watertight_structure"
+        ]
+      },
+      "architectural_inquiries": {
+        "murs et angles": {
+          "status": "provisional",
+          "reason": "verified oriented plane support does not name a particular facade",
+          "observed_surface_groups": 5
+        },
+        "terrain": {
+          "status": "provisional",
+          "reason": "separate context planes; road level must not be extrapolated to garden",
+          "observed_surface_groups": 5
+        },
+        "palier et platelage": {
+          "status": "provisional",
+          "reason": "near-horizontal elevated plane alone cannot distinguish deck, landing, another surface",
+          "observed_surface_groups": 5
+        },
+        "marches et parapets": {
+          "status": "provisional",
+          "reason": "do not infer count, orientation or guard dimensions from a convex hull",
+          "observed_surface_groups": 5
+        },
+        "ouvertures et supports": {
+          "status": "provisional",
+          "reason": "occlusion is not a closed wall or proof of a structural support",
+          "observed_surface_groups": 5
+        }
+      },
+      "single_plane_links_to_P3": []
+    }
+  },
+  "pairwise_joins": {
+    "p45-504-full / p345-504-full": {
+      "status": "join_provisional",
+      "metric_validated": false,
+      "decisions": [
+        {
+          "status": "fit",
+          "fit_count": 512,
+          "fit_inliers": 469,
+          "fit_span": 0.5249143328674556,
+          "fit_third_axis_fraction": 0.2843200553277686,
+          "fitting_view": "P4",
+          "held_views": [
+            {
+              "photo": "P5",
+              "samples": 502,
+              "span_relative_to_fit": 1.130371839183834,
+              "median_fraction": 0.02815532928442366,
+              "p90_fraction": 0.04657374956901275,
+              "passes": true
+            }
+          ],
+          "passes": true
+        },
+        {
+          "status": "fit",
+          "fit_count": 502,
+          "fit_inliers": 472,
+          "fit_span": 0.593348379857341,
+          "fit_third_axis_fraction": 0.3138531736869166,
+          "fitting_view": "P5",
+          "held_views": [
+            {
+              "photo": "P4",
+              "samples": 512,
+              "span_relative_to_fit": 0.8846646433814498,
+              "median_fraction": 0.0166622279205718,
+              "p90_fraction": 0.04459041595279691,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      ],
+      "shared_building_samples": {
+        "P4": 512,
+        "P5": 502
+      },
+      "photo_views_supported_for_join": [
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "independent_third_view_feature_checks": {
+        "P3-P4": {
+          "matches": 165,
+          "retained": 165,
+          "within_1pct": 22,
+          "median_relative_native_error": 2.2924829537275335
+        },
+        "P3-P5": {
+          "matches": 105,
+          "retained": 105,
+          "within_1pct": 16,
+          "median_relative_native_error": 1.589915424891144
+        },
+        "P4-P5": {
+          "matches": 307,
+          "retained": 307,
+          "within_1pct": 153,
+          "median_relative_native_error": 1.0004841761056833
+        }
+      },
+      "architecture_scene_promoted": false,
+      "assembly": {
+        "patches": 6,
+        "canonical_scene_replaced": false,
+        "status": "keep_as_challenged_variant",
+        "maximum_median_regression_percentage_points": 0.13374078029172232,
+        "aggregate_ray_coverage_gain": 0,
+        "decisions": [
+          {
+            "source": "p45-504-full:plane-01",
+            "role": "wall_candidate",
+            "decision": "parallel_overlap_keep_as_alternative",
+            "projected_overlap": 0.9869354364793599,
+            "normal_gap_fraction": 0.032228631874953555,
+            "primary": "p345-504-full:plane-02"
+          },
+          {
+            "source": "p45-504-full:plane-02",
+            "role": "inclined_plane_unclassified",
+            "decision": "same_support_keep_primary",
+            "projected_overlap": 0.8631374260355757,
+            "normal_gap_fraction": 0.014302717992609335,
+            "primary": "p345-504-full:plane-03"
+          },
+          {
+            "source": "p45-504-full:plane-03",
+            "role": "wall_candidate",
+            "decision": "keep_as_bounded_complement",
+            "sampled_boundary_gap_fraction": 0.0068393499463827254
+          },
+          {
+            "source": "p45-504-full:plane-04",
+            "role": "wall_candidate",
+            "decision": "same_support_keep_primary",
+            "projected_overlap": 0.985445131868977,
+            "normal_gap_fraction": 0.007699993303899001,
+            "primary": "p345-504-full:plane-04"
+          },
+          {
+            "source": "p45-504-full:plane-05",
+            "role": "ground_candidate",
+            "decision": "same_support_keep_primary",
+            "projected_overlap": 0.9606112868236533,
+            "normal_gap_fraction": 0.0038347397159885516,
+            "primary": "p345-504-full:plane-05"
+          }
+        ],
+        "matched_frontage_checks": {
+          "P3-P4": [
+            {
+              "target": "P4",
+              "tested": 165,
+              "primary_covered": 109,
+              "hybrid_covered": 109,
+              "compared": 109,
+              "primary_median_percent_native_long_edge": 4.240826134390413,
+              "hybrid_median_percent_native_long_edge": 4.374566914682135
+            },
+            {
+              "target": "P3",
+              "tested": 165,
+              "primary_covered": 98,
+              "hybrid_covered": 98,
+              "compared": 98,
+              "primary_median_percent_native_long_edge": 3.5785224081901847,
+              "hybrid_median_percent_native_long_edge": 3.5785224081901847
+            }
+          ],
+          "P3-P5": [
+            {
+              "target": "P5",
+              "tested": 105,
+              "primary_covered": 91,
+              "hybrid_covered": 91,
+              "compared": 91,
+              "primary_median_percent_native_long_edge": 3.357082347559261,
+              "hybrid_median_percent_native_long_edge": 3.443282321156129
+            },
+            {
+              "target": "P3",
+              "tested": 105,
+              "primary_covered": 92,
+              "hybrid_covered": 92,
+              "compared": 92,
+              "primary_median_percent_native_long_edge": 4.010121399132376,
+              "hybrid_median_percent_native_long_edge": 4.010121399132376
+            }
+          ],
+          "P4-P5": [
+            {
+              "target": "P5",
+              "tested": 307,
+              "primary_covered": 228,
+              "hybrid_covered": 228,
+              "compared": 228,
+              "primary_median_percent_native_long_edge": 0.9569555310681617,
+              "hybrid_median_percent_native_long_edge": 0.9569555310681617
+            },
+            {
+              "target": "P4",
+              "tested": 307,
+              "primary_covered": 212,
+              "hybrid_covered": 212,
+              "compared": 212,
+              "primary_median_percent_native_long_edge": 1.753105367844241,
+              "hybrid_median_percent_native_long_edge": 1.7577402143550112
+            }
+          ]
+        }
+      }
+    },
+    "p45-504-full / p345-504-automatic": {
+      "status": "keep_models_separate",
+      "metric_validated": false,
+      "decisions": [
+        {
+          "status": "fit",
+          "fit_count": 512,
+          "fit_inliers": 435,
+          "fit_span": 0.5126845637410656,
+          "fit_third_axis_fraction": 0.2804446320813518,
+          "fitting_view": "P4",
+          "held_views": [
+            {
+              "photo": "P5",
+              "samples": 502,
+              "span_relative_to_fit": 1.0851337719194534,
+              "median_fraction": 0.0386069663189824,
+              "p90_fraction": 0.07271068290245868,
+              "passes": true
+            }
+          ],
+          "passes": true
+        },
+        {
+          "status": "fit",
+          "fit_count": 502,
+          "fit_inliers": 432,
+          "fit_span": 0.5563313344572219,
+          "fit_third_axis_fraction": 0.260323204611178,
+          "fitting_view": "P5",
+          "held_views": [
+            {
+              "photo": "P4",
+              "samples": 512,
+              "span_relative_to_fit": 0.9215453669192663,
+              "median_fraction": 0.037272263585162425,
+              "p90_fraction": 0.08915917448868323,
+              "passes": false
+            }
+          ],
+          "passes": false
+        }
+      ],
+      "shared_building_samples": {
+        "P4": 512,
+        "P5": 502
+      },
+      "photo_views_supported_for_join": [
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "independent_third_view_feature_checks": {
+        "P3-P4": {
+          "matches": 165,
+          "retained": 165,
+          "within_1pct": 13,
+          "median_relative_native_error": 2.4880559043907833
+        },
+        "P3-P5": {
+          "matches": 105,
+          "retained": 105,
+          "within_1pct": 22,
+          "median_relative_native_error": 1.3240531408778808
+        },
+        "P4-P5": {
+          "matches": 307,
+          "retained": 304,
+          "within_1pct": 222,
+          "median_relative_native_error": 0.8061487272967183
+        }
+      },
+      "architecture_scene_promoted": false
+    },
+    "p345-504-full / p345-504-automatic": {
+      "status": "keep_models_separate",
+      "metric_validated": false,
+      "decisions": [
+        {
+          "status": "fit",
+          "fit_count": 638,
+          "fit_inliers": 628,
+          "fit_span": 1.0800550457232674,
+          "fit_third_axis_fraction": 0.30132416124638856,
+          "fitting_view": "P3",
+          "held_views": [
+            {
+              "photo": "P4",
+              "samples": 512,
+              "span_relative_to_fit": 0.4746837355847381,
+              "median_fraction": 0.015037320487178292,
+              "p90_fraction": 0.02126978135327176,
+              "passes": true
+            },
+            {
+              "photo": "P5",
+              "samples": 502,
+              "span_relative_to_fit": 0.5150953524638833,
+              "median_fraction": 0.02286657461781436,
+              "p90_fraction": 0.029797860333565414,
+              "passes": true
+            }
+          ],
+          "passes": true
+        },
+        {
+          "status": "fit",
+          "fit_count": 512,
+          "fit_inliers": 479,
+          "fit_span": 0.5126845637410656,
+          "fit_third_axis_fraction": 0.2579546040439669,
+          "fitting_view": "P4",
+          "held_views": [
+            {
+              "photo": "P3",
+              "samples": 638,
+              "span_relative_to_fit": 2.106665817753693,
+              "median_fraction": 0.01954424369377619,
+              "p90_fraction": 0.06607693892163394,
+              "passes": true
+            },
+            {
+              "photo": "P5",
+              "samples": 502,
+              "span_relative_to_fit": 1.0851337719194534,
+              "median_fraction": 0.020872479182683028,
+              "p90_fraction": 0.041421557317699566,
+              "passes": true
+            }
+          ],
+          "passes": true
+        },
+        {
+          "status": "fit",
+          "fit_count": 502,
+          "fit_inliers": 481,
+          "fit_span": 0.5563313344572219,
+          "fit_third_axis_fraction": 0.2720012537781786,
+          "fitting_view": "P5",
+          "held_views": [
+            {
+              "photo": "P3",
+              "samples": 638,
+              "span_relative_to_fit": 1.9413881239981032,
+              "median_fraction": 0.04199304113192105,
+              "p90_fraction": 0.07254284843390552,
+              "passes": false
+            },
+            {
+              "photo": "P4",
+              "samples": 512,
+              "span_relative_to_fit": 0.9215453669192663,
+              "median_fraction": 0.02057723983018913,
+              "p90_fraction": 0.049340580409819715,
+              "passes": true
+            }
+          ],
+          "passes": false
+        }
+      ],
+      "shared_building_samples": {
+        "P3": 638,
+        "P4": 512,
+        "P5": 502
+      },
+      "photo_views_supported_for_join": [
+        "P3",
+        "P4",
+        "P5"
+      ],
+      "independent_third_view_feature_checks": {
+        "P3-P4": {
+          "matches": 165,
+          "retained": 165,
+          "within_1pct": 13,
+          "median_relative_native_error": 2.4880559043907833
+        },
+        "P3-P5": {
+          "matches": 105,
+          "retained": 105,
+          "within_1pct": 22,
+          "median_relative_native_error": 1.3240531408778808
+        },
+        "P4-P5": {
+          "matches": 307,
+          "retained": 304,
+          "within_1pct": 222,
+          "median_relative_native_error": 0.8061487272967183
+        }
+      },
+      "architecture_scene_promoted": false
+    }
+  }
+}
