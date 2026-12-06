@@ -178,6 +178,11 @@ def decompose(parts, relations, *, previous=None, beam_width=24, max_variants=4,
                 low,high = votes.get(e.source,(0,0))
                 votes[e.source] = (min(low,vote),max(high,vote))
             scores[role] = (0 if role == "unknown" else .25) + sum(sum(v) for v in votes.values())
+        non_unknown=[r for r in scores if r!="unknown"]
+        if len(non_unknown)>1 and all(scores[r]<=.25 for r in non_unknown):
+            # A dark rectangle (or a label repeatedly proposed without a
+            # discriminating clue) does not turn alphabetically into a door.
+            scores["unknown"]=.26
         local[p.id] = scores
     neighbors = {key: [] for key in by_id}
     signatures = set()

@@ -1,0 +1,254 @@
+{
+  "scope": "aggregate audit; no photo, camera, coordinates or per-part identifiers",
+  "model_can_commit_geometry": false,
+  "owner_dimensions_used": 0,
+  "lego_changed": false,
+  "views": [
+    {
+      "view": "P1",
+      "cue_summary": {
+        "segments": 160,
+        "directions": [
+          {
+            "axis": "across_image",
+            "status": "candidate_perspective_not_camera_calibration",
+            "fit": 37,
+            "hold": 30,
+            "parallel_hold_support": 14,
+            "parallel_hold_median_deg": 4.296775312514314,
+            "hold_supported": 17,
+            "hold_median_angle_deg": 2.9004824785189243,
+            "finite_beats_parallel": true
+          },
+          {
+            "axis": "uprights_image",
+            "status": "candidate_perspective_not_camera_calibration",
+            "fit": 29,
+            "hold": 31,
+            "parallel_hold_support": 29,
+            "parallel_hold_median_deg": 1.538569551638352,
+            "hold_supported": 30,
+            "hold_median_angle_deg": 0.2861804128930844,
+            "finite_beats_parallel": false
+          }
+        ],
+        "scope": "Image directions only; may mix planes/buildings. No camera pose or measured angles."
+      },
+      "proposals_by_role": {
+        "window": 4
+      },
+      "proposed_regions_not_verified_buildings": 1,
+      "upper_split_alternative_kept": false,
+      "detector_used": false,
+      "local_depth_cues": 4,
+      "luminance_only_edge_fraction_median": 0.8172597792975449,
+      "repeated_axis_part_count": 3,
+      "material_proposals_not_certifications": {}
+    },
+    {
+      "view": "P2",
+      "cue_summary": {
+        "segments": 149,
+        "directions": [
+          {
+            "axis": "across_image",
+            "status": "candidate_perspective_not_camera_calibration",
+            "fit": 14,
+            "hold": 30,
+            "parallel_hold_support": 10,
+            "parallel_hold_median_deg": 7.227609810447374,
+            "hold_supported": 12,
+            "hold_median_angle_deg": 6.72121731761529,
+            "finite_beats_parallel": true
+          },
+          {
+            "axis": "uprights_image",
+            "status": "candidate_perspective_not_camera_calibration",
+            "fit": 42,
+            "hold": 41,
+            "parallel_hold_support": 29,
+            "parallel_hold_median_deg": 2.7300314313090825,
+            "hold_supported": 38,
+            "hold_median_angle_deg": 1.3837230371788451,
+            "finite_beats_parallel": true
+          }
+        ],
+        "scope": "Image directions only; may mix planes/buildings. No camera pose or measured angles."
+      },
+      "proposals_by_role": {},
+      "proposed_regions_not_verified_buildings": 1,
+      "upper_split_alternative_kept": false,
+      "detector_used": false,
+      "local_depth_cues": 0,
+      "luminance_only_edge_fraction_median": null,
+      "repeated_axis_part_count": 0,
+      "material_proposals_not_certifications": {}
+    },
+    {
+      "view": "P3",
+      "cue_summary": {
+        "segments": 160,
+        "directions": [
+          {
+            "axis": "across_image",
+            "status": "candidate_perspective_not_camera_calibration",
+            "fit": 35,
+            "hold": 41,
+            "parallel_hold_support": 16,
+            "parallel_hold_median_deg": 5.71576282090349,
+            "hold_supported": 20,
+            "hold_median_angle_deg": 4.118174079933247,
+            "finite_beats_parallel": true
+          },
+          {
+            "axis": "uprights_image",
+            "status": "candidate_perspective_not_camera_calibration",
+            "fit": 24,
+            "hold": 49,
+            "parallel_hold_support": 22,
+            "parallel_hold_median_deg": 4.297811230162196,
+            "hold_supported": 45,
+            "hold_median_angle_deg": 0.8272168662231624,
+            "finite_beats_parallel": true
+          }
+        ],
+        "scope": "Image directions only; may mix planes/buildings. No camera pose or measured angles."
+      },
+      "proposals_by_role": {
+        "window": 2
+      },
+      "proposed_regions_not_verified_buildings": 1,
+      "upper_split_alternative_kept": true,
+      "detector_used": false,
+      "local_depth_cues": 2,
+      "luminance_only_edge_fraction_median": 0.7938731427265641,
+      "repeated_axis_part_count": 0,
+      "material_proposals_not_certifications": {}
+    },
+    {
+      "view": "P4",
+      "cue_summary": {
+        "segments": 151,
+        "directions": [
+          {
+            "axis": "across_image",
+            "status": "unresolved",
+            "fit": 23,
+            "hold": 20,
+            "parallel_hold_support": 3,
+            "parallel_hold_median_deg": 10.332492154793258
+          },
+          {
+            "axis": "uprights_image",
+            "status": "candidate_perspective_not_camera_calibration",
+            "fit": 49,
+            "hold": 42,
+            "parallel_hold_support": 28,
+            "parallel_hold_median_deg": 2.5563765062500994,
+            "hold_supported": 28,
+            "hold_median_angle_deg": 1.589288541328023,
+            "finite_beats_parallel": false
+          }
+        ],
+        "scope": "Image directions only; may mix planes/buildings. No camera pose or measured angles."
+      },
+      "proposals_by_role": {
+        "window": 2
+      },
+      "proposed_regions_not_verified_buildings": 1,
+      "upper_split_alternative_kept": false,
+      "detector_used": false,
+      "local_depth_cues": 2,
+      "luminance_only_edge_fraction_median": 0.8535402732537605,
+      "repeated_axis_part_count": 0,
+      "material_proposals_not_certifications": {}
+    },
+    {
+      "view": "P5",
+      "cue_summary": {
+        "segments": 138,
+        "directions": [
+          {
+            "axis": "across_image",
+            "status": "parallel_image_direction",
+            "fit": 18,
+            "hold": 25,
+            "parallel_hold_support": 4,
+            "parallel_hold_median_deg": 20.35582320964471,
+            "hold_supported": 4
+          },
+          {
+            "axis": "uprights_image",
+            "status": "candidate_perspective_not_camera_calibration",
+            "fit": 38,
+            "hold": 37,
+            "parallel_hold_support": 24,
+            "parallel_hold_median_deg": 2.05343622453964,
+            "hold_supported": 28,
+            "hold_median_angle_deg": 1.331991536283757,
+            "finite_beats_parallel": true
+          }
+        ],
+        "scope": "Image directions only; may mix planes/buildings. No camera pose or measured angles."
+      },
+      "proposals_by_role": {},
+      "proposed_regions_not_verified_buildings": 1,
+      "upper_split_alternative_kept": false,
+      "detector_used": false,
+      "local_depth_cues": 0,
+      "luminance_only_edge_fraction_median": null,
+      "repeated_axis_part_count": 0,
+      "material_proposals_not_certifications": {}
+    }
+  ],
+  "network": {
+    "parts": 10,
+    "relations": {
+      "separate_building": 1,
+      "possible_identity": 1
+    },
+    "candidate_assignments": 4,
+    "roles_preferred_not_confirmed": {
+      "unknown": 8,
+      "wall": 2
+    },
+    "relations_unresolved": 2,
+    "questions_reopened": 8
+  },
+  "visual_comparison": {
+    "stages": [
+      "identify candidate facade parts",
+      "test relief with the previous envelope protected",
+      "test competing roof and longitudinal envelopes",
+      "inspect independent nuisance controls and annex"
+    ],
+    "scope": "frozen approximate cameras; P3 not held out of the length hypothesis",
+    "results": {
+      "relief": {
+        "status": "visible_candidate_only",
+        "reasons": [],
+        "worst_P3_contour_loss_fraction": 0,
+        "canonical_replacement_authorized": false
+      },
+      "rake": {
+        "status": "retain_as_unconfirmed_alternative",
+        "reasons": [
+          "no better independent photographic support for ridge position"
+        ],
+        "worst_P3_contour_loss_fraction": 0,
+        "canonical_replacement_authorized": false
+      },
+      "length": {
+        "status": "rejected_keep_for_audit",
+        "reasons": [
+          "garden contour noticeably regresses",
+          "annex geometry changes without independent support",
+          "existing opening geometry changes"
+        ],
+        "worst_P3_contour_loss_fraction": 0.04844732892738468,
+        "canonical_replacement_authorized": false
+      }
+    },
+    "metric_geometry_or_structure_validated": false
+  }
+}

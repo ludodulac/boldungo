@@ -1,0 +1,43 @@
+{
+  "owner_measurements_used": 0,
+  "geometry_or_object_identity_validated": false,
+  "views": [
+    {
+      "view": 1,
+      "scope": "2D layout, not counts/roles outside the supplied visible host",
+      "tested_preprocessings": 3,
+      "supported_preprocessings": 3,
+      "status": "repeat_proposal_consistent",
+      "max_center_drift_fraction": 0.011696390706348493,
+      "proposed_count": 4,
+      "distinct_near_reviewed_apertures": 4,
+      "used_reviewed_host_quad_only": true,
+      "used_review_openings_to_fit": false,
+      "median_nearest_center_distance_fraction": 0.004226013455698487
+    },
+    {
+      "view": 2,
+      "scope": "2D layout, not counts/roles outside the supplied visible host",
+      "tested_preprocessings": 3,
+      "supported_preprocessings": 0,
+      "status": "no_repeat_group_or_sensitive",
+      "proposed_count": 0,
+      "distinct_near_reviewed_apertures": 0,
+      "used_reviewed_host_quad_only": true,
+      "used_review_openings_to_fit": false,
+      "median_nearest_center_distance_fraction": null
+    },
+    {
+      "view": 3,
+      "scope": "2D layout, not counts/roles outside the supplied visible host",
+      "tested_preprocessings": 3,
+      "supported_preprocessings": 0,
+      "status": "no_repeat_group_or_sensitive",
+      "proposed_count": 0,
+      "distinct_near_reviewed_apertures": 0,
+      "used_reviewed_host_quad_only": true,
+      "used_review_openings_to_fit": false,
+      "median_nearest_center_distance_fraction": null
+    }
+  ]
+}

@@ -66,3 +66,12 @@ def test_catalogue_context_is_opt_in_and_does_not_rank_or_scale():
                for prior in windows["optional_catalogue_ranges"])
     assert base["candidates"] == optional["candidates"]
     assert not optional["parts"]["opening"]["interpretive_priors"]["door"]["optional_catalogue_ranges"]
+
+
+def test_unresolved_dark_rectangle_does_not_turn_into_door_by_sort_order():
+    p=Part("region","P1",("window","door"),(
+        Evidence("dark","P1","dark image rectangle","observed","shape"),
+    ))
+    result=decompose((p,),[])
+    assert result["parts"]["region"]["preferred_role"]=="unknown"
+    assert {"door","window"} <= set(result["parts"]["region"]["alternatives"])
