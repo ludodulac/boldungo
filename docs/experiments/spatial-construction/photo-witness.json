@@ -1,0 +1,238 @@
+{
+  "resolutions": {
+    "900": {
+      "status": "local_overlap_only",
+      "context_fit_matches": 26,
+      "context_model_inliers": 18,
+      "heldout_regions": {
+        "upper_parapet_wall": {
+          "endpoints_in_both_regions": 5,
+          "matches_at_most_1_8_px_from_context_epipolar": 0,
+          "one_sided_matches": 9
+        },
+        "lower_run": {
+          "endpoints_in_both_regions": 0,
+          "matches_at_most_1_8_px_from_context_epipolar": 0,
+          "one_sided_matches": 5
+        },
+        "under_landing": {
+          "endpoints_in_both_regions": 0,
+          "matches_at_most_1_8_px_from_context_epipolar": 0,
+          "one_sided_matches": 1
+        },
+        "timber_edge": {
+          "endpoints_in_both_regions": 1,
+          "matches_at_most_1_8_px_from_context_epipolar": 1,
+          "one_sided_matches": 1
+        },
+        "low_ground": {
+          "endpoints_in_both_regions": 0,
+          "matches_at_most_1_8_px_from_context_epipolar": 0,
+          "one_sided_matches": 2
+        }
+      },
+      "note": "Disjoint matches, same two images. Epipolar support cannot prove a common semantic object or 3D contour."
+    },
+    "1440": {
+      "status": "local_overlap_only",
+      "context_fit_matches": 27,
+      "context_model_inliers": 19,
+      "heldout_regions": {
+        "upper_parapet_wall": {
+          "endpoints_in_both_regions": 10,
+          "matches_at_most_1_8_px_from_context_epipolar": 6,
+          "one_sided_matches": 9
+        },
+        "lower_run": {
+          "endpoints_in_both_regions": 0,
+          "matches_at_most_1_8_px_from_context_epipolar": 0,
+          "one_sided_matches": 9
+        },
+        "under_landing": {
+          "endpoints_in_both_regions": 0,
+          "matches_at_most_1_8_px_from_context_epipolar": 0,
+          "one_sided_matches": 0
+        },
+        "timber_edge": {
+          "endpoints_in_both_regions": 1,
+          "matches_at_most_1_8_px_from_context_epipolar": 1,
+          "one_sided_matches": 5
+        },
+        "low_ground": {
+          "endpoints_in_both_regions": 1,
+          "matches_at_most_1_8_px_from_context_epipolar": 0,
+          "one_sided_matches": 4
+        }
+      },
+      "note": "Disjoint matches, same two images. Epipolar support cannot prove a common semantic object or 3D contour."
+    }
+  },
+  "local_segmentation_and_inverse_depth": {
+    "P4": {
+      "upper_parapet_wall": {
+        "relative_depth_interquartile_width_over_image": 0.1085228407004073,
+        "most_common_semantic_labels_with_share": [
+          [
+            1,
+            0.9755839685271699
+          ],
+          [
+            72,
+            0.013736578968936972
+          ],
+          [
+            2,
+            0.010679452503893124
+          ]
+        ],
+        "semantic_label_set": "ADE20K IDs, local coarse mask, not the role of this region"
+      },
+      "lower_run": {
+        "relative_depth_interquartile_width_over_image": 0.34946880517849455,
+        "most_common_semantic_labels_with_share": [
+          [
+            1,
+            0.4975820516886
+          ],
+          [
+            0,
+            0.37252259394323767
+          ],
+          [
+            13,
+            0.12989535436816235
+          ]
+        ],
+        "semantic_label_set": "ADE20K IDs, local coarse mask, not the role of this region"
+      },
+      "under_landing": {
+        "relative_depth_interquartile_width_over_image": 0.23822200899231025,
+        "most_common_semantic_labels_with_share": [
+          [
+            1,
+            0.9351909184726522
+          ],
+          [
+            0,
+            0.056260749914000686
+          ],
+          [
+            13,
+            0.007034743722050224
+          ]
+        ],
+        "semantic_label_set": "ADE20K IDs, local coarse mask, not the role of this region"
+      },
+      "timber_edge": {
+        "relative_depth_interquartile_width_over_image": 0.2954592097000514,
+        "most_common_semantic_labels_with_share": [
+          [
+            1,
+            0.9027430729079905
+          ],
+          [
+            2,
+            0.09725692709200955
+          ]
+        ],
+        "semantic_label_set": "ADE20K IDs, local coarse mask, not the role of this region"
+      },
+      "low_ground": {
+        "relative_depth_interquartile_width_over_image": 0.5136650100781256,
+        "most_common_semantic_labels_with_share": [
+          [
+            13,
+            0.9474434546980375
+          ],
+          [
+            138,
+            0.033457023548325124
+          ],
+          [
+            0,
+            0.016440350646593126
+          ]
+        ],
+        "semantic_label_set": "ADE20K IDs, local coarse mask, not the role of this region"
+      }
+    },
+    "P5": {
+      "upper_parapet_wall": {
+        "relative_depth_interquartile_width_over_image": 0.08200848582746009,
+        "most_common_semantic_labels_with_share": [
+          [
+            1,
+            0.9777802270472832
+          ],
+          [
+            17,
+            0.012685991403064036
+          ],
+          [
+            2,
+            0.009533781549652816
+          ]
+        ],
+        "semantic_label_set": "ADE20K IDs, local coarse mask, not the role of this region"
+      },
+      "lower_run": {
+        "relative_depth_interquartile_width_over_image": 0.1427856773493993,
+        "most_common_semantic_labels_with_share": [
+          [
+            1,
+            0.5050068434287169
+          ],
+          [
+            0,
+            0.20791927937104115
+          ],
+          [
+            13,
+            0.17872489416557916
+          ]
+        ],
+        "semantic_label_set": "ADE20K IDs, local coarse mask, not the role of this region"
+      },
+      "under_landing": {
+        "relative_depth_interquartile_width_over_image": 0.42885496184470234,
+        "most_common_semantic_labels_with_share": [
+          [
+            1,
+            0.9989285102005829
+          ],
+          [
+            13,
+            0.0010714897994171095
+          ]
+        ],
+        "semantic_label_set": "ADE20K IDs, local coarse mask, not the role of this region"
+      },
+      "timber_edge": {
+        "relative_depth_interquartile_width_over_image": 0.20063967765522212,
+        "most_common_semantic_labels_with_share": [
+          [
+            1,
+            0.9492600422832981
+          ],
+          [
+            2,
+            0.0507399577167019
+          ]
+        ],
+        "semantic_label_set": "ADE20K IDs, local coarse mask, not the role of this region"
+      },
+      "low_ground": {
+        "relative_depth_interquartile_width_over_image": 0.3376703219744537,
+        "most_common_semantic_labels_with_share": [
+          [
+            13,
+            1.0
+          ]
+        ],
+        "semantic_label_set": "ADE20K IDs, local coarse mask, not the role of this region"
+      }
+    }
+  },
+  "uncalibrated": true,
+  "owner_dimensions_used": 0
+}

@@ -1,0 +1,26 @@
+{
+  "dataset": "openMVG Sceaux",
+  "cues": {
+    "100_7104.JPG": {
+      "image_sha256": "3b18d6112bb68aa15e1e20d3be234ea4fa88ecf349f42d89bd7830d75ebe4fc6",
+      "partition": "fit",
+      "apparent_top_to_bottom_width": 0.4713430747700104,
+      "raster_crops_long_horizontal_edge_groups": 13,
+      "interpretation": "Tread/head joints are not counted as steps; shadows and rails may contribute."
+    },
+    "100_7105.JPG": {
+      "image_sha256": "e67d29ccf210fab3227fec99e5a32862d3266f81bf4694eeb30cbe984a0b309f",
+      "partition": "reserve_photo",
+      "apparent_top_to_bottom_width": 0.42274414426403706,
+      "raster_crops_long_horizontal_edge_groups": 12,
+      "interpretation": "Tread/head joints are not counted as steps; shadows and rails may contribute."
+    }
+  },
+  "proposal": {
+    "family": "straight",
+    "state": "unknown",
+    "walkway_scope": "A central straight path at symbolic scale; full width and step count are not inferred.",
+    "footprint": "Two photos favor examining splay rather than committing to a rectangular outline; perspective contributes.",
+    "owner_measurements_used": 0
+  }
+}

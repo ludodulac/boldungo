@@ -1,0 +1,82 @@
+{
+  "P1": {
+    "evaluated_segments": 162,
+    "cue_counts": {
+      "curb": 4,
+      "plinth": 1
+    },
+    "tilt_deg_range": {
+      "curb": [
+        2.0589837379053417,
+        32.85899004930221
+      ],
+      "plinth": [
+        3.9685360179600058,
+        3.9685360179600058
+      ]
+    },
+    "ground_grade_certified": false
+  },
+  "P2": {
+    "evaluated_segments": 149,
+    "cue_counts": {
+      "curb": 2,
+      "plinth": 2
+    },
+    "tilt_deg_range": {
+      "curb": [
+        23.531720214337312,
+        32.32811480059333
+      ],
+      "plinth": [
+        2.72211111957906,
+        7.080153539247034
+      ]
+    },
+    "ground_grade_certified": false
+  },
+  "P3": {
+    "evaluated_segments": 176,
+    "cue_counts": {
+      "plinth": 1,
+      "curb": 1
+    },
+    "tilt_deg_range": {
+      "curb": [
+        3.639060942921454,
+        3.639060942921454
+      ],
+      "plinth": [
+        4.028735536697213,
+        4.028735536697213
+      ]
+    },
+    "ground_grade_certified": false
+  },
+  "P4": {
+    "evaluated_segments": 151,
+    "cue_counts": {
+      "plinth": 1
+    },
+    "tilt_deg_range": {
+      "plinth": [
+        23.260868309513253,
+        23.260868309513253
+      ]
+    },
+    "ground_grade_certified": false
+  },
+  "P5": {
+    "evaluated_segments": 138,
+    "cue_counts": {
+      "plinth": 1
+    },
+    "tilt_deg_range": {
+      "plinth": [
+        20.34482990184408,
+        20.34482990184408
+      ]
+    },
+    "ground_grade_certified": false
+  }
+}

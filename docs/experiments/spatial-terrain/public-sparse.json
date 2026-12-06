@@ -1,0 +1,501 @@
+{
+  "Sceaux": {
+    "status": "provisional_relative_surface",
+    "metric_validated": false,
+    "terrain_extent_certified": false,
+    "frame": [
+      [
+        0.9873844629435945,
+        -0.01882837321302891,
+        -0.15721773023339486
+      ],
+      [
+        0.15822763448166804,
+        0.07973425642799764,
+        0.9841780652088373
+      ],
+      [
+        -0.00599483310237143,
+        -0.9966383199105007,
+        0.08170753491600086
+      ]
+    ],
+    "up_uncertainty_deg": null,
+    "tolerance": 0.015,
+    "fit_points": 19,
+    "reserve_points": 1,
+    "independent_reserve_points": 1,
+    "rejected": {
+      "owner_or_untrusted": 0,
+      "missing_or_invalid_xyz": 0,
+      "context_only": 0,
+      "repeated_or_leaked": 0
+    },
+    "context_cues": [],
+    "hypotheses": [
+      {
+        "kind": "level",
+        "coefficients": [
+          -0.16701641020349936
+        ],
+        "cut_axis": null,
+        "cut": null,
+        "parameter_count": 1,
+        "fit_median": 0.0022564197926232543,
+        "fit_objective": 0.008373154123848293,
+        "grade_angles_deg": [
+          0.0
+        ],
+        "gravity_uncertainty_deg": null,
+        "absolute_slope_supported": null,
+        "reserve_group_median": 9.077146136124425e-05,
+        "reserve_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 9.077146136124425e-05,
+            "p90": 9.077146136124425e-05
+          }
+        },
+        "independent_group_median": 9.077146136124425e-05,
+        "independent_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 9.077146136124425e-05,
+            "p90": 9.077146136124425e-05
+          }
+        }
+      },
+      {
+        "kind": "plane",
+        "coefficients": [
+          -0.20216906406206628,
+          -0.015443132197338443,
+          -0.23948019457738653
+        ],
+        "cut_axis": null,
+        "cut": null,
+        "parameter_count": 3,
+        "fit_median": 0.0018556218736689722,
+        "fit_objective": 0.012432856156512661,
+        "grade_angles_deg": [
+          13.494520360654969
+        ],
+        "gravity_uncertainty_deg": null,
+        "absolute_slope_supported": null,
+        "reserve_group_median": 0.0019600031097894988,
+        "reserve_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.0019600031097894988,
+            "p90": 0.0019600031097894988
+          }
+        },
+        "independent_group_median": 0.0019600031097894988,
+        "independent_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.0019600031097894988,
+            "p90": 0.0019600031097894988
+          }
+        }
+      },
+      {
+        "kind": "terraced",
+        "coefficients": [
+          -0.20882435327247115,
+          -0.014839843505495115,
+          -0.27223116522981,
+          0.0032866875638172194
+        ],
+        "cut_axis": 1,
+        "cut": -0.14764422638564195,
+        "parameter_count": 5,
+        "fit_median": 0.0006716679301518313,
+        "fit_objective": 0.01790503898116776,
+        "fit_side_support": [
+          8,
+          11
+        ],
+        "grade_angles_deg": [
+          15.25021586139493
+        ],
+        "gravity_uncertainty_deg": null,
+        "absolute_slope_supported": null,
+        "height_jump_relative": 0.0032866875638172194,
+        "reserve_group_median": 0.00016768163195018948,
+        "reserve_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.00016768163195018948,
+            "p90": 0.00016768163195018948
+          }
+        },
+        "independent_group_median": 0.00016768163195018948,
+        "independent_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.00016768163195018948,
+            "p90": 0.00016768163195018948
+          }
+        },
+        "independent_side_support": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "broken_grade",
+        "coefficients": [
+          -0.18354325508318334,
+          -3.2890169164705587e-06,
+          -0.12258816217165812,
+          -0.19954382977428833
+        ],
+        "cut_axis": 1,
+        "cut": -0.1395954133099337,
+        "parameter_count": 5,
+        "fit_median": 0.0008084267126467204,
+        "fit_objective": 0.01798744434730903,
+        "fit_side_support": [
+          13,
+          6
+        ],
+        "grade_angles_deg": [
+          6.988914049261453,
+          17.85541041240358
+        ],
+        "gravity_uncertainty_deg": null,
+        "absolute_slope_supported": null,
+        "reserve_group_median": 0.0017719874110560807,
+        "reserve_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.0017719874110560807,
+            "p90": 0.0017719874110560807
+          }
+        },
+        "independent_group_median": 0.0017719874110560807,
+        "independent_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.0017719874110560807,
+            "p90": 0.0017719874110560807
+          }
+        },
+        "independent_side_support": [
+          1,
+          0
+        ]
+      }
+    ],
+    "selected": "level",
+    "extent_xy": [
+      [
+        -0.11691553963461442,
+        -0.21528211624740665
+      ],
+      [
+        0.3643031375055529,
+        -0.07294671190188717
+      ]
+    ],
+    "source": "https://github.com/openMVG/ImageDataset_SceauxCastle",
+    "fit_photos": [
+      "100_7100.JPG",
+      "100_7101.JPG",
+      "100_7102.JPG",
+      "100_7104.JPG",
+      "100_7106.JPG",
+      "100_7107.JPG",
+      "100_7108.JPG",
+      "100_7109.JPG",
+      "100_7110.JPG"
+    ],
+    "holdout_photos": [
+      "100_7103.JPG",
+      "100_7105.JPG"
+    ],
+    "input_sha256": {
+      "100_7100.JPG": "b475a1f74cd54536b6fe186fb165431ef0ee502f56b0d9895d6da576e364ee1e",
+      "100_7101.JPG": "05de696ef02054a3d22af94f48fa3cb88df801cfe48561ad82010a130f408723",
+      "100_7102.JPG": "9c25103cf8411909773a189d524eb959a0f8a9ac74a1632b3ca343b605b7e034",
+      "100_7103.JPG": "eebf00b09b773aff229e53c4d8c744c5f64f3c004fa8edece0f3d8c917a19411",
+      "100_7104.JPG": "3b18d6112bb68aa15e1e20d3be234ea4fa88ecf349f42d89bd7830d75ebe4fc6",
+      "100_7105.JPG": "e67d29ccf210fab3227fec99e5a32862d3266f81bf4694eeb30cbe984a0b309f",
+      "100_7106.JPG": "83a977d2a1b5eb733c88bde10646e649ff87f75a94faa240354907920c070cda",
+      "100_7107.JPG": "7719235b80e88646ae8dfd8fddfcfcb4a03d4ef9133a62a551004cd5ccfd86c5",
+      "100_7108.JPG": "f1e6fd28a291337d578488a70c713f580d53f4d5073a66659a0d2401ff7071b2",
+      "100_7109.JPG": "64ae29fe51d7f45f81edec73d9004d6c99e1c198192487aa9e3d00ff4cd3d433",
+      "100_7110.JPG": "cdc7bd37efaf04e6c84f7cc3cafdf5e6890b01756c936d60faae53dab95bf8e9",
+      "K.txt": "78bd7084ce90963768e7a714ecbb8aa68293741c37c729b49c819f76efb5d4aa"
+    },
+    "ground_membership": "Offline SegFormer ADE20K; registration and triangulation from existing benchmark.",
+    "fit_perspective_frame": "Mean fit camera up only; no verified gravity and no absolute grade.",
+    "unmasked_fit_points": 7690,
+    "unmasked_reserve_points": 375,
+    "stereo_median_reprojection_px": 0.12664256929028553,
+    "sealed_localization": [
+      {
+        "name": "100_7103.JPG",
+        "matched": 2802,
+        "pose_points": 1470,
+        "check_points": 1332,
+        "pose_status": "registered",
+        "pose_inliers": 1416,
+        "check_front_points": 1332,
+        "check_median_px": 0.6173162243640883,
+        "check_p90_px": 1.8401593908501128,
+        "check_fraction_within_3px": 0.9542042042042042
+      },
+      {
+        "name": "100_7105.JPG",
+        "matched": 2608,
+        "pose_points": 1373,
+        "check_points": 1235,
+        "pose_status": "registered",
+        "pose_inliers": 1285,
+        "check_front_points": 1235,
+        "check_median_px": 0.6882360671264047,
+        "check_p90_px": 1.8785533850376617,
+        "check_fraction_within_3px": 0.9530364372469635
+      }
+    ]
+  },
+  "Herz-Jesu-P8": {
+    "status": "provisional_relative_surface",
+    "metric_validated": false,
+    "terrain_extent_certified": false,
+    "frame": [
+      [
+        0.36057460905184197,
+        0.932729496226788,
+        0.0012799123538619539
+      ],
+      [
+        0.9194298351679482,
+        -0.35520164667853604,
+        -0.1687618689156297
+      ],
+      [
+        -0.15695454600027056,
+        0.062028034511652105,
+        -0.9856560218577627
+      ]
+    ],
+    "up_uncertainty_deg": null,
+    "tolerance": 0.015,
+    "fit_points": 163,
+    "reserve_points": 1,
+    "independent_reserve_points": 1,
+    "rejected": {
+      "owner_or_untrusted": 0,
+      "missing_or_invalid_xyz": 0,
+      "context_only": 0,
+      "repeated_or_leaked": 0
+    },
+    "context_cues": [],
+    "hypotheses": [
+      {
+        "kind": "level",
+        "coefficients": [
+          -0.18486136507161802
+        ],
+        "cut_axis": null,
+        "cut": null,
+        "parameter_count": 1,
+        "fit_median": 0.006095367390036827,
+        "fit_objective": 0.01306438946099964,
+        "grade_angles_deg": [
+          0.0
+        ],
+        "gravity_uncertainty_deg": null,
+        "absolute_slope_supported": null,
+        "reserve_group_median": 0.010600086663366731,
+        "reserve_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.010600086663366731,
+            "p90": 0.010600086663366731
+          }
+        },
+        "independent_group_median": 0.010600086663366731,
+        "independent_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.010600086663366731,
+            "p90": 0.010600086663366731
+          }
+        }
+      },
+      {
+        "kind": "plane",
+        "coefficients": [
+          -0.19009268698746037,
+          -0.040064859832940426,
+          -0.017258386300245055
+        ],
+        "cut_axis": null,
+        "cut": null,
+        "parameter_count": 3,
+        "fit_median": 0.003159696828401809,
+        "fit_objective": 0.015254958186418012,
+        "grade_angles_deg": [
+          2.4978817897046843
+        ],
+        "gravity_uncertainty_deg": null,
+        "absolute_slope_supported": null,
+        "reserve_group_median": 0.003129481269949802,
+        "reserve_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.003129481269949802,
+            "p90": 0.003129481269949802
+          }
+        },
+        "independent_group_median": 0.003129481269949802,
+        "independent_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.003129481269949802,
+            "p90": 0.003129481269949802
+          }
+        }
+      },
+      {
+        "kind": "terraced",
+        "coefficients": [
+          -0.19953211570178644,
+          -0.15040190720319338,
+          0.1485165441849393,
+          0.031130519972419467
+        ],
+        "cut_axis": 0,
+        "cut": -0.04676525497998567,
+        "parameter_count": 5,
+        "fit_median": 0.0025863511043972554,
+        "fit_objective": 0.02095944497389856,
+        "fit_side_support": [
+          81,
+          82
+        ],
+        "grade_angles_deg": [
+          11.935018683483111
+        ],
+        "gravity_uncertainty_deg": null,
+        "absolute_slope_supported": null,
+        "height_jump_relative": 0.031130519972419467,
+        "reserve_group_median": 0.0004403206036717733,
+        "reserve_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.0004403206036717733,
+            "p90": 0.0004403206036717733
+          }
+        },
+        "independent_group_median": 0.0004403206036717733,
+        "independent_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.0004403206036717733,
+            "p90": 0.0004403206036717733
+          }
+        },
+        "independent_side_support": [
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "broken_grade",
+        "coefficients": [
+          -0.17004746300755239,
+          -0.058181507621666614,
+          0.1766655546443139,
+          -0.13968165148942988
+        ],
+        "cut_axis": 0,
+        "cut": 0.0796166231016107,
+        "parameter_count": 5,
+        "fit_median": 0.0026238974743142407,
+        "fit_objective": 0.02102371991586156,
+        "fit_side_support": [
+          114,
+          49
+        ],
+        "grade_angles_deg": [
+          10.536579065891694,
+          14.855911517497681
+        ],
+        "gravity_uncertainty_deg": null,
+        "absolute_slope_supported": null,
+        "reserve_group_median": 0.0010474940251600506,
+        "reserve_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.0010474940251600506,
+            "p90": 0.0010474940251600506
+          }
+        },
+        "independent_group_median": 0.0010474940251600506,
+        "independent_by_group": {
+          "sealed-stereo": {
+            "count": 1,
+            "median": 0.0010474940251600506,
+            "p90": 0.0010474940251600506
+          }
+        },
+        "independent_side_support": [
+          1,
+          0
+        ]
+      }
+    ],
+    "selected": "level",
+    "extent_xy": [
+      [
+        -0.4429983962967898,
+        -0.1963773254182158
+      ],
+      [
+        0.4707206932112712,
+        0.1330228835761979
+      ]
+    ],
+    "source": "https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/denseMVS.html",
+    "fit_photos": [
+      "0000.png",
+      "0002.png",
+      "0003.png",
+      "0004.png",
+      "0006.png",
+      "0007.png"
+    ],
+    "holdout_photos": [
+      "0001.png",
+      "0005.png"
+    ],
+    "input_sha256": {
+      "0000.png": "44e40b7d25d142a7f776b84f672ba2669ce91c6948b79c86b3097700a6a56dcf",
+      "0001.png": "64c2b3828c5afceb153c2c4682e75b3fe79db55e122a41876cb3913389c9c0c3",
+      "0002.png": "1c68b2eeb971d53d746de7e8877b561442e281980a1aadcc446f2339ed85d193",
+      "0003.png": "c1fc02367b0f167d4353605d028a3e38ddbe7f4bddcae96541cea4094728ca17",
+      "0004.png": "1b717edfc8cdf52c1c9ca9b083cc488c842c8a8cddfa1cd2583251da0b693e74",
+      "0005.png": "336552c42c239a069303614470264079d51acfa05a31473c2144a787862172c3",
+      "0006.png": "6f5351c1d0ab94dd35db11a94fcc92d0c69e76cb5da12923a53391e5d79dd548",
+      "0007.png": "80019741ff7d6e19ba4aef068df3846fd5f7a2a1a0091c9dd19fbb883ba45c89",
+      "0000.png.P": "5c12bec6bd7ac9da3ed81a2fc0cdd06392845516b14aed4adcf0881083e0519f",
+      "0001.png.P": "c47a4ad531271041d7a4039df2e1b893aede36c6d4fb1213362cef4a8d66548f",
+      "0002.png.P": "9631d243eea7c0cb19b4d2c7e826aeefa1190a8ee470573414f7d90fb0ffb412",
+      "0003.png.P": "dcf9e7d80d00c3605c0e66025fed91e954e91b142a23cba4e7d2bebb78094bb4",
+      "0004.png.P": "4c730dce7a9797dfb70d88913b15d721f346820c629365ef0b814e40525daae5",
+      "0005.png.P": "0a73f9dfdb406ad7d7937f64c40e1ed80c4bf9a33e94481a31fbb5baee30ca00",
+      "0006.png.P": "057709a091d2ba24e81c2d66bb7dfc7a973f97008779844e450908a0f849b146",
+      "0007.png.P": "9f40040d783d76c4a91abe646214cd00af7daf223db688ec225305b8d28c99e6"
+    },
+    "ground_membership": "Offline SegFormer ADE20K; registration and triangulation from existing benchmark.",
+    "fit_perspective_frame": "Mean fit camera up only; no verified gravity and no absolute grade.",
+    "unmasked_fit_points": 11718,
+    "unmasked_reserve_points": 69,
+    "stereo_median_reprojection_px": 0.13571564034583955
+  }
+}
