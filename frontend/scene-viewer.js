@@ -14,8 +14,10 @@ const rightButton = document.querySelector('#view-right');
 const localSceneInput = document.querySelector('#scene-json-local');
 const viewerParams = new URLSearchParams(location.search);
 const comparisonMode = viewerParams.get('mode') === 'photo-comparison';
+const structurePreview = comparisonMode && viewerParams.get('structure') === '1';
 document.body.classList.toggle('architecture-comparison-embed', comparisonMode);
 let comparisonSourceHash = null;
+let comparisonReferenceFrame = null;
 const comparisonCameras = Object.freeze({
   front: [0, 0, 1], rear: [0, 0, -1], left: [-1, 0, 0], right: [1, 0, 0],
   'left-oblique': [-1, 0.1, -0.5], perspective: [0.9, 0.7, 1.1],
@@ -185,6 +187,37 @@ function renderStairs() {
   }
 }
 
+// Diagnostic sheet only: side is specified by the scene, but height and
+// thickness are not known. Never turn this display convention into Scene data.
+function renderKnownParapetSides() {
+  const built = [];
+  const material = new THREE.MeshStandardMaterial({ color:0xb8ab94, side:THREE.DoubleSide,
+    transparent:true, opacity:0.72, depthWrite:false, roughness:0.9 });
+  for (const stair of currentScene.stairs ?? []) {
+    const {start:a,end:b,width} = stair;
+    if (!a || !b || ![a.x,a.y,a.z,b.x,b.y,b.z,width].every(Number.isFinite) || width<=0) continue;
+    const dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy);
+    if (len<=0.01) continue;
+    for (const [side,sign] of [['left',1],['right',-1]]) {
+      if (stair[side+'_edge'] !== 'solid_parapet') continue;
+      const ox=-dy/len*width/2*sign, oy=dx/len*width/2*sign;
+      const point=(p,h)=>[p.x+ox,p.z+h,p.y+oy];
+      const drawHeight=0.75;
+      const geometry=new THREE.BufferGeometry();
+      geometry.setAttribute('position',new THREE.Float32BufferAttribute([
+        ...point(a,0),...point(b,0),...point(b,drawHeight),
+        ...point(a,0),...point(b,drawHeight),...point(a,drawHeight),
+      ],3));
+      geometry.computeVertexNormals();
+      const mesh=new THREE.Mesh(geometry,material);
+      mesh.userData.architecturalObjectId=stair.id+':parapet:'+side;
+      group.add(mesh);
+      built.push(mesh.userData.architecturalObjectId);
+    }
+  }
+  return built;
+}
+
 function facadeGroundEndpoints(volume, facade) {
   const width = metric(volume.width), depth = metric(volume.depth);
   if (![width, depth].every(Number.isFinite)) return null;
@@ -333,7 +366,7 @@ function modelFrame() {
   return { size: box.getSize(new THREE.Vector3()), center: box.getCenter(new THREE.Vector3()) };
 }
 function frame(view = 'perspective') {
-  const info = modelFrame(); if (!info) return;
+  const info = comparisonReferenceFrame ?? modelFrame(); if (!info) return;
   const d = Math.max(info.size.x, info.size.y, info.size.z, 1) * 1.9;
   const direction = new THREE.Vector3(...comparisonCameras[view]);
   controls.target.copy(info.center);
@@ -419,12 +452,15 @@ if (!currentScene) {
 } else {
   const requested = viewerParams.get('view');
   const view = comparisonMode && Object.hasOwn(comparisonCameras, requested) ? requested : 'perspective';
-  renderVolumes(); renderOpenings(); renderPlatforms(); renderPartialWallSegments(); renderStairs(); renderTerrain(); renderRoofs(); updateSummary(); frame(view);
+  renderVolumes(); renderOpenings(); renderPlatforms(); renderPartialWallSegments(); renderStairs(); renderTerrain(); renderRoofs();
+  if (structurePreview) comparisonReferenceFrame = modelFrame();
+  const displayedParapets = structurePreview ? renderKnownParapetSides() : [];
+  updateSummary(); frame(view);
   const exteriorCount = (currentScene.platforms?.length ?? 0) + (currentScene.partial_wall_segments?.length ?? 0) + (currentScene.stairs?.length ?? 0);
   const baseMessage = exteriorCount
     ? `Aperçu architectural chargé, avec ${exteriorCount} élément(s) extérieur(s) métriquement défini(s). Les détails non mesurés ne sont pas inventés.`
     : 'Aperçu architectural chargé. Cette vue ne remplace pas la validation nécessaire avant la construction LEGO.';
-  messageEl.textContent = [baseMessage, ...terrainNotes].join(' ');
+  messageEl.textContent = [baseMessage, ...terrainNotes, ...(displayedParapets.length ? ['Parapets indicatifs : hauteur d’affichage, non mesurée.'] : [])].join(' ');
   if (comparisonMode) {
     let meshes = 0, triangles = 0;
     const geometryRevision = [];
@@ -448,7 +484,7 @@ if (!currentScene) {
       sceneId: currentScene.id, sceneSha256: comparisonSourceHash, geometrySha256, view, meshes, triangles,
       drawCalls: renderer.info.render.calls,
       cameraPosition: camera.position.toArray(), cameraTarget: controls.target.toArray(),
-      sourceNotes: currentScene.notes ?? '', roofNote: roofNote.textContent, terrainNotes,
+      sourceNotes: currentScene.notes ?? '', roofNote: roofNote.textContent, terrainNotes, displayedParapets,
       // These classes are preserved in Scene v0.2 but not drawn by this viewer.
       omittedClasses: Object.fromEntries(['chimneys', 'equipment', 'visibility', 'relations']
         .map(name => [name, currentScene[name]?.length ?? 0]).filter(([, count]) => count)),

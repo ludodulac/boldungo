@@ -195,3 +195,16 @@ candidate et aucune piste cohérente sur trois vues. Les poses et l'échelle
 restent inconnues. Prochaine mission : correspondances robustes aux grands
 écarts d'angle et calibration revue sur des points indépendants. Scène de
 référence inchangée, pas de fusion ni déploiement.
+
+## 2026-12-06 : repères architecturaux sur la maison, suite de 85da22c
+
+[Cycles et avant/après reproductibles](docs/structural-landmark-cycle.md).
+Quatre repères de fenêtres ont été détectés sur les pixels de la façade
+rectifiée. Candidat global rejeté ; correction latérale des deux fenêtres
+gauches retenue en expérimentation (écart horizontal sur repères gardés à
+part : 2,20 % → 1,33 % de la largeur rectifiée). À angle identique, l'aperçu
+de l'escalier montre désormais les parapets déclarés, sans prétendre en
+mesurer la hauteur ni les raccords. Source et photos préservées.
+Prochaine expérience : repères parapet–palier et rive–support sur plusieurs
+plans et dans plusieurs vues. L'écart de largeur et le fragment de terrasse
+déconnecté restent ouverts. Aucune fusion ni publication.
