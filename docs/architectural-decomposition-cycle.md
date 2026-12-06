@@ -27,7 +27,7 @@ Le **faîtage légèrement décentré** est laissé en variante faute de gain d�
 
 ## Contrôles sur d'autres bâtiments
 
-Sceaux et [Herz-Jesu-P8](https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/denseMVS.html) sont testés sur leurs propres photos, sans utiliser les critères spécifiques à la maison. Le second présente davantage de ruptures cohérentes que Sceaux sans qu'elles suffisent à isoler des bâtiments distincts. Le test négatif protège notamment contre la confusion contrefort/maison voisine. Les deux ensembles montrent aussi que des lignes de fuite soutenues sur des cellules réservées peuvent appartenir à des parties différentes ; elles restent des pistes et non une calibration.
+Sceaux et [Herz-Jesu-P8](https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/denseMVS.html) sont testés sur leurs propres photos, sans utiliser les critères spécifiques à la maison. Le second présente davantage de ruptures cohérentes que Sceaux sans qu'elles suffisent à isoler des bâtiments distincts. Le test négatif protège notamment contre la confusion contrefort/maison voisine. Les deux ensembles montrent aussi que des lignes de fuite soutenues sur des cellules réservées peuvent appartenir à des parties différentes ; elles restent des pistes et non une calibration. GroundingDINO garde des propositions qui traversent les deux axes de perturbation (mots et raster) sur **28/68** groupes de boîtes à Sceaux et **15/47** à Herz-Jesu-P8, contre **31/100** sur la maison. Ce sont des taux de stabilité, non des taux de vraies détections. [Audit des objets sur les trois bâtiments](experiments/architecture-objects/README.md).
 
 ## Rejouer et poursuivre
 
@@ -35,4 +35,4 @@ Les scripts `audit_architectural_depth`, `audit_architectural_objects`, `audit_a
 
 Prochaine expérience utile : géométrie **à partir d'instances reliées entre P3, P4 et P5** plutôt qu'à partir d'étiquettes isolées. Réserver des traces du bord du platelage, du retour du palier et des jonctions de façade pour contrôler les longueurs relatives, puis challenger les nouveaux grands volumes avant de retoucher les parties visibles.
 
-Suite élargie du cycle : **2 034 tests réussis, deux ignorés**, avec les mêmes deux anciens tests mobiles délibérément exclus que précédemment. Les tests ciblés couvrent aussi le regroupement des vantaux, les indices de profondeur et de matériau, le rejet des raccordements non prouvés et la comparaison architecturale finale.
+Suite élargie du cycle : **2 034 tests réussis, deux ignorés**, avec les mêmes deux anciens tests mobiles délibérément exclus que précédemment. **35 tests ciblés** sur le dernier assemblage couvrent aussi le regroupement des vantaux, les indices de profondeur et de matériau, le rejet des raccordements non prouvés et la comparaison architecturale finale.
