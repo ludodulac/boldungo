@@ -1,0 +1,357 @@
+{
+  "Sceaux": {
+    "data": "https://github.com/openMVG/ImageDataset_SceauxCastle",
+    "source_commit": "fde7f5faba555e3c54700477c304488613346a19",
+    "photographer": "Pierre Moulon (2012)",
+    "sha256": {
+      "100_7100.JPG": "b475a1f74cd54536b6fe186fb165431ef0ee502f56b0d9895d6da576e364ee1e",
+      "100_7101.JPG": "05de696ef02054a3d22af94f48fa3cb88df801cfe48561ad82010a130f408723",
+      "100_7102.JPG": "9c25103cf8411909773a189d524eb959a0f8a9ac74a1632b3ca343b605b7e034",
+      "100_7103.JPG": "eebf00b09b773aff229e53c4d8c744c5f64f3c004fa8edece0f3d8c917a19411",
+      "100_7104.JPG": "3b18d6112bb68aa15e1e20d3be234ea4fa88ecf349f42d89bd7830d75ebe4fc6",
+      "100_7105.JPG": "e67d29ccf210fab3227fec99e5a32862d3266f81bf4694eeb30cbe984a0b309f",
+      "100_7106.JPG": "83a977d2a1b5eb733c88bde10646e649ff87f75a94faa240354907920c070cda",
+      "100_7107.JPG": "7719235b80e88646ae8dfd8fddfcfcb4a03d4ef9133a62a551004cd5ccfd86c5",
+      "100_7108.JPG": "f1e6fd28a291337d578488a70c713f580d53f4d5073a66659a0d2401ff7071b2",
+      "100_7109.JPG": "64ae29fe51d7f45f81edec73d9004d6c99e1c198192487aa9e3d00ff4cd3d433",
+      "100_7110.JPG": "cdc7bd37efaf04e6c84f7cc3cafdf5e6890b01756c936d60faae53dab95bf8e9",
+      "K.txt": "78bd7084ce90963768e7a714ecbb8aa68293741c37c729b49c819f76efb5d4aa"
+    },
+    "groups": [
+      [
+        "100_7100.JPG",
+        "100_7101.JPG",
+        "100_7102.JPG",
+        "100_7104.JPG",
+        "100_7106.JPG"
+      ],
+      [
+        "100_7106.JPG",
+        "100_7107.JPG",
+        "100_7108.JPG",
+        "100_7109.JPG",
+        "100_7110.JPG"
+      ]
+    ],
+    "sealed": [
+      "100_7103.JPG",
+      "100_7105.JPG"
+    ],
+    "coordinates": "Shared poses from fit-only PyCOLMAP. Published intrinsics only.",
+    "sealed_localization": [
+      {
+        "name": "100_7103.JPG",
+        "matched": 2802,
+        "pose_points": 1469,
+        "check_points": 1333,
+        "pose_status": "registered",
+        "pose_inliers": 1414,
+        "check_front_points": 1333,
+        "check_median_px": 0.6161104778358085,
+        "check_p90_px": 1.842579163011298,
+        "check_fraction_within_3px": 0.9534883720930233
+      },
+      {
+        "name": "100_7105.JPG",
+        "matched": 2608,
+        "pose_points": 1373,
+        "check_points": 1235,
+        "pose_status": "registered",
+        "pose_inliers": 1282,
+        "check_front_points": 1235,
+        "check_median_px": 0.6866844514099638,
+        "check_p90_px": 1.888588275916478,
+        "check_fraction_within_3px": 0.9530364372469635
+      }
+    ],
+    "fit_points": 5014,
+    "fit_group_points": [
+      3543,
+      3404
+    ],
+    "points_shared_in_common_grid": 1933,
+    "novel_sealed_stereo_points": 372,
+    "sealed_outside_fit_radius": 4,
+    "sealed_median_stereo_reprojection_px": 0.1261204337511626,
+    "scale": "relative fit diagonal; no metre or owner dimensions",
+    "patch_count": 9,
+    "patches": [
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          319,
+          318
+        ],
+        "triangles": 140,
+        "fit_median_pct_diagonal": 0.5391691720720947
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          718,
+          657
+        ],
+        "triangles": 228,
+        "fit_median_pct_diagonal": 0.43006549350261086
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          598,
+          361
+        ],
+        "triangles": 110,
+        "fit_median_pct_diagonal": 0.2881265099643546
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          403,
+          363
+        ],
+        "triangles": 168,
+        "fit_median_pct_diagonal": 0.37547593918695576
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          592,
+          728
+        ],
+        "triangles": 136,
+        "fit_median_pct_diagonal": 0.2695238179901954
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          216,
+          252
+        ],
+        "triangles": 126,
+        "fit_median_pct_diagonal": 0.43075230572937556
+      },
+      {
+        "role_hint": "inclined",
+        "group_support": [
+          183,
+          158
+        ],
+        "triangles": 114,
+        "fit_median_pct_diagonal": 0.3164746481590113
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          95,
+          122
+        ],
+        "triangles": 74,
+        "fit_median_pct_diagonal": 0.20660799419919576
+      },
+      {
+        "role_hint": "inclined",
+        "group_support": [
+          14,
+          19
+        ],
+        "triangles": 12,
+        "fit_median_pct_diagonal": 0.42470306046633893
+      }
+    ],
+    "replaced_freeform_faces": 9915,
+    "scores": {
+      "box": {
+        "triangles": 12,
+        "median_pct_fit_diagonal": 5.225652723158747,
+        "p90_pct_fit_diagonal": 15.166674992352958,
+        "within_2pct_fit_diagonal": 0.28225806451612906
+      },
+      "freeform": {
+        "triangles": 12323,
+        "median_pct_fit_diagonal": 0.1238754682290869,
+        "p90_pct_fit_diagonal": 0.6085719291119523,
+        "within_2pct_fit_diagonal": 0.967741935483871
+      },
+      "planar_only": {
+        "triangles": 1108,
+        "median_pct_fit_diagonal": 0.3320519672159472,
+        "p90_pct_fit_diagonal": 3.587719269349078,
+        "within_2pct_fit_diagonal": 0.8629032258064516
+      },
+      "hybrid": {
+        "triangles": 3516,
+        "median_pct_fit_diagonal": 0.21333034827210573,
+        "p90_pct_fit_diagonal": 0.6002226938935169,
+        "within_2pct_fit_diagonal": 0.967741935483871
+      }
+    },
+    "closure": "unknown; neither planar nor hybrid mesh fills unobserved parts",
+    "includes_environmental_structures": true,
+    "semantic_validation": false
+  },
+  "Herz-Jesu-P8": {
+    "data": "https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/denseMVS.html",
+    "photographer": "C. Strecha et al. CVPR 2008",
+    "sha256": {
+      "0000.png": "44e40b7d25d142a7f776b84f672ba2669ce91c6948b79c86b3097700a6a56dcf",
+      "0001.png": "64c2b3828c5afceb153c2c4682e75b3fe79db55e122a41876cb3913389c9c0c3",
+      "0002.png": "1c68b2eeb971d53d746de7e8877b561442e281980a1aadcc446f2339ed85d193",
+      "0003.png": "c1fc02367b0f167d4353605d028a3e38ddbe7f4bddcae96541cea4094728ca17",
+      "0004.png": "1b717edfc8cdf52c1c9ca9b083cc488c842c8a8cddfa1cd2583251da0b693e74",
+      "0005.png": "336552c42c239a069303614470264079d51acfa05a31473c2144a787862172c3",
+      "0006.png": "6f5351c1d0ab94dd35db11a94fcc92d0c69e76cb5da12923a53391e5d79dd548",
+      "0007.png": "80019741ff7d6e19ba4aef068df3846fd5f7a2a1a0091c9dd19fbb883ba45c89",
+      "0000.png.P": "5c12bec6bd7ac9da3ed81a2fc0cdd06392845516b14aed4adcf0881083e0519f",
+      "0001.png.P": "c47a4ad531271041d7a4039df2e1b893aede36c6d4fb1213362cef4a8d66548f",
+      "0002.png.P": "9631d243eea7c0cb19b4d2c7e826aeefa1190a8ee470573414f7d90fb0ffb412",
+      "0003.png.P": "dcf9e7d80d00c3605c0e66025fed91e954e91b142a23cba4e7d2bebb78094bb4",
+      "0004.png.P": "4c730dce7a9797dfb70d88913b15d721f346820c629365ef0b814e40525daae5",
+      "0005.png.P": "0a73f9dfdb406ad7d7937f64c40e1ed80c4bf9a33e94481a31fbb5baee30ca00",
+      "0006.png.P": "057709a091d2ba24e81c2d66bb7dfc7a973f97008779844e450908a0f849b146",
+      "0007.png.P": "9f40040d783d76c4a91abe646214cd00af7daf223db688ec225305b8d28c99e6"
+    },
+    "groups": [
+      [
+        "0000.png",
+        "0002.png",
+        "0003.png",
+        "0004.png"
+      ],
+      [
+        "0003.png",
+        "0004.png",
+        "0006.png",
+        "0007.png"
+      ]
+    ],
+    "sealed": [
+      "0001.png",
+      "0005.png"
+    ],
+    "coordinates": "Published projections, no pose inference and no reference surface.",
+    "fit_points": 4576,
+    "fit_group_points": [
+      2817,
+      3469
+    ],
+    "points_shared_in_common_grid": 1710,
+    "novel_sealed_stereo_points": 69,
+    "sealed_outside_fit_radius": 0,
+    "sealed_median_stereo_reprojection_px": 0.13571564034583955,
+    "scale": "relative fit diagonal; no metre or owner dimensions",
+    "patch_count": 9,
+    "patches": [
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          1834,
+          2707
+        ],
+        "triangles": 666,
+        "fit_median_pct_diagonal": 0.22679644830661252
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          230,
+          115
+        ],
+        "triangles": 96,
+        "fit_median_pct_diagonal": 0.26196930772684807
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          189,
+          186
+        ],
+        "triangles": 86,
+        "fit_median_pct_diagonal": 0.3182210051940478
+      },
+      {
+        "role_hint": "inclined",
+        "group_support": [
+          131,
+          130
+        ],
+        "triangles": 68,
+        "fit_median_pct_diagonal": 0.34319505337748685
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          81,
+          61
+        ],
+        "triangles": 44,
+        "fit_median_pct_diagonal": 0.38675311048654204
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          139,
+          81
+        ],
+        "triangles": 52,
+        "fit_median_pct_diagonal": 0.32071088501928985
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          48,
+          50
+        ],
+        "triangles": 34,
+        "fit_median_pct_diagonal": 0.25129294960037674
+      },
+      {
+        "role_hint": "inclined",
+        "group_support": [
+          49,
+          35
+        ],
+        "triangles": 32,
+        "fit_median_pct_diagonal": 0.3934627816936029
+      },
+      {
+        "role_hint": "vertical",
+        "group_support": [
+          28,
+          24
+        ],
+        "triangles": 20,
+        "fit_median_pct_diagonal": 0.2373350784357912
+      }
+    ],
+    "replaced_freeform_faces": 7015,
+    "scores": {
+      "box": {
+        "triangles": 12,
+        "median_pct_fit_diagonal": 7.5598581424719455,
+        "p90_pct_fit_diagonal": 10.967472438984437,
+        "within_2pct_fit_diagonal": 0.08695652173913043
+      },
+      "freeform": {
+        "triangles": 7696,
+        "median_pct_fit_diagonal": 0.030297582734193973,
+        "p90_pct_fit_diagonal": 0.26783269481543664,
+        "within_2pct_fit_diagonal": 1.0
+      },
+      "planar_only": {
+        "triangles": 1098,
+        "median_pct_fit_diagonal": 0.277986769172154,
+        "p90_pct_fit_diagonal": 0.5192406215674201,
+        "within_2pct_fit_diagonal": 1.0
+      },
+      "hybrid": {
+        "triangles": 1779,
+        "median_pct_fit_diagonal": 0.2635345641382921,
+        "p90_pct_fit_diagonal": 0.516254469036042,
+        "within_2pct_fit_diagonal": 1.0
+      }
+    },
+    "closure": "unknown; neither planar nor hybrid mesh fills unobserved parts",
+    "includes_environmental_structures": true,
+    "semantic_validation": false
+  }
+}
