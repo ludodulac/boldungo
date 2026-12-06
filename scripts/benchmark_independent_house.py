@@ -331,7 +331,7 @@ def display_board(out,names,labels,title,stem):
     im.save(out/f"{stem}.webp",quality=89)
 
 
-def component_audit(mesh):
+def component_audit(mesh, stair_arrival=None):
     from brickhouse.vision.architectural_components import ContactProbe, inspect_components
     def names(*prefix):
         return tuple(o.object_id for o in mesh if o.object_id.startswith(prefix))
@@ -351,9 +351,25 @@ def component_audit(mesh):
         xyz=np.concatenate(selection)
         z=xyz[:,2].max() if high else xyz[:,2].min()
         return (tuple(xyz[np.isclose(xyz[:,2],z,atol=1e-8)].mean(axis=0)),)
+    center=() if stair_arrival is None else (tuple(stair_arrival),)
+    terminal_edge=()
+    if center:
+        # Match the actual pair of terminal vertices around the declared
+        # arrival. Averaging all the highest tread vertices samples its
+        # middle, not the joint. Check the two edges independently of center.
+        top=[np.asarray(o.triangles).reshape(-1,3) for o in mesh if o.object_id=="stair-upper"]
+        if top:
+            from itertools import combinations
+            xyz=np.concatenate(top)
+            xyz=np.unique(xyz[np.isclose(xyz[:,2],center[0][2],atol=1e-9)],axis=0)
+            for a,b in combinations(xyz,2):
+                if np.linalg.norm((a+b)/2-center[0])<1e-8 and np.linalg.norm(a-b)>1e-8:
+                    terminal_edge=(tuple(a),tuple(b))
+                    break
     probes=(ContactProbe("post_top_to_slab","post","slab",extremity("post",True),max_gap_m=.007),
             ContactProbe("post_foot_to_local_ground","post","terrain",extremity("post",False),max_gap_m=.009),
-            ContactProbe("top_of_route_to_landing","stair","landing",extremity("stair",True),max_gap_m=.010),
+            ContactProbe("arrival_center_to_landing","stair","landing",center,max_gap_m=.010),
+            ContactProbe("arrival_outer_edges_to_landing","stair","landing",terminal_edge,max_gap_m=.010),
             ContactProbe("stack_foot_to_roof","stack","roof",extremity("stack",False),max_gap_m=.033))
     data=inspect_components(mesh,groups,axes={"slab":(0,1),"rail":(0,1)},contacts=probes)
     def normalized(obj):
@@ -393,11 +409,16 @@ def compare_frozen(file,out):
     p5={"previous_witness":old_p5,"fresh_P3_only":geometry["holdout"],
         "fresh_P3_P4_compromise":geometry["holdout_oblique_compromise"],
         "scope":"Window center in P5 under five approximate rectangular frames; no metric or whole-scene promotion."}
+    arrivals={n:report["methods"][n]["geometry"]["stair"]["flight_points"][-1]
+              for n in ("visual","constructive")}
+    if "hybrid-depth" in candidates:
+        x,y,z=arrivals["constructive"]
+        arrivals["hybrid-depth"]=(x,y*report["methods"]["hybrid"]["depth_ratio"],z)
     return {"frozen_sha256":hashlib.sha256(content).hexdigest(),"P5_window_challenge":p5,
             "compare_only_to_legacy":"ee4c4b3 / 02-open-mouth / uniform front-width rescale",
             "canonical_scene_changed":False,"owner_dimensions_used":0,"metrics_proxy_only":True,
             "renders":displays,"scores":raw, "decisions":decisions,
-            "model_component_checks":{n:component_audit(m) for n,m in alternatives.items()},
+            "model_component_checks":{n:component_audit(m,arrivals.get(n)) for n,m in alternatives.items()},
             "inspect_diagnostic":inspections,
             "provenance":"Front eave and three provisional side extent references are fixed across all candidates. "
             "Unaligned photographs are not scored. A common raster does not mean calibrated projection."}

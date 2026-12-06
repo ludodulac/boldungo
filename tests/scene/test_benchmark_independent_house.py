@@ -33,6 +33,9 @@ def test_fresh_constructor_cannot_read_the_legacy_comparator(tmp_path, monkeypat
     assert "ancien" not in meshes
     assert frozen["methods"]["hybrid"]["metric_geometry"] is False
     assert any(f["status"]=="contradiction" for f in frozen["arbitration"]["findings"])
-    audit=script["component_audit"](meshes["constructive"])
+    arrival=frozen["methods"]["constructive"]["geometry"]["stair"]["flight_points"][-1]
+    audit=script["component_audit"](meshes["constructive"],arrival)
+    assert audit["relations"]["arrival_center_to_landing"]["status"] == "coincident_at_samples"
+    assert audit["relations"]["arrival_outer_edges_to_landing"]["status"] == "mismatch_at_samples"
     assert audit["unit"]==frozen["coordinate_system"]
     assert audit["components"]["slab"]["model_dimensions"]["top_above_datum_front_width_units"] is None

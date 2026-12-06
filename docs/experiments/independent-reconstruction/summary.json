@@ -1463,49 +1463,57 @@
     "visual": {
       "post_top_to_slab": "coincident_at_samples",
       "post_foot_to_local_ground": "coincident_at_samples",
-      "top_of_route_to_landing": "mismatch_at_samples",
+      "arrival_center_to_landing": "coincident_at_samples",
+      "arrival_outer_edges_to_landing": "mismatch_at_samples",
       "stack_foot_to_roof": "coincident_at_samples"
     },
     "constructive": {
       "post_top_to_slab": "coincident_at_samples",
       "post_foot_to_local_ground": "coincident_at_samples",
-      "top_of_route_to_landing": "mismatch_at_samples",
+      "arrival_center_to_landing": "coincident_at_samples",
+      "arrival_outer_edges_to_landing": "mismatch_at_samples",
       "stack_foot_to_roof": "coincident_at_samples"
     },
     "geometry-balanced_oblique_opening": {
       "post_top_to_slab": "unknown",
       "post_foot_to_local_ground": "unknown",
-      "top_of_route_to_landing": "unknown",
+      "arrival_center_to_landing": "unknown",
+      "arrival_outer_edges_to_landing": "unknown",
       "stack_foot_to_roof": "unknown"
     },
     "geometry-balanced_profiles": {
       "post_top_to_slab": "unknown",
       "post_foot_to_local_ground": "unknown",
-      "top_of_route_to_landing": "unknown",
+      "arrival_center_to_landing": "unknown",
+      "arrival_outer_edges_to_landing": "unknown",
       "stack_foot_to_roof": "unknown"
     },
     "geometry-garden_profile": {
       "post_top_to_slab": "unknown",
       "post_foot_to_local_ground": "unknown",
-      "top_of_route_to_landing": "unknown",
+      "arrival_center_to_landing": "unknown",
+      "arrival_outer_edges_to_landing": "unknown",
       "stack_foot_to_roof": "unknown"
     },
     "geometry-street_profile": {
       "post_top_to_slab": "unknown",
       "post_foot_to_local_ground": "unknown",
-      "top_of_route_to_landing": "unknown",
+      "arrival_center_to_landing": "unknown",
+      "arrival_outer_edges_to_landing": "unknown",
       "stack_foot_to_roof": "unknown"
     },
     "hybrid-depth": {
       "post_top_to_slab": "coincident_at_samples",
       "post_foot_to_local_ground": "coincident_at_samples",
-      "top_of_route_to_landing": "mismatch_at_samples",
+      "arrival_center_to_landing": "coincident_at_samples",
+      "arrival_outer_edges_to_landing": "mismatch_at_samples",
       "stack_foot_to_roof": "coincident_at_samples"
     },
     "ancien": {
       "post_top_to_slab": "coincident_at_samples",
       "post_foot_to_local_ground": "unknown",
-      "top_of_route_to_landing": "coincident_at_samples",
+      "arrival_center_to_landing": "unknown",
+      "arrival_outer_edges_to_landing": "unknown",
       "stack_foot_to_roof": "unknown"
     }
   }
