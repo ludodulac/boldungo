@@ -1,0 +1,294 @@
+{
+  "methods": {
+    "depth": "https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf",
+    "semantic": "https://huggingface.co/nvidia/segformer-b0-finetuned-ade-512-512"
+  },
+  "weight_sha256": {
+    "depth": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+    "semantic": "6ae39addd01de6b1b8bde2cf677d43a5cd733424b8d186de3f95d1c51fee23f9"
+  },
+  "sets": {
+    "house": [
+      {
+        "relative_depth_repeatability": {
+          "pixels": 380268,
+          "correlation": 0.8935,
+          "median_abs_delta": 0.0339,
+          "p90_abs_delta": 0.0427
+        },
+        "semantic_area_candidates": {
+          "building": 0.3583,
+          "sky": 0.3094,
+          "road": 0.2884,
+          "sidewalk": 0.0128
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 1,
+        "posthoc_reviewed_seams": [],
+        "seam_count": 0,
+        "seam_with_sky_separator": 0
+      },
+      {
+        "relative_depth_repeatability": {
+          "pixels": 688230,
+          "correlation": 0.9943,
+          "median_abs_delta": 0.0635,
+          "p90_abs_delta": 0.0877
+        },
+        "semantic_area_candidates": {
+          "building": 0.6484,
+          "sky": 0.096,
+          "road": 0.2272,
+          "sidewalk": 0.0179
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 2,
+        "posthoc_reviewed_seams": [],
+        "seam_count": 0,
+        "seam_with_sky_separator": 0
+      },
+      {
+        "relative_depth_repeatability": {
+          "pixels": 694158,
+          "correlation": 0.7986,
+          "median_abs_delta": 0.1211,
+          "p90_abs_delta": 0.1849
+        },
+        "semantic_area_candidates": {
+          "building": 0.653,
+          "sky": 0.2159,
+          "road": 0.0011,
+          "ground": 0.0146
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 3,
+        "posthoc_reviewed_seams": [
+          {
+            "baseline_reviewed_share": 0.5364,
+            "alternative_upper_cuts": {
+              "right": {
+                "reviewed_share": 0.6528,
+                "reviewed_baseline_support_retained": 0.9692
+              },
+              "left": {
+                "reviewed_share": 0.4482,
+                "reviewed_baseline_support_retained": 0.679
+              }
+            },
+            "calibrated_ownership": false
+          }
+        ],
+        "seam_count": 1,
+        "seam_with_sky_separator": 0
+      },
+      {
+        "relative_depth_repeatability": {
+          "pixels": 582684,
+          "correlation": 0.9829,
+          "median_abs_delta": 0.0655,
+          "p90_abs_delta": 0.0959
+        },
+        "semantic_area_candidates": {
+          "wall": 0.0455,
+          "building": 0.5035,
+          "sky": 0.2092,
+          "road": 0.0012,
+          "ground": 0.1975
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 4,
+        "posthoc_reviewed_seams": [
+          {
+            "baseline_reviewed_share": 0.9794,
+            "alternative_upper_cuts": {
+              "right": {
+                "reviewed_share": 0.9493,
+                "reviewed_baseline_support_retained": 0.3658
+              },
+              "left": {
+                "reviewed_share": 0.9882,
+                "reviewed_baseline_support_retained": 0.7571
+              }
+            },
+            "calibrated_ownership": false
+          },
+          {
+            "baseline_reviewed_share": 0.9794,
+            "alternative_upper_cuts": {
+              "right": {
+                "reviewed_share": 0.9707,
+                "reviewed_baseline_support_retained": 0.6491
+              },
+              "left": {
+                "reviewed_share": 0.9841,
+                "reviewed_baseline_support_retained": 0.3524
+              }
+            },
+            "calibrated_ownership": false
+          }
+        ],
+        "seam_count": 2,
+        "seam_with_sky_separator": 0
+      },
+      {
+        "relative_depth_repeatability": {
+          "pixels": 551703,
+          "correlation": 0.948,
+          "median_abs_delta": 0.025,
+          "p90_abs_delta": 0.0487
+        },
+        "semantic_area_candidates": {
+          "wall": 0.0378,
+          "building": 0.482,
+          "sky": 0.2601,
+          "ground": 0.1885,
+          "step_or_stair": 0.0123
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 5,
+        "posthoc_reviewed_seams": [],
+        "seam_count": 0,
+        "seam_with_sky_separator": 0
+      }
+    ],
+    "sceaux": [
+      {
+        "relative_depth_repeatability": {
+          "pixels": 2669930,
+          "correlation": 0.9023,
+          "median_abs_delta": 0.0264,
+          "p90_abs_delta": 0.0388
+        },
+        "semantic_area_candidates": {
+          "building": 0.443,
+          "sky": 0.2124,
+          "road": 0.1507,
+          "sidewalk": 0.0058
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 1,
+        "seam_count": 0,
+        "seam_with_sky_separator": 0
+      },
+      {
+        "relative_depth_repeatability": {
+          "pixels": 2600193,
+          "correlation": 0.8978,
+          "median_abs_delta": 0.0537,
+          "p90_abs_delta": 0.0856
+        },
+        "semantic_area_candidates": {
+          "wall": 0.0025,
+          "building": 0.429,
+          "sky": 0.3677,
+          "road": 0.0979,
+          "grass": 0.0673,
+          "sidewalk": 0.0013,
+          "path": 0.0102
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 2,
+        "seam_count": 0,
+        "seam_with_sky_separator": 0
+      },
+      {
+        "relative_depth_repeatability": {
+          "pixels": 3005110,
+          "correlation": 0.9759,
+          "median_abs_delta": 0.1413,
+          "p90_abs_delta": 0.1776
+        },
+        "semantic_area_candidates": {
+          "building": 0.4986,
+          "sky": 0.3726,
+          "road": 0.0914,
+          "grass": 0.0044,
+          "sidewalk": 0.0098,
+          "step_or_stair": 0.0021
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 3,
+        "seam_count": 0,
+        "seam_with_sky_separator": 0
+      }
+    ],
+    "herz": [
+      {
+        "relative_depth_repeatability": {
+          "pixels": 4982508,
+          "correlation": 0.994,
+          "median_abs_delta": 0.0152,
+          "p90_abs_delta": 0.0435
+        },
+        "semantic_area_candidates": {
+          "building": 0.7919,
+          "sky": 0.0201,
+          "road": 0.0366,
+          "sidewalk": 0.1491
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 1,
+        "seam_count": 1,
+        "seam_with_sky_separator": 0
+      },
+      {
+        "relative_depth_repeatability": {
+          "pixels": 5307756,
+          "correlation": 0.9938,
+          "median_abs_delta": 0.0188,
+          "p90_abs_delta": 0.0513
+        },
+        "semantic_area_candidates": {
+          "building": 0.8436,
+          "sidewalk": 0.1462,
+          "step_or_stair": 0.0048
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 2,
+        "seam_count": 3,
+        "seam_with_sky_separator": 0
+      },
+      {
+        "relative_depth_repeatability": {
+          "pixels": 5311386,
+          "correlation": 0.9843,
+          "median_abs_delta": 0.0085,
+          "p90_abs_delta": 0.0436
+        },
+        "semantic_area_candidates": {
+          "building": 0.8442,
+          "sidewalk": 0.1457,
+          "step_or_stair": 0.0098
+        },
+        "distinct_regions_proposed": 1,
+        "scale": "relative inverse depth, no absolute dimensions",
+        "flip_and_resolution_changed_together": true,
+        "view": 3,
+        "seam_count": 1,
+        "seam_with_sky_separator": 0
+      }
+    ]
+  },
+  "owner_measurements_used": 0,
+  "seconds": 24.8
+}
