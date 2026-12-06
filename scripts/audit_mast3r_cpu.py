@@ -163,6 +163,40 @@ def deny_network(event, args):
         raise PermissionError("The MASt3R audit is offline-only")
 
 
+def house_mask(path, reference, polygon, shape):
+    """Project a reviewed, coarse 2D ROI through the official 512px crop."""
+    from PIL import Image, ImageOps
+
+    with Image.open(path) as src:
+        w, h = ImageOps.exif_transpose(src).size
+    rw, rh = reference
+    if abs(w / rw - h / rh) > .025 * max(w / rw, h / rh):
+        raise ValueError("Reviewed ROI framing does not match the photograph")
+    wr, hr = (round(value * 512 / max(w, h)) for value in (w, h))
+    cw = 2 * ((wr // 2) // 8) * 8
+    ch = 2 * ((hr // 2) // 8) * 8
+    if wr == hr:
+        ch = 3 * cw // 4
+    if (ch, cw) != tuple(shape):
+        raise ValueError("ROI transform does not match the actual official crop")
+    xy = np.asarray(polygon, dtype=float) * [wr / rw, hr / rh] - [wr // 2 - cw // 2, hr // 2 - ch // 2]
+    mask = np.zeros(shape, dtype=np.uint8)
+    cv.fillPoly(mask, [np.rint(xy).astype(np.int32)], 1)
+    return mask.astype(bool)
+
+
+def compare_rois(rows, mask_a, mask_b):
+    u = rows[:, :2].round().astype(int)
+    v = rows[:, 2:].round().astype(int)
+    a = mask_a[u[:, 1], u[:, 0]]
+    b = mask_b[v[:, 1], v[:, 0]]
+    return (a & b), {
+        "both_inside": int((a & b).sum()),
+        "either_endpoint_outside": int((~(a & b)).sum()),
+        "both_outside": int((~a & ~b).sum()),
+    }
+
+
 def version(path):
     return subprocess.check_output(["git", "-C", str(path), "rev-parse", "HEAD"], text=True).strip()
 
@@ -223,6 +257,14 @@ def infer(args):
               for v in images]
         ms, ss, timings = {}, {}, {}
         ids = range(1, len(paths) + 1)
+        masks = None
+        diagnostics = {}
+        matched_on_target = {}
+        if args.posthoc_house_regions:
+            from scripts.audit_independent_sfm import HOUSE_REGIONS
+            ids = range(3, 6)
+            masks = [house_mask(p, size, polygon, shape)
+                     for p, (size, polygon), shape in zip(paths, HOUSE_REGIONS, shapes)]
         for i, j in combinations(ids, 2):
             start = time.monotonic()
             a, b = i - 1, j - 1
@@ -233,12 +275,29 @@ def infer(args):
                                             dist="dot", block_size=2048)
             ms[i, j] = audit_pair(np.column_stack((u, v)), shapes[a], shapes[b], i * 31 + j)
             ss[i, j] = audit_pair(sift_matches(sf[a], sf[b]), shapes[a], shapes[b], i * 31 + j)
+            if masks is not None:
+                row, agreed, reserved = ms[i, j]
+                clean, clean_counts = compare_rois(agreed, masks[a], masks[b])
+                clean_reserved, reserved_counts = compare_rois(reserved, masks[a], masks[b])
+                matched_on_target[i, j] = row, agreed[clean], reserved[clean_reserved]
+                diagnostics[f"{i}-{j}"] = {"all_geometrically_compatible": clean_counts,
+                                           "reserved_geometrically_compatible": reserved_counts}
             timings[f"{i}-{j}"] = round(time.monotonic() - start, 2)
             print(f"{name} {i}-{j}: MASt3R / SIFT reserved {ms[i,j][0]['reserved_supported']} / "
                   f"{ss[i,j][0]['reserved_supported']}", flush=True)
             del out, da, db
         sets[name] = {"views": len(paths), "inputs": [{"height": h, "width": w} for h, w in shapes],
                       "pair_seconds": timings, "mast3r": format_method(ms, ids), "sift": format_method(ss, ids)}
+        if masks is not None:
+            cycles = track_summary(matched_on_target, ids)["three_view_cycles"]
+            for row in cycles.values():
+                row.pop("all_three_edges_supported")  # edge gating was deliberately unmasked
+            sets[name]["posthoc_region_diagnostics"] = {
+                "limits": "coarse reviewed regions, may include context; not precise building or component masks; "
+                          "used only after unmasked inference and geometry check",
+                "pairs": diagnostics,
+                "three_view_cycles_with_all_endpoints_inside": cycles,
+            }
     return {"protocol": "offline MASt3R vs SIFT, MAGSAC fundamental matrices with fixed disjoint source tiles; "
             "no masks or owner measurements; no output pixels, keypoints, or photo names",
             "model_license": "CC BY-NC-SA 4.0; research-only experiment, not a production dependency",
@@ -261,11 +320,15 @@ def main():
     parser.add_argument("--checkpoint-sha256", required=True)
     parser.add_argument("--public", type=Path, nargs="+")
     parser.add_argument("--private", type=Path, nargs="+")
+    parser.add_argument("--posthoc-house-regions", action="store_true",
+                        help="rerun only P3/P4/P5 then measure membership in existing approximate building regions")
     parser.add_argument("--threads", type=int, choices=(1, 2), default=2)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if not (args.public or args.private):
         parser.error("Provide explicitly ordered --public and/or --private inputs")
+    if args.posthoc_house_regions and (args.public or len(args.private or []) != 5):
+        parser.error("--posthoc-house-regions requires exactly the five original private photos in order")
     args.output.write_text(json.dumps(infer(args), indent=2, allow_nan=False) + "\n")
 
 

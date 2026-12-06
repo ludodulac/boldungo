@@ -48,7 +48,7 @@ ni leurs métadonnées n’ont été envoyées à un service externe.
 
 ### Résultats mesurés
 
-Toutes les inférences ont réellement tourné sur deux fils CPU, en 512.
+Toutes les inférences ont réellement tourné sur deux threads CPU, avec un côté long de 512 px.
 
 **Sceaux.** Médiane de 24.4 s par paire.
 
@@ -90,3 +90,22 @@ Toutes les inférences ont réellement tourné sur deux fils CPU, en 512.
 | 3-5 | 105 / 106 | 0 / 0 |
 | 4-5 | 307 / 308 | 0 / 12 |
 
+### Vérification de l’appartenance à la zone du bâtiment
+
+Les trois paires P3/P4/P5 ont été réexécutées. Les résultats sans masque sont
+identiques. Une fois l’ajustement terminé, on applique les régions grossières
+déjà relues pour l’audit PyCOLMAP, transformées dans le repère du recadrage
+MASt3R. L’appartenance est vérifiée aux **deux** extrémités, pas uniquement
+dans la vue source. Ces régions excluent une partie du contexte mais ne sont
+pas des contours du bâtiment : des points intérieurs peuvent correspondre au
+sol ou à d’autres objets. Aucun masque n’a guidé le réseau ou la géométrie.
+
+| Paire | Correspondances réservées dans les deux régions |
+|---|---:|
+| 3-4 | 130 / 165 |
+| 3-5 | 97 / 105 |
+| 4-5 | 246 / 307 |
+
+18 cycles restent dans les trois régions (dont 5 avec ancre P3→P4 réservée). C’est une piste de calage P3/P4/P5, pas une preuve de localisation des pièces ou des caméras. Aucune liaison avec P1 ou P2 n’a été établie.
+
+Relancer avec `python -m scripts.audit_mast3r_cpu` et les mêmes arguments `--private`, sans `--public`, plus `--posthoc-house-regions`.

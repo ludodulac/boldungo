@@ -37,3 +37,17 @@ def test_shuffled_pair_and_broken_triangle_are_not_supported():
     assert not row["edge_supported"]
     assert loop_closures(np.column_stack((a, b)), np.column_stack((a, c)),
                          np.column_stack((b, c + 100))) == 0
+
+
+def test_coarse_region_accounts_for_center_crop(tmp_path):
+    from PIL import Image
+    from scripts.audit_mast3r_cpu import compare_rois, house_mask
+
+    path = tmp_path / "source.png"
+    Image.new("RGB", (128, 49)).save(path)
+    region = house_mask(path, (128, 49), ((4, 1), (12, 1), (12, 6), (4, 6)), (192, 512))
+    assert region[2, 16] and not region[1, 16]  # 4× source y=1, minus 2 pixels of crop
+    mask, counts = compare_rois(np.array([[16, 2, 16, 2], [16, 1, 16, 2], [16, 1, 16, 1]]),
+                                region, region)
+    assert mask.tolist() == [True, False, False]
+    assert counts == {"both_inside": 1, "either_endpoint_outside": 2, "both_outside": 1}
