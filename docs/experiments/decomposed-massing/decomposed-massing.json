@@ -1,0 +1,326 @@
+{
+  "owner_dimensions_used": 0,
+  "architecture_metrically_validated": false,
+  "canonical_scene_changed": false,
+  "model_points_represent_hypotheses": true,
+  "photo_authority": {
+    "P1": "window surrounds, recessed subdivisions, base coat and roof front rake",
+    "P2": "corner pipe, visible coating change and recessed street grille/lattice; projected heights don't establish grade",
+    "P3": "separate roof/facade seam of adjoining construction and white upper window divider",
+    "P4": "same upper garden window; below terrace front remains partly occluded",
+    "P5": "stairs and lower passage left alone; chimney ownership remains unassigned"
+  },
+  "original_and_rectified_candidate_ridge_x": [
+    0.49096255683894463,
+    0.5133504822601361
+  ],
+  "front_minimum_retained_dark_area": 0.7094102885821831,
+  "depth_challenger": {
+    "method": "geometric mean of P2 and P3 side aspect centres times P1 eave height",
+    "reference_length": 1.0038541534565721,
+    "new_length": 0.9044926256207156,
+    "p3_is_fit_for_length": true,
+    "p3_is_held_proxy_for_front_rake_and_relief": true,
+    "p1_is_held_pseudo_view_for_longitudinal_adjustment": true
+  },
+  "line_evidence": {
+    "P1": {
+      "long_segments": 164,
+      "vertical_like": 59,
+      "horizontal_like": 55,
+      "oblique": 50,
+      "scope": "length and orientation only; shadows and neighboring structures may contribute"
+    },
+    "P2": {
+      "long_segments": 144,
+      "vertical_like": 77,
+      "horizontal_like": 11,
+      "oblique": 56,
+      "scope": "length and orientation only; shadows and neighboring structures may contribute"
+    },
+    "P4": {
+      "long_segments": 164,
+      "vertical_like": 75,
+      "horizontal_like": 28,
+      "oblique": 61,
+      "scope": "length and orientation only; shadows and neighboring structures may contribute"
+    },
+    "P5": {
+      "long_segments": 143,
+      "vertical_like": 73,
+      "horizontal_like": 16,
+      "oblique": 54,
+      "scope": "length and orientation only; shadows and neighboring structures may contribute"
+    }
+  },
+  "variants": {
+    "baseline": {
+      "scores": {
+        "P1-0": {
+          "silhouette_iou": 0.9350508845349058,
+          "scene_sha": "c6311432889e42ef1d961e107a9c09dc2497757c2cf0660a87b6d668f861248d"
+        },
+        "P3-0": {
+          "silhouette_iou": 0.9014157116231114,
+          "scene_sha": "c6311432889e42ef1d961e107a9c09dc2497757c2cf0660a87b6d668f861248d",
+          "deck_fascia_iou": 0.12837257260697715,
+          "guardrail_iou": 0.5353052711414487
+        },
+        "P3-1": {
+          "silhouette_iou": 0.9014157116231114,
+          "scene_sha": "c6311432889e42ef1d961e107a9c09dc2497757c2cf0660a87b6d668f861248d",
+          "deck_fascia_iou": 0.0,
+          "guardrail_iou": 0.3748485766202302
+        },
+        "P3-2": {
+          "silhouette_iou": 0.8090464400024157,
+          "scene_sha": "c6311432889e42ef1d961e107a9c09dc2497757c2cf0660a87b6d668f861248d",
+          "deck_fascia_iou": 0.0,
+          "guardrail_iou": 0.013258182283994108
+        }
+      },
+      "retained_opening_dark_area": {
+        "P1-0": {
+          "front-wall-opening-1": 1.0,
+          "front-wall-opening-2": 1.0,
+          "front-wall-opening-3": 1.0,
+          "front-wall-opening-4": 1.0,
+          "front-wall-opening-5": 1.0,
+          "front-wall-opening-6": 1.0
+        },
+        "P3-0": {
+          "garden-wall-opening-1": 1.0,
+          "garden-wall-opening-2": 1.0,
+          "garden-wall-opening-3": 1.0
+        },
+        "P3-1": {
+          "garden-wall-opening-1": 1.0,
+          "garden-wall-opening-2": 1.0,
+          "garden-wall-opening-3": 1.0
+        },
+        "P3-2": {
+          "garden-wall-opening-1": 1.0,
+          "garden-wall-opening-2": 1.0,
+          "garden-wall-opening-3": 1.0
+        }
+      },
+      "original_aperture_recess_geometry_unchanged": true,
+      "annex_unchanged": true,
+      "access": {
+        "sample_count": 25,
+        "blocked": 0,
+        "below_deck_lintel_retained": true,
+        "scope": "Above-floor portal blocks at the modeled seam only; not full-route or regulatory clearance"
+      },
+      "silhouette_delta": {
+        "P1-0": 0.0,
+        "P3-0": 0.0,
+        "P3-1": 0.0,
+        "P3-2": 0.0
+      },
+      "unaltered_access": true,
+      "fixed_view_guardrail": true
+    },
+    "relief": {
+      "scores": {
+        "P1-0": {
+          "silhouette_iou": 0.9350627734449306,
+          "scene_sha": "390967dd305a894be53a6fa6ed136f2dfd3bac887f67f106418e1fdee1c4e4af"
+        },
+        "P3-0": {
+          "silhouette_iou": 0.9014157116231114,
+          "scene_sha": "390967dd305a894be53a6fa6ed136f2dfd3bac887f67f106418e1fdee1c4e4af",
+          "deck_fascia_iou": 0.12837257260697715,
+          "guardrail_iou": 0.5353052711414487
+        },
+        "P3-1": {
+          "silhouette_iou": 0.9014157116231114,
+          "scene_sha": "390967dd305a894be53a6fa6ed136f2dfd3bac887f67f106418e1fdee1c4e4af",
+          "deck_fascia_iou": 0.0,
+          "guardrail_iou": 0.3748485766202302
+        },
+        "P3-2": {
+          "silhouette_iou": 0.8090464400024157,
+          "scene_sha": "390967dd305a894be53a6fa6ed136f2dfd3bac887f67f106418e1fdee1c4e4af",
+          "deck_fascia_iou": 0.0,
+          "guardrail_iou": 0.013258182283994108
+        }
+      },
+      "retained_opening_dark_area": {
+        "P1-0": {
+          "front-wall-opening-1": 0.9060752888557585,
+          "front-wall-opening-2": 0.9074840165475743,
+          "front-wall-opening-3": 0.9059792027729636,
+          "front-wall-opening-4": 0.9053945249597424,
+          "front-wall-opening-5": 0.9927113702623906,
+          "front-wall-opening-6": 0.7094102885821831
+        },
+        "P3-0": {
+          "garden-wall-opening-1": 0.9401589527816737,
+          "garden-wall-opening-2": 1.0,
+          "garden-wall-opening-3": 1.0
+        },
+        "P3-1": {
+          "garden-wall-opening-1": 0.9408759124087591,
+          "garden-wall-opening-2": 1.0,
+          "garden-wall-opening-3": 1.0
+        },
+        "P3-2": {
+          "garden-wall-opening-1": 0.9410526315789474,
+          "garden-wall-opening-2": 1.0,
+          "garden-wall-opening-3": 1.0
+        }
+      },
+      "original_aperture_recess_geometry_unchanged": true,
+      "annex_unchanged": true,
+      "access": {
+        "sample_count": 25,
+        "blocked": 0,
+        "below_deck_lintel_retained": true,
+        "scope": "Above-floor portal blocks at the modeled seam only; not full-route or regulatory clearance"
+      },
+      "silhouette_delta": {
+        "P1-0": 1.1888910024793198e-05,
+        "P3-0": 0.0,
+        "P3-1": 0.0,
+        "P3-2": 0.0
+      },
+      "unaltered_access": true,
+      "fixed_view_guardrail": true
+    },
+    "rake": {
+      "scores": {
+        "P1-0": {
+          "silhouette_iou": 0.9341583335312701,
+          "scene_sha": "ffd12dfd9b6d61d1c722cf9e52f0228b3639743373725ee2f1fc710c44c31b01"
+        },
+        "P3-0": {
+          "silhouette_iou": 0.9014157116231114,
+          "scene_sha": "ffd12dfd9b6d61d1c722cf9e52f0228b3639743373725ee2f1fc710c44c31b01",
+          "deck_fascia_iou": 0.12837257260697715,
+          "guardrail_iou": 0.5353052711414487
+        },
+        "P3-1": {
+          "silhouette_iou": 0.9014157116231114,
+          "scene_sha": "ffd12dfd9b6d61d1c722cf9e52f0228b3639743373725ee2f1fc710c44c31b01",
+          "deck_fascia_iou": 0.0,
+          "guardrail_iou": 0.3748485766202302
+        },
+        "P3-2": {
+          "silhouette_iou": 0.8090464400024157,
+          "scene_sha": "ffd12dfd9b6d61d1c722cf9e52f0228b3639743373725ee2f1fc710c44c31b01",
+          "deck_fascia_iou": 0.0,
+          "guardrail_iou": 0.013258182283994108
+        }
+      },
+      "retained_opening_dark_area": {
+        "P1-0": {
+          "front-wall-opening-1": 0.9060752888557585,
+          "front-wall-opening-2": 0.9074840165475743,
+          "front-wall-opening-3": 0.9059792027729636,
+          "front-wall-opening-4": 0.9053945249597424,
+          "front-wall-opening-5": 0.9927113702623906,
+          "front-wall-opening-6": 0.7094102885821831
+        },
+        "P3-0": {
+          "garden-wall-opening-1": 0.9401589527816737,
+          "garden-wall-opening-2": 1.0,
+          "garden-wall-opening-3": 1.0
+        },
+        "P3-1": {
+          "garden-wall-opening-1": 0.9408759124087591,
+          "garden-wall-opening-2": 1.0,
+          "garden-wall-opening-3": 1.0
+        },
+        "P3-2": {
+          "garden-wall-opening-1": 0.9410526315789474,
+          "garden-wall-opening-2": 1.0,
+          "garden-wall-opening-3": 1.0
+        }
+      },
+      "original_aperture_recess_geometry_unchanged": true,
+      "annex_unchanged": true,
+      "access": {
+        "sample_count": 25,
+        "blocked": 0,
+        "below_deck_lintel_retained": true,
+        "scope": "Above-floor portal blocks at the modeled seam only; not full-route or regulatory clearance"
+      },
+      "silhouette_delta": {
+        "P1-0": -0.000892551003635722,
+        "P3-0": 0.0,
+        "P3-1": 0.0,
+        "P3-2": 0.0
+      },
+      "unaltered_access": true,
+      "fixed_view_guardrail": true
+    },
+    "length": {
+      "scores": {
+        "P1-0": {
+          "silhouette_iou": 0.9366577301161751,
+          "scene_sha": "e0cf7d7de8de25d5fec75bc4d5e7166f009b89735429fb96b8aa64122b352ca4"
+        },
+        "P3-0": {
+          "silhouette_iou": 0.9014157116231114,
+          "scene_sha": "e0cf7d7de8de25d5fec75bc4d5e7166f009b89735429fb96b8aa64122b352ca4",
+          "deck_fascia_iou": 0.12720424584831364,
+          "guardrail_iou": 0.5299765630906479
+        },
+        "P3-1": {
+          "silhouette_iou": 0.8709001675843907,
+          "scene_sha": "e0cf7d7de8de25d5fec75bc4d5e7166f009b89735429fb96b8aa64122b352ca4",
+          "deck_fascia_iou": 0.0,
+          "guardrail_iou": 0.3692331549972862
+        },
+        "P3-2": {
+          "silhouette_iou": 0.760599111075031,
+          "scene_sha": "e0cf7d7de8de25d5fec75bc4d5e7166f009b89735429fb96b8aa64122b352ca4",
+          "deck_fascia_iou": 0.0,
+          "guardrail_iou": 0.008475698582969144
+        }
+      },
+      "retained_opening_dark_area": {
+        "P1-0": {
+          "front-wall-opening-1": 0.906820723071189,
+          "front-wall-opening-2": 0.9089883414817601,
+          "front-wall-opening-3": 0.9077123050259965,
+          "front-wall-opening-4": 0.9061996779388084,
+          "front-wall-opening-5": 0.9948979591836735,
+          "front-wall-opening-6": 0.7106649937264743
+        },
+        "P3-0": {
+          "garden-wall-opening-1": 0.37213651238896683,
+          "garden-wall-opening-2": 0.0945054945054945,
+          "garden-wall-opening-3": 0.6853168469860896
+        },
+        "P3-1": {
+          "garden-wall-opening-1": 0.3700729927007299,
+          "garden-wall-opening-2": 0.0972461273666093,
+          "garden-wall-opening-3": 0.6841346153846154
+        },
+        "P3-2": {
+          "garden-wall-opening-1": 0.37157894736842106,
+          "garden-wall-opening-2": 0.09270704573547589,
+          "garden-wall-opening-3": 0.6856745479833102
+        }
+      },
+      "original_aperture_recess_geometry_unchanged": false,
+      "annex_unchanged": false,
+      "access": {
+        "sample_count": 25,
+        "blocked": 0,
+        "below_deck_lintel_retained": true,
+        "scope": "Above-floor portal blocks at the modeled seam only; not full-route or regulatory clearance"
+      },
+      "silhouette_delta": {
+        "P1-0": 0.0016068455812693339,
+        "P3-0": 0.0,
+        "P3-1": -0.0305155440387207,
+        "P3-2": -0.04844732892738468
+      },
+      "unaltered_access": true,
+      "fixed_view_guardrail": false
+    }
+  }
+}
