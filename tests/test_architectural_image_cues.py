@@ -71,3 +71,13 @@ def test_material_winner_requires_prompt_crop_stability_and_is_not_certification
     r=summarize(out)
     assert r["stable_top_across_four_trials"] is None
     assert not r["material_certified"]
+
+
+def test_nested_leaves_are_not_two_independent_door_positions():
+    from scripts.benchmark_architectural_decomposition import collapse
+    rows=[{"role":"door","score":.9,"box_xyxy":[20,0,45,100]},
+          {"role":"door","score":.8,"box_xyxy":[20,0,90,100]},
+          {"role":"door","score":.7,"box_xyxy":[58,0,89,100]},
+          {"role":"door","score":.6,"box_xyxy":[120,0,160,100]}]
+    kept=collapse(rows)
+    assert [r["box"] for r in kept]==[(20.,0.,90.,100.),(120.,0.,160.,100.)]

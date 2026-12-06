@@ -31,7 +31,7 @@ ALTERNATIVES={
     "brace":("post","unknown"),"sidewalk":("terrain","unknown"),
     "terrain":("sidewalk","unknown"),"wall":("parapet","unknown"),
 }
-ALIASES={"stairs":"step","staircase":"step","stair":"step","railing":"guardrail",
+ALIASES={"steps":"step","stairs":"step","staircase":"step","stair":"step","railing":"guardrail",
          "support_post":"post","diagonal_brace":"brace","roof_eave":"roof_edge",
          "eave":"roof_edge","pavement":"sidewalk","roof_rim":"roof_edge",
          "wood_deck":"deck","decking":"deck","stair_step":"step","ground":"terrain"}
@@ -57,11 +57,24 @@ def collapse(candidates):
         box=tuple(float(v) for v in raw["box_xyxy"])
         if (len(box)!=4 or not np.isfinite(box).all() or box[2]-box[0]<10 or box[3]-box[1]<10):
             continue
-        same=next((x for x in accepted if min(ioa(x["box"],box),ioa(box,x["box"]))>=.60
-                    and (role in x["roles"] or role in ALTERNATIVES.get(x["roles"][0],()))),None)
+        def same_hypothesis(x):
+            smaller=min(_size(x["box"]),_size(box))
+            larger=max(_size(x["box"]),_size(box))
+            overlap=min(ioa(x["box"],box),ioa(box,x["box"]))
+            sub_opening=(role in {"window","door"} and x["roles"][0]==role
+                         and max(ioa(x["box"],box),ioa(box,x["box"]))>=.90
+                         and smaller/larger>=.24)
+            return sub_opening or (overlap>=.60 and
+                                  (role in x["roles"] or role in ALTERNATIVES.get(x["roles"][0],())))
+        same=next((x for x in accepted if same_hypothesis(x)),None)
         if same:
             if role not in same["roles"]:
                 same["roles"].append(role)
+            elif role in {"window","door"} and _size(box)>1.25*_size(same["box"]):
+                # Full double door with separately detected leaf proposals.
+                # Preserve the larger hypothesis; do not fabricate a union.
+                same["box"]=box
+                same["raw"]=raw
         else:
             accepted.append({"box":box,"roles":[role],"raw":raw})
     # Ensure dense facade windows cannot consume the entire per-view budget.
@@ -122,6 +135,13 @@ def supported_region_cut(depth_audit):
     return max(trials) if trials else None
 
 
+def stable_detector_proposal(raw):
+    a=raw.get("agreement")
+    # Single prompt controls remain exploratory; an agreement vote is allowed
+    # only when appearance persists across both crop/raster and wording axes.
+    return isinstance(a,dict) and bool(a.get("both_vocabularies") and a.get("both_rasters")) and a.get("count",0)>=3
+
+
 def build_view(rgb, tag, raw, depth, components, depth_audit=None):
     rows=candidate_inputs(rgb,raw)
     h,w=rgb.shape[:2]
@@ -131,8 +151,9 @@ def build_view(rgb, tag, raw, depth, components, depth_audit=None):
         key=f"{tag}:{i+1:02d}"
         hypotheses=tuple(dict.fromkeys(row["roles"]+list(ALTERNATIVES.get(role,()))))
         statement=("open-vocabulary label proposal" if raw else "dark rectangle candidate, not an identified aperture")
-        basics=(Evidence(key+":detect",tag,statement,"inferred" if raw else "proposed","role",
-                         tuple(row["roles"]) if raw else ()),)
+        stable=stable_detector_proposal(row["raw"])
+        basics=(Evidence(key+":detect",tag,statement,"inferred" if stable else "proposed","role",
+                         tuple(row["roles"]) if stable else ()),)
         cues=part_cues(rgb,row["box"],depth)
         ev=[Evidence(key+":shape",tag,"projected appearance, not physical measurements","observed","shape")]
         if cues.get("upright_edge_spacing") or cues.get("across_edge_spacing"):
@@ -173,6 +194,22 @@ def build_view(rgb, tag, raw, depth, components, depth_audit=None):
 
 
 
+def family_appearance(rows):
+    grouped={}
+    for role in sorted({r["role_proposal"] for r in rows}):
+        cues=[r["appearance"] for r in rows if r["role_proposal"]==role]
+        def median(key):
+            values=[a[key] for a in cues if a.get(key) is not None]
+            return float(np.median(values)) if values else None
+        grouped[role]={"projected_width_height_median":median("projected_width_to_height"),
+                       "vertical_segment_count_median":median("upright_orientation_count"),
+                       "horizontal_segment_count_median":median("across_orientation_count"),
+                       "relative_inverse_depth_rank_median":median("relative_inverse_depth_rank"),
+                       "chromatic_edge_fraction_median":median("chromatic_edge_fraction"),
+                       "observed_counts_not_physical_dimensions":len(cues)}
+    return grouped
+
+
 def audit(paths, *, detections=None, depth_dir=None):
     raw=detections or {}
     parts,later,relations,views=[],[],[],[]
@@ -197,11 +234,14 @@ def audit(paths, *, detections=None, depth_dir=None):
         a,b,r,c,regions,cut=build_view(rgb,code,image_record.get("candidates"),depth,ids,depth_audits.get(j))
         parts.extend(a); later.extend(b); relations.extend(r)
         per=Counter(x["role_proposal"] for x in c)
+        stable=Counter(x["role_proposal"] for x in c if
+                       stable_detector_proposal({"agreement":x["detector_agreement"]}))
         shadows=[x["appearance"].get("luminance_only_edge_fraction") for x in c
                  if x["appearance"].get("luminance_only_edge_fraction") is not None]
         curves=[x["appearance"].get("relative_inverse_depth_rank") for x in c
                 if x["appearance"].get("relative_inverse_depth_rank") is not None]
-        views.append({"view":code,"cue_summary":view_cues(rgb),"proposals_by_role":dict(per),
+        views.append({"view":code,"cue_summary":view_cues(rgb),"proposals_by_role":dict(per),"stability_filtered_proposals":dict(stable),
+                      "by_family_image_cues":family_appearance(c),
                       "proposed_regions_not_verified_buildings":regions,
                       "upper_split_alternative_kept":cut,
                       "detector_used":bool(image_record.get("candidates")),"local_depth_cues":len(curves),
@@ -218,6 +258,39 @@ def audit(paths, *, detections=None, depth_dir=None):
             "views":views,"network":{"parts":len(parts),"relations":Counter(x.kind for x in relations),
             "candidate_assignments":len(revised["candidates"]),"roles_preferred_not_confirmed":roles,
             "relations_unresolved":len(revised["unresolved"]),"questions_reopened":len(revised["reevaluate"])}}
+
+
+def compare_reviewed_openings(detections):
+    """Only score rectangle localization of visible controls, never role truth."""
+    from scripts.reconstruct_constructive_house import OBSERVATIONS
+    result=[]
+    for j,obs in enumerate(OBSERVATIONS,1):
+        controls=obs.get("openings")
+        record=detections.get(j)
+        if not controls or not record:
+            continue
+        sx,sy=np.array([record["width"],record["height"]])/obs["size"]
+        target=[np.r_[np.min(x,axis=0),np.max(x,axis=0)]*[sx,sy,sx,sy] for x in controls]
+        raw=collapse(record["candidates"])
+        candidate=[c for c in raw if set(c["roles"]) & {"window","door"}]
+        # Distinct candidate and reference IDs; one duplicate model box cannot
+        # validate the row, floor, or a full elevation.
+        proposals=[]
+        for i,t in enumerate(target):
+            for k,c in enumerate(candidate):
+                overlap=min(ioa(t,c["box"]),ioa(c["box"],t))
+                if overlap>=.55:
+                    proposals.append((overlap,i,k,c["roles"][0]))
+        ref=set()
+        found=set()
+        classified=Counter()
+        for _,i,k,role in sorted(proposals,reverse=True):
+            if i not in ref and k not in found:
+                ref.add(i);found.add(k);classified[role]+=1
+        result.append({"view":j,"reviewed_positions":len(target),"candidate_positions":len(candidate),
+                       "distinct_localizations":len(ref),"tentative_roles":classified,
+                       "used_review_positions_to_fit":False,"semantic_accuracy_claim":False})
+    return result
 
 
 def compare_iterations(report):
@@ -259,6 +332,7 @@ def main():
     parser.add_argument("--detections",type=Path)
     parser.add_argument("--depth-dir",type=Path)
     parser.add_argument("--variants",type=Path,help="Frozen massing comparison JSON")
+    parser.add_argument("--house-opening-review",action="store_true")
     parser.add_argument("--output",type=Path,required=True)
     parser.add_argument("photos",type=Path,nargs="+")
     a=parser.parse_args()
@@ -266,6 +340,10 @@ def main():
     if a.detections:
         boxes={int(row["view"]):row for row in json.loads(a.detections.read_text())["views"]}
     out=audit(a.photos,detections=boxes,depth_dir=a.depth_dir)
+    if a.house_opening_review and boxes:
+        from scripts.reconstruct_constructive_house import _paths
+        _paths(a.photos)
+        out["reviewed_opening_localization"]=compare_reviewed_openings(boxes)
     if a.variants:
         out["visual_comparison"]=compare_iterations(json.loads(a.variants.read_text()))
     a.output.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
