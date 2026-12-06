@@ -82,3 +82,17 @@ def test_joint_contact_without_access_fails_independent_clearance_probe():
               for mesh,r in ((old,first),(seam,second),(candidate,third))]
     assert [r["blocked"] for r in probes] == [25,25,0]
     assert all(r["below_deck_lintel_retained"] for r in probes)
+
+
+def test_vggt_local_control_can_only_seed_an_attempt():
+    from scripts.reconcile_learned_overlap import reconcile
+
+    candidate = {"neither_model_used_audit_features":True,"fixed_reference_matches":22,
+                 "occupied_cells":[6,6],"scores":{
+                     "baseline":{"depth_median_pct_raster":9.4},
+                     "pair_only":{"depth_median_pct_raster":.52}}}
+    got = reconcile(None,None,{},candidate)
+    assert got["vggt_local_depth_seed"]["merge_into_scene"] is False
+    assert got["vggt_local_depth_seed"]["views"] == [4,5]
+    candidate["fixed_reference_matches"]=5
+    assert reconcile(None,None,{},candidate)["vggt_local_depth_seed"] is None

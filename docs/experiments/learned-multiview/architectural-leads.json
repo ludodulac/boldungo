@@ -1,0 +1,238 @@
+{
+  "architecture_canonical_replaced": false,
+  "vggt_local_depth_seed": {
+    "views": [
+      4,
+      5
+    ],
+    "independent_feature_count": 22,
+    "depth_error_pct_before": 9.400295926143132,
+    "depth_error_pct_after": 0.5179511270613327,
+    "status": "seed_for_separate_calibration_attempt_only",
+    "merge_into_scene": false
+  },
+  "vggt_pose_diagnostic": "see separate pose_and_depth audit",
+  "scope": "Image-space leads from the same five inputs. Candidate pairs do not identify a building part.",
+  "inquiries": [
+    {
+      "component": "grands volumes et façades principales",
+      "question": "Relier réellement des angles d'un même mur ou de la même toiture aux cinq vues.",
+      "candidate_pairs": [
+        {
+          "views": [
+            3,
+            4
+          ],
+          "supporting_methods": [
+            "MASt3R"
+          ],
+          "not_supported_by": [
+            "DUSt3R"
+          ]
+        },
+        {
+          "views": [
+            3,
+            5
+          ],
+          "supporting_methods": [
+            "MASt3R"
+          ],
+          "not_supported_by": [
+            "DUSt3R"
+          ]
+        },
+        {
+          "views": [
+            4,
+            5
+          ],
+          "supporting_methods": [
+            "DUSt3R",
+            "MASt3R"
+          ],
+          "not_supported_by": []
+        }
+      ],
+      "independent_metric_support": false,
+      "status": "search_these_pairs_for_component_matches",
+      "geometry_update_authorized": false
+    },
+    {
+      "component": "volée d'escalier et palier maçonné",
+      "question": "Chercher séparément les deux bords de l'arrivée et les jambages du passage.",
+      "candidate_pairs": [
+        {
+          "views": [
+            3,
+            4
+          ],
+          "supporting_methods": [
+            "MASt3R"
+          ],
+          "not_supported_by": [
+            "DUSt3R"
+          ]
+        },
+        {
+          "views": [
+            3,
+            5
+          ],
+          "supporting_methods": [
+            "MASt3R"
+          ],
+          "not_supported_by": [
+            "DUSt3R"
+          ]
+        },
+        {
+          "views": [
+            4,
+            5
+          ],
+          "supporting_methods": [
+            "DUSt3R",
+            "MASt3R"
+          ],
+          "not_supported_by": []
+        }
+      ],
+      "independent_metric_support": false,
+      "status": "search_these_pairs_for_component_matches",
+      "geometry_update_authorized": false
+    },
+    {
+      "component": "platelage et appuis bois",
+      "question": "Séparer le platelage, le garde-corps et le contact du poteau avec le sol.",
+      "candidate_pairs": [
+        {
+          "views": [
+            3,
+            4
+          ],
+          "supporting_methods": [
+            "MASt3R"
+          ],
+          "not_supported_by": [
+            "DUSt3R"
+          ]
+        },
+        {
+          "views": [
+            3,
+            5
+          ],
+          "supporting_methods": [
+            "MASt3R"
+          ],
+          "not_supported_by": [
+            "DUSt3R"
+          ]
+        },
+        {
+          "views": [
+            4,
+            5
+          ],
+          "supporting_methods": [
+            "DUSt3R",
+            "MASt3R"
+          ],
+          "not_supported_by": []
+        }
+      ],
+      "independent_metric_support": false,
+      "status": "search_these_pairs_for_component_matches",
+      "geometry_update_authorized": false
+    },
+    {
+      "component": "niveaux du terrain",
+      "question": "Relier les niveaux de rue et du jardin sans confondre perspective et pente.",
+      "candidate_pairs": [
+        {
+          "views": [
+            3,
+            4
+          ],
+          "supporting_methods": [
+            "MASt3R"
+          ],
+          "not_supported_by": [
+            "DUSt3R"
+          ]
+        },
+        {
+          "views": [
+            3,
+            5
+          ],
+          "supporting_methods": [
+            "MASt3R"
+          ],
+          "not_supported_by": [
+            "DUSt3R"
+          ]
+        },
+        {
+          "views": [
+            4,
+            5
+          ],
+          "supporting_methods": [
+            "DUSt3R",
+            "MASt3R"
+          ],
+          "not_supported_by": []
+        }
+      ],
+      "independent_metric_support": false,
+      "status": "search_these_pairs_for_component_matches",
+      "geometry_update_authorized": false
+    },
+    {
+      "component": "ouvertures visibles",
+      "question": "Prouver l'identité des mêmes ouvertures avant tout déplacement 3D.",
+      "candidate_pairs": [
+        {
+          "views": [
+            3,
+            4
+          ],
+          "supporting_methods": [
+            "MASt3R"
+          ],
+          "not_supported_by": [
+            "DUSt3R"
+          ]
+        },
+        {
+          "views": [
+            3,
+            5
+          ],
+          "supporting_methods": [
+            "MASt3R"
+          ],
+          "not_supported_by": [
+            "DUSt3R"
+          ]
+        },
+        {
+          "views": [
+            4,
+            5
+          ],
+          "supporting_methods": [
+            "DUSt3R",
+            "MASt3R"
+          ],
+          "not_supported_by": []
+        }
+      ],
+      "independent_metric_support": false,
+      "status": "search_these_pairs_for_component_matches",
+      "geometry_update_authorized": false
+    }
+  ]
+}
