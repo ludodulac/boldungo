@@ -1,0 +1,4 @@
+Candidate retenue pour évaluation, pas une validation : v4.
+965ea3e8d098c059f8141d6292b12c4a4092d64eae34c64895809648c053d800  scene.json
+2f42bf860c9422408c584880d9966b61dd02456df0886beb5ff88501c6e91163  render.py
+eb58c510fb8fa6cd1a6d8f729aa00bd20eeb9870d332e0a09f5388e4b552f60b  v4/maison.glb (artefact privé)

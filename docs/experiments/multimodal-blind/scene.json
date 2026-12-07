@@ -1,0 +1,7 @@
+{
+  "units": "normalisées ; proportion visuelle, pas de cote de propriété",
+  "body": {"length": 8.5, "depth": 7.15, "eave": 6.95, "rise": 0.63},
+  "deck": {"polygon": [[1.13,0],[1.13,-2.62],[7.25,-2.62],[8.22,-1.89],[8.22,0]], "height":2.78, "post":[6.28,-2.42]},
+  "stair": {"landing_level":1.22,"top_level":2.78,"turn_x":-2.27,"portal_x":[-0.64,1.14],"portal_y":-2.60,"portal_width":1.30},
+  "uncertain": ["orientation exacte des volées","profondeur du passage","nombre de marches","pan coupé du platelage","façade sans vue propre","appartenance des souches"]
+}
