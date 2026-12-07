@@ -1,0 +1,57 @@
+{
+  "scenarios": {
+    "base": {
+      "ratios": {
+        "pignon_eave_width": 0.972027972027972,
+        "garden_eave_width": 0.86875,
+        "terrace_eave": 0.39999999999999997,
+        "roof_rise_span": 0.0881118881118881
+      },
+      "outside_visual_bands": [],
+      "metric": false
+    },
+    "wide": {
+      "ratios": {
+        "pignon_eave_width": 0.8678756476683939,
+        "garden_eave_width": 0.8131067961165048,
+        "terrace_eave": 0.4,
+        "roof_rise_span": 0.10362694300518133
+      },
+      "outside_visual_bands": [
+        "garden_eave_width"
+      ],
+      "metric": false
+    },
+    "tall": {
+      "ratios": {
+        "pignon_eave_width": 1.0583090379008746,
+        "garden_eave_width": 0.9355670103092784,
+        "terrace_eave": 0.4008264462809918,
+        "roof_rise_span": 0.10495626822157443
+      },
+      "outside_visual_bands": [
+        "pignon_eave_width"
+      ],
+      "metric": false
+    }
+  },
+  "visual_bands": {
+    "pignon_eave_width": [
+      0.81,
+      0.98
+    ],
+    "garden_eave_width": [
+      0.84,
+      1.13
+    ],
+    "terrace_eave": [
+      0.27,
+      0.48
+    ],
+    "roof_rise_span": [
+      0.075,
+      0.17
+    ]
+  },
+  "scope": "broad photographic plausibility, not metric fit; no projective registration or interior verification"
+}

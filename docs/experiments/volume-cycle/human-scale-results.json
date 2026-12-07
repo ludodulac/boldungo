@@ -1,0 +1,80 @@
+{
+  "scenarios": {
+    "base": {
+      "example_unit_bands": {
+        "low opening as glazed double door": [
+          0.8923884514435695,
+          1.3123359580052494
+        ],
+        "upper double window in old wall": [
+          0.6274509803921567,
+          1.2156862745098038
+        ],
+        "rise between visible reconstructed step tops": [
+          0.6666666666666669,
+          1.2777777777777783
+        ],
+        "deck rail, top estimate": [
+          0.7428571428571427,
+          1.1999999999999997
+        ]
+      },
+      "agreement": [
+        0.8923884514435695,
+        1.1999999999999997
+      ],
+      "assign_metric_scale": false
+    },
+    "wide": {
+      "example_unit_bands": {
+        "low opening as glazed double door": [
+          0.9240834936615449,
+          1.3589463142081541
+        ],
+        "upper double window in old wall": [
+          0.6508633304067893,
+          1.2610477026631544
+        ],
+        "rise between visible reconstructed step tops": [
+          0.6944444444444451,
+          1.3310185185185197
+        ],
+        "deck rail, top estimate": [
+          0.7705756929637525,
+          1.2447761194029847
+        ]
+      },
+      "agreement": [
+        0.9240834936615449,
+        1.2447761194029847
+      ],
+      "assign_metric_scale": false
+    },
+    "tall": {
+      "example_unit_bands": {
+        "low opening as glazed double door": [
+          0.8544010616926069,
+          1.2564721495479512
+        ],
+        "upper double window in old wall": [
+          0.6014874915483437,
+          1.165382014874916
+        ],
+        "rise between visible reconstructed step tops": [
+          0.6335282651072127,
+          1.2142625081221579
+        ],
+        "deck rail, top estimate": [
+          0.7121182266009854,
+          1.1503448275862074
+        ]
+      },
+      "agreement": [
+        0.8544010616926069,
+        1.1503448275862074
+      ],
+      "assign_metric_scale": false
+    }
+  },
+  "scope": "family-level model check on inherited components; intervals illustrative not standards; not independent photo evidence"
+}

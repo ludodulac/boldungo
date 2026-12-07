@@ -1,0 +1,22 @@
+{
+  "cap": {
+    "centerline_inward_model_hit": 0.018,
+    "not_an_observed_measurement": true,
+    "solid_hit_name": "Face arri\u00e8re \u00e9ventuelle"
+  },
+  "niche": {
+    "centerline_inward_model_hit": 0.4,
+    "not_an_observed_measurement": true,
+    "solid_hit_name": "Face arri\u00e8re \u00e9ventuelle"
+  },
+  "deep": {
+    "centerline_inward_model_hit": 1.1,
+    "not_an_observed_measurement": true,
+    "solid_hit_name": "Face arri\u00e8re \u00e9ventuelle"
+  },
+  "unknown": {
+    "centerline_inward_model_hit": null,
+    "not_an_observed_measurement": true,
+    "solid_hit_name": null
+  }
+}

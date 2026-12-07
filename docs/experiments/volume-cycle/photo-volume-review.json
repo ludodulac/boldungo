@@ -1,0 +1,135 @@
+{
+  "p4p5_entry": {
+    "classification": "unknown",
+    "evidence": null,
+    "observed_scope": "only tested rays or features; no full volume, traversability or structural certification",
+    "alternatives": {
+      "solid": "unresolved",
+      "backed_recess": "unresolved",
+      "through_passage": "unresolved",
+      "change_of_orientation": "unresolved"
+    },
+    "visible_groups": [
+      "P4",
+      "P5"
+    ],
+    "occluded_views": [],
+    "nonvoting_dark_views": [
+      "P4",
+      "P5"
+    ],
+    "independence": {
+      "front": false,
+      "stops": false,
+      "exits": false,
+      "orientation": false,
+      "clear": false
+    },
+    "sample_turn_angles_deg": [],
+    "depth_check": {
+      "masonry_intrusions": [],
+      "photo_depth": "unknown",
+      "proven_lower_bound": null,
+      "depth_interval": null,
+      "model_too_shallow": false,
+      "model_too_deep": false
+    }
+  },
+  "p4p5_outer_corner": {
+    "classification": "unknown",
+    "evidence": null,
+    "observed_scope": "only tested rays or features; no full volume, traversability or structural certification",
+    "alternatives": {
+      "solid": "unresolved",
+      "backed_recess": "unresolved",
+      "through_passage": "unresolved",
+      "change_of_orientation": "competing"
+    },
+    "visible_groups": [
+      "P4",
+      "P5"
+    ],
+    "occluded_views": [],
+    "nonvoting_dark_views": [],
+    "independence": {
+      "front": false,
+      "stops": false,
+      "exits": false,
+      "orientation": false,
+      "clear": false
+    },
+    "sample_turn_angles_deg": [],
+    "depth_check": {
+      "masonry_intrusions": [],
+      "photo_depth": "unknown",
+      "proven_lower_bound": null,
+      "depth_interval": null,
+      "model_too_shallow": false,
+      "model_too_deep": false
+    }
+  },
+  "p3_post_foot": {
+    "classification": "occluded",
+    "evidence": "observed",
+    "observed_scope": "only tested rays or features; no full volume, traversability or structural certification",
+    "alternatives": {
+      "solid": "unresolved",
+      "backed_recess": "unresolved",
+      "through_passage": "unresolved",
+      "change_of_orientation": "unresolved"
+    },
+    "visible_groups": [],
+    "occluded_views": [
+      "P3"
+    ],
+    "nonvoting_dark_views": [],
+    "independence": {
+      "front": false,
+      "stops": false,
+      "exits": false,
+      "orientation": false,
+      "clear": false
+    },
+    "sample_turn_angles_deg": [],
+    "depth_check": {
+      "masonry_intrusions": [],
+      "photo_depth": "unknown",
+      "proven_lower_bound": null,
+      "depth_interval": null,
+      "model_too_shallow": false,
+      "model_too_deep": false
+    }
+  },
+  "p2_glass_block_control": {
+    "classification": "unknown",
+    "evidence": null,
+    "observed_scope": "only tested rays or features; no full volume, traversability or structural certification",
+    "alternatives": {
+      "solid": "unresolved",
+      "backed_recess": "unresolved",
+      "through_passage": "unresolved",
+      "change_of_orientation": "unresolved"
+    },
+    "visible_groups": [
+      "P2"
+    ],
+    "occluded_views": [],
+    "nonvoting_dark_views": [],
+    "independence": {
+      "front": false,
+      "stops": false,
+      "exits": false,
+      "orientation": false,
+      "clear": false
+    },
+    "sample_turn_angles_deg": [],
+    "depth_check": {
+      "masonry_intrusions": [],
+      "photo_depth": "unknown",
+      "proven_lower_bound": null,
+      "depth_interval": null,
+      "model_too_shallow": false,
+      "model_too_deep": false
+    }
+  }
+}

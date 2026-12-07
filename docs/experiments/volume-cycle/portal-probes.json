@@ -1,0 +1,16 @@
+{
+  "raw_and_CLAHE_matches_inside": [
+    0,
+    0
+  ],
+  "usable_pose_trials": 7,
+  "opening_bearing_angles_range_deg": [
+    7.19,
+    15.24
+  ],
+  "repeat_depth_ranges_relative_to_mouth_height": [],
+  "objects_identified": 0,
+  "rear_plane_confirmed": false,
+  "exit_confirmed": false,
+  "scope": "two photo trials; matches may be planters, furniture, side wall, deeper door, or reflections"
+}
