@@ -1,0 +1,29 @@
+{
+  "old_held": {
+    "status": "projected",
+    "rms_px": 52.776550498613425,
+    "median_px": 51.55599352841136,
+    "by_group": {
+      "pav\u00e9s de verre": 51.55599352841136
+    }
+  },
+  "new_held": {
+    "status": "projected",
+    "rms_px": 62.76816307549709,
+    "median_px": 64.72944881707343,
+    "by_group": {
+      "pav\u00e9s de verre": 64.72944881707343
+    }
+  },
+  "new_training": {
+    "status": "projected",
+    "rms_px": 10.878928226679754,
+    "median_px": 7.216968601174496,
+    "by_group": {
+      "far eave": 22.67591887512785,
+      "near foot": 1.3526708698072312,
+      "upper window": 7.216968601174496
+    }
+  },
+  "scope": "P2 illustrative hypothesis, 1 held opening only"
+}

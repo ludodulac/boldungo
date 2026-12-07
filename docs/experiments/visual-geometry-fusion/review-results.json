@@ -1,0 +1,22 @@
+{
+  "pignon_apertures": {
+    "decision": "retain_detail_revision",
+    "scope": "horizontal agreement on one rectified wall; not survey scale"
+  },
+  "p2_pose": {
+    "decision": "leave_unregistered",
+    "held_rms_px": [
+      52.776550498613425,
+      62.76816307549709
+    ]
+  },
+  "p4_p5_portal": {
+    "decision": "keep_local_variant_only",
+    "passing_focal_hypotheses": 7,
+    "scope": "no 3D registration to whole house and no evidence for interior depth"
+  },
+  "house_scale": {
+    "decision": "no_metric_rescale",
+    "scope": "usual component dimensions are priors and some faces lack corroboration"
+  }
+}

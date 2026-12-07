@@ -1,0 +1,108 @@
+{
+  "P1": {
+    "scale_estimates": {
+      "width": {
+        "family_bounds": {
+          "fenêtres": [
+            5.34262797093828,
+            9.863083354373764
+          ],
+          "porte double vitrée": [
+            6.032434441317377,
+            9.221455126041738
+          ]
+        },
+        "agreement": [
+          6.032434441317377,
+          9.221455126041738
+        ],
+        "status": "overlap"
+      },
+      "height": {
+        "family_bounds": {
+          "fenêtres": [
+            4.669921219988774,
+            7.522142899711499
+          ],
+          "porte double vitrée": [
+            6.646645246345198,
+            8.852051187023255
+          ],
+          "écart entre niveaux": [
+            6.07017949723869,
+            8.457036210041856
+          ]
+        },
+        "agreement": [
+          6.646645246345198,
+          7.522142899711499
+        ],
+        "status": "overlap"
+      }
+    },
+    "nominal_rectified_fractions": {
+      "window_left_width": 0.15909773329224003,
+      "window_right_width": 0.15276189571091647,
+      "door_width": 0.20472367721033324,
+      "window_left_height": 0.22009507369026945,
+      "door_height": 0.26521888224949497,
+      "upper_to_middle_window_head": 0.3761164960028158
+    }
+  },
+  "P2": {
+    "scale_estimates": {
+      "width": {
+        "family_bounds": {
+          "fenêtre verticale": [
+            5.771409264153097,
+            10.708540301659307
+          ]
+        },
+        "agreement": null,
+        "status": "single_family"
+      },
+      "height": {
+        "family_bounds": {
+          "fenêtre verticale": [
+            4.316749613336214,
+            7.626330209924467
+          ]
+        },
+        "agreement": null,
+        "status": "single_family"
+      }
+    },
+    "nominal_rectified_fractions": {
+      "upper_window_height": 0.23333440576932724,
+      "upper_window_width": 0.11206009093639568
+    }
+  },
+  "P3": {
+    "scale_estimates": {
+      "width": {
+        "family_bounds": {
+          "fenêtre verticale": [
+            6.10151563535159,
+            9.886722061779043
+          ]
+        },
+        "agreement": null,
+        "status": "single_family"
+      },
+      "height": {
+        "family_bounds": {
+          "fenêtre verticale": [
+            6.223833604693064,
+            9.955016546661891
+          ]
+        },
+        "agreement": null,
+        "status": "single_family"
+      }
+    },
+    "nominal_rectified_fractions": {
+      "upper_window_width": 0.12292027830832272,
+      "upper_window_height": 0.18574240903260691
+    }
+  }
+}
