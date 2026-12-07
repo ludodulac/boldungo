@@ -1,0 +1,24 @@
+{
+  "adjustment_deg": -4.755493798511616,
+  "before": {
+    "status": "projected",
+    "rms_px": 42.077278908957005,
+    "median_px": 32.651494187409234,
+    "by_group": {
+      "deck_end": 32.651494187409234,
+      "deck_window": 8.888405355883087,
+      "post_top": 64.54741186682517
+    }
+  },
+  "after": {
+    "status": "projected",
+    "rms_px": 47.931175258170654,
+    "median_px": 41.49559221022018,
+    "by_group": {
+      "deck_end": 41.49559221022018,
+      "deck_window": 15.679542996032536,
+      "post_top": 70.17449995152865
+    }
+  },
+  "scope": "one uncertain vertical only, fixed position/focal/geometry, preserve as candidate unless validated"
+}

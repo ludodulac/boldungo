@@ -32,7 +32,9 @@ module guidé par croquis. On ne la rebaptise pas reconstruction indépendante.
    contrôle du niveau. Le fond n'est pas mesuré. P2 : optimiser une pose au
    sol depuis baie haute, coin bas et rive lointaine dégrade l'ouverture
    réservée, de 52,8 à 62,8 px RMS. Rejet. P1/P3 : reprendre les poses du
-   cycle précédent à l'identique pour isoler les changements de forme.
+   cycle précédent pour isoler les changements de forme. Sur P3, redresser
+   la verticale du coin dégrade les trois repères réservés (42,1 à 47,9 px
+   RMS), donc cette rotation seule est rejetée.
 3. **Construction et inspection** : r0 témoin, r1 crée cinq appuis saillants
    et deux pièces de la traverse/montant de la porte, r2 compare la
    sous-face et le pied de mur, r3 reprend la répartition des baies au
