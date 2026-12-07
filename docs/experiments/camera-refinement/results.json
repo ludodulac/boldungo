@@ -1,0 +1,91 @@
+{
+  "conditions": {
+    "same_scene": true,
+    "unknown_intrinsics": true,
+    "reserved_module_markers": true,
+    "calibration_promoted": false
+  },
+  "views": {
+    "p3": {
+      "host_rms_px": {
+        "initial": 53.97,
+        "free": 10.25,
+        "constrained": 10.25,
+        "automatic_directions": 10.88
+      },
+      "held_rms_px": {
+        "initial": 111.43,
+        "free": 132.94,
+        "constrained": 132.94,
+        "automatic_directions": 119.05
+      },
+      "full_eave_proposal": {
+        "rank": 1,
+        "line_distance_px": 0.35982123385389764,
+        "reference_overlap": 0.8539223221397023,
+        "parallel_sine": 0.003416656198544099
+      },
+      "coarse_upright_proposal": {
+        "rank": 1,
+        "line_distance_px": 0.0925140380859375,
+        "reference_overlap": 0.9028692245483398,
+        "parallel_sine": 0.002846285942446126
+      },
+      "directional_reached_near_ground": false
+    },
+    "p4": {
+      "host_rms_px": {
+        "initial": 114.89,
+        "free": 15.45,
+        "constrained": 25.28,
+        "automatic_directions": 26.66
+      },
+      "held_rms_px": {
+        "initial": 4.2,
+        "free": 239.88,
+        "constrained": 67.66,
+        "automatic_directions": 31.38
+      },
+      "full_eave_proposal": {
+        "rank": 1,
+        "line_distance_px": 0.43643683285283014,
+        "reference_overlap": 1.0,
+        "parallel_sine": 0.0029249720759891946
+      },
+      "coarse_upright_proposal": {
+        "rank": 6,
+        "line_distance_px": 0.4220345199165244,
+        "reference_overlap": 0.9333210055835295,
+        "parallel_sine": 0.012053127681955652
+      },
+      "directional_reached_near_ground": true
+    },
+    "p5": {
+      "host_rms_px": {
+        "initial": 79.02,
+        "free": 9.69,
+        "constrained": 13.01,
+        "automatic_directions": 14.84
+      },
+      "held_rms_px": {
+        "initial": 110.6,
+        "free": 235.92,
+        "constrained": 85.64,
+        "automatic_directions": 84.09
+      },
+      "full_eave_proposal": {
+        "rank": 1,
+        "line_distance_px": 1.3073717064737822,
+        "reference_overlap": 0.7104394206855004,
+        "parallel_sine": 0.02240871256583936
+      },
+      "coarse_upright_proposal": {
+        "rank": 7,
+        "line_distance_px": 0.84613037109375,
+        "reference_overlap": 0.7989281826331968,
+        "parallel_sine": 0.03470308103316448
+      },
+      "directional_reached_near_ground": true
+    }
+  }
+}

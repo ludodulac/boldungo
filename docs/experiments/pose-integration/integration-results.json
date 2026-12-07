@@ -1,0 +1,146 @@
+{
+  "east": {
+    "registration": "east",
+    "input_sha256": {
+      "whole_old": "eb58c510fb8fa6cd1a6d8f729aa00bd20eeb9870d332e0a09f5388e4b552f60b",
+      "frozen_module": "04a465a34c1e66b64bd73f68359ef56c355907aa0e5ec6395a352e7e4c976a41"
+    },
+    "similarity": {
+      "scale": 1.562162162162162,
+      "translation": [
+        1.0953513513513515,
+        0,
+        -0.11
+      ]
+    },
+    "host_end": 8.5,
+    "host_length_ratio": 1.0,
+    "east_corner_gap": 0,
+    "upper_access_center_x_residual": 0.42773,
+    "upper_threshold_height_residual": -0.02,
+    "module_bbox": [
+      [
+        -3.4349193572998047,
+        -5.092648506164551,
+        -0.17248648405075073
+      ],
+      [
+        8.55830192565918,
+        0.0281189177185297,
+        3.9516217708587646
+      ]
+    ],
+    "module_mesh_count": 76,
+    "stairs": {
+      "Marche basse": 7,
+      "Marche haute": 9
+    },
+    "safety_note": "architectural sketch, not a structural or accessibility certification",
+    "mouth_center_ray": {
+      "object": "Porte en retrait",
+      "local_position": [
+        1.185,
+        -1.15,
+        0.88
+      ]
+    },
+    "southern_face_ray": {
+      "object": "Jambage extérieur",
+      "local_position": [
+        0.55,
+        -1.94,
+        0.88
+      ]
+    },
+    "drawings_contacts": {
+      "upper_parapet_to_landing": {
+        "axis_aligned_clearance": 0,
+        "limit": "bounding boxes, not an engineering connection proof"
+      },
+      "lower_cheek_to_turn": {
+        "axis_aligned_clearance": 0,
+        "limit": "bounding boxes, not an engineering connection proof"
+      },
+      "post_to_deck": {
+        "axis_aligned_clearance": 0,
+        "limit": "bounding boxes, not an engineering connection proof"
+      },
+      "upper_approach_to_concrete": {
+        "axis_aligned_clearance": 0.0,
+        "limit": "bounding boxes, not an engineering connection proof"
+      }
+    }
+  },
+  "seams": {
+    "registration": "seams",
+    "input_sha256": {
+      "whole_old": "eb58c510fb8fa6cd1a6d8f729aa00bd20eeb9870d332e0a09f5388e4b552f60b",
+      "frozen_module": "04a465a34c1e66b64bd73f68359ef56c355907aa0e5ec6395a352e7e4c976a41"
+    },
+    "similarity": {
+      "scale": 1.562162162162162,
+      "translation": [
+        0.5952546934830292,
+        0,
+        -0.11
+      ]
+    },
+    "host_end": 7.999903342131677,
+    "host_length_ratio": 0.941165099074315,
+    "east_corner_gap": 0,
+    "upper_access_center_x_residual": 0.0,
+    "upper_threshold_height_residual": -0.02,
+    "module_bbox": [
+      [
+        -3.935015916824341,
+        -5.092648506164551,
+        -0.17248648405075073
+      ],
+      [
+        8.058205604553223,
+        0.0281189177185297,
+        3.9516217708587646
+      ]
+    ],
+    "module_mesh_count": 76,
+    "stairs": {
+      "Marche basse": 7,
+      "Marche haute": 9
+    },
+    "safety_note": "architectural sketch, not a structural or accessibility certification",
+    "mouth_center_ray": {
+      "object": "Porte en retrait",
+      "local_position": [
+        1.185,
+        -1.15,
+        0.88
+      ]
+    },
+    "southern_face_ray": {
+      "object": "Jambage extérieur",
+      "local_position": [
+        0.55,
+        -1.94,
+        0.88
+      ]
+    },
+    "drawings_contacts": {
+      "upper_parapet_to_landing": {
+        "axis_aligned_clearance": 0,
+        "limit": "bounding boxes, not an engineering connection proof"
+      },
+      "lower_cheek_to_turn": {
+        "axis_aligned_clearance": 0,
+        "limit": "bounding boxes, not an engineering connection proof"
+      },
+      "post_to_deck": {
+        "axis_aligned_clearance": 0,
+        "limit": "bounding boxes, not an engineering connection proof"
+      },
+      "upper_approach_to_concrete": {
+        "axis_aligned_clearance": 0.0,
+        "limit": "bounding boxes, not an engineering connection proof"
+      }
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "p1": {
+    "size": [
+      495,
+      1100
+    ],
+    "training_base": {
+      "status": "projected",
+      "rms_px": 94.31826604192719,
+      "median_px": 87.31377132480152,
+      "by_group": {
+        "roof": 125.22098923627857,
+        "window_left_top": 85.9962857078321,
+        "window_right_top": 79.04355667517632
+      }
+    },
+    "training_fit": {
+      "status": "projected",
+      "rms_px": 8.845822155717482,
+      "median_px": 7.983719794957792,
+      "by_group": {
+        "roof": 8.508942439829367,
+        "window_left_top": 9.414647904913357,
+        "window_right_top": 7.330052445415673
+      },
+      "robust_cost": 207.88843059361247
+    },
+    "held_base": {
+      "status": "projected",
+      "rms_px": 75.05799803444985,
+      "median_px": 72.26145703793527,
+      "by_group": {
+        "door_low": 81.13900480960822,
+        "mid_window": 66.49871314100449
+      }
+    },
+    "held_free": {
+      "status": "projected",
+      "rms_px": 85.64308611854872,
+      "median_px": 72.10620853425924,
+      "by_group": {
+        "door_low": 113.41992013015152,
+        "mid_window": 35.829563172571966
+      }
+    },
+    "held_fit": {
+      "status": "projected",
+      "rms_px": 48.343880272028784,
+      "median_px": 31.910054663608502,
+      "by_group": {
+        "door_low": 55.57473563078307,
+        "mid_window": 15.38532007825468
+      }
+    },
+    "training_ground": {
+      "status": "projected",
+      "rms_px": 12.361796315136683,
+      "median_px": 10.785887246335738,
+      "by_group": {
+        "roof": 16.932989749665513,
+        "window_left_top": 7.251243709601429,
+        "window_right_top": 8.85169645159413
+      }
+    },
+    "ground_center_bounds": [
+      [
+        11.999903342131677,
+        -10,
+        0.6
+      ],
+      [
+        67.99990334213167,
+        14,
+        2.65
+      ]
+    ],
+    "ground_center": [
+      13.742691396660556,
+      3.8663194594994352,
+      0.6531674492116305
+    ],
+    "passes_anchor_gate": true,
+    "worse_group_over_tolerance": {},
+    "candidate_visible_side_options": 17,
+    "focal_px_free": 1237.5,
+    "focal_px_ground": 432.3,
+    "fit_attempt_scope": "camera only; blocked scene geometry; rough manual identity"
+  },
+  "p3": {
+    "size": [
+      710,
+      320
+    ],
+    "training_base": {
+      "status": "projected",
+      "rms_px": 66.61752364006205,
+      "median_px": 32.91135739836408,
+      "by_group": {
+        "right_corner_at_ground": 126.62741882153087,
+        "roof": 62.064698270862685,
+        "window_top": 31.23165267748768
+      }
+    },
+    "training_fit": {
+      "status": "projected",
+      "rms_px": 5.206495568289841,
+      "median_px": 2.6554468711596053,
+      "by_group": {
+        "right_corner_at_ground": 0.36153937414467296,
+        "roof": 5.473767079626094,
+        "window_top": 4.03126255048584
+      },
+      "robust_cost": 46.79139503559682
+    },
+    "held_base": {
+      "status": "projected",
+      "rms_px": 123.16921992070527,
+      "median_px": 115.35060155786043,
+      "by_group": {
+        "deck_end": 115.35060155786043,
+        "deck_window": 82.38604690045344,
+        "post_top": 159.43258200249159
+      }
+    },
+    "held_free": {
+      "status": "projected",
+      "rms_px": 22.79772038725203,
+      "median_px": 26.205914155981205,
+      "by_group": {
+        "deck_end": 28.177519339094257,
+        "deck_window": 8.859211686730012,
+        "post_top": 26.205914155981205
+      }
+    },
+    "held_fit": {
+      "status": "projected",
+      "rms_px": 42.077278908957005,
+      "median_px": 32.651494187409234,
+      "by_group": {
+        "deck_end": 32.651494187409234,
+        "deck_window": 8.888405355883087,
+        "post_top": 64.54741186682517
+      }
+    },
+    "training_ground": {
+      "status": "projected",
+      "rms_px": 6.307479085224844,
+      "median_px": 5.025743253739883,
+      "by_group": {
+        "right_corner_at_ground": 2.859452319752319,
+        "roof": 6.343291933520166,
+        "window_top": 6.066297044644678
+      }
+    },
+    "ground_center_bounds": [
+      [
+        -8,
+        -52,
+        0.6
+      ],
+      [
+        8.449903342131677,
+        -5,
+        2.8
+      ]
+    ],
+    "ground_center": [
+      8.449903342131675,
+      -11.973244013240636,
+      2.3275819903321198
+    ],
+    "passes_anchor_gate": true,
+    "worse_group_over_tolerance": {},
+    "candidate_visible_side_options": 17,
+    "focal_px_free": 720.65,
+    "focal_px_ground": 426.0,
+    "fit_attempt_scope": "camera only; blocked scene geometry; rough manual identity"
+  }
+}

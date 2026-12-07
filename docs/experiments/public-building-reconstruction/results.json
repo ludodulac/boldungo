@@ -1,0 +1,616 @@
+{
+  "entry-P10": {
+    "initial": {
+      "held": "0004",
+      "pairs": [
+        [
+          "0000",
+          "0001"
+        ],
+        [
+          "0001",
+          "0000"
+        ],
+        [
+          "0002",
+          "0001"
+        ],
+        [
+          "0003",
+          "0002"
+        ],
+        [
+          "0005",
+          "0006"
+        ],
+        [
+          "0006",
+          "0005"
+        ],
+        [
+          "0007",
+          "0006"
+        ]
+      ],
+      "render_width": 760,
+      "stride": 5,
+      "baseline": {
+        "vertices": 29804,
+        "triangles": 49374,
+        "held_coverage": 0.7313583515000519,
+        "held_rgb_mae_covered": 17.50543457046844,
+        "pair_stats": [
+          {
+            "valid_fraction": 0.8115970072239422,
+            "baseline": 1.9758793920337316
+          },
+          {
+            "valid_fraction": 0.8054695562435501,
+            "baseline": 1.9758793920337316
+          },
+          {
+            "valid_fraction": 0.29250515995872034,
+            "baseline": 3.319284473652184
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 3.4783255243261646
+          },
+          {
+            "valid_fraction": 0.21142930856553147,
+            "baseline": 4.205850512022693
+          },
+          {
+            "valid_fraction": 0.23168214654282765,
+            "baseline": 4.205850512022693
+          },
+          {
+            "valid_fraction": 0.0007094943240454077,
+            "baseline": 5.156029950215462
+          }
+        ]
+      },
+      "guarded": {
+        "vertices": 23222,
+        "triangles": 41023,
+        "held_coverage": 0.5951546766324094,
+        "held_rgb_mae_covered": 17.633880591591264,
+        "pair_stats": [
+          {
+            "valid_fraction": 0.7161377708978328,
+            "baseline": 1.9758793920337316
+          },
+          {
+            "valid_fraction": 0.7198787409700722,
+            "baseline": 1.9758793920337316
+          },
+          {
+            "valid_fraction": 0.13512641898864808,
+            "baseline": 3.319284473652184
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 3.4783255243261646
+          },
+          {
+            "valid_fraction": 0.06830495356037151,
+            "baseline": 4.205850512022693
+          },
+          {
+            "valid_fraction": 0.06907894736842106,
+            "baseline": 4.205850512022693
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 5.156029950215462
+          }
+        ]
+      }
+    },
+    "wider": {
+      "held": "0004",
+      "pairs": [
+        [
+          "0000",
+          "0001"
+        ],
+        [
+          "0000",
+          "0002"
+        ],
+        [
+          "0001",
+          "0000"
+        ],
+        [
+          "0001",
+          "0002"
+        ],
+        [
+          "0002",
+          "0001"
+        ],
+        [
+          "0002",
+          "0003"
+        ],
+        [
+          "0003",
+          "0002"
+        ],
+        [
+          "0003",
+          "0005"
+        ],
+        [
+          "0005",
+          "0006"
+        ],
+        [
+          "0005",
+          "0003"
+        ],
+        [
+          "0006",
+          "0005"
+        ],
+        [
+          "0006",
+          "0007"
+        ],
+        [
+          "0007",
+          "0006"
+        ],
+        [
+          "0007",
+          "0005"
+        ]
+      ],
+      "render_width": 760,
+      "stride": 5,
+      "neighbors": 2,
+      "disparities": 224,
+      "baseline": {
+        "vertices": 67571,
+        "triangles": 117278,
+        "held_coverage": 0.8027743174504308,
+        "held_rgb_mae_covered": 16.030147363883724,
+        "pair_stats": [
+          {
+            "valid_fraction": 0.6929824561403509,
+            "baseline": 1.9758793920337316
+          },
+          {
+            "valid_fraction": 0.512641898864809,
+            "baseline": 5.114680329638834
+          },
+          {
+            "valid_fraction": 0.679437564499484,
+            "baseline": 1.9758793920337316
+          },
+          {
+            "valid_fraction": 0.6729876160990712,
+            "baseline": 3.319284473652184
+          },
+          {
+            "valid_fraction": 0.6787280701754386,
+            "baseline": 3.319284473652184
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 3.4783255243261646
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 3.4783255243261646
+          },
+          {
+            "valid_fraction": 0.16827915376676986,
+            "baseline": 6.336746215706069
+          },
+          {
+            "valid_fraction": 0.5145768833849329,
+            "baseline": 4.205850512022693
+          },
+          {
+            "valid_fraction": 0.19272445820433437,
+            "baseline": 6.336746215706069
+          },
+          {
+            "valid_fraction": 0.5502450980392157,
+            "baseline": 4.205850512022693
+          },
+          {
+            "valid_fraction": 0.0010964912280701754,
+            "baseline": 5.156029950215462
+          },
+          {
+            "valid_fraction": 0.0014834881320949433,
+            "baseline": 5.156029950215462
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 9.354196825595906
+          }
+        ]
+      },
+      "guarded": {
+        "vertices": 52949,
+        "triangles": 92958,
+        "held_coverage": 0.6465249662618083,
+        "held_rgb_mae_covered": 15.093604529026958,
+        "pair_stats": [
+          {
+            "valid_fraction": 0.47671568627450983,
+            "baseline": 1.9758793920337316
+          },
+          {
+            "valid_fraction": 0.38873839009287925,
+            "baseline": 5.114680329638834
+          },
+          {
+            "valid_fraction": 0.478844169246646,
+            "baseline": 1.9758793920337316
+          },
+          {
+            "valid_fraction": 0.6337719298245614,
+            "baseline": 3.319284473652184
+          },
+          {
+            "valid_fraction": 0.5984262125902993,
+            "baseline": 3.319284473652184
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 3.4783255243261646
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 3.4783255243261646
+          },
+          {
+            "valid_fraction": 0.0608875128998968,
+            "baseline": 6.336746215706069
+          },
+          {
+            "valid_fraction": 0.4247936016511868,
+            "baseline": 4.205850512022693
+          },
+          {
+            "valid_fraction": 0.05895252837977296,
+            "baseline": 6.336746215706069
+          },
+          {
+            "valid_fraction": 0.4553018575851393,
+            "baseline": 4.205850512022693
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 5.156029950215462
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 5.156029950215462
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 9.354196825595906
+          }
+        ]
+      },
+      "common_pixels": {
+        "fraction": 0.6465249662618083,
+        "rgb_mae_baseline": 15.26437699787384,
+        "rgb_mae_guarded": 15.093604529026958
+      }
+    }
+  },
+  "Herz-Jesu-P8": {
+    "initial": {
+      "held": "0004",
+      "pairs": [
+        [
+          "0000",
+          "0001"
+        ],
+        [
+          "0001",
+          "0000"
+        ],
+        [
+          "0002",
+          "0003"
+        ],
+        [
+          "0003",
+          "0002"
+        ],
+        [
+          "0005",
+          "0006"
+        ],
+        [
+          "0006",
+          "0005"
+        ],
+        [
+          "0007",
+          "0006"
+        ]
+      ],
+      "render_width": 760,
+      "stride": 5,
+      "baseline": {
+        "vertices": 30618,
+        "triangles": 47820,
+        "held_coverage": 0.6069293055123015,
+        "held_rgb_mae_covered": 16.10958314447552,
+        "pair_stats": [
+          {
+            "valid_fraction": 0.0,
+            "baseline": 2.8576374949034395
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 2.8576374949034395
+          },
+          {
+            "valid_fraction": 0.4678792569659443,
+            "baseline": 1.9638650515230014
+          },
+          {
+            "valid_fraction": 0.4936790505675955,
+            "baseline": 1.9638650515230014
+          },
+          {
+            "valid_fraction": 0.49587203302373584,
+            "baseline": 2.740293744364143
+          },
+          {
+            "valid_fraction": 0.5209623323013416,
+            "baseline": 2.740293744364143
+          },
+          {
+            "valid_fraction": 0.3732585139318885,
+            "baseline": 3.22504916257506
+          }
+        ]
+      },
+      "guarded": {
+        "vertices": 22074,
+        "triangles": 37845,
+        "held_coverage": 0.5083800477525174,
+        "held_rgb_mae_covered": 14.338766682491956,
+        "pair_stats": [
+          {
+            "valid_fraction": 0.0,
+            "baseline": 2.8576374949034395
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 2.8576374949034395
+          },
+          {
+            "valid_fraction": 0.3320433436532508,
+            "baseline": 1.9638650515230014
+          },
+          {
+            "valid_fraction": 0.35777863777089786,
+            "baseline": 1.9638650515230014
+          },
+          {
+            "valid_fraction": 0.3635190918472652,
+            "baseline": 2.740293744364143
+          },
+          {
+            "valid_fraction": 0.3858359133126935,
+            "baseline": 2.740293744364143
+          },
+          {
+            "valid_fraction": 0.16853715170278638,
+            "baseline": 3.22504916257506
+          }
+        ]
+      }
+    },
+    "wider": {
+      "held": "0004",
+      "pairs": [
+        [
+          "0000",
+          "0001"
+        ],
+        [
+          "0000",
+          "0002"
+        ],
+        [
+          "0001",
+          "0000"
+        ],
+        [
+          "0001",
+          "0002"
+        ],
+        [
+          "0002",
+          "0003"
+        ],
+        [
+          "0002",
+          "0001"
+        ],
+        [
+          "0003",
+          "0002"
+        ],
+        [
+          "0003",
+          "0001"
+        ],
+        [
+          "0005",
+          "0006"
+        ],
+        [
+          "0005",
+          "0003"
+        ],
+        [
+          "0006",
+          "0005"
+        ],
+        [
+          "0006",
+          "0007"
+        ],
+        [
+          "0007",
+          "0006"
+        ],
+        [
+          "0007",
+          "0005"
+        ]
+      ],
+      "render_width": 760,
+      "stride": 5,
+      "neighbors": 2,
+      "disparities": 224,
+      "baseline": {
+        "vertices": 75074,
+        "triangles": 131269,
+        "held_coverage": 0.7846465275615073,
+        "held_rgb_mae_covered": 14.969816542082865,
+        "pair_stats": [
+          {
+            "valid_fraction": 0.0,
+            "baseline": 2.8576374949034395
+          },
+          {
+            "valid_fraction": 0.24167956656346748,
+            "baseline": 4.334559654492441
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 2.8576374949034395
+          },
+          {
+            "valid_fraction": 0.3731295149638803,
+            "baseline": 2.87144613609296
+          },
+          {
+            "valid_fraction": 0.6254514963880289,
+            "baseline": 1.9638650515230014
+          },
+          {
+            "valid_fraction": 0.4037022703818369,
+            "baseline": 2.87144613609296
+          },
+          {
+            "valid_fraction": 0.6171955624355006,
+            "baseline": 1.9638650515230014
+          },
+          {
+            "valid_fraction": 0.1229360165118679,
+            "baseline": 4.82411882703361
+          },
+          {
+            "valid_fraction": 0.6508642930856553,
+            "baseline": 2.740293744364143
+          },
+          {
+            "valid_fraction": 0.12654798761609906,
+            "baseline": 5.734342992270579
+          },
+          {
+            "valid_fraction": 0.6741486068111455,
+            "baseline": 2.740293744364143
+          },
+          {
+            "valid_fraction": 0.6248065015479877,
+            "baseline": 3.22504916257506
+          },
+          {
+            "valid_fraction": 0.620420536635707,
+            "baseline": 3.22504916257506
+          },
+          {
+            "valid_fraction": 0.17666408668730652,
+            "baseline": 5.8160092195773565
+          }
+        ]
+      },
+      "guarded": {
+        "vertices": 58880,
+        "triangles": 105843,
+        "held_coverage": 0.7151199003425724,
+        "held_rgb_mae_covered": 14.737820117341075,
+        "pair_stats": [
+          {
+            "valid_fraction": 0.0,
+            "baseline": 2.8576374949034395
+          },
+          {
+            "valid_fraction": 0.14557533539731682,
+            "baseline": 4.334559654492441
+          },
+          {
+            "valid_fraction": 0.0,
+            "baseline": 2.8576374949034395
+          },
+          {
+            "valid_fraction": 0.2741228070175439,
+            "baseline": 2.87144613609296
+          },
+          {
+            "valid_fraction": 0.47503869969040247,
+            "baseline": 1.9638650515230014
+          },
+          {
+            "valid_fraction": 0.30540505675954593,
+            "baseline": 2.87144613609296
+          },
+          {
+            "valid_fraction": 0.5189628482972136,
+            "baseline": 1.9638650515230014
+          },
+          {
+            "valid_fraction": 0.03134674922600619,
+            "baseline": 4.82411882703361
+          },
+          {
+            "valid_fraction": 0.5249613003095975,
+            "baseline": 2.740293744364143
+          },
+          {
+            "valid_fraction": 0.03869969040247678,
+            "baseline": 5.734342992270579
+          },
+          {
+            "valid_fraction": 0.5718524251805985,
+            "baseline": 2.740293744364143
+          },
+          {
+            "valid_fraction": 0.5173503611971104,
+            "baseline": 3.22504916257506
+          },
+          {
+            "valid_fraction": 0.5234133126934984,
+            "baseline": 3.22504916257506
+          },
+          {
+            "valid_fraction": 0.05430856553147575,
+            "baseline": 5.8160092195773565
+          }
+        ]
+      },
+      "common_pixels": {
+        "fraction": 0.7151199003425724,
+        "rgb_mae_baseline": 14.731590153027279,
+        "rgb_mae_guarded": 14.737820117341075
+      }
+    }
+  }
+}
