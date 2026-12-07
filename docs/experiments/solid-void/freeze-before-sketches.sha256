@@ -1,0 +1,5 @@
+c8c5c7fdd8b5e1afdc6e7a4b1dc0d5d739aed6a049b8fef811e2439f38a5ea3d  docs/experiments/solid-void/variants.json
+5c31aba0a95a8263eac9cf496d665abd6c9ccde62a88d68d296d0036f9a6ffd9  docs/experiments/solid-void/render.py
+bf9fae8e3238412940e30bbd4f0fbf61ea0fbd809d8b0382153d2e2f4261bdf3  docs/experiments/solid-void/check.py
+b53ea540ccd925e037e008ef5506ea8de30e7009e78b4de847e334917f4d35b1  docs/experiments/solid-void/results.json
+434ffa094d18db584237e1af38578357df1bceebb05c4a9e5b4c2fbe689f6677  backend/brickhouse/vision/solid_void.py

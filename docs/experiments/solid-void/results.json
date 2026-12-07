@@ -1,0 +1,336 @@
+{
+  "A_garden": {
+    "masonry_intrusions": [],
+    "photo_depth": "unknown",
+    "proven_lower_bound": null,
+    "depth_interval": null,
+    "model_too_shallow": false,
+    "model_too_deep": false,
+    "P4": {
+      "observed": -0.0404,
+      "projected": 0.10508,
+      "order": "contradicted"
+    },
+    "P5": {
+      "observed": -0.03434,
+      "projected": 0.10736,
+      "order": "contradicted"
+    },
+    "flight_checks": {
+      "turns_deg": [
+        90.0
+      ],
+      "issues": [
+        {
+          "code": "lower_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "upper_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "unmodeled_surroundings",
+          "status": "unknown"
+        }
+      ]
+    },
+    "margin_to_host_wall": 0.34
+  },
+  "B_side": {
+    "masonry_intrusions": [],
+    "photo_depth": "unknown",
+    "proven_lower_bound": null,
+    "depth_interval": null,
+    "model_too_shallow": false,
+    "model_too_deep": false,
+    "P4": {
+      "observed": -0.0404,
+      "projected": -0.06008,
+      "order": "consistent"
+    },
+    "P5": {
+      "observed": -0.03434,
+      "projected": -0.04395,
+      "order": "consistent"
+    },
+    "flight_checks": {
+      "turns_deg": [
+        90.0
+      ],
+      "issues": [
+        {
+          "code": "lower_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "upper_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "unmodeled_surroundings",
+          "status": "unknown"
+        }
+      ]
+    },
+    "margin_to_host_wall": 0
+  },
+  "C_side_deep": {
+    "masonry_intrusions": [],
+    "photo_depth": "unknown",
+    "proven_lower_bound": null,
+    "depth_interval": null,
+    "model_too_shallow": false,
+    "model_too_deep": false,
+    "P4": {
+      "observed": -0.0404,
+      "projected": -0.06008,
+      "order": "consistent"
+    },
+    "P5": {
+      "observed": -0.03434,
+      "projected": -0.04395,
+      "order": "consistent"
+    },
+    "flight_checks": {
+      "turns_deg": [
+        90.0
+      ],
+      "issues": [
+        {
+          "code": "lower_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "upper_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "unmodeled_surroundings",
+          "status": "unknown"
+        }
+      ]
+    },
+    "margin_to_host_wall": 0
+  },
+  "D_side_open": {
+    "masonry_intrusions": [],
+    "photo_depth": "unknown",
+    "proven_lower_bound": null,
+    "depth_interval": null,
+    "model_too_shallow": false,
+    "model_too_deep": false,
+    "P4": {
+      "observed": -0.0404,
+      "projected": -0.06008,
+      "order": "consistent"
+    },
+    "P5": {
+      "observed": -0.03434,
+      "projected": -0.04395,
+      "order": "consistent"
+    },
+    "flight_checks": {
+      "turns_deg": [
+        90.0
+      ],
+      "issues": [
+        {
+          "code": "lower_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "upper_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "unmodeled_surroundings",
+          "status": "unknown"
+        }
+      ]
+    },
+    "margin_to_host_wall": 0
+  },
+  "E_plug": {
+    "masonry_intrusions": [
+      1
+    ],
+    "photo_depth": "unknown",
+    "proven_lower_bound": null,
+    "depth_interval": null,
+    "model_too_shallow": false,
+    "model_too_deep": false,
+    "flight_checks": {
+      "turns_deg": [
+        90.0
+      ],
+      "issues": [
+        {
+          "code": "lower_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "upper_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "unmodeled_surroundings",
+          "status": "unknown"
+        }
+      ]
+    },
+    "margin_to_host_wall": 0
+  },
+  "F_matched_garden": {
+    "masonry_intrusions": [],
+    "photo_depth": "unknown",
+    "proven_lower_bound": null,
+    "depth_interval": null,
+    "model_too_shallow": false,
+    "model_too_deep": false,
+    "P4": {
+      "observed": -0.0404,
+      "projected": 0.10508,
+      "order": "contradicted"
+    },
+    "P5": {
+      "observed": -0.03434,
+      "projected": 0.10736,
+      "order": "contradicted"
+    },
+    "flight_checks": {
+      "turns_deg": [
+        90.0
+      ],
+      "issues": [
+        {
+          "code": "lower_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "upper_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "unmodeled_surroundings",
+          "status": "unknown"
+        }
+      ]
+    },
+    "margin_to_host_wall": 0
+  },
+  "G_gap": {
+    "masonry_intrusions": [],
+    "photo_depth": "unknown",
+    "proven_lower_bound": null,
+    "depth_interval": null,
+    "model_too_shallow": false,
+    "model_too_deep": false,
+    "P4": {
+      "observed": -0.0404,
+      "projected": -0.06008,
+      "order": "consistent"
+    },
+    "P5": {
+      "observed": -0.03434,
+      "projected": -0.04395,
+      "order": "consistent"
+    },
+    "flight_checks": {
+      "turns_deg": [
+        90.0
+      ],
+      "issues": [
+        {
+          "code": "lower_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "upper_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "unmodeled_surroundings",
+          "status": "unknown"
+        }
+      ]
+    },
+    "margin_to_host_wall": 0.34
+  },
+  "H_side_shift": {
+    "masonry_intrusions": [],
+    "photo_depth": "unknown",
+    "proven_lower_bound": null,
+    "depth_interval": null,
+    "model_too_shallow": false,
+    "model_too_deep": false,
+    "P4": {
+      "observed": -0.0404,
+      "projected": -0.06008,
+      "order": "consistent"
+    },
+    "P5": {
+      "observed": -0.03434,
+      "projected": -0.04395,
+      "order": "consistent"
+    },
+    "flight_checks": {
+      "turns_deg": [
+        90.0
+      ],
+      "issues": [
+        {
+          "code": "lower_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "upper_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "unmodeled_surroundings",
+          "status": "unknown"
+        }
+      ]
+    },
+    "margin_to_host_wall": 0
+  },
+  "I_outboard": {
+    "masonry_intrusions": [],
+    "photo_depth": "unknown",
+    "proven_lower_bound": null,
+    "depth_interval": null,
+    "model_too_shallow": false,
+    "model_too_deep": false,
+    "P4": {
+      "observed": -0.0404,
+      "projected": -0.05452,
+      "order": "consistent"
+    },
+    "P5": {
+      "observed": -0.03434,
+      "projected": -0.03955,
+      "order": "consistent"
+    },
+    "flight_checks": {
+      "turns_deg": [
+        90.0
+      ],
+      "issues": [
+        {
+          "code": "lower_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "upper_contact",
+          "status": "unknown"
+        },
+        {
+          "code": "unmodeled_surroundings",
+          "status": "unknown"
+        }
+      ]
+    },
+    "margin_to_host_wall": 0
+  }
+}

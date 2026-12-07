@@ -1,0 +1,119 @@
+{
+  "units": "relative; opening width approximates one unit",
+  "variants": {
+    "A_garden": {
+      "axis": 1,
+      "depth": 0.88,
+      "wallAttached": false,
+      "rear": "back"
+    },
+    "B_side": {
+      "axis": 0,
+      "depth": 0.38,
+      "wallAttached": true,
+      "rear": "back"
+    },
+    "C_side_deep": {
+      "axis": 0,
+      "depth": 1.14,
+      "wallAttached": true,
+      "rear": "back"
+    },
+    "D_side_open": {
+      "axis": 0,
+      "depth": 1.55,
+      "wallAttached": true,
+      "rear": "out"
+    },
+    "E_plug": {
+      "axis": 0,
+      "depth": 0,
+      "wallAttached": true,
+      "rear": "solid"
+    },
+    "F_matched_garden": {
+      "axis": 1,
+      "depth": 1.14,
+      "wallAttached": true,
+      "rear": "back"
+    },
+    "G_gap": {
+      "axis": 0,
+      "depth": 1.14,
+      "wallAttached": false,
+      "rear": "back"
+    },
+    "H_side_shift": {
+      "axis": 0,
+      "depth": 1.14,
+      "wallAttached": true,
+      "rear": "back",
+      "shiftX": -0.28
+    },
+    "I_outboard": {
+      "axis": 0,
+      "depth": 1.14,
+      "wallAttached": true,
+      "rear": "back",
+      "shiftX": -0.38,
+      "outerY": 1.94,
+      "mouthLateral": [
+        0.7,
+        1.7
+      ]
+    }
+  },
+  "scene": {
+    "block": [
+      1.55,
+      1.55,
+      1.85
+    ],
+    "upperLevel": 1.85,
+    "middleLevel": 0.83,
+    "yardLevel": 0,
+    "upperRun": [
+      -2.27,
+      0
+    ],
+    "lowerRunY": [
+      2.92,
+      1.58
+    ]
+  },
+  "photoCase": {
+    "P3": {
+      "host_face": "garden",
+      "visibility": "mouth partially masked by plants; opening not confidently identifiable",
+      "held": true
+    },
+    "P4": {
+      "host_face": "garden",
+      "visibility": "both sides of front/return corner; remote texture without secure correspondence",
+      "held": false,
+      "corners_hint": {
+        "image": [
+          495,
+          1100
+        ],
+        "right_jamb_at_lintel_x": 290,
+        "front_return_seam_at_lintel_x": 310,
+        "point_tolerance_px": 5
+      }
+    },
+    "P5": {
+      "host_face": "garden",
+      "visibility": "mouth and front-return seam; partial obstruction by low stair and plants",
+      "held": true,
+      "corners_hint": {
+        "image": [
+          495,
+          1100
+        ],
+        "right_jamb_at_lintel_x": 417,
+        "front_return_seam_at_lintel_x": 434,
+        "point_tolerance_px": 5
+      }
+    }
+  }
+}
