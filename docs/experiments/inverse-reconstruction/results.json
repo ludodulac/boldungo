@@ -1,0 +1,98 @@
+{
+  "notes": [
+    "Hand labels, same views cannot serve as new independent holdout.",
+    "Relative image x fractions, not 3D measures or lens-calibrated."
+  ],
+  "features": {
+    "recess": {
+      "contact": {
+        "status": "unknown",
+        "alternative": null,
+        "views": []
+      },
+      "passage": {
+        "status": "supported",
+        "alternative": "relief_without_confirmed_exit_or_stop",
+        "views": [
+          "P4",
+          "P5"
+        ]
+      }
+    },
+    "parapet_to_landing": {
+      "contact": {
+        "status": "supported",
+        "alternative": "shared_contact",
+        "views": [
+          "P4",
+          "P5"
+        ]
+      },
+      "passage": {
+        "status": "unknown",
+        "alternative": null,
+        "views": []
+      }
+    },
+    "timber_y_braces_to_post": {
+      "contact": {
+        "status": "provisional",
+        "alternative": "shared_contact",
+        "views": [
+          "P3"
+        ]
+      },
+      "passage": {
+        "status": "unknown",
+        "alternative": null,
+        "views": []
+      }
+    },
+    "post_under_edge_end": {
+      "contact": {
+        "status": "unknown",
+        "alternative": null,
+        "views": []
+      },
+      "passage": {
+        "status": "unknown",
+        "alternative": null,
+        "views": []
+      }
+    }
+  },
+  "observed_post_p3_fascia_fraction": 0.713,
+  "conservative_image_fraction_window": [
+    0.594,
+    0.851
+  ],
+  "rendered": {
+    "owner_reference": {
+      "p3_post_fascia_fraction": 0.978,
+      "p3_edge_return_x_sign": 1,
+      "in_coarse_observed_fraction_window": false,
+      "p4p5_order": {
+        "P4": "consistent",
+        "P5": "consistent"
+      }
+    },
+    "photo_a": {
+      "p3_post_fascia_fraction": 0.681,
+      "p3_edge_return_x_sign": 1,
+      "in_coarse_observed_fraction_window": true,
+      "p4p5_order": {
+        "P4": "consistent",
+        "P5": "consistent"
+      }
+    },
+    "photo_b": {
+      "p3_post_fascia_fraction": 0.799,
+      "p3_edge_return_x_sign": 1,
+      "in_coarse_observed_fraction_window": true,
+      "p4p5_order": {
+        "P4": "consistent",
+        "P5": "consistent"
+      }
+    }
+  }
+}

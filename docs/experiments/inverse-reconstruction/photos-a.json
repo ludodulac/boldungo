@@ -1,0 +1,14 @@
+{
+  "role": "photos-only-input ablation on the known building; rectangular deck/no confirmed brace",
+  "palette": "natural",
+  "geometry": {
+    "lower_steps": 6, "upper_steps": 8,
+    "mouth_y": [0.72, 1.68],
+    "foot_y": 3.12,
+    "wall_gap": 0.20,
+    "back_x": 1.02,
+    "deck_inset": 0,
+    "post": [3.65, 1.55],
+    "braced": false
+  }
+}

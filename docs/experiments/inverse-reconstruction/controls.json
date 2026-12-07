@@ -1,0 +1,59 @@
+{
+  "method": "Manual visual observations; coordinates in resized image pixels (origin top-left). These fixtures evaluate evidence policy, not automatic detection.",
+  "cases": [
+    {
+      "id": "ludlow-path",
+      "image": "arch.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Arch_in_Castle_wall_-_geograph.org.uk_-_1246997.jpg",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Arch_in_Castle_wall_-_geograph.org.uk_-_1246997.jpg",
+      "author": "Paul Farmer",
+      "license": "CC BY-SA 2.0",
+      "sha256": "e7fbf053ac49436ed98850aba4b3539ed7222f9898e1d5e7ae6724a32b8d15e8",
+      "annotation_size": [640,480],
+      "question": "opening",
+      "expected": "through_visible",
+      "cues": {
+        "mouth_outline": [[288,307],[289,250],[305,223],[318,211],[343,238],[345,306]],
+        "continuous_route": [[323,383],[319,326],[318,310],[326,305]],
+        "far_background": [[304,257],[319,260],[335,281]]
+      },
+      "remove_each": ["continuous_route", "far_background"]
+    },
+    {
+      "id": "donaghmore-blind",
+      "image": "blind.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Blind_doorway_and_memorial_stone.jpg",
+      "asset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Blind_doorway_and_memorial_stone.jpg/960px-Blind_doorway_and_memorial_stone.jpg",
+      "author": "A.-K. D.",
+      "license": "CC BY-SA 4.0",
+      "sha256": "06dd694cbc101c8dbf4279e0cac44cfcd114d3ced033ec5086620a83beb60213",
+      "annotation_size": [960,480],
+      "question": "opening",
+      "expected": "blocked_visible",
+      "cues": {
+        "mouth_outline": [[352,419],[358,245],[385,205],[417,192],[463,211],[477,264],[487,418]],
+        "continuous_solid_at_threshold": [[376,398],[411,408],[450,397]],
+        "masonry_in_opening": [[379,262],[410,284],[449,314]]
+      },
+      "remove_each": ["continuous_solid_at_threshold", "masonry_in_opening"]
+    },
+    {
+      "id": "green-tree-tavern-wood",
+      "image": "porch.jpg",
+      "source": "https://npgallery.nps.gov/AssetDetail/3931cc51-f3bc-4733-8c95-6c091c13159e",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lap_joint_under_porch_(3931cc51-f3bc-4733-8c95-6c091c13159e).JPG",
+      "author": "National Park Service",
+      "license": "Public domain",
+      "sha256": "a2b90194a9610f03ab329405b4c44c786c14d46ba99ad44b1b626be0afcb6653",
+      "annotation_size": [800,533],
+      "question": "contact",
+      "expected": "join_visible",
+      "cues": {
+        "projected_alignment": [[187,415],[499,415],[761,419]],
+        "interlocking_seam": [[315,249],[293,282],[610,281],[567,412]],
+        "joining_pegs": [[371,376],[501,375]]
+      },
+      "remove_each": ["interlocking_seam", "joining_pegs"]
+    }
+  ]
+}

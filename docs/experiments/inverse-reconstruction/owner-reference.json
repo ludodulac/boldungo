@@ -1,0 +1,15 @@
+{
+  "role": "owner-informed topological reference, not a measured survey",
+  "palette": "sketch",
+  "geometry": {
+    "lower_steps": 7,
+    "upper_steps": 9,
+    "mouth_y": [0.70, 1.68],
+    "foot_y": 3.26,
+    "back_x": 1.14,
+    "rear_door": true,
+    "deck_inset": 0.19,
+    "return_brace": true,
+    "post": [4.42, 1.74]
+  }
+}

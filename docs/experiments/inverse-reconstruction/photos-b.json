@@ -1,0 +1,15 @@
+{
+  "role": "new generalized photo reading on known site; no owner dimensions or step counts used",
+  "palette": "natural",
+  "geometry": {
+    "lower_steps": 6, "upper_steps": 8,
+    "mouth_y": [0.72, 1.68],
+    "foot_y": 3.12,
+    "wall_gap": 0,
+    "rear_door": false,
+    "back_x": 1.08,
+    "deck_inset": 0,
+    "post": [4.08, 1.72],
+    "braced": true
+  }
+}

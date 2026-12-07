@@ -1,0 +1,27 @@
+{
+  "scope": "manual reinspection on a now-known building; no owner sketch imported as a detection",
+  "views": {
+    "P1": "street gable, no usable view of stair or passage; small wooden edge at very left is insufficient",
+    "P2": "other street face: no usable view of the annex or doorway behind the landing",
+    "P3": "yard panorama; fixed timber fascia/rails, pole and two bifurcating braces. Foreground shrubs hide most of the opening and foot",
+    "P4": "near stair-side view. Jamb and lintel bound a recess; dark far rectangle partly hidden. Post and braces partly occluded by return",
+    "P5": "wider near stair-side view. Lower flight cheeks and rising top edge of high parapet visible; rear rectangle interrupted by pot/foliage"
+  },
+  "evidence": {
+    "recess": [
+      ["P4", "jamb_return", true], ["P5", "jamb_return", true],
+      ["P4", "dark_patch", false], ["P5", "dark_patch", false]
+    ],
+    "parapet_to_landing": [
+      ["P4", "contact_traced", true], ["P5", "contact_traced", true]
+    ],
+    "timber_y_braces_to_post": [
+      ["P3", "contact_traced", true], ["P4", "projected_contact", false]
+    ],
+    "post_under_edge_end": [
+      ["P3", "projected_contact", false], ["P4", "projected_contact", false]
+    ]
+  },
+  "p3_relative_x_px": {"image_width": 710, "start_fascia": 265, "front_end_fascia": 453, "post_axis_high": 399, "mark_tolerance": 7},
+  "ordered_jamb_minus_corner_in_image_width": {"P4": -0.0404, "P5": -0.0343}
+}
