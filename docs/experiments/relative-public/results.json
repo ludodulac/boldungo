@@ -1,0 +1,438 @@
+{
+  "sceaux": {
+    "655": {
+      "reference": "100_7104.JPG",
+      "reference_hash": "3b18d6112bb68aa15e1e20d3be234ea4fa88ecf349f42d89bd7830d75ebe4fc6",
+      "reference_projected_ratios": {
+        "adjacent_window_widths": 1.0,
+        "portal_to_window_width": 1.2380952380952381
+      },
+      "separate_views": {
+        "100_7101.JPG": {
+          "hash": "05de696ef02054a3d22af94f48fa3cb88df801cfe48561ad82010a130f408723",
+          "tentative_fit_matches": 351,
+          "native": {
+            "ratios": {
+              "adjacent_window_widths": 0.95,
+              "portal_to_window_width": 1.2
+            },
+            "ratio_absolute_error": {
+              "adjacent_window_widths": 0.050000000000000044,
+              "portal_to_window_width": 0.03809523809523818
+            },
+            "partially_visible_ratio_excluded": []
+          },
+          "mapped": {
+            "affine": {
+              "fit_inliers": 88,
+              "reserve": {
+                "ratios": {
+                  "adjacent_window_widths": 0.9500000000000003,
+                  "portal_to_window_width": 1.2000000000000028
+                },
+                "ratio_absolute_error": {
+                  "adjacent_window_widths": 0.04999999999999971,
+                  "portal_to_window_width": 0.038095238095235295
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.06311014764155529,
+                "landmark_p90_width_fraction": 0.07261251825666334
+              }
+            },
+            "projective": {
+              "fit_inliers": 161,
+              "reserve": {
+                "ratios": {
+                  "adjacent_window_widths": 0.9075663387332709,
+                  "portal_to_window_width": 1.2819244447776155
+                },
+                "ratio_absolute_error": {
+                  "adjacent_window_widths": 0.09243366126672914,
+                  "portal_to_window_width": 0.04382920668237733
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.040532685056503814,
+                "landmark_p90_width_fraction": 0.044975083711215225
+              }
+            }
+          }
+        },
+        "100_7108.JPG": {
+          "hash": "f1e6fd28a291337d578488a70c713f580d53f4d5073a66659a0d2401ff7071b2",
+          "tentative_fit_matches": 147,
+          "native": {
+            "ratios": {
+              "adjacent_window_widths": 0.8125,
+              "portal_to_window_width": 1.4375
+            },
+            "ratio_absolute_error": {
+              "adjacent_window_widths": 0.1875,
+              "portal_to_window_width": 0.19940476190476186
+            },
+            "partially_visible_ratio_excluded": []
+          },
+          "mapped": {
+            "affine": {
+              "fit_inliers": 54,
+              "reserve": {
+                "ratios": {
+                  "adjacent_window_widths": 0.8125000000000014,
+                  "portal_to_window_width": 1.4375000000000098
+                },
+                "ratio_absolute_error": {
+                  "adjacent_window_widths": 0.18749999999999856,
+                  "portal_to_window_width": 0.19940476190477163
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.12142340339506213,
+                "landmark_p90_width_fraction": 0.16093546114558824
+              }
+            },
+            "projective": {
+              "fit_inliers": 58,
+              "reserve": {
+                "ratios": {
+                  "adjacent_window_widths": 0.8481632597499458,
+                  "portal_to_window_width": 1.3339300499636082
+                },
+                "ratio_absolute_error": {
+                  "adjacent_window_widths": 0.15183674025005423,
+                  "portal_to_window_width": 0.09583481186837006
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.07975762708408474,
+                "landmark_p90_width_fraction": 0.09544621755737266
+              }
+            }
+          }
+        }
+      }
+    },
+    "1000": {
+      "reference": "100_7104.JPG",
+      "reference_hash": "3b18d6112bb68aa15e1e20d3be234ea4fa88ecf349f42d89bd7830d75ebe4fc6",
+      "reference_projected_ratios": {
+        "adjacent_window_widths": 1.0,
+        "portal_to_window_width": 1.2380952380952372
+      },
+      "separate_views": {
+        "100_7101.JPG": {
+          "hash": "05de696ef02054a3d22af94f48fa3cb88df801cfe48561ad82010a130f408723",
+          "tentative_fit_matches": 475,
+          "native": {
+            "ratios": {
+              "adjacent_window_widths": 0.9499999999999981,
+              "portal_to_window_width": 1.2000000000000004
+            },
+            "ratio_absolute_error": {
+              "adjacent_window_widths": 0.05000000000000193,
+              "portal_to_window_width": 0.03809523809523685
+            },
+            "partially_visible_ratio_excluded": []
+          },
+          "mapped": {
+            "affine": {
+              "fit_inliers": 148,
+              "reserve": {
+                "ratios": {
+                  "adjacent_window_widths": 0.9499999999999978,
+                  "portal_to_window_width": 1.200000000000002
+                },
+                "ratio_absolute_error": {
+                  "adjacent_window_widths": 0.050000000000002154,
+                  "portal_to_window_width": 0.038095238095235295
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.06445814191890585,
+                "landmark_p90_width_fraction": 0.07321808125482035
+              }
+            },
+            "projective": {
+              "fit_inliers": 228,
+              "reserve": {
+                "ratios": {
+                  "adjacent_window_widths": 0.9073840957855221,
+                  "portal_to_window_width": 1.2823682524880278
+                },
+                "ratio_absolute_error": {
+                  "adjacent_window_widths": 0.09261590421447785,
+                  "portal_to_window_width": 0.04427301439279052
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.04051934252109054,
+                "landmark_p90_width_fraction": 0.04495475182624254
+              }
+            }
+          }
+        },
+        "100_7108.JPG": {
+          "hash": "f1e6fd28a291337d578488a70c713f580d53f4d5073a66659a0d2401ff7071b2",
+          "tentative_fit_matches": 191,
+          "native": {
+            "ratios": {
+              "adjacent_window_widths": 0.8125000000000014,
+              "portal_to_window_width": 1.437500000000002
+            },
+            "ratio_absolute_error": {
+              "adjacent_window_widths": 0.18749999999999856,
+              "portal_to_window_width": 0.19940476190476475
+            },
+            "partially_visible_ratio_excluded": []
+          },
+          "mapped": {
+            "affine": {
+              "fit_inliers": 73,
+              "reserve": {
+                "ratios": {
+                  "adjacent_window_widths": 0.8125000000000019,
+                  "portal_to_window_width": 1.4374999999999984
+                },
+                "ratio_absolute_error": {
+                  "adjacent_window_widths": 0.1874999999999981,
+                  "portal_to_window_width": 0.1994047619047612
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.12070711989999493,
+                "landmark_p90_width_fraction": 0.1599405371496578
+              }
+            },
+            "projective": {
+              "fit_inliers": 91,
+              "reserve": {
+                "ratios": {
+                  "adjacent_window_widths": 0.8591685888830242,
+                  "portal_to_window_width": 1.307467131748591
+                },
+                "ratio_absolute_error": {
+                  "adjacent_window_widths": 0.14083141111697584,
+                  "portal_to_window_width": 0.06937189365335383
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.06647873454527976,
+                "landmark_p90_width_fraction": 0.0762824059094451
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "herz": {
+    "655": {
+      "reference": "0005.png",
+      "reference_hash": "336552c42c239a069303614470264079d51acfa05a31473c2144a787862172c3",
+      "reference_projected_ratios": {
+        "door_width_to_outer_portal": 0.3831662794821963,
+        "statue_to_jamb_visible_height": 0.6153846153846154
+      },
+      "separate_views": {
+        "0002.png": {
+          "hash": "1c68b2eeb971d53d746de7e8877b561442e281980a1aadcc446f2339ed85d193",
+          "tentative_fit_matches": 86,
+          "native": {
+            "ratios": {
+              "door_width_to_outer_portal": 0.44889636179371173
+            },
+            "ratio_absolute_error": {
+              "door_width_to_outer_portal": 0.06573008231151545
+            },
+            "partially_visible_ratio_excluded": [
+              "statue_to_jamb_visible_height"
+            ]
+          },
+          "mapped": {
+            "affine": {
+              "fit_inliers": 26,
+              "reserve": {
+                "ratios": {
+                  "door_width_to_outer_portal": 0.4507456370161731
+                },
+                "ratio_absolute_error": {
+                  "door_width_to_outer_portal": 0.06757935753397681
+                },
+                "partially_visible_ratio_excluded": [
+                  "statue_to_jamb_visible_height"
+                ],
+                "landmark_median_width_fraction": 0.03835632374574252,
+                "landmark_p90_width_fraction": 0.06897827544758575
+              }
+            },
+            "projective": {
+              "fit_inliers": 56,
+              "reserve": {
+                "ratios": {
+                  "door_width_to_outer_portal": 0.4326533261008208
+                },
+                "ratio_absolute_error": {
+                  "door_width_to_outer_portal": 0.04948704661862452
+                },
+                "partially_visible_ratio_excluded": [
+                  "statue_to_jamb_visible_height"
+                ],
+                "landmark_median_width_fraction": 0.014914600926856416,
+                "landmark_p90_width_fraction": 0.05721277122873453
+              }
+            }
+          }
+        },
+        "0007.png": {
+          "hash": "80019741ff7d6e19ba4aef068df3846fd5f7a2a1a0091c9dd19fbb883ba45c89",
+          "tentative_fit_matches": 376,
+          "native": {
+            "ratios": {
+              "door_width_to_outer_portal": 0.34364057265650033,
+              "statue_to_jamb_visible_height": 0.6392303917264804
+            },
+            "ratio_absolute_error": {
+              "door_width_to_outer_portal": 0.03952570682569595,
+              "statue_to_jamb_visible_height": 0.02384577634186502
+            },
+            "partially_visible_ratio_excluded": []
+          },
+          "mapped": {
+            "affine": {
+              "fit_inliers": 118,
+              "reserve": {
+                "ratios": {
+                  "door_width_to_outer_portal": 0.34432350216291974,
+                  "statue_to_jamb_visible_height": 0.6335156710967492
+                },
+                "ratio_absolute_error": {
+                  "door_width_to_outer_portal": 0.038842777319276545,
+                  "statue_to_jamb_visible_height": 0.018131055712133803
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.036139738665713364,
+                "landmark_p90_width_fraction": 0.056312388066193514
+              }
+            },
+            "projective": {
+              "fit_inliers": 319,
+              "reserve": {
+                "ratios": {
+                  "door_width_to_outer_portal": 0.34322892760825824,
+                  "statue_to_jamb_visible_height": 0.6117909057019694
+                },
+                "ratio_absolute_error": {
+                  "door_width_to_outer_portal": 0.03993735187393804,
+                  "statue_to_jamb_visible_height": 0.0035937096826460513
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.022403694373834944,
+                "landmark_p90_width_fraction": 0.03126393551656452
+              }
+            }
+          }
+        }
+      }
+    },
+    "1000": {
+      "reference": "0005.png",
+      "reference_hash": "336552c42c239a069303614470264079d51acfa05a31473c2144a787862172c3",
+      "reference_projected_ratios": {
+        "door_width_to_outer_portal": 0.3831662794821964,
+        "statue_to_jamb_visible_height": 0.6153846153846156
+      },
+      "separate_views": {
+        "0002.png": {
+          "hash": "1c68b2eeb971d53d746de7e8877b561442e281980a1aadcc446f2339ed85d193",
+          "tentative_fit_matches": 141,
+          "native": {
+            "ratios": {
+              "door_width_to_outer_portal": 0.4488963617937118
+            },
+            "ratio_absolute_error": {
+              "door_width_to_outer_portal": 0.06573008231151539
+            },
+            "partially_visible_ratio_excluded": [
+              "statue_to_jamb_visible_height"
+            ]
+          },
+          "mapped": {
+            "affine": {
+              "fit_inliers": 38,
+              "reserve": {
+                "ratios": {
+                  "door_width_to_outer_portal": 0.45083696821707203
+                },
+                "ratio_absolute_error": {
+                  "door_width_to_outer_portal": 0.06767068873487564
+                },
+                "partially_visible_ratio_excluded": [
+                  "statue_to_jamb_visible_height"
+                ],
+                "landmark_median_width_fraction": 0.03755807517117364,
+                "landmark_p90_width_fraction": 0.06859443155376616
+              }
+            },
+            "projective": {
+              "fit_inliers": 86,
+              "reserve": {
+                "ratios": {
+                  "door_width_to_outer_portal": 0.4328889936598336
+                },
+                "ratio_absolute_error": {
+                  "door_width_to_outer_portal": 0.049722714177637184
+                },
+                "partially_visible_ratio_excluded": [
+                  "statue_to_jamb_visible_height"
+                ],
+                "landmark_median_width_fraction": 0.01641933755557154,
+                "landmark_p90_width_fraction": 0.059218449552436256
+              }
+            }
+          }
+        },
+        "0007.png": {
+          "hash": "80019741ff7d6e19ba4aef068df3846fd5f7a2a1a0091c9dd19fbb883ba45c89",
+          "tentative_fit_matches": 544,
+          "native": {
+            "ratios": {
+              "door_width_to_outer_portal": 0.3436405726565003,
+              "statue_to_jamb_visible_height": 0.6392303917264802
+            },
+            "ratio_absolute_error": {
+              "door_width_to_outer_portal": 0.039525706825696116,
+              "statue_to_jamb_visible_height": 0.023845776341864577
+            },
+            "partially_visible_ratio_excluded": []
+          },
+          "mapped": {
+            "affine": {
+              "fit_inliers": 164,
+              "reserve": {
+                "ratios": {
+                  "door_width_to_outer_portal": 0.3440754698545589,
+                  "statue_to_jamb_visible_height": 0.6351667387843869
+                },
+                "ratio_absolute_error": {
+                  "door_width_to_outer_portal": 0.0390908096276375,
+                  "statue_to_jamb_visible_height": 0.019782123399771256
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.022772730607971078,
+                "landmark_p90_width_fraction": 0.035714605407965894
+              }
+            },
+            "projective": {
+              "fit_inliers": 464,
+              "reserve": {
+                "ratios": {
+                  "door_width_to_outer_portal": 0.3432449918992535,
+                  "statue_to_jamb_visible_height": 0.6114081804908748
+                },
+                "ratio_absolute_error": {
+                  "door_width_to_outer_portal": 0.03992128758294289,
+                  "statue_to_jamb_visible_height": 0.003976434893740888
+                },
+                "partially_visible_ratio_excluded": [],
+                "landmark_median_width_fraction": 0.022358557999610135,
+                "landmark_p90_width_fraction": 0.03193431864421109
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

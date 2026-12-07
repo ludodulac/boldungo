@@ -1,0 +1,1504 @@
+{
+  "scene_status": "experimental_not_promoted",
+  "owner_sidecars_used": 0,
+  "display_challenger_not_accepted": "deck-long",
+  "camera_audits": {
+    "P1": [
+      {
+        "fit_median_px": 1.8322046072863745,
+        "reserved_median_px": 9.580713217739863,
+        "n_fit": 16,
+        "n_reserved": 9,
+        "focal_px": 1476.0
+      },
+      {
+        "fit_median_px": 2.040586866373368,
+        "reserved_median_px": 9.482185118098748,
+        "n_fit": 16,
+        "n_reserved": 9,
+        "focal_px": 1260.0
+      }
+    ],
+    "P2": [
+      {
+        "fit_median_px": 1.0026422491835212,
+        "reserved_median_px": 12.205816070912343,
+        "n_fit": 5,
+        "n_reserved": 4,
+        "focal_px": 684.0
+      },
+      {
+        "fit_median_px": 1.2650233254818655,
+        "reserved_median_px": 13.126163808958218,
+        "n_fit": 5,
+        "n_reserved": 4,
+        "focal_px": 827.9999999999999
+      }
+    ],
+    "P3": [
+      {
+        "fit_median_px": 0.0,
+        "reserved_median_px": 15.08314617621389,
+        "n_fit": 2,
+        "n_reserved": 4,
+        "focal_px": null
+      },
+      {
+        "fit_median_px": 0.0,
+        "reserved_median_px": 14.924759743138948,
+        "n_fit": 2,
+        "n_reserved": 4,
+        "focal_px": null
+      }
+    ],
+    "P4": [
+      {
+        "fit_median_px": 1.6597309438184917,
+        "reserved_median_px": 44.711681852870186,
+        "n_fit": 5,
+        "n_reserved": 1,
+        "focal_px": 827.9999999999999
+      },
+      {
+        "fit_median_px": 1.7145270602147893,
+        "reserved_median_px": 51.41523742912669,
+        "n_fit": 5,
+        "n_reserved": 1,
+        "focal_px": 684.0
+      }
+    ],
+    "P5": [
+      {
+        "fit_median_px": 3.666388512948847,
+        "reserved_median_px": 14.851433928273194,
+        "n_fit": 5,
+        "n_reserved": 1,
+        "focal_px": 540.0
+      },
+      {
+        "fit_median_px": 4.139290435136659,
+        "reserved_median_px": 9.984245253122129,
+        "n_fit": 5,
+        "n_reserved": 1,
+        "focal_px": 684.0
+      }
+    ]
+  },
+  "P3_failed_full_pinhole_photo_comparison": {
+    "P3-volume": 0.9063093860477954,
+    "P3-rail": 0.20123341625207297,
+    "P3-fascia": 0.0,
+    "P3-flight-0": 0.08725226846105806
+  },
+  "P3_pose_replacement": "Eave-fixed near-side orthographic positions; full end wall visible in failed pinhole.",
+  "scoped_ratios": {
+    "reference": {
+      "side_width_over_front": 1.0038541534565721,
+      "front_wall_height_over_width": 0.8698464275162738,
+      "deck_depth_over_front": 0.27,
+      "deck_length_over_wall": 0.9188300516431163,
+      "deck_depth_over_length": 0.29272374516035793,
+      "masonry_depth_over_deck": 1.1,
+      "stair_upper_over_lower_plan": 0.21687019448213493,
+      "stair_upper_over_lower_height": 0.21932042907171068,
+      "stair_palier_width_over_lower_width": 1.0291262135922352
+    },
+    "deck-short": {
+      "side_width_over_front": 1.0038541534565721,
+      "front_wall_height_over_width": 0.8698464275162738,
+      "deck_depth_over_front": 0.20520000000000002,
+      "deck_length_over_wall": 0.9188300516431163,
+      "deck_depth_over_length": 0.22247004632187206,
+      "masonry_depth_over_deck": 1.4473684210526316,
+      "stair_upper_over_lower_plan": 0.21687019448213493,
+      "stair_upper_over_lower_height": 0.21932042907171068,
+      "stair_palier_width_over_lower_width": 1.0291262135922352
+    },
+    "deck-long": {
+      "side_width_over_front": 1.0038541534565721,
+      "front_wall_height_over_width": 0.8698464275162738,
+      "deck_depth_over_front": 0.3537,
+      "deck_length_over_wall": 0.9188300516431163,
+      "deck_depth_over_length": 0.3834681061600689,
+      "masonry_depth_over_deck": 0.8396946564885497,
+      "stair_upper_over_lower_plan": 0.21687019448213493,
+      "stair_upper_over_lower_height": 0.21932042907171068,
+      "stair_palier_width_over_lower_width": 1.0291262135922352
+    },
+    "annex-large": {
+      "side_width_over_front": 1.0038541534565721,
+      "front_wall_height_over_width": 0.8698464275162738,
+      "deck_depth_over_front": 0.27,
+      "deck_length_over_wall": 0.9188300516431163,
+      "deck_depth_over_length": 0.29272374516035793,
+      "masonry_depth_over_deck": 1.3750000000000002,
+      "stair_upper_over_lower_plan": 0.17349615558570794,
+      "stair_upper_over_lower_height": 0.21932042907171068,
+      "stair_palier_width_over_lower_width": 1.286407766990294
+    },
+    "annex-small": {
+      "side_width_over_front": 1.0038541534565721,
+      "front_wall_height_over_width": 0.8698464275162738,
+      "deck_depth_over_front": 0.27,
+      "deck_length_over_wall": 0.9188300516431163,
+      "deck_depth_over_length": 0.29272374516035793,
+      "masonry_depth_over_deck": 0.8580000000000001,
+      "stair_upper_over_lower_plan": 0.2780387108745319,
+      "stair_upper_over_lower_height": 0.21932042907171068,
+      "stair_palier_width_over_lower_width": 0.8027184466019436
+    },
+    "grade-level": {
+      "side_width_over_front": 1.0038541534565721,
+      "front_wall_height_over_width": 0.8698464275162738,
+      "deck_depth_over_front": 0.27,
+      "deck_length_over_wall": 0.9188300516431163,
+      "deck_depth_over_length": 0.29272374516035793,
+      "masonry_depth_over_deck": 1.1,
+      "stair_upper_over_lower_plan": 0.21687019448213493,
+      "stair_upper_over_lower_height": 0.21932042907171068,
+      "stair_palier_width_over_lower_width": 1.0291262135922352
+    },
+    "body-short": {
+      "side_width_over_front": 0.903468738110915,
+      "front_wall_height_over_width": 0.8698464275162738,
+      "deck_depth_over_front": 0.27,
+      "deck_length_over_wall": 0.9188300516431163,
+      "deck_depth_over_length": 0.32524860573373104,
+      "masonry_depth_over_deck": 1.1,
+      "stair_upper_over_lower_plan": 0.19518317503392138,
+      "stair_upper_over_lower_height": 0.21932042907171068,
+      "stair_palier_width_over_lower_width": 1.1434735706580392
+    },
+    "garden-linked-low": {
+      "side_width_over_front": 1.0038541534565721,
+      "front_wall_height_over_width": 0.8698464275162738,
+      "deck_depth_over_front": 0.27,
+      "deck_length_over_wall": 0.9188300516431163,
+      "deck_depth_over_length": 0.29272374516035793,
+      "masonry_depth_over_deck": 1.1,
+      "stair_upper_over_lower_plan": 0.21687019448213493,
+      "stair_upper_over_lower_height": 0.21567875668955094,
+      "stair_palier_width_over_lower_width": 1.0291262135922352
+    },
+    "garden-linked-high": {
+      "side_width_over_front": 1.0038541534565721,
+      "front_wall_height_over_width": 0.8698464275162738,
+      "deck_depth_over_front": 0.27,
+      "deck_length_over_wall": 0.9188300516431163,
+      "deck_depth_over_length": 0.29272374516035793,
+      "masonry_depth_over_deck": 1.1,
+      "stair_upper_over_lower_plan": 0.21687019448213493,
+      "stair_upper_over_lower_height": 0.22072375329015262,
+      "stair_palier_width_over_lower_width": 1.0291262135922352
+    },
+    "tread-alternative": {
+      "side_width_over_front": 1.0038541534565721,
+      "front_wall_height_over_width": 0.8698464275162738,
+      "deck_depth_over_front": 0.27,
+      "deck_length_over_wall": 0.9188300516431163,
+      "deck_depth_over_length": 0.29272374516035793,
+      "masonry_depth_over_deck": 1.1,
+      "stair_upper_over_lower_plan": 0.23496155585707795,
+      "stair_upper_over_lower_height": 0.37634676064796607,
+      "stair_palier_width_over_lower_width": 1.0291262135922308
+    }
+  },
+  "metrics": {
+    "reference": {
+      "P1-volume": [
+        0.971654108360244,
+        0.9702993991504346
+      ],
+      "P2-curb-direction": [
+        0.22014316994917352,
+        0.1035487738963539
+      ],
+      "P3-volume": [
+        0.9024483105071123,
+        0.917374117037133
+      ],
+      "P3-rail": [
+        0.19394319786599717,
+        0.1904127829560586
+      ],
+      "P3-fascia": [
+        0.0,
+        0.0
+      ],
+      "P3-flight-0": [
+        0.5790552684344533,
+        0.671406024523032
+      ],
+      "P4-mouth": [
+        0.1295133195136289,
+        0.14960876914765697
+      ],
+      "P5-mouth": [
+        0.1224051539012169,
+        0.14063983855650522
+      ],
+      "P5-flight-0": [
+        0.006606463609489468,
+        0.01612955843605464
+      ],
+      "P5-flight-1": [
+        0.2977813801254176,
+        0.27272122593651793
+      ]
+    },
+    "deck-short": {
+      "P1-volume": [
+        0.972226493755019,
+        0.9700429910855463
+      ],
+      "P2-curb-direction": [
+        0.22014316994917352,
+        0.1035487738963539
+      ],
+      "P3-volume": [
+        0.9024483105071123,
+        0.917374117037133
+      ],
+      "P3-rail": [
+        0.18449563890953183,
+        0.17906713062517104
+      ],
+      "P3-fascia": [
+        0.0,
+        0.0
+      ],
+      "P3-flight-0": [
+        0.5790552684344533,
+        0.671406024523032
+      ],
+      "P4-mouth": [
+        0.1295133195136289,
+        0.14960876914765697
+      ],
+      "P5-mouth": [
+        0.1224051539012169,
+        0.14063983855650522
+      ],
+      "P5-flight-0": [
+        0.006606463609489468,
+        0.01612955843605464
+      ],
+      "P5-flight-1": [
+        0.2977813801254176,
+        0.27272122593651793
+      ]
+    },
+    "deck-long": {
+      "P1-volume": [
+        0.9717480820817742,
+        0.9695472688267621
+      ],
+      "P2-curb-direction": [
+        0.22014316994917352,
+        0.1035487738963539
+      ],
+      "P3-volume": [
+        0.9024483105071123,
+        0.917374117037133
+      ],
+      "P3-rail": [
+        0.20656279508970726,
+        0.20289058204383
+      ],
+      "P3-fascia": [
+        0.0,
+        0.0
+      ],
+      "P3-flight-0": [
+        0.5790552684344533,
+        0.671406024523032
+      ],
+      "P4-mouth": [
+        0.1295133195136289,
+        0.14960876914765697
+      ],
+      "P5-mouth": [
+        0.1224051539012169,
+        0.14063983855650522
+      ],
+      "P5-flight-0": [
+        0.006606463609489468,
+        0.01612955843605464
+      ],
+      "P5-flight-1": [
+        0.2977813801254176,
+        0.27272122593651793
+      ]
+    },
+    "annex-large": {
+      "P1-volume": [
+        0.971654108360244,
+        0.9702993991504346
+      ],
+      "P2-curb-direction": [
+        0.22014316994917352,
+        0.1035487738963539
+      ],
+      "P3-volume": [
+        0.9024483105071123,
+        0.917374117037133
+      ],
+      "P3-rail": [
+        0.19383674429545988,
+        0.18650374025770572
+      ],
+      "P3-fascia": [
+        0.0,
+        0.0
+      ],
+      "P3-flight-0": [
+        0.5729882232671903,
+        0.687348355483137
+      ],
+      "P4-mouth": [
+        0.10448729141203761,
+        0.11973654582301284
+      ],
+      "P5-mouth": [
+        0.17929835327810167,
+        0.20418156381159647
+      ],
+      "P5-flight-0": [
+        0.058700418457099265,
+        0.0841628718130118
+      ],
+      "P5-flight-1": [
+        0.3267139995329749,
+        0.29777952480643344
+      ]
+    },
+    "annex-small": {
+      "P1-volume": [
+        0.971654108360244,
+        0.9702993991504346
+      ],
+      "P2-curb-direction": [
+        0.22014316994917352,
+        0.1035487738963539
+      ],
+      "P3-volume": [
+        0.9024483105071123,
+        0.917374117037133
+      ],
+      "P3-rail": [
+        0.19376077755134033,
+        0.19311506226991462
+      ],
+      "P3-fascia": [
+        0.0,
+        0.0
+      ],
+      "P3-flight-0": [
+        0.5845368864414052,
+        0.6569390523912773
+      ],
+      "P4-mouth": [
+        0.13680237361977016,
+        0.13979161498387496
+      ],
+      "P5-mouth": [
+        0.024878241411083322,
+        0.035527554963790474
+      ],
+      "P5-flight-0": [
+        0.08249763627467246,
+        0.06348196601625836
+      ],
+      "P5-flight-1": [
+        0.2741255069524281,
+        0.252116038343579
+      ]
+    },
+    "grade-level": {
+      "P1-volume": [
+        0.971654108360244,
+        0.9702993991504346
+      ],
+      "P2-curb-direction": [
+        0.19883499200506569,
+        0.06825611959780246
+      ],
+      "P3-volume": [
+        0.9024483105071123,
+        0.917374117037133
+      ],
+      "P3-rail": [
+        0.19394319786599717,
+        0.1904127829560586
+      ],
+      "P3-fascia": [
+        0.0,
+        0.0
+      ],
+      "P3-flight-0": [
+        0.5790552684344533,
+        0.671406024523032
+      ],
+      "P4-mouth": [
+        0.1295133195136289,
+        0.14960876914765697
+      ],
+      "P5-mouth": [
+        0.1224051539012169,
+        0.14063983855650522
+      ],
+      "P5-flight-0": [
+        0.006606463609489468,
+        0.01612955843605464
+      ],
+      "P5-flight-1": [
+        0.2977813801254176,
+        0.27272122593651793
+      ]
+    },
+    "body-short": {
+      "P1-volume": [
+        0.9718416982147893,
+        0.9700495896032831
+      ],
+      "P2-curb-direction": [
+        0.22240229198824502,
+        0.10726820628636931
+      ],
+      "P3-volume": [
+        0.8723451798254948,
+        0.9174083995852057
+      ],
+      "P3-rail": [
+        0.16907067379163485,
+        0.16395881927129413
+      ],
+      "P3-fascia": [
+        0.0,
+        0.0
+      ],
+      "P3-flight-0": [
+        0.5790552684344533,
+        0.6714060245230316
+      ],
+      "P4-mouth": [
+        0.21184200589079374,
+        0.2696742957746479
+      ],
+      "P5-mouth": [
+        0.23487744546885542,
+        0.24285662811227615
+      ],
+      "P5-flight-0": [
+        0.005322953774340691,
+        0.024046628746677987
+      ],
+      "P5-flight-1": [
+        0.3383108051403131,
+        0.31786383567369764
+      ]
+    },
+    "garden-linked-low": {
+      "P1-volume": [
+        0.9712098689493738,
+        0.9694276117298143
+      ],
+      "P2-curb-direction": [
+        0.22014316994917352,
+        0.1035487738963539
+      ],
+      "P3-volume": [
+        0.9024483105071123,
+        0.917374117037133
+      ],
+      "P3-rail": [
+        0.6334573515226678,
+        0.619254317828749
+      ],
+      "P3-fascia": [
+        0.2751445086705202,
+        0.27349605996540455
+      ],
+      "P3-flight-0": [
+        0.5695914016601691,
+        0.6962362615474946
+      ],
+      "P4-mouth": [
+        0.017670738720526984,
+        0.03246525066375137
+      ],
+      "P5-mouth": [
+        0.0519318653926049,
+        0.06976584258845374
+      ],
+      "P5-flight-0": [
+        0.05956450426144168,
+        0.09005287135916705
+      ],
+      "P5-flight-1": [
+        0.2656815615152294,
+        0.22496245621768166
+      ]
+    },
+    "garden-linked-high": {
+      "P1-volume": [
+        0.9723204674765493,
+        0.9707267459252485
+      ],
+      "P2-curb-direction": [
+        0.22014316994917352,
+        0.1035487738963539
+      ],
+      "P3-volume": [
+        0.9024483105071123,
+        0.917374117037133
+      ],
+      "P3-rail": [
+        0.012669044434537079,
+        0.012800952629032858
+      ],
+      "P3-fascia": [
+        0.0,
+        0.0
+      ],
+      "P3-flight-0": [
+        0.5828148259614105,
+        0.6614895201120508
+      ],
+      "P4-mouth": [
+        0.1893372547323501,
+        0.2117533969826322
+      ],
+      "P5-mouth": [
+        0.16071428571428573,
+        0.17830178356494145
+      ],
+      "P5-flight-0": [
+        0.04335862458526347,
+        0.024348134731374038
+      ],
+      "P5-flight-1": [
+        0.3148992848145009,
+        0.2967425286773922
+      ]
+    },
+    "tread-alternative": {
+      "P1-volume": [
+        0.971654108360244,
+        0.9702993991504346
+      ],
+      "P2-curb-direction": [
+        0.22014316994917352,
+        0.1035487738963539
+      ],
+      "P3-volume": [
+        0.9024483105071123,
+        0.917374117037133
+      ],
+      "P3-rail": [
+        0.19394319786599717,
+        0.1904127829560586
+      ],
+      "P3-fascia": [
+        0.0,
+        0.0
+      ],
+      "P3-flight-0": [
+        0.5759129039550136,
+        0.6796733194411647
+      ],
+      "P4-mouth": [
+        0.1295133195136289,
+        0.14960876914765697
+      ],
+      "P5-mouth": [
+        0.1224051539012169,
+        0.14063983855650522
+      ],
+      "P5-flight-0": [
+        0.017925433311768775,
+        0.04384975403745699
+      ],
+      "P5-flight-1": [
+        0.3595424625924677,
+        0.3465493595274548
+      ]
+    }
+  },
+  "frozen_comparisons": {
+    "deck-short": {
+      "state": "no_demonstrated_change",
+      "per_component": {
+        "volume principal": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P1-volume#0",
+            "P1-volume#1",
+            "P3-volume#0",
+            "P3-volume#1"
+          ]
+        },
+        "terrain rue": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P2-curb-direction#0",
+            "P2-curb-direction#1"
+          ]
+        },
+        "terrasse": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P3-fascia#0",
+            "P3-fascia#1",
+            "P3-rail#0",
+            "P3-rail#1"
+          ]
+        },
+        "escalier": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P3-flight-0#0",
+            "P3-flight-0#1",
+            "P5-flight-0#0",
+            "P5-flight-0#1",
+            "P5-flight-1#0",
+            "P5-flight-1#1"
+          ]
+        },
+        "passage couvert": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P4-mouth#0",
+            "P4-mouth#1",
+            "P5-mouth#0",
+            "P5-mouth#1"
+          ]
+        }
+      },
+      "improved": [],
+      "regressed": [],
+      "observed_vetoes": [],
+      "proxy_holds": [],
+      "unresolved_after": [
+        "terrace-unseen-depth",
+        "riser-count",
+        "landing-plan-size",
+        "ground-datum",
+        "uncertain-parapet-anchor"
+      ],
+      "validates_entire_building": false
+    },
+    "deck-long": {
+      "state": "proxy_improvement_only",
+      "per_component": {
+        "volume principal": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P1-volume#0",
+            "P1-volume#1",
+            "P3-volume#0",
+            "P3-volume#1"
+          ]
+        },
+        "terrain rue": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P2-curb-direction#0",
+            "P2-curb-direction#1"
+          ]
+        },
+        "terrasse": {
+          "improved": [
+            "P3-rail#0",
+            "P3-rail#1"
+          ],
+          "regressed": [],
+          "stable": [
+            "P3-fascia#0",
+            "P3-fascia#1"
+          ]
+        },
+        "escalier": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P3-flight-0#0",
+            "P3-flight-0#1",
+            "P5-flight-0#0",
+            "P5-flight-0#1",
+            "P5-flight-1#0",
+            "P5-flight-1#1"
+          ]
+        },
+        "passage couvert": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P4-mouth#0",
+            "P4-mouth#1",
+            "P5-mouth#0",
+            "P5-mouth#1"
+          ]
+        }
+      },
+      "improved": [
+        "P3-rail#0",
+        "P3-rail#1"
+      ],
+      "regressed": [],
+      "observed_vetoes": [],
+      "proxy_holds": [],
+      "unresolved_after": [
+        "terrace-unseen-depth",
+        "riser-count",
+        "landing-plan-size",
+        "ground-datum",
+        "uncertain-parapet-anchor"
+      ],
+      "validates_entire_building": false
+    },
+    "annex-large": {
+      "state": "undetermined_proxy_regression",
+      "per_component": {
+        "volume principal": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P1-volume#0",
+            "P1-volume#1",
+            "P3-volume#0",
+            "P3-volume#1"
+          ]
+        },
+        "terrain rue": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P2-curb-direction#0",
+            "P2-curb-direction#1"
+          ]
+        },
+        "terrasse": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P3-fascia#0",
+            "P3-fascia#1",
+            "P3-rail#0",
+            "P3-rail#1"
+          ]
+        },
+        "escalier": {
+          "improved": [],
+          "regressed": [
+            "P3-flight-0#1",
+            "P5-flight-1#0",
+            "P5-flight-1#1"
+          ],
+          "stable": [
+            "P3-flight-0#0",
+            "P5-flight-0#0",
+            "P5-flight-0#1"
+          ]
+        },
+        "passage couvert": {
+          "improved": [
+            "P5-mouth#0",
+            "P5-mouth#1"
+          ],
+          "regressed": [
+            "P4-mouth#0",
+            "P4-mouth#1"
+          ],
+          "stable": []
+        }
+      },
+      "improved": [
+        "P5-mouth#0",
+        "P5-mouth#1"
+      ],
+      "regressed": [
+        "P3-flight-0#1",
+        "P4-mouth#0",
+        "P4-mouth#1",
+        "P5-flight-1#0",
+        "P5-flight-1#1"
+      ],
+      "observed_vetoes": [],
+      "proxy_holds": [
+        "P3-flight-0#1",
+        "P4-mouth#0",
+        "P4-mouth#1",
+        "P5-flight-1#0",
+        "P5-flight-1#1"
+      ],
+      "unresolved_after": [
+        "terrace-unseen-depth",
+        "riser-count",
+        "landing-plan-size",
+        "ground-datum",
+        "uncertain-parapet-anchor"
+      ],
+      "validates_entire_building": false
+    },
+    "annex-small": {
+      "state": "undetermined_proxy_regression",
+      "per_component": {
+        "volume principal": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P1-volume#0",
+            "P1-volume#1",
+            "P3-volume#0",
+            "P3-volume#1"
+          ]
+        },
+        "terrain rue": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P2-curb-direction#0",
+            "P2-curb-direction#1"
+          ]
+        },
+        "terrasse": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P3-fascia#0",
+            "P3-fascia#1",
+            "P3-rail#0",
+            "P3-rail#1"
+          ]
+        },
+        "escalier": {
+          "improved": [
+            "P3-flight-0#1",
+            "P5-flight-1#0",
+            "P5-flight-1#1"
+          ],
+          "regressed": [],
+          "stable": [
+            "P3-flight-0#0",
+            "P5-flight-0#0",
+            "P5-flight-0#1"
+          ]
+        },
+        "passage couvert": {
+          "improved": [],
+          "regressed": [
+            "P5-mouth#0",
+            "P5-mouth#1"
+          ],
+          "stable": [
+            "P4-mouth#0",
+            "P4-mouth#1"
+          ]
+        }
+      },
+      "improved": [
+        "P3-flight-0#1",
+        "P5-flight-1#0",
+        "P5-flight-1#1"
+      ],
+      "regressed": [
+        "P5-mouth#0",
+        "P5-mouth#1"
+      ],
+      "observed_vetoes": [],
+      "proxy_holds": [
+        "P5-mouth#0",
+        "P5-mouth#1"
+      ],
+      "unresolved_after": [
+        "terrace-unseen-depth",
+        "riser-count",
+        "landing-plan-size",
+        "ground-datum",
+        "uncertain-parapet-anchor"
+      ],
+      "validates_entire_building": false
+    },
+    "grade-level": {
+      "state": "proxy_improvement_only",
+      "per_component": {
+        "volume principal": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P1-volume#0",
+            "P1-volume#1",
+            "P3-volume#0",
+            "P3-volume#1"
+          ]
+        },
+        "terrain rue": {
+          "improved": [
+            "P2-curb-direction#0"
+          ],
+          "regressed": [],
+          "stable": [
+            "P2-curb-direction#1"
+          ]
+        },
+        "terrasse": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P3-fascia#0",
+            "P3-fascia#1",
+            "P3-rail#0",
+            "P3-rail#1"
+          ]
+        },
+        "escalier": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P3-flight-0#0",
+            "P3-flight-0#1",
+            "P5-flight-0#0",
+            "P5-flight-0#1",
+            "P5-flight-1#0",
+            "P5-flight-1#1"
+          ]
+        },
+        "passage couvert": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P4-mouth#0",
+            "P4-mouth#1",
+            "P5-mouth#0",
+            "P5-mouth#1"
+          ]
+        }
+      },
+      "improved": [
+        "P2-curb-direction#0"
+      ],
+      "regressed": [],
+      "observed_vetoes": [],
+      "proxy_holds": [],
+      "unresolved_after": [
+        "terrace-unseen-depth",
+        "riser-count",
+        "landing-plan-size",
+        "ground-datum",
+        "uncertain-parapet-anchor"
+      ],
+      "validates_entire_building": false
+    },
+    "body-short": {
+      "state": "undetermined_proxy_regression",
+      "per_component": {
+        "volume principal": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P1-volume#0",
+            "P1-volume#1",
+            "P3-volume#0",
+            "P3-volume#1"
+          ]
+        },
+        "terrain rue": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P2-curb-direction#0",
+            "P2-curb-direction#1"
+          ]
+        },
+        "terrasse": {
+          "improved": [],
+          "regressed": [
+            "P3-rail#0",
+            "P3-rail#1"
+          ],
+          "stable": [
+            "P3-fascia#0",
+            "P3-fascia#1"
+          ]
+        },
+        "escalier": {
+          "improved": [],
+          "regressed": [
+            "P5-flight-1#0",
+            "P5-flight-1#1"
+          ],
+          "stable": [
+            "P3-flight-0#0",
+            "P3-flight-0#1",
+            "P5-flight-0#0",
+            "P5-flight-0#1"
+          ]
+        },
+        "passage couvert": {
+          "improved": [
+            "P4-mouth#0",
+            "P4-mouth#1",
+            "P5-mouth#0",
+            "P5-mouth#1"
+          ],
+          "regressed": [],
+          "stable": []
+        }
+      },
+      "improved": [
+        "P4-mouth#0",
+        "P4-mouth#1",
+        "P5-mouth#0",
+        "P5-mouth#1"
+      ],
+      "regressed": [
+        "P3-rail#0",
+        "P3-rail#1",
+        "P5-flight-1#0",
+        "P5-flight-1#1"
+      ],
+      "observed_vetoes": [],
+      "proxy_holds": [
+        "P3-rail#0",
+        "P3-rail#1",
+        "P5-flight-1#0",
+        "P5-flight-1#1"
+      ],
+      "unresolved_after": [
+        "terrace-unseen-depth",
+        "riser-count",
+        "landing-plan-size",
+        "ground-datum",
+        "uncertain-parapet-anchor"
+      ],
+      "validates_entire_building": false
+    },
+    "garden-linked-low": {
+      "state": "undetermined_proxy_regression",
+      "per_component": {
+        "volume principal": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P1-volume#0",
+            "P1-volume#1",
+            "P3-volume#0",
+            "P3-volume#1"
+          ]
+        },
+        "terrain rue": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P2-curb-direction#0",
+            "P2-curb-direction#1"
+          ]
+        },
+        "terrasse": {
+          "improved": [
+            "P3-fascia#0",
+            "P3-fascia#1",
+            "P3-rail#0",
+            "P3-rail#1"
+          ],
+          "regressed": [],
+          "stable": []
+        },
+        "escalier": {
+          "improved": [
+            "P5-flight-1#0",
+            "P5-flight-1#1"
+          ],
+          "regressed": [
+            "P3-flight-0#1"
+          ],
+          "stable": [
+            "P3-flight-0#0",
+            "P5-flight-0#0",
+            "P5-flight-0#1"
+          ]
+        },
+        "passage couvert": {
+          "improved": [],
+          "regressed": [
+            "P4-mouth#0",
+            "P4-mouth#1",
+            "P5-mouth#0",
+            "P5-mouth#1"
+          ],
+          "stable": []
+        }
+      },
+      "improved": [
+        "P3-fascia#0",
+        "P3-fascia#1",
+        "P3-rail#0",
+        "P3-rail#1",
+        "P5-flight-1#0",
+        "P5-flight-1#1"
+      ],
+      "regressed": [
+        "P3-flight-0#1",
+        "P4-mouth#0",
+        "P4-mouth#1",
+        "P5-mouth#0",
+        "P5-mouth#1"
+      ],
+      "observed_vetoes": [],
+      "proxy_holds": [
+        "P3-flight-0#1",
+        "P4-mouth#0",
+        "P4-mouth#1",
+        "P5-mouth#0",
+        "P5-mouth#1"
+      ],
+      "unresolved_after": [
+        "terrace-unseen-depth",
+        "riser-count",
+        "landing-plan-size",
+        "ground-datum",
+        "uncertain-parapet-anchor"
+      ],
+      "validates_entire_building": false
+    },
+    "garden-linked-high": {
+      "state": "undetermined_proxy_regression",
+      "per_component": {
+        "volume principal": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P1-volume#0",
+            "P1-volume#1",
+            "P3-volume#0",
+            "P3-volume#1"
+          ]
+        },
+        "terrain rue": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P2-curb-direction#0",
+            "P2-curb-direction#1"
+          ]
+        },
+        "terrasse": {
+          "improved": [],
+          "regressed": [
+            "P3-rail#0",
+            "P3-rail#1"
+          ],
+          "stable": [
+            "P3-fascia#0",
+            "P3-fascia#1"
+          ]
+        },
+        "escalier": {
+          "improved": [],
+          "regressed": [
+            "P5-flight-1#0",
+            "P5-flight-1#1"
+          ],
+          "stable": [
+            "P3-flight-0#0",
+            "P3-flight-0#1",
+            "P5-flight-0#0",
+            "P5-flight-0#1"
+          ]
+        },
+        "passage couvert": {
+          "improved": [
+            "P4-mouth#0",
+            "P4-mouth#1",
+            "P5-mouth#0",
+            "P5-mouth#1"
+          ],
+          "regressed": [],
+          "stable": []
+        }
+      },
+      "improved": [
+        "P4-mouth#0",
+        "P4-mouth#1",
+        "P5-mouth#0",
+        "P5-mouth#1"
+      ],
+      "regressed": [
+        "P3-rail#0",
+        "P3-rail#1",
+        "P5-flight-1#0",
+        "P5-flight-1#1"
+      ],
+      "observed_vetoes": [],
+      "proxy_holds": [
+        "P3-rail#0",
+        "P3-rail#1",
+        "P5-flight-1#0",
+        "P5-flight-1#1"
+      ],
+      "unresolved_after": [
+        "terrace-unseen-depth",
+        "riser-count",
+        "landing-plan-size",
+        "ground-datum",
+        "uncertain-parapet-anchor"
+      ],
+      "validates_entire_building": false
+    },
+    "tread-alternative": {
+      "state": "undetermined_proxy_regression",
+      "per_component": {
+        "volume principal": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P1-volume#0",
+            "P1-volume#1",
+            "P3-volume#0",
+            "P3-volume#1"
+          ]
+        },
+        "terrain rue": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P2-curb-direction#0",
+            "P2-curb-direction#1"
+          ]
+        },
+        "terrasse": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P3-fascia#0",
+            "P3-fascia#1",
+            "P3-rail#0",
+            "P3-rail#1"
+          ]
+        },
+        "escalier": {
+          "improved": [],
+          "regressed": [
+            "P5-flight-1#0",
+            "P5-flight-1#1"
+          ],
+          "stable": [
+            "P3-flight-0#0",
+            "P3-flight-0#1",
+            "P5-flight-0#0",
+            "P5-flight-0#1"
+          ]
+        },
+        "passage couvert": {
+          "improved": [],
+          "regressed": [],
+          "stable": [
+            "P4-mouth#0",
+            "P4-mouth#1",
+            "P5-mouth#0",
+            "P5-mouth#1"
+          ]
+        }
+      },
+      "improved": [],
+      "regressed": [
+        "P5-flight-1#0",
+        "P5-flight-1#1"
+      ],
+      "observed_vetoes": [],
+      "proxy_holds": [
+        "P5-flight-1#0",
+        "P5-flight-1#1"
+      ],
+      "unresolved_after": [
+        "terrace-unseen-depth",
+        "riser-count",
+        "landing-plan-size",
+        "ground-datum",
+        "uncertain-parapet-anchor"
+      ],
+      "validates_entire_building": false
+    }
+  },
+  "priority_order": {
+    "reference": [
+      "P3-flight-0#0",
+      "P3-flight-0#1",
+      "P5-flight-1#0",
+      "P5-flight-1#1",
+      "P5-mouth#0",
+      "P5-mouth#1",
+      "P4-mouth#0",
+      "P4-mouth#1",
+      "P3-fascia#0",
+      "P3-fascia#1",
+      "P3-rail#0",
+      "P3-rail#1",
+      "P2-curb-direction#0"
+    ],
+    "deck-short": [
+      "P3-flight-0#0",
+      "P3-flight-0#1",
+      "P5-flight-1#0",
+      "P5-flight-1#1",
+      "P5-mouth#0",
+      "P5-mouth#1",
+      "P4-mouth#0",
+      "P4-mouth#1",
+      "P3-fascia#0",
+      "P3-fascia#1",
+      "P3-rail#0",
+      "P3-rail#1",
+      "P2-curb-direction#0"
+    ],
+    "deck-long": [
+      "P3-flight-0#0",
+      "P3-flight-0#1",
+      "P5-flight-1#0",
+      "P5-flight-1#1",
+      "P5-mouth#0",
+      "P5-mouth#1",
+      "P4-mouth#0",
+      "P4-mouth#1",
+      "P3-fascia#0",
+      "P3-fascia#1",
+      "P3-rail#0",
+      "P3-rail#1",
+      "P2-curb-direction#0"
+    ],
+    "annex-large": [
+      "P3-flight-0#0",
+      "P3-flight-0#1",
+      "P5-flight-1#0",
+      "P5-flight-1#1",
+      "P5-mouth#0",
+      "P5-mouth#1",
+      "P4-mouth#0",
+      "P4-mouth#1",
+      "P3-fascia#0",
+      "P3-fascia#1",
+      "P3-rail#0",
+      "P3-rail#1",
+      "P2-curb-direction#0"
+    ],
+    "annex-small": [
+      "P3-flight-0#0",
+      "P3-flight-0#1",
+      "P5-flight-1#0",
+      "P5-flight-1#1",
+      "P5-mouth#0",
+      "P5-mouth#1",
+      "P4-mouth#0",
+      "P4-mouth#1",
+      "P3-fascia#0",
+      "P3-fascia#1",
+      "P3-rail#0",
+      "P3-rail#1",
+      "P2-curb-direction#0"
+    ],
+    "grade-level": [
+      "P3-flight-0#0",
+      "P3-flight-0#1",
+      "P5-flight-1#0",
+      "P5-flight-1#1",
+      "P5-mouth#0",
+      "P5-mouth#1",
+      "P4-mouth#0",
+      "P4-mouth#1",
+      "P3-fascia#0",
+      "P3-fascia#1",
+      "P3-rail#0",
+      "P3-rail#1",
+      "P2-curb-direction#0"
+    ],
+    "body-short": [
+      "P3-flight-0#0",
+      "P3-flight-0#1",
+      "P5-flight-1#0",
+      "P5-flight-1#1",
+      "P5-mouth#0",
+      "P5-mouth#1",
+      "P4-mouth#0",
+      "P4-mouth#1",
+      "P3-fascia#0",
+      "P3-fascia#1",
+      "P3-rail#0",
+      "P3-rail#1",
+      "P2-curb-direction#0"
+    ],
+    "garden-linked-low": [
+      "P3-flight-0#0",
+      "P3-flight-0#1",
+      "P5-flight-1#0",
+      "P5-flight-1#1",
+      "P5-mouth#0",
+      "P5-mouth#1",
+      "P4-mouth#0",
+      "P4-mouth#1",
+      "P3-fascia#0",
+      "P3-fascia#1",
+      "P3-rail#0",
+      "P3-rail#1",
+      "P2-curb-direction#0"
+    ],
+    "garden-linked-high": [
+      "P3-flight-0#0",
+      "P3-flight-0#1",
+      "P5-flight-1#0",
+      "P5-flight-1#1",
+      "P5-mouth#0",
+      "P5-mouth#1",
+      "P4-mouth#0",
+      "P4-mouth#1",
+      "P3-fascia#0",
+      "P3-fascia#1",
+      "P3-rail#0",
+      "P3-rail#1",
+      "P2-curb-direction#0"
+    ],
+    "tread-alternative": [
+      "P3-flight-0#0",
+      "P3-flight-0#1",
+      "P5-flight-1#0",
+      "P5-flight-1#1",
+      "P5-mouth#0",
+      "P5-mouth#1",
+      "P4-mouth#0",
+      "P4-mouth#1",
+      "P3-fascia#0",
+      "P3-fascia#1",
+      "P3-rail#0",
+      "P3-rail#1",
+      "P2-curb-direction#0"
+    ]
+  },
+  "unknowns": [
+    "terrace-unseen-depth",
+    "riser-count",
+    "landing-plan-size",
+    "ground-datum",
+    "uncertain-parapet-anchor"
+  ],
+  "scene_fingerprints": {
+    "reference": "f878d96a1f0847d7a758b22f8cde60541ba0c7294a42493ea597065f7c3f18fe",
+    "deck-short": "6a8d04155c5dbf146f833d9852fd39b325d4a6566aa71152a6f13f4a9d400eac",
+    "deck-long": "cbd9106d204c7bacdb9fb82028c26fbdb672328b4d3d78e4fa7dbfbbf3efb914",
+    "annex-large": "30ddc08008e186c331f5450dcffadb9d3f946585d20d74d224fea8df97fc5dc4",
+    "annex-small": "0b7119d7976a2fa93592742d7dbcfbb1a6ae9956e9132bca8ce4bf4f6934d3a7",
+    "grade-level": "5646ed5270bfa33a7c8c5799efffec5843537833ee18b1c538ef313366ce76ca",
+    "body-short": "36b3a00a5fd11a35b370d9198f353913ba51baa63e5896337e2887b087d6a773",
+    "garden-linked-low": "9244395da8ebd625d2adb05096aa19cc24c500e8bc332537c3333a3d54700ea4",
+    "garden-linked-high": "3a8ac72fb43daa2e33d5391e6f87e2615bf70f269aac0547fddf6f5788a000b7",
+    "tread-alternative": "647cc4eaf87ca8729ab6701aa0b19d1b2d70142c452c448c4a7da06501808a8f"
+  },
+  "frame": "dimensionless façade width and approximate image coordinates; neither validation nor calibration",
+  "photo_images_embedded_in_artifact_only": true
+}

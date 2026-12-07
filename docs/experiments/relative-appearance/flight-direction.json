@@ -1,0 +1,106 @@
+{
+  "results": [
+    {
+      "family": "near-side-eave",
+      "status": "direction_only_not_a_triangulated_flight",
+      "plane_sine": 0.9422384292816819,
+      "heading_deg": -26.337145345829022,
+      "run_over_rise": 3.3227171446469588,
+      "reserve_p4_direction_error_deg": [
+        16.268859298536967,
+        11.304094924988078
+      ],
+      "representative_start_over_modeled_ground": false,
+      "capacity_verified": false
+    },
+    {
+      "family": "near-side-eave",
+      "status": "direction_only_not_a_triangulated_flight",
+      "plane_sine": 0.9187819504999095,
+      "heading_deg": -30.417545133729345,
+      "run_over_rise": 2.886615220929843,
+      "reserve_p4_direction_error_deg": [
+        10.467053599032937,
+        5.636002752194969
+      ],
+      "representative_start_over_modeled_ground": false,
+      "capacity_verified": false
+    },
+    {
+      "family": "near-side-eave",
+      "status": "direction_only_not_a_triangulated_flight",
+      "plane_sine": 0.9529138720904211,
+      "heading_deg": -28.99647871357502,
+      "run_over_rise": 3.8163118134523346,
+      "reserve_p4_direction_error_deg": [],
+      "representative_start_over_modeled_ground": false,
+      "capacity_verified": false
+    },
+    {
+      "family": "near-side-eave",
+      "status": "direction_only_not_a_triangulated_flight",
+      "plane_sine": 0.9330177295027224,
+      "heading_deg": -33.113961069843505,
+      "run_over_rise": 3.2287866051054093,
+      "reserve_p4_direction_error_deg": [
+        9.768867267078207
+      ],
+      "representative_start_over_modeled_ground": false,
+      "capacity_verified": false
+    },
+    {
+      "family": "pinhole-facade-only",
+      "status": "direction_only_not_a_triangulated_flight",
+      "plane_sine": 0.7813737502250127,
+      "heading_deg": -5.693202347522563,
+      "run_over_rise": 1.7392734874386373,
+      "reserve_p4_direction_error_deg": [
+        16.93467241331095,
+        14.885656809963677
+      ],
+      "representative_start_over_modeled_ground": false,
+      "capacity_verified": false
+    },
+    {
+      "family": "pinhole-facade-only",
+      "status": "direction_only_not_a_triangulated_flight",
+      "plane_sine": 0.723636589321505,
+      "heading_deg": -9.271659412595772,
+      "run_over_rise": 1.662014616472832,
+      "reserve_p4_direction_error_deg": [
+        14.126836075624766,
+        11.901695845058924
+      ],
+      "representative_start_over_modeled_ground": true,
+      "capacity_verified": false
+    },
+    {
+      "family": "pinhole-facade-only",
+      "status": "direction_only_not_a_triangulated_flight",
+      "plane_sine": 0.7796780338840411,
+      "heading_deg": -6.206641242662151,
+      "run_over_rise": 1.7577664065178538,
+      "reserve_p4_direction_error_deg": [
+        16.922261828675147,
+        14.816475612392026
+      ],
+      "representative_start_over_modeled_ground": false,
+      "capacity_verified": false
+    },
+    {
+      "family": "pinhole-facade-only",
+      "status": "direction_only_not_a_triangulated_flight",
+      "plane_sine": 0.7220471123435739,
+      "heading_deg": -9.861932573311412,
+      "run_over_rise": 1.6792187085866854,
+      "reserve_p4_direction_error_deg": [
+        14.050577453038386,
+        11.765661917450615
+      ],
+      "representative_start_over_modeled_ground": false,
+      "capacity_verified": false
+    }
+  ],
+  "owner_sidecars_used": 0,
+  "note": "P3/P5 approximate viewing directions, P4 withheld challenge. Same edge identification is provisional."
+}

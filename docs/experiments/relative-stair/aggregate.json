@@ -1,0 +1,369 @@
+{
+  "schema": "boldungo.relative-stair-photos.v1",
+  "source": "Pinned originals only; manually scoped visible-pixel corridors; CPU LSD + alternating profile samples.",
+  "views": {
+    "P1": {
+      "scope": "No directly usable view of rear stair proportions."
+    },
+    "P2": {
+      "scope": "No directly usable view of rear stair proportions."
+    },
+    "P3": {
+      "edge_tracks": {
+        "lower_near": {
+          "readings": [
+            {
+              "screen_angle_deg": -40.43,
+              "holdout_median_residual_px": 0.55,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.962,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": -38.06,
+              "holdout_median_residual_px": 0.28,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.962,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": -36.14,
+              "holdout_median_residual_px": 0.29,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.961,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": -38.06,
+          "stable": true
+        },
+        "lower_far": {
+          "readings": [
+            {
+              "screen_angle_deg": -36.31,
+              "holdout_median_residual_px": 0.24,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": -36.31,
+              "holdout_median_residual_px": 0.24,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": -36.31,
+              "holdout_median_residual_px": 0.24,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": -36.31,
+          "stable": true
+        }
+      },
+      "lower_opposite_side_screen_angle_gap_deg": 1.75,
+      "lower_to_upper_screen_angle_gap_deg": null
+    },
+    "P4": {
+      "edge_tracks": {
+        "lower_near_clipped": {
+          "readings": [
+            {
+              "screen_angle_deg": 56.5,
+              "holdout_median_residual_px": 0.38,
+              "samples_within_3px": 20,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": 56.5,
+              "holdout_median_residual_px": 0.38,
+              "samples_within_3px": 20,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": 56.5,
+              "holdout_median_residual_px": 0.38,
+              "samples_within_3px": 20,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": 56.5,
+          "stable": true
+        },
+        "upper_apparent": {
+          "readings": [
+            {
+              "screen_angle_deg": -20.43,
+              "holdout_median_residual_px": 1.5,
+              "samples_within_3px": 17,
+              "locally_supported": false,
+              "lsd_covered_fraction": 0.238,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": -25.48,
+              "holdout_median_residual_px": 1.75,
+              "samples_within_3px": 18,
+              "locally_supported": false,
+              "lsd_covered_fraction": 0.608,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": -27.28,
+              "holdout_median_residual_px": 1.91,
+              "samples_within_3px": 16,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.607,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": null,
+          "stable": false
+        },
+        "mouth_head": {
+          "readings": [
+            {
+              "screen_angle_deg": -1.77,
+              "holdout_median_residual_px": 0.25,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": -1.77,
+              "holdout_median_residual_px": 0.25,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": -1.77,
+              "holdout_median_residual_px": 0.25,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": -1.77,
+          "stable": true
+        },
+        "mouth_right": {
+          "readings": [
+            {
+              "screen_angle_deg": 91.86,
+              "holdout_median_residual_px": 0.41,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.839,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": 91.86,
+              "holdout_median_residual_px": 0.41,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.839,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": 93.55,
+              "holdout_median_residual_px": 1.09,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.838,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": 91.86,
+          "stable": true
+        }
+      },
+      "foot_horizontal_edge_bands": 2,
+      "foot_bands_scope": "Visible foot-region edge candidates; neither riser IDs nor a count.",
+      "lower_opposite_side_screen_angle_gap_deg": null,
+      "lower_to_upper_screen_angle_gap_deg": null
+    },
+    "P5": {
+      "edge_tracks": {
+        "lower_near": {
+          "readings": [
+            {
+              "screen_angle_deg": 43.21,
+              "holdout_median_residual_px": 0.34,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.983,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": 43.21,
+              "holdout_median_residual_px": 0.49,
+              "samples_within_3px": 20,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.983,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": 43.8,
+              "holdout_median_residual_px": 0.77,
+              "samples_within_3px": 19,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.983,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": 43.21,
+          "stable": true
+        },
+        "lower_far": {
+          "readings": [
+            {
+              "screen_angle_deg": 39.34,
+              "holdout_median_residual_px": 0.45,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": 39.9,
+              "holdout_median_residual_px": 0.73,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": 39.42,
+              "holdout_median_residual_px": 1.33,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": 39.42,
+          "stable": true
+        },
+        "upper_apparent": {
+          "readings": [
+            {
+              "screen_angle_deg": -36.37,
+              "holdout_median_residual_px": 1.21,
+              "samples_within_3px": 20,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.848,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": -36.37,
+              "holdout_median_residual_px": 1.21,
+              "samples_within_3px": 20,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.848,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": -36.37,
+              "holdout_median_residual_px": 1.21,
+              "samples_within_3px": 20,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.848,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": -36.37,
+          "stable": true
+        },
+        "mouth_head": {
+          "readings": [
+            {
+              "screen_angle_deg": -1.72,
+              "holdout_median_residual_px": 0.51,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": -1.72,
+              "holdout_median_residual_px": 0.51,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": -1.72,
+              "holdout_median_residual_px": 0.51,
+              "samples_within_3px": 21,
+              "locally_supported": true,
+              "lsd_covered_fraction": 1.0,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": -1.72,
+          "stable": true
+        },
+        "mouth_right": {
+          "readings": [
+            {
+              "screen_angle_deg": 87.83,
+              "holdout_median_residual_px": 0.77,
+              "samples_within_3px": 20,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.867,
+              "corridor_half_width_px": 5
+            },
+            {
+              "screen_angle_deg": 88.61,
+              "holdout_median_residual_px": 1.43,
+              "samples_within_3px": 17,
+              "locally_supported": true,
+              "lsd_covered_fraction": 0.846,
+              "corridor_half_width_px": 7
+            },
+            {
+              "screen_angle_deg": 92.44,
+              "holdout_median_residual_px": 2.95,
+              "samples_within_3px": 10,
+              "locally_supported": false,
+              "lsd_covered_fraction": 0.558,
+              "corridor_half_width_px": 9
+            }
+          ],
+          "angle_median_deg": 88.22,
+          "stable": true
+        }
+      },
+      "foot_horizontal_edge_bands": 1,
+      "foot_bands_scope": "Visible foot-region edge candidates; neither riser IDs nor a count.",
+      "lower_opposite_side_screen_angle_gap_deg": 3.789999999999992,
+      "lower_to_upper_screen_angle_gap_deg": 79.57999999999998
+    }
+  },
+  "riser_count": "undetermined: repetitive horizontal appearance at foot does not identify a full run",
+  "relative_physical_lengths": "undetermined: complete endpoints are unavailable and runs may turn in depth",
+  "landing_extent": "undetermined: mouth/head and sloped rail lines do not locate the hidden horizontal slab edges",
+  "hidden_join": "provisional: use parapet continuity and separate covered-mouth constraints, not image-space interpolation",
+  "control_scope": "Alternating samples and distinct opposite-side edges are image evidence, not independent camera registration."
+}
