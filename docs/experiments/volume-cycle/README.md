@@ -74,6 +74,15 @@ Le PDF privé inclut les images et les coupes, qui sont des copies
 d'inspection. Les modèles restent non coupés. La coupe ne constitue
 ni un plan d'intérieur ni un plan d'exécution.
 
+## Transfert
+
+Voir [trois maisons publiques inédites pour le test](../house-transfer/).
+Les profils architecturaux sont guidés manuellement : ailes et chaume,
+tourelle et porche, terrasse et maison vitrée surélevées. Le score de
+silhouette globale peut favoriser un bloc plein. Vérifier séparément les
+espaces libres réservés (huit témoins sous la dalle vitrée), et conserver
+les erreurs de toiture et d'arrière hors des faits observés.
+
 ## Reproduire localement
 
 - python alternatives.py ; PYTHONPATH=backend python classify_cases.py.

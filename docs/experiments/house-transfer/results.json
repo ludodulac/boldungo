@@ -1,0 +1,941 @@
+{
+  "thatch": {
+    "experiment": "Anne Hathaway's Cottage",
+    "held_image": "044.jpg",
+    "capture": [
+      [
+        0,
+        0,
+        2.1,
+        303,
+        300
+      ],
+      [
+        12,
+        0,
+        2.1,
+        515,
+        297
+      ],
+      [
+        12,
+        4.8,
+        2.1,
+        623,
+        294
+      ],
+      [
+        0,
+        0,
+        0.5,
+        305,
+        345
+      ],
+      [
+        12,
+        0,
+        0.5,
+        515,
+        329
+      ],
+      [
+        12,
+        4.8,
+        0.5,
+        624,
+        329
+      ]
+    ],
+    "roof_or_facade_control": "main wing thatched covering only, no chimneys or lower wing",
+    "interpretation_limit": "fixed relative depth, far gable and shrub-masked base unproven",
+    "selected_camera_focal_over_width": 1.38,
+    "camera_fit_rms_px": 7.457324383497859,
+    "comparison": [
+      {
+        "form": "baseline",
+        "held_iou": 0.5642927102280677,
+        "poses": [
+          {
+            "focal_over_width": 0.73,
+            "fit_rms_px": 10.43449707540986,
+            "held_iou": 0.6089545593677825
+          },
+          {
+            "focal_over_width": 0.88,
+            "fit_rms_px": 9.268054891646377,
+            "held_iou": 0.5914017441698476
+          },
+          {
+            "focal_over_width": 1.03,
+            "fit_rms_px": 8.50461078346713,
+            "held_iou": 0.5831167016072677
+          },
+          {
+            "focal_over_width": 1.18,
+            "fit_rms_px": 7.966862072106488,
+            "held_iou": 0.5762076585270343
+          },
+          {
+            "focal_over_width": 1.38,
+            "fit_rms_px": 7.457324383497859,
+            "held_iou": 0.5642927102280677
+          }
+        ],
+        "components": [
+          {
+            "id": "wing_wall",
+            "role": "walls",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "wing_socle",
+            "role": "base",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "block_roof_proxy",
+            "role": "roof",
+            "provenance": "baseline",
+            "watertight_component": true
+          }
+        ]
+      },
+      {
+        "form": "semantic",
+        "held_iou": 0.47796905276755874,
+        "poses": [
+          {
+            "focal_over_width": 0.73,
+            "fit_rms_px": 10.43449707540986,
+            "held_iou": 0.4790913640660624
+          },
+          {
+            "focal_over_width": 0.88,
+            "fit_rms_px": 9.268054891646377,
+            "held_iou": 0.4806732993339464
+          },
+          {
+            "focal_over_width": 1.03,
+            "fit_rms_px": 8.50461078346713,
+            "held_iou": 0.47926202969744336
+          },
+          {
+            "focal_over_width": 1.18,
+            "fit_rms_px": 7.966862072106488,
+            "held_iou": 0.48036828701760276
+          },
+          {
+            "focal_over_width": 1.38,
+            "fit_rms_px": 7.457324383497859,
+            "held_iou": 0.47796905276755874
+          }
+        ],
+        "components": [
+          {
+            "id": "wing_wall",
+            "role": "walls",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "wing_socle",
+            "role": "base",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "long_thatch_front",
+            "role": "roof",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "long_thatch_back",
+            "role": "roof",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "visible_gable",
+            "role": "walls",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "left_older_wing",
+            "role": "walls",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "older_wing_thatch_front",
+            "role": "roof",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "older_wing_thatch_back",
+            "role": "roof",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "right_wing_window_a",
+            "role": "window",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "right_wing_window_b",
+            "role": "window",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "low_door",
+            "role": "door",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "left_window_a",
+            "role": "window",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "left_window_b",
+            "role": "window",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "brick_chimney_1",
+            "role": "chimney",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "brick_chimney_2",
+            "role": "chimney",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "brick_chimney_3",
+            "role": "chimney",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "timber_front_1",
+            "role": "joinery",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "timber_front_2",
+            "role": "joinery",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "timber_front_3",
+            "role": "joinery",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "timber_front_4",
+            "role": "joinery",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "timber_front_5",
+            "role": "joinery",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "timber_front_6",
+            "role": "joinery",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "front_timber_beam",
+            "role": "joinery",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "ground_context",
+            "role": "ground",
+            "provenance": "assumed",
+            "watertight_component": true
+          }
+        ]
+      }
+    ],
+    "shared_envelope_topology_verified_parts": 24
+  },
+  "gable": {
+    "experiment": "Ernest Hemingway Birthplace",
+    "held_image": "004.jpg",
+    "capture": [
+      [
+        2.1,
+        0,
+        6.3,
+        316,
+        262
+      ],
+      [
+        6.4,
+        0,
+        6.3,
+        632,
+        284
+      ],
+      [
+        3.18,
+        0,
+        5.0,
+        384,
+        347
+      ],
+      [
+        5.04,
+        0,
+        5.03,
+        536,
+        353
+      ],
+      [
+        -1,
+        -2.4,
+        4.02,
+        14,
+        444
+      ],
+      [
+        7.36,
+        -2.4,
+        4.02,
+        729,
+        432
+      ],
+      [
+        7.25,
+        -2.36,
+        0.9,
+        735,
+        638
+      ],
+      [
+        -0.87,
+        -2.36,
+        0.9,
+        34,
+        641
+      ]
+    ],
+    "roof_or_facade_control": "combined front roof silhouette above top storey; tree branch occlusion ignored",
+    "interpretation_limit": "rear roof, exact frames, roof/turret join and porch curve remain unverified",
+    "selected_camera_focal_over_width": 1.38,
+    "camera_fit_rms_px": 28.170311828317807,
+    "comparison": [
+      {
+        "form": "baseline",
+        "held_iou": 0.5099527892860584,
+        "poses": [
+          {
+            "focal_over_width": 0.73,
+            "fit_rms_px": 33.23019012875726,
+            "held_iou": 0.6248335432787475
+          },
+          {
+            "focal_over_width": 0.88,
+            "fit_rms_px": 32.04410932611249,
+            "held_iou": 0.597652840935189
+          },
+          {
+            "focal_over_width": 1.03,
+            "fit_rms_px": 30.843101253550916,
+            "held_iou": 0.559925820502868
+          },
+          {
+            "focal_over_width": 1.18,
+            "fit_rms_px": 29.59695363844204,
+            "held_iou": 0.5316494435206627
+          },
+          {
+            "focal_over_width": 1.38,
+            "fit_rms_px": 28.170311828317807,
+            "held_iou": 0.5099527892860584
+          }
+        ],
+        "components": [
+          {
+            "id": "house_two_storeys",
+            "role": "walls",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "foundation_masonry",
+            "role": "base",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "brick_proxy_roof",
+            "role": "roof",
+            "provenance": "baseline",
+            "watertight_component": true
+          }
+        ]
+      },
+      {
+        "form": "semantic",
+        "held_iou": 0.5386282605633039,
+        "poses": [
+          {
+            "focal_over_width": 0.73,
+            "fit_rms_px": 33.23019012875726,
+            "held_iou": 0.6534680280583918
+          },
+          {
+            "focal_over_width": 0.88,
+            "fit_rms_px": 32.04410932611249,
+            "held_iou": 0.641222072607951
+          },
+          {
+            "focal_over_width": 1.03,
+            "fit_rms_px": 30.843101253550916,
+            "held_iou": 0.6008411088904965
+          },
+          {
+            "focal_over_width": 1.18,
+            "fit_rms_px": 29.59695363844204,
+            "held_iou": 0.56841983451947
+          },
+          {
+            "focal_over_width": 1.38,
+            "fit_rms_px": 28.170311828317807,
+            "held_iou": 0.5386282605633039
+          }
+        ],
+        "components": [
+          {
+            "id": "house_two_storeys",
+            "role": "walls",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "foundation_masonry",
+            "role": "base",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "main_roof",
+            "role": "roof",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "front_cross_gable",
+            "role": "roof",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "round_front_turret",
+            "role": "turret",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "conical_turret_roof",
+            "role": "roof",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "upper_turret_opening",
+            "role": "window",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "upper_wall_window",
+            "role": "window",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "upper_wall_pair",
+            "role": "window",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "gable_window",
+            "role": "window",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "ground_window",
+            "role": "window",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "entry_door",
+            "role": "door",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "porch_plinth",
+            "role": "platform",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "porch_roof",
+            "role": "porch_roof",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "porch_post_1",
+            "role": "post",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "porch_post_2",
+            "role": "post",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "porch_post_3",
+            "role": "post",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "porch_post_4",
+            "role": "post",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "porch_post_5",
+            "role": "post",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "porch_post_6",
+            "role": "post",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "entry_tread_1",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "entry_tread_2",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "entry_tread_3",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "entry_tread_4",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "entry_tread_5",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "ground_context",
+            "role": "ground",
+            "provenance": "assumed",
+            "watertight_component": true
+          }
+        ]
+      }
+    ],
+    "shared_envelope_topology_verified_parts": 26
+  },
+  "glass": {
+    "experiment": "Farnsworth House",
+    "held_image": "005.jpg",
+    "capture": [
+      [
+        0,
+        0,
+        3.72,
+        302,
+        148
+      ],
+      [
+        14.5,
+        0,
+        3.72,
+        664,
+        215
+      ],
+      [
+        0,
+        6.7,
+        3.72,
+        120,
+        176
+      ],
+      [
+        0,
+        0,
+        1.17,
+        302,
+        282
+      ],
+      [
+        14.5,
+        0,
+        1.17,
+        661,
+        292
+      ],
+      [
+        0,
+        6.7,
+        1.17,
+        119,
+        283
+      ]
+    ],
+    "roof_or_facade_control": "slabs, glazing, supports and stair silhouette, excluding open air under the slabs",
+    "interpretation_limit": "service core, rear panels, underside and raised support dimensions are approximations",
+    "selected_camera_focal_over_width": 1.18,
+    "camera_fit_rms_px": 2.4393123632030775,
+    "comparison": [
+      {
+        "form": "baseline",
+        "held_iou": 0.9024458872203175,
+        "poses": [
+          {
+            "focal_over_width": 0.73,
+            "fit_rms_px": 14.15349312354308,
+            "held_iou": 0.7876757725033587
+          },
+          {
+            "focal_over_width": 0.88,
+            "fit_rms_px": 7.147327152900991,
+            "held_iou": 0.8639451121638022
+          },
+          {
+            "focal_over_width": 1.03,
+            "fit_rms_px": 3.5745049769759736,
+            "held_iou": 0.9067685095709028
+          },
+          {
+            "focal_over_width": 1.18,
+            "fit_rms_px": 2.4393123632030775,
+            "held_iou": 0.9024458872203175
+          },
+          {
+            "focal_over_width": 1.38,
+            "fit_rms_px": 3.432202617374625,
+            "held_iou": 0.8750274016931636
+          }
+        ],
+        "components": [
+          {
+            "id": "opaque_house_proxy",
+            "role": "walls",
+            "provenance": "baseline",
+            "watertight_component": true
+          }
+        ],
+        "held_clear_pixels_correct": 0,
+        "held_clear_pixels_total": 8
+      },
+      {
+        "form": "semantic",
+        "held_iou": 0.7170081967213114,
+        "poses": [
+          {
+            "focal_over_width": 0.73,
+            "fit_rms_px": 14.15349312354308,
+            "held_iou": 0.400129111093179
+          },
+          {
+            "focal_over_width": 0.88,
+            "fit_rms_px": 7.147327152900991,
+            "held_iou": 0.605791518668601
+          },
+          {
+            "focal_over_width": 1.03,
+            "fit_rms_px": 3.5745049769759736,
+            "held_iou": 0.7205362129957178
+          },
+          {
+            "focal_over_width": 1.18,
+            "fit_rms_px": 2.4393123632030775,
+            "held_iou": 0.7170081967213114
+          },
+          {
+            "focal_over_width": 1.38,
+            "fit_rms_px": 3.432202617374625,
+            "held_iou": 0.7142466761259131
+          }
+        ],
+        "components": [
+          {
+            "id": "thin_roof_slab",
+            "role": "roof",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "living_floor_elevated",
+            "role": "platform",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "lower_terrace_slab",
+            "role": "platform",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "vertical_service_core",
+            "role": "service",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "front_glazed_bay_1",
+            "role": "glass",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "front_glazed_bay_2",
+            "role": "glass",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "front_glazed_bay_3",
+            "role": "glass",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "front_glazed_bay_4",
+            "role": "glass",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "front_glazed_bay_5",
+            "role": "glass",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "front_column_1",
+            "role": "post",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "front_column_2",
+            "role": "post",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "front_column_3",
+            "role": "post",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "front_column_4",
+            "role": "post",
+            "provenance": "observed_location",
+            "watertight_component": true
+          },
+          {
+            "id": "back_glazed_bay_1",
+            "role": "glass",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "back_glazed_bay_2",
+            "role": "glass",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "back_glazed_bay_3",
+            "role": "glass",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "back_glazed_bay_4",
+            "role": "glass",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "back_glazed_bay_5",
+            "role": "glass",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "back_column_1",
+            "role": "post",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "back_column_2",
+            "role": "post",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "back_column_3",
+            "role": "post",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "back_column_4",
+            "role": "post",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "entrance_glazed_return",
+            "role": "glass",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "east_glazed_return",
+            "role": "glass",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "terrace_pier_1",
+            "role": "post",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "terrace_pier_2",
+            "role": "post",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "terrace_pier_3",
+            "role": "post",
+            "provenance": "assumed",
+            "watertight_component": true
+          },
+          {
+            "id": "middle_stair_tread_1",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "middle_stair_tread_2",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "middle_stair_tread_3",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "middle_stair_tread_4",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "bottom_stair_tread_1",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "bottom_stair_tread_2",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "bottom_stair_tread_3",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "bottom_stair_tread_4",
+            "role": "step",
+            "provenance": "inferred",
+            "watertight_component": true
+          },
+          {
+            "id": "ground_context",
+            "role": "ground",
+            "provenance": "assumed",
+            "watertight_component": true
+          }
+        ],
+        "held_clear_pixels_correct": 8,
+        "held_clear_pixels_total": 8
+      }
+    ],
+    "shared_envelope_topology_verified_parts": 36
+  }
+}

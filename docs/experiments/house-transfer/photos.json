@@ -1,0 +1,161 @@
+{
+  "thatch": {
+    "015.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Ann_Hathaway_Cottage,_Stratford-Upon-Avon,_England_(9816980103).jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ann_Hathaway_Cottage%2C_Stratford-Upon-Avon%2C_England_%289816980103%29.jpg",
+      "name": "File:Ann Hathaway Cottage, Stratford-Upon-Avon, England (9816980103).jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "Gary Todd from Xinzheng, China",
+      "role": "geometry_reference"
+    },
+    "026.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Anne_hathaway_gardens_2007-1.JPG",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/28/Anne_hathaway_gardens_2007-1.JPG",
+      "name": "File:Anne hathaway gardens 2007-1.JPG",
+      "license": "Public domain",
+      "license_url": "",
+      "credit": "Pessimist",
+      "role": "geometry_reference"
+    },
+    "033.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Anne_Hathaway%27s_Cottage_(4961732480).jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Anne_Hathaway%27s_Cottage_%284961732480%29.jpg",
+      "name": "File:Anne Hathaway's Cottage (4961732480).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "Elliott Brown from Birmingham, United Kingdom",
+      "role": "geometry_reference"
+    },
+    "044.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Anne_Hathaway%27s_Cottage_-_geograph.org.uk_-_7196420.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/10/Anne_Hathaway%27s_Cottage_-_geograph.org.uk_-_7196420.jpg",
+      "name": "File:Anne Hathaway's Cottage - geograph.org.uk - 7196420.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "Wayland Smith",
+      "role": "scoring"
+    }
+  },
+  "gable": {
+    "000.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Ernest_Hemingway_Birthplace_(7416212780).jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ernest_Hemingway_Birthplace_%287416212780%29.jpg",
+      "name": "File:Ernest Hemingway Birthplace (7416212780).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "Teemu008 from Palatine, Illinois",
+      "role": "geometry_reference"
+    },
+    "001.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Hemingway_House_Museum_Oak_Park.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Hemingway_House_Museum_Oak_Park.jpg",
+      "name": "File:Hemingway House Museum Oak Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "MauraWen",
+      "role": "geometry_reference"
+    },
+    "002.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Hemingway_birthplace-01.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Hemingway_birthplace-01.jpg",
+      "name": "File:Hemingway birthplace-01.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "credit": "Priwo",
+      "role": "geometry_reference"
+    },
+    "003.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Hemingway_birthplace-02.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Hemingway_birthplace-02.jpg",
+      "name": "File:Hemingway birthplace-02.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "credit": "Priwo",
+      "role": "geometry_reference"
+    },
+    "005.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Oak_Park_Hemingway_Childhood_Home.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/44/Oak_Park_Hemingway_Childhood_Home.jpg",
+      "name": "File:Oak Park Hemingway Childhood Home.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "LiteratusMusiphile",
+      "role": "geometry_reference"
+    },
+    "004.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Hemingway_birthplace.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Hemingway_birthplace.jpg",
+      "name": "File:Hemingway birthplace.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Padraic Ryan",
+      "role": "scoring"
+    }
+  },
+  "glass": {
+    "000.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_(5923268279).jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/Farnsworth_House_%285923268279%29.jpg",
+      "name": "File:Farnsworth House (5923268279).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "Benjamin Lipsman from Chicago, IL, USA",
+      "role": "geometry_reference"
+    },
+    "001.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_(5923843924).jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Farnsworth_House_%285923843924%29.jpg",
+      "name": "File:Farnsworth House (5923843924).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "Benjamin Lipsman from Chicago, IL, USA",
+      "role": "geometry_reference"
+    },
+    "002.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_(5923854040).jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Farnsworth_House_%285923854040%29.jpg",
+      "name": "File:Farnsworth House (5923854040).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "Benjamin Lipsman from Chicago, IL, USA",
+      "role": "geometry_reference"
+    },
+    "003.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_Exterior_1.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Farnsworth_House_Exterior_1.jpg",
+      "name": "File:Farnsworth House Exterior 1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Lessismore2020",
+      "role": "geometry_reference"
+    },
+    "004.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_Exterior_3.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/53/Farnsworth_House_Exterior_3.jpg",
+      "name": "File:Farnsworth House Exterior 3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Lessismore2020",
+      "role": "geometry_reference"
+    },
+    "006.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_by_Mies_Van_Der_Rohe_-_exterior.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/94/Farnsworth_House_by_Mies_Van_Der_Rohe_-_exterior.jpg",
+      "name": "File:Farnsworth House by Mies Van Der Rohe - exterior.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Victor Grigas",
+      "role": "geometry_reference"
+    },
+    "005.jpg": {
+      "commons": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_by_Mies_Van_Der_Rohe_-_exterior-10.jpg",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Farnsworth_House_by_Mies_Van_Der_Rohe_-_exterior-10.jpg",
+      "name": "File:Farnsworth House by Mies Van Der Rohe - exterior-10.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Victor Grigas",
+      "role": "scoring"
+    }
+  }
+}

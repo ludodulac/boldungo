@@ -5,9 +5,11 @@ from classify_cases import audit
 
 def test_seams_move_together_and_floors_stay_ordered():
     for variant in PROFILES.values():
-        for point in [(0,0,2.78),(3.017,-2.253,2.78),(8,7.15,6.95)]:
-            p=move(point,variant)
-            assert p==move(tuple(point),variant)
+        assert move((8,7.15,6.95),variant)==pytest.approx(
+            (variant['x'][1],variant['y'][1],variant['z'][3]))
+        assert move((0,0,2.78),variant)[2]==pytest.approx(variant['z'][2])
+        for y in (-1e-8,1e-8):
+            assert move((1,y,2.78),variant)==pytest.approx(move((1,0,2.78),variant),abs=2e-8)
         z=[move((0,0,z),variant)[2] for z in [0,1.155,2.78,6.95,7.58]]
         assert all(lo<hi for lo,hi in zip(z,z[1:]))
         assert (move((0,0,0),variant)[2])==pytest.approx(0)
