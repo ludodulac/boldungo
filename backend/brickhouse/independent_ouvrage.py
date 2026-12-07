@@ -40,6 +40,7 @@ class OuvrageSpec:
     mouth_approach: float = .30
     mount_side: int = -1  # +/- world X
     show_ground: bool = True
+    return_setback: float = 0.  # extra apron separation; only U-shaped trials
 
 
 @dataclass(frozen=True)
@@ -98,6 +99,8 @@ def _check(s):
         raise ValueError("Use an integer count from 1 through 40")
     if s.cover_depth<=s.stair_width+2*s.parapet_thickness:
         raise ValueError("Stair exit and guards must fit along the cover flank")
+    if not isfinite(s.return_setback) or s.return_setback<0:
+        raise ValueError("Invalid return setback")
     if s.turn_depth<s.stair_width and s.configuration!="straight":
         raise ValueError("Insufficient turn landing depth for the stair width")
 
@@ -155,7 +158,7 @@ def build_ouvrage(spec: OuvrageSpec) -> Ouvrage:
     elif s.configuration=="return":
         # The lower return is deliberately outside the mouth apron. A longer
         # lower run cannot cross the tunnel simply because the flights overlap X.
-        y_low=min(ctr-s.stair_width-2*t,-s.mouth_approach-k-t)
+        y_low=min(ctr-s.stair_width-2*t,-s.mouth_approach-k-t)-s.return_setback
         flights=(Flight((junction+s.lower_run,y_low,0.),(junction,y_low,lowlevel),s.stair_width,s.lower_steps),
                  Flight((junction,ctr,lowlevel),(dock,ctr,level),s.stair_width,s.upper_steps))
         pad=(junction-s.turn_depth,junction,y_low-k,ctr+k)
