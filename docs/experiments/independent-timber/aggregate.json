@@ -1,0 +1,110 @@
+{
+  "photos": "Five originals verified; P3/P4 valid terrace witnesses, P1/P2/P5 not used for ratio",
+  "P3_offset_screened_by_visible_line": true,
+  "image_edge_vote_bins_over_10": {
+    "P3": {
+      "post": 10,
+      "left_arm": 9,
+      "right_arm": 9,
+      "rail_front": 10,
+      "rail_return": 10,
+      "fascia_front": 9,
+      "fascia_return": 0
+    },
+    "P4": {
+      "arm": 5,
+      "post": 10
+    }
+  },
+  "P3_projected_midpoint_fraction_interval": [
+    0.6679841897233202,
+    0.7644787644787645
+  ],
+  "plan_fraction_sensitivity_under_assumed_projective_skew": [
+    0.6167883211678833,
+    0.8123076923076924
+  ],
+  "hypotheses": {
+    "centered_control": {
+      "geometry": {
+        "depth": 0.36,
+        "height": 0.47,
+        "deck_thickness": 0.045,
+        "guard_height": 0.18,
+        "post_x": 0.5,
+        "post_depth": 0.88,
+        "bevel_x": 0.0,
+        "bevel_y": 0.0
+      },
+      "scene_sha256": "79bfc8cccf659acece6fa1ad275362a2531018ee68224b2a8b3bc366b064018e",
+      "projected_post_interval": [
+        0.42857142857142855,
+        0.5555555555555556
+      ],
+      "offset_gap_to_P3": 0.11242863416776461
+    },
+    "offcenter_rectangle": {
+      "geometry": {
+        "depth": 0.36,
+        "height": 0.47,
+        "deck_thickness": 0.045,
+        "guard_height": 0.18,
+        "post_x": 0.72,
+        "post_depth": 0.88,
+        "bevel_x": 0.0,
+        "bevel_y": 0.0
+      },
+      "scene_sha256": "3d85be6b67e5ed05cb37104316b64dbdc64474ebad876e6c77649e0c2461cd63",
+      "projected_post_interval": [
+        0.6585365853658537,
+        0.7627118644067796
+      ],
+      "offset_gap_to_P3": 0.0
+    },
+    "offcenter_bevel": {
+      "geometry": {
+        "depth": 0.36,
+        "height": 0.47,
+        "deck_thickness": 0.045,
+        "guard_height": 0.18,
+        "post_x": 0.67,
+        "post_depth": 0.88,
+        "bevel_x": 0.095,
+        "bevel_y": 0.11
+      },
+      "scene_sha256": "cf9900ed86f56a13695b2cfaeb53454307597dc4dfac5a8eea218f9cb40b9518",
+      "projected_post_interval": [
+        0.6813559322033899,
+        0.7808857808857809
+      ],
+      "offset_gap_to_P3": 0.0
+    },
+    "offcenter_shallow": {
+      "geometry": {
+        "depth": 0.28,
+        "height": 0.47,
+        "deck_thickness": 0.045,
+        "guard_height": 0.18,
+        "post_x": 0.72,
+        "post_depth": 0.88,
+        "bevel_x": 0.0,
+        "bevel_y": 0.0
+      },
+      "scene_sha256": "a70db9f58772c4215ec13e2fb62d53885f52e28f4d14092c0f7ff8c2b91c2072",
+      "projected_post_interval": [
+        0.6585365853658537,
+        0.7627118644067796
+      ],
+      "offset_gap_to_P3": 0.0
+    }
+  },
+  "unresolved": [
+    "visible front bend not a verified chamfer",
+    "full railing continuation at masonry/wall",
+    "post setback from wall; post in depth not fixed by P3",
+    "support bearing, plan aspect, hidden corners and attachment"
+  ],
+  "owner_inputs": 0,
+  "prior_geometry_inputs": 0,
+  "metric": false
+}

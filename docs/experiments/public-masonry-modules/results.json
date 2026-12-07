@@ -1,0 +1,72 @@
+{
+  "widths_px": [
+    800,
+    1200
+  ],
+  "scope": "Visible projected cues; no lengths, hidden topology, or traversal certification.",
+  "records": {
+    "sceaux": {
+      "source": "https://github.com/openMVG/ImageDataset_SceauxCastle",
+      "sha256": "e67d29ccf210fab3227fec99e5a32862d3266f81bf4694eeb30cbe984a0b309f",
+      "800": {
+        "visible_repetition_candidates": 4,
+        "not_stair_count": true
+      },
+      "1200": {
+        "visible_repetition_candidates": 7,
+        "not_stair_count": true
+      }
+    },
+    "fleckenstein": {
+      "source": "https://commons.wikimedia.org/wiki/File:Outside_staircase_of_Château_du_Fleckenstein_01.jpg",
+      "sha256": "dc8d8ce452b88c7aa6e2355b0291d99d29d7a5c0c0155f0f11420c8c43cf0191",
+      "800": {
+        "visible_repetition_candidates": 5,
+        "not_stair_count": true
+      },
+      "1200": {
+        "visible_repetition_candidates": 8,
+        "not_stair_count": true
+      }
+    },
+    "fontainebleau": {
+      "source": "https://commons.wikimedia.org/wiki/File:FontainebleauStairs.jpg",
+      "sha256": "91bf8cc643074ca17d6d6dc1d00ffc0209e0ba8fcc4376891a0faf49148957bd",
+      "800": {
+        "fit_marks": 4,
+        "reserved_marks": 3,
+        "line_reserved_median_px": 2.3631284916198183,
+        "quadratic_reserved_median_px": 2.340859513264718
+      },
+      "1200": {
+        "fit_marks": 4,
+        "reserved_marks": 3,
+        "line_reserved_median_px": 3.544692737429841,
+        "quadratic_reserved_median_px": 3.5112892698971336
+      }
+    },
+    "passage": {
+      "source": "https://commons.wikimedia.org/wiki/File:Kilmahew_Castle_-_short_passage_beneath_staircase_-_geograph.org.uk_-_1594755.jpg",
+      "sha256": "bb81f373bffb30f32b7d3b5d1fa9bd2b5d0926b508a5993e79a6092c1ef39c5d",
+      "800": {
+        "opening_lower_median": 2.0,
+        "left_jamb_median": 168.0,
+        "right_jamb_median": 122.0,
+        "opening_upper_inner_face_median": 49.0,
+        "through_depth_confirmed_by_photometry": false
+      },
+      "1200": {
+        "opening_lower_median": 2.0,
+        "left_jamb_median": 168.0,
+        "right_jamb_median": 122.0,
+        "opening_upper_inner_face_median": 49.0,
+        "through_depth_confirmed_by_photometry": false
+      }
+    },
+    "kilmahew-overview": {
+      "source": "https://commons.wikimedia.org/wiki/File:Kilmahew_Castle_-_SW_corner_-_geograph.org.uk_-_1594750.jpg",
+      "sha256": "095044b72c555d02d66d364eccc21639add8d266d4ff5bf344d0e97e0672ed75",
+      "visibility": "vegetation masks part of the stair; detailed photograph independently describes the opening; no geometric inference from this crop"
+    }
+  }
+}
