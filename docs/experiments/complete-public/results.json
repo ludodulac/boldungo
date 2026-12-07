@@ -1,0 +1,347 @@
+{
+  "flat-roof": {
+    "training_trace": {
+      "train_photo": "034.jpg",
+      "label_canvas": [
+        750,
+        563
+      ],
+      "top_left": [
+        99,
+        57
+      ],
+      "top_right": [
+        615,
+        22
+      ],
+      "bottom_right": [
+        613,
+        373
+      ],
+      "orientation_crosscheck": {
+        "image": "037.jpg",
+        "pixel": [
+          443,
+          38
+        ]
+      },
+      "windows": [
+        [
+          136,
+          176,
+          160,
+          301
+        ],
+        [
+          274,
+          173,
+          300,
+          301
+        ],
+        [
+          429,
+          169,
+          457,
+          303
+        ]
+      ],
+      "roof": "flat",
+      "depth_over_width": [
+        0.35,
+        0.65,
+        0.95
+      ],
+      "roof_corner_pair": []
+    },
+    "held_photo": "038.jpg",
+    "held_pose_reused_without_refitting_geometry": true,
+    "before_wall_iou": 0.7606425764935185,
+    "closed_main_wall_iou": 0.8397679765031212,
+    "fit": {
+      "basis_origin": [
+        -23.79603720899781,
+        1.8967986037913125,
+        30.95181930189274
+      ],
+      "basis": [
+        [
+          0.9894658217640454,
+          0.08057596327892992,
+          -0.12027011974083587
+        ],
+        [
+          0.12436708871224655,
+          -0.04790206580304918,
+          0.9910793204063137
+        ],
+        [
+          0.07409598373759982,
+          -0.9955967588504259,
+          -0.057418454877194824
+        ]
+      ],
+      "extent_width_relative": 30.293843812858782,
+      "extent_height_relative": 17.491125334360838,
+      "ground_anchor_residual_over_height": 0.0029464645425007685,
+      "eave_level_disagreement_over_height": 0.11266370390716879,
+      "main_plane": "wall_candidate_00",
+      "ground_plane": "ground_candidate_01",
+      "openings": [
+        {
+          "x0": 3.0066404897934214,
+          "x1": 5.119242435177157,
+          "z0": 1.5749957200109912,
+          "z1": 9.221534307556754,
+          "role": "window",
+          "status": "observed rectangle on training photo; depth inset assumed"
+        },
+        {
+          "x0": 12.04313008562799,
+          "x1": 14.180919622499447,
+          "z0": 2.3704837093309385,
+          "z1": 9.806631435457362,
+          "role": "window",
+          "status": "observed rectangle on training photo; depth inset assumed"
+        },
+        {
+          "x0": 21.181542569422703,
+          "x1": 23.334022267105688,
+          "z0": 3.0613058866112666,
+          "z1": 10.433559465626365,
+          "role": "window",
+          "status": "observed rectangle on training photo; depth inset assumed"
+        }
+      ],
+      "ground_status": "one_compatible_contact_not_full_grade",
+      "same_eave_second_training_view_residual_over_width": 0.0044664331120316874
+    },
+    "variants": [
+      {
+        "depth_over_width": 0.35,
+        "vertices": 152,
+        "faces": 150,
+        "border_edges": 0,
+        "other_nonmanifold_edges": 0,
+        "wrong_orientation_edges": 0,
+        "components": 1,
+        "euler": 2,
+        "positive_signed_volume": true
+      },
+      {
+        "depth_over_width": 0.65,
+        "vertices": 152,
+        "faces": 150,
+        "border_edges": 0,
+        "other_nonmanifold_edges": 0,
+        "wrong_orientation_edges": 0,
+        "components": 1,
+        "euler": 2,
+        "positive_signed_volume": true
+      },
+      {
+        "depth_over_width": 0.95,
+        "vertices": 152,
+        "faces": 150,
+        "border_edges": 0,
+        "other_nonmanifold_edges": 0,
+        "wrong_orientation_edges": 0,
+        "components": 1,
+        "euler": 2,
+        "positive_signed_volume": true
+      }
+    ],
+    "scope_warning": "Observed finite facade, not verified overall dimensions or topology of real rear; geometry complete by assumptions.",
+    "provenance": {
+      "wall_front": "observed visible outline on traced input; refined under camera/ground assumptions",
+      "ground_contact": "deduced from previously estimated visible ground plane",
+      "openings": "observed rectangles on traced input; depth inset and infill materials assumed",
+      "roof_family": "deduced from training photos silhouette; flat rear, upper hidden top and slope extents assumed",
+      "depth_back_left_right_base": "hypotheses; three depth alternatives held fixed before photo comparison"
+    }
+  },
+  "shingle-roof": {
+    "training_trace": {
+      "train_photo": "280.jpg",
+      "label_canvas": [
+        750,
+        563
+      ],
+      "top_left": [
+        206,
+        241
+      ],
+      "top_right": [
+        569,
+        174
+      ],
+      "bottom_right": [
+        567,
+        287
+      ],
+      "orientation_crosscheck": {
+        "image": "282.jpg",
+        "pixel": [
+          201,
+          213
+        ]
+      },
+      "windows": [
+        [
+          246,
+          236,
+          319,
+          296
+        ],
+        [
+          345,
+          218,
+          380,
+          272
+        ]
+      ],
+      "door": [
+        382,
+        280,
+        398,
+        350
+      ],
+      "roof": "hip_step",
+      "depth_over_width": [
+        0.33,
+        0.51,
+        0.71
+      ],
+      "roof_corner_pair": [
+        {
+          "image": "280.jpg",
+          "pixel": [
+            207,
+            60
+          ]
+        },
+        {
+          "image": "282.jpg",
+          "pixel": [
+            265,
+            51
+          ]
+        }
+      ],
+      "visible_near_foot": [
+        216,
+        448
+      ]
+    },
+    "held_photo": "284.jpg",
+    "held_pose_reused_without_refitting_geometry": true,
+    "before_wall_iou": 0.6590172747980363,
+    "closed_main_wall_iou": 0.8397447043541408,
+    "fit": {
+      "basis_origin": [
+        -3.9779070864808395,
+        3.8834677366665287,
+        10.189677548506669
+      ],
+      "basis": [
+        [
+          0.8242060103580877,
+          -0.16826789010581544,
+          0.5407128347366473
+        ],
+        [
+          -0.5662855302636115,
+          -0.24872995046969784,
+          0.7857824825951529
+        ],
+        [
+          0.002269516173980207,
+          -0.9538444993282075,
+          -0.30029239150810527
+        ]
+      ],
+      "extent_width_relative": 33.173197575182854,
+      "extent_height_relative": 4.520134561882687,
+      "ground_anchor_residual_over_height": 1.3879276770112319,
+      "eave_level_disagreement_over_height": 0.1597793635302341,
+      "main_plane": "wall_candidate_02",
+      "ground_plane": "ground_candidate_00",
+      "openings": [
+        {
+          "x0": 1.0341404812639152,
+          "x1": 3.4702049812187985,
+          "z0": 2.788141997211156,
+          "z1": 4.493013754511391,
+          "role": "window",
+          "status": "observed rectangle on training photo; depth inset assumed"
+        },
+        {
+          "x0": 4.621051777752861,
+          "x1": 6.52993870784728,
+          "z0": 2.7381515257912983,
+          "z1": 4.493013754511391,
+          "role": "window",
+          "status": "observed rectangle on training photo; depth inset assumed"
+        },
+        {
+          "x0": 6.6669854132154995,
+          "x1": 7.924258157314758,
+          "z0": 0.02712080737129612,
+          "z1": 2.440625342803213,
+          "role": "door",
+          "status": "observed rectangle on training photo; depth inset assumed"
+        }
+      ],
+      "near_foot_residual_over_height": 0.05956639549765039,
+      "ground_status": "mixed_or_wrong_anchor",
+      "same_eave_second_training_view_residual_over_width": 0.007034882834015378,
+      "roof_corner_pair": {
+        "relative_ray_miss_over_height": 0.0008279165286147123,
+        "apparent_height_gain_over_height": 0.8924100501519615,
+        "used_for_rise": true
+      }
+    },
+    "variants": [
+      {
+        "depth_over_width": 0.33,
+        "vertices": 158,
+        "faces": 156,
+        "border_edges": 0,
+        "other_nonmanifold_edges": 0,
+        "wrong_orientation_edges": 0,
+        "components": 1,
+        "euler": 2,
+        "positive_signed_volume": true
+      },
+      {
+        "depth_over_width": 0.51,
+        "vertices": 158,
+        "faces": 156,
+        "border_edges": 0,
+        "other_nonmanifold_edges": 0,
+        "wrong_orientation_edges": 0,
+        "components": 1,
+        "euler": 2,
+        "positive_signed_volume": true
+      },
+      {
+        "depth_over_width": 0.71,
+        "vertices": 158,
+        "faces": 156,
+        "border_edges": 0,
+        "other_nonmanifold_edges": 0,
+        "wrong_orientation_edges": 0,
+        "components": 1,
+        "euler": 2,
+        "positive_signed_volume": true
+      }
+    ],
+    "scope_warning": "Observed finite facade, not verified overall dimensions or topology of real rear; geometry complete by assumptions.",
+    "provenance": {
+      "wall_front": "observed visible outline on traced input; refined under camera/ground assumptions",
+      "ground_contact": "deduced from previously estimated visible ground plane",
+      "openings": "observed rectangles on traced input; depth inset and infill materials assumed",
+      "roof_family": "deduced from training photos silhouette; flat rear, upper hidden top and slope extents assumed",
+      "depth_back_left_right_base": "hypotheses; three depth alternatives held fixed before photo comparison"
+    }
+  }
+}

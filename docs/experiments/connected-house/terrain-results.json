@@ -1,0 +1,32 @@
+{
+  "scope": "P2 same photo, same visible curb, direction not metric measurement",
+  "candidate_camera_profiles": 45,
+  "family_grouping": {
+    "longitudinal": "eave and glass-block lintel",
+    "vertical": "downpipe and upper window edge",
+    "checked_only": "curb; paint band and pole are context, not ground samples"
+  },
+  "typical_abs_axis_dot_before_orthogonalizing": 0.10414250714702224,
+  "scores": {
+    "-0.16": 68.09,
+    "-0.08": 44.83,
+    "0": 19.32,
+    "0.05": 11.79,
+    "0.1": 14.03,
+    "0.15": 20.61,
+    "0.2": 30.53,
+    "0.25": 40.21,
+    "0.3": 49.99,
+    "0.4": 66.91,
+    "0.55": 87.55
+  },
+  "winning_slopes": {
+    "0.0": 10,
+    "0.05": 13,
+    "0.1": 10,
+    "0.15": 5,
+    "0.2": 4,
+    "0.25": 3
+  },
+  "nominal_angle_not_certified": true
+}

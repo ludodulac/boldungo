@@ -1,0 +1,126 @@
+{
+  "flat-roof": {
+    "train_photo": "034.jpg",
+    "label_canvas": [
+      750,
+      563
+    ],
+    "top_left": [
+      99,
+      57
+    ],
+    "top_right": [
+      615,
+      22
+    ],
+    "bottom_right": [
+      613,
+      373
+    ],
+    "orientation_crosscheck": {
+      "image": "037.jpg",
+      "pixel": [
+        443,
+        38
+      ]
+    },
+    "windows": [
+      [
+        136,
+        176,
+        160,
+        301
+      ],
+      [
+        274,
+        173,
+        300,
+        301
+      ],
+      [
+        429,
+        169,
+        457,
+        303
+      ]
+    ],
+    "roof": "flat",
+    "depth_over_width": [
+      0.35,
+      0.65,
+      0.95
+    ]
+  },
+  "shingle-roof": {
+    "train_photo": "280.jpg",
+    "label_canvas": [
+      750,
+      563
+    ],
+    "top_left": [
+      206,
+      241
+    ],
+    "top_right": [
+      569,
+      174
+    ],
+    "bottom_right": [
+      567,
+      287
+    ],
+    "orientation_crosscheck": {
+      "image": "282.jpg",
+      "pixel": [
+        201,
+        213
+      ]
+    },
+    "windows": [
+      [
+        246,
+        236,
+        319,
+        296
+      ],
+      [
+        345,
+        218,
+        380,
+        272
+      ]
+    ],
+    "door": [
+      382,
+      280,
+      398,
+      350
+    ],
+    "roof": "hip_step",
+    "depth_over_width": [
+      0.33,
+      0.51,
+      0.71
+    ],
+    "roof_corner_pair": [
+      {
+        "image": "280.jpg",
+        "pixel": [
+          207,
+          60
+        ]
+      },
+      {
+        "image": "282.jpg",
+        "pixel": [
+          265,
+          51
+        ]
+      }
+    ],
+    "visible_near_foot": [
+      216,
+      448
+    ]
+  }
+}

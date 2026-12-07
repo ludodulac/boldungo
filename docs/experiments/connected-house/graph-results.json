@@ -1,0 +1,556 @@
+[
+  {
+    "mode": "base",
+    "post_overlap_model_units": 0.07811,
+    "deck_chains": [],
+    "selected_relations": [
+      {
+        "a": "garden_access",
+        "b": "concrete",
+        "mode": "walkable_threshold",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "inferred",
+          "inferred"
+        ],
+        "state": "mismatch",
+        "evidence": null,
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.04499983787536621,
+        "footprint_overlap": [
+          0.7811670303344727,
+          -0.13500000536441803
+        ],
+        "reason": "disconnected_footprint",
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "high_arrival",
+        "b": "concrete",
+        "mode": "meets_level",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "assumed",
+          "inferred"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.0,
+        "footprint_overlap": [
+          0.0,
+          1.1091351509094238
+        ],
+        "reason": "modeled_transition_only",
+        "maximum_assumed_transition": 0.065,
+        "identity_selection": "one_compatible_candidate_not_certified"
+      },
+      {
+        "a": "high_departure",
+        "b": "turn",
+        "mode": "meets_level",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "assumed",
+          "inferred"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.0,
+        "footprint_overlap": [
+          0.4703845977783203,
+          1.1091351509094238
+        ],
+        "reason": "modeled_transition_only",
+        "maximum_assumed_transition": 0.065,
+        "identity_selection": "one_compatible_candidate_not_certified"
+      },
+      {
+        "a": "low_arrival",
+        "b": "turn",
+        "mode": "meets_level",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "assumed",
+          "inferred"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.0,
+        "footprint_overlap": [
+          1.0935134887695312,
+          0.0
+        ],
+        "reason": "modeled_transition_only",
+        "maximum_assumed_transition": 0.065,
+        "identity_selection": "one_compatible_candidate_not_certified"
+      },
+      {
+        "a": "pignon_door",
+        "b": "public_sill",
+        "mode": "walkable_threshold",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "inferred",
+          "assumed"
+        ],
+        "state": "mismatch",
+        "evidence": null,
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.10500000029802323,
+        "footprint_overlap": [
+          -0.12705755233764648,
+          1.2867703437805176
+        ],
+        "reason": "disconnected_footprint",
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "post",
+        "b": "court_under_post",
+        "mode": "founded_on",
+        "supplied_evidence": "assumed",
+        "part_evidence": [
+          "inferred",
+          "assumed"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "contact_difference": -1.043081283569336e-07,
+        "bearing_spans": [
+          0.11999999999999922,
+          0.1200000000000001
+        ],
+        "load_capacity_not_verified": true,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "post",
+        "b": "post_beam",
+        "mode": "supports",
+        "supplied_evidence": "observed",
+        "part_evidence": [
+          "inferred",
+          "assumed"
+        ],
+        "state": "mismatch",
+        "evidence": null,
+        "directly_asserted": true,
+        "observed_relation_supported": false,
+        "contact_difference": -0.07810831069946289,
+        "bearing_spans": [
+          0.13000000000000078,
+          0.1299999999999999
+        ],
+        "load_capacity_not_verified": true,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "post_beam",
+        "b": "deck",
+        "mode": "supports",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "assumed",
+          "assumed"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "contact_difference": -0.023432254791259766,
+        "bearing_spans": [
+          0.13000000000000078,
+          0.1299999999999999
+        ],
+        "load_capacity_not_verified": true,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "recess_door",
+        "b": "recess_sill",
+        "mode": "walkable_threshold",
+        "supplied_evidence": "assumed",
+        "part_evidence": [
+          "assumed",
+          "assumed"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.0,
+        "footprint_overlap": [
+          0.007810831069946289,
+          0.9372972249984741
+        ],
+        "reason": "modeled_transition_only",
+        "maximum_assumed_transition": 0.065,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "roof_eave",
+        "b": "wall_top",
+        "mode": "borne_by",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "inferred",
+          "assumed"
+        ],
+        "state": "mismatch",
+        "evidence": null,
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "contact_difference": -0.05964183807373047,
+        "bearing_spans": [
+          0.09999999999999964,
+          0.09999999999999999
+        ],
+        "load_capacity_not_verified": true,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "sloped_parapet_unknown",
+        "b": "turn",
+        "mode": "guards",
+        "supplied_evidence": "observed",
+        "state": "unknown",
+        "evidence": null,
+        "reason": "missing_witness",
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "window_top",
+        "b": "floor_hypothesis_window",
+        "mode": "serves_level",
+        "supplied_evidence": "assumed",
+        "part_evidence": [
+          "observed",
+          "assumed"
+        ],
+        "state": "unknown",
+        "evidence": null,
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.31499977111816424,
+        "footprint_overlap": [
+          0.023528575897216797,
+          1.1375648975372314
+        ],
+        "reason": "window_sill_offset_does_not_identify_floor",
+        "identity_selection": "abstain"
+      },
+      {
+        "a": "window_top",
+        "b": "wall_host_envelope",
+        "mode": "hosted_in",
+        "supplied_evidence": "observed",
+        "part_evidence": [
+          "observed",
+          "inferred"
+        ],
+        "state": "compatible",
+        "evidence": "inferred",
+        "directly_asserted": true,
+        "observed_relation_supported": false,
+        "wall_normal_axis": 0,
+        "normal_overlap": 0.023528575897216797,
+        "void_not_verified": true,
+        "identity_selection": "one_compatible_candidate_not_certified"
+      }
+    ]
+  },
+  {
+    "mode": "high",
+    "post_overlap_model_units": 0.0,
+    "deck_chains": [
+      {
+        "kind": "ground_post_beam_deck",
+        "parts": [
+          "court_under_post",
+          "post",
+          "post_beam",
+          "deck"
+        ],
+        "evidence": "assumed",
+        "scope": "geometric chain, not bearing certification"
+      }
+    ],
+    "selected_relations": [
+      {
+        "a": "garden_access",
+        "b": "garden_sill",
+        "mode": "walkable_threshold",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "inferred",
+          "assumed"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 4.7683715642676816e-08,
+        "footprint_overlap": [
+          0.7811670303344727,
+          0.019999995827674866
+        ],
+        "reason": "modeled_transition_only",
+        "maximum_assumed_transition": 0.065,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "high_arrival",
+        "b": "concrete",
+        "mode": "meets_level",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "assumed",
+          "inferred"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.0,
+        "footprint_overlap": [
+          0.0,
+          1.1091351509094238
+        ],
+        "reason": "modeled_transition_only",
+        "maximum_assumed_transition": 0.065,
+        "identity_selection": "one_compatible_candidate_not_certified"
+      },
+      {
+        "a": "high_departure",
+        "b": "turn",
+        "mode": "meets_level",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "assumed",
+          "inferred"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": -1.1920928955078125e-07,
+        "footprint_overlap": [
+          0.4703845977783203,
+          1.1091351509094238
+        ],
+        "reason": "modeled_transition_only",
+        "maximum_assumed_transition": 0.065,
+        "identity_selection": "one_compatible_candidate_not_certified"
+      },
+      {
+        "a": "low_arrival",
+        "b": "turn",
+        "mode": "meets_level",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "assumed",
+          "inferred"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.0,
+        "footprint_overlap": [
+          1.0935134887695312,
+          0.0
+        ],
+        "reason": "modeled_transition_only",
+        "maximum_assumed_transition": 0.065,
+        "identity_selection": "one_compatible_candidate_not_certified"
+      },
+      {
+        "a": "pignon_door",
+        "b": "public_sill",
+        "mode": "walkable_threshold",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "inferred",
+          "assumed"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": -1.490116086078075e-10,
+        "footprint_overlap": [
+          0.023528575897216797,
+          1.2867703437805176
+        ],
+        "reason": "modeled_transition_only",
+        "maximum_assumed_transition": 0.065,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "post",
+        "b": "court_under_post",
+        "mode": "founded_on",
+        "supplied_evidence": "assumed",
+        "part_evidence": [
+          "inferred",
+          "assumed"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "contact_difference": -1.043081283569336e-07,
+        "bearing_spans": [
+          0.11999999999999922,
+          0.1200000000000001
+        ],
+        "load_capacity_not_verified": true,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "post",
+        "b": "post_beam",
+        "mode": "supports",
+        "supplied_evidence": "observed",
+        "part_evidence": [
+          "inferred",
+          "assumed"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": true,
+        "observed_relation_supported": false,
+        "contact_difference": -4.76837158203125e-07,
+        "bearing_spans": [
+          0.13000000000000078,
+          0.1299999999999999
+        ],
+        "load_capacity_not_verified": true,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "post_beam",
+        "b": "deck",
+        "mode": "supports",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "assumed",
+          "assumed"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "contact_difference": -0.023432254791259766,
+        "bearing_spans": [
+          0.13000000000000078,
+          0.1299999999999999
+        ],
+        "load_capacity_not_verified": true,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "recess_door",
+        "b": "recess_sill",
+        "mode": "walkable_threshold",
+        "supplied_evidence": "assumed",
+        "part_evidence": [
+          "assumed",
+          "assumed"
+        ],
+        "state": "compatible",
+        "evidence": "assumed",
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.0,
+        "footprint_overlap": [
+          0.007810831069946289,
+          0.9372972249984741
+        ],
+        "reason": "modeled_transition_only",
+        "maximum_assumed_transition": 0.065,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "roof_eave",
+        "b": "wall_top",
+        "mode": "borne_by",
+        "supplied_evidence": "inferred",
+        "part_evidence": [
+          "inferred",
+          "assumed"
+        ],
+        "state": "mismatch",
+        "evidence": null,
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "contact_difference": -0.05964183807373047,
+        "bearing_spans": [
+          0.09999999999999964,
+          0.09999999999999999
+        ],
+        "load_capacity_not_verified": true,
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "sloped_parapet_unknown",
+        "b": "turn",
+        "mode": "guards",
+        "supplied_evidence": "observed",
+        "state": "unknown",
+        "evidence": null,
+        "reason": "missing_witness",
+        "identity_selection": "not_applicable"
+      },
+      {
+        "a": "window_top",
+        "b": "floor_hypothesis_window",
+        "mode": "serves_level",
+        "supplied_evidence": "assumed",
+        "part_evidence": [
+          "observed",
+          "assumed"
+        ],
+        "state": "unknown",
+        "evidence": null,
+        "directly_asserted": false,
+        "observed_relation_supported": false,
+        "level_difference": 0.7449995994567873,
+        "footprint_overlap": [
+          0.023528575897216797,
+          1.1375648975372314
+        ],
+        "reason": "window_sill_offset_does_not_identify_floor",
+        "identity_selection": "abstain"
+      },
+      {
+        "a": "window_top",
+        "b": "wall_host_envelope",
+        "mode": "hosted_in",
+        "supplied_evidence": "observed",
+        "part_evidence": [
+          "observed",
+          "inferred"
+        ],
+        "state": "compatible",
+        "evidence": "inferred",
+        "directly_asserted": true,
+        "observed_relation_supported": false,
+        "wall_normal_axis": 0,
+        "normal_overlap": 0.023528575897216797,
+        "void_not_verified": true,
+        "identity_selection": "one_compatible_candidate_not_certified"
+      }
+    ]
+  }
+]

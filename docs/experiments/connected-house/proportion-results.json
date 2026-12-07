@@ -1,0 +1,44 @@
+{
+  "fitted_family_bounds": {
+    "P1 bays, broad facade-width band": [
+      0.8433566433566434,
+      1.2895104895104896
+    ],
+    "P3 independent high window": [
+      0.7361963190184049,
+      1.1042944785276074
+    ]
+  },
+  "optional_model_checks": {
+    "P1 related height-to-eave band": [
+      [
+        0.9419263456090653,
+        1.065155807365439
+      ]
+    ],
+    "model steps only (not counted from photos)": [
+      [
+        0.8333333333333334,
+        1.2222222222222223
+      ]
+    ],
+    "model floor-to-floor only": [
+      [
+        1.1557788944723617,
+        1.5577889447236182
+      ]
+    ],
+    "model rail only": [
+      [
+        0.7809523809523808,
+        1.1428571428571428
+      ]
+    ]
+  },
+  "common_scale_band": [
+    0.8433566433566434,
+    1.1042944785276074
+  ],
+  "calibrated": false,
+  "scope": "plausibility screen on inherited model, never a site measurement"
+}
