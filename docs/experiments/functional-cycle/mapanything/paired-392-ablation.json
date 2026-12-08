@@ -1,0 +1,94 @@
+{
+  "near-square392": {
+    "inference": {
+      "views": 2,
+      "raster_wh": [
+        392,
+        392
+      ],
+      "weight_sha256": "c5606f982ca7e70ca94deb152107cc105b1db5f45316d25a2f84e2ee212be2f5",
+      "dtype": "torch.float16",
+      "parameters": 563335382,
+      "verified_tied_aliases": 76,
+      "inference_seconds": 50.969,
+      "threads": 2,
+      "hash_verify_seconds": 2.498,
+      "load_seconds": 10.673,
+      "max_rss_mib": 5056.74,
+      "positive_depth_fraction": 1.0,
+      "image_only": true,
+      "kernel_network_filter_checked": true
+    },
+    "audit": {
+      "rgb_two_view": {
+        "first": 1,
+        "second": 2,
+        "status": "checked_reference",
+        "mutual_matches": 38,
+        "reference_inliers": 29,
+        "occupied_cells": [
+          7,
+          7
+        ],
+        "sampson_median_px": 0.9924186893894424,
+        "depth_median_px": 2.396598647102874,
+        "depth_within_3px": 0.7241379310344828,
+        "depth_front_count": 29
+      },
+      "scope": "Image-only model; independent RGB feature audit, not architectural verification."
+    }
+  },
+  "mixed": {
+    "inference": {
+      "views": 3,
+      "raster_wh": [
+        392,
+        392
+      ],
+      "weight_sha256": "c5606f982ca7e70ca94deb152107cc105b1db5f45316d25a2f84e2ee212be2f5",
+      "dtype": "torch.float16",
+      "parameters": 563335382,
+      "verified_tied_aliases": 76,
+      "inference_seconds": 76.582,
+      "threads": 2,
+      "hash_verify_seconds": 2.161,
+      "load_seconds": 9.922,
+      "max_rss_mib": 5011.68,
+      "positive_depth_fraction": 1.0,
+      "image_only": true,
+      "kernel_network_filter_checked": true
+    },
+    "audit": {
+      "scope": "Image-only model; independent RGB feature audit, not architectural verification.",
+      "rgb_all_pairs": [
+        {
+          "first": 1,
+          "second": 2,
+          "status": "insufficient_reference",
+          "mutual_matches": 5
+        },
+        {
+          "first": 1,
+          "second": 3,
+          "status": "insufficient_reference",
+          "mutual_matches": 7
+        },
+        {
+          "first": 2,
+          "second": 3,
+          "status": "checked_reference",
+          "mutual_matches": 38,
+          "reference_inliers": 29,
+          "occupied_cells": [
+            7,
+            7
+          ],
+          "sampson_median_px": 1.0330618807696779,
+          "depth_median_px": 2.324653019723786,
+          "depth_within_3px": 0.8275862068965517,
+          "depth_front_count": 29
+        }
+      ]
+    }
+  }
+}

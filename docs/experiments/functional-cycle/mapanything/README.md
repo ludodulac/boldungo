@@ -63,3 +63,9 @@ correspondances mutuelles vers les détails, insuffisantes pour contrôler un
 raccord. [Contrôle agrégé](three-view-rgb-audit.json). Le format, le padding et
 la résolution diffèrent de la paire 504 : ceci ne mesure pas un gain isolé
 dû à la troisième vue. Aucune pose n'a été reprise dans les maquettes.
+
+À résolution et remplissage identiques (392 × 392, même fenêtre et mêmes
+29 repères réservés), P4/P5 seuls donnent 2,40 px de médiane et 72,4 % dans
+3 px (50,97 s). L’ajout de P3 donne 2,32 px et 82,8 % (76,58 s), sans
+raccord vérifié de P3. [Témoin apparié](paired-392-ablation.json). Essai
+local ponctuel, sans changement de la maquette.
