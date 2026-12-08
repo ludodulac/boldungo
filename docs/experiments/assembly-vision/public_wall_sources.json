@@ -1,0 +1,13 @@
+{
+  "building": "Wall House 2 (John Hejduk; built in 2001), Groningen, Netherlands",
+  "overview": "https://commons.wikimedia.org/wiki/Category:Wall_House_2",
+  "method": "Photo embedded metadata was not used. P1–P5 are the five frozen input images; P6 is an auxiliary control not passed to either automatic model. The contact gallery accidentally exposed a miniature and so the subsequent guided result is not described as blind.",
+  "photos":[
+    {"id":"P1","source":"https://commons.wikimedia.org/wiki/File:Wall_House_2,_Groningen_-_Netherlands_(03).jpg","author":"Dage - Looking For Europe","license":"CC BY 2.0","license_url":"https://creativecommons.org/licenses/by/2.0/","modification":"Downloaded medium resolution, resized for side-by-side comparison."},
+    {"id":"P2","source":"https://commons.wikimedia.org/wiki/File:Wall_House_2,_Groningen_-_Netherland.jpg","author":"Dage - Looking For Europe","license":"CC BY 2.0","license_url":"https://creativecommons.org/licenses/by/2.0/","modification":"Downloaded medium resolution, resized for side-by-side comparison."},
+    {"id":"P3","source":"https://commons.wikimedia.org/wiki/File:Wall_House_2,_Groningen_-_Netherlands_(10).jpg","author":"Dage - Looking For Europe","license":"CC BY 2.0","license_url":"https://creativecommons.org/licenses/by/2.0/","modification":"Downloaded medium resolution, resized for side-by-side comparison."},
+    {"id":"P4","source":"https://commons.wikimedia.org/wiki/File:20090701_Wall_House_2_Groningen_NL.jpg","author":"Wutsje","license":"CC BY-SA 3.0","license_url":"https://creativecommons.org/licenses/by-sa/3.0/","modification":"Downloaded medium resolution, resized for side-by-side comparison; source photo adaptations remain CC BY-SA 3.0."},
+    {"id":"P5","source":"https://commons.wikimedia.org/wiki/File:Wall_House2.JPG","author":"Wenkbrauwalbatros","license":"CC BY-SA 3.0","license_url":"https://creativecommons.org/licenses/by-sa/3.0/","modification":"250-pixel thumbnail used; source photo adaptations remain CC BY-SA 3.0."},
+    {"id":"P6","source":"https://commons.wikimedia.org/wiki/File:Wall_House_2,_Groningen_-_Netherlands_(05).jpg","author":"Dage - Looking For Europe","license":"CC BY 2.0","license_url":"https://creativecommons.org/licenses/by/2.0/","modification":"Downloaded medium resolution, resized for side-by-side comparison."}
+  ]
+}

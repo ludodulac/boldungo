@@ -17,8 +17,9 @@ from statistics import median
 from .architectural_grammar import CATALOGUE, inspect_assembly
 from .architectural_join import CellBox
 from .assembly_relations import Part
+from .assembly_hierarchy import build_hierarchy, rebuild_work
 from .building_mass import SIDES, build_model, question_choices, rank_candidates, semantic_tracks
-from .proportion_evidence import Reference, scale_consensus
+from .proportion_evidence import Reference, diagnose_scale
 from .solid_void import Mouth
 from .volume_evidence import RayEvidence, ViewEvidence, classify_volume
 
@@ -293,7 +294,8 @@ def _scale(spec,memory,references):
         for o in spec.get("openings", ()):
             if o.get("role")=="door" and o.get("status") in ("observed","deduced"):
                 refs.append(Reference(o["id"],family,o["height"],prior.minimum,prior.maximum,.2,"approximate façade footprint"))
-    scale=scale_consensus(refs)
+    diagnosis=diagnose_scale(refs)
+    scale={**diagnosis["strict"], "diagnosis": {k:v for k,v in diagnosis.items() if k!="strict"}}
     scale["nominal_geometry_unchanged"]=True
     if scale["bounds"]:
         scale["plausibility_metres"]={k:[spec[k]*x for x in scale["bounds"]] for k in ("width","depth","height")}
@@ -357,7 +359,9 @@ def _build_stage(spec, level):
         for mesh in model["meshes"]:
             if mesh["id"] in spec.get("materials",{}):
                 mesh["material_hypothesis"]=deepcopy(spec["materials"][mesh["id"]])
-    model["spec"]={k:deepcopy(v) for k,v in partial.items() if k not in ("components","materials")}
+    model["spec"]={k:deepcopy(v) for k,v in partial.items() if k not in ("components","materials","works","work_links")}
+    model["assembly_hierarchy"]=build_hierarchy(model,spec.get("works",()),level=level,
+                                                   work_links=spec.get("work_links",()))
     return model
 
 
@@ -439,9 +443,18 @@ def reconstruct(manifest, review=None):
     memory=spatial_memory(manifest["views"])
     cues=_vote_cues(memory)+deepcopy(manifest.get("cues",[]))
     specs=deepcopy(manifest.get("proposals") or infer_hypotheses(memory,cues))
-    if not specs or len(specs)>24:
+    rebuilds=manifest.get("work_rebuilds",())
+    if not specs or len(specs)+len(rebuilds)>24:
         raise ValueError("select at most 24 finite reconstruction hypotheses")
     indexed={s["id"]:s for s in specs}
+    for action in rebuilds:
+        if action["base_id"] not in indexed or action["candidate_id"] in indexed:
+            raise ValueError("work rebuild needs a known base and distinct candidate id")
+        alternative=rebuild_work(indexed[action["base_id"]],action["work_id"],action["replacement"],
+                                 locked_meshes=manifest.get("locked_meshes", ()),
+                                 candidate_id=action["candidate_id"])
+        specs.append(alternative)
+        indexed[alternative["id"]]=alternative
     if len(indexed)!=len(specs):
         raise ValueError("identify hypotheses uniquely")
     ranked=rank_candidates(specs,cues)

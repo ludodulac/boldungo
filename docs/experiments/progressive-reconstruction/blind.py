@@ -215,6 +215,10 @@ def proposals(manifest,facades,primary,matched):
     def pilot(key):
         return next((q['b'] for k,q in matched.get(key,[]) if k==primary),None)
     tower=pilot('tower'); porch=pilot('porch'); bay=pilot('bay'); chimney=pilot('chimney')
+    def witnesses(kind):
+        return [f"{v['id']}/{f.get('id', n)}" for v in manifest["views"]
+                for n,f in enumerate(v.get("features",()),1)
+                if f["kind"]==kind and f.get("state")=="deduced"]
     refined=[]
     for spec in skeleton:
         h,w,d=spec['height'],spec['width'],spec['depth']
@@ -229,6 +233,7 @@ def proposals(manifest,facades,primary,matched):
               condition='placed on approximate frontal box, not rectified'))
         spec['openings']=apertures
         parts=[]
+        works=[]
         if porch is not None:
             a,b,c,e=porch; xl=max(-.49*w,wu(a,w)-w/2);xr=min(w*.49,wu(c,w)-w/2)
             if xr-xl>.11*w:
@@ -238,6 +243,20 @@ def proposals(manifest,facades,primary,matched):
                               _plate('porch-platform-candidate','platform','assumed',[xl,xr,y-dep,y,0,.045*h])))
                 for i,x in enumerate((xl+(.08*(xr-xl)),xr-.08*(xr-xl))):
                     parts.append(_plate(f'porch-post-{i+1}','support','assumed',[x-.014*w,x+.014*w,y-.94*dep,y-.84*dep,.04*h,z]))
+                # The detected roofed approach proposes an assembly; its
+                # geometrical void in this model is NOT a photographic fact.
+                works.append(dict(id="porch-assembly-hypothesis",kind="porch",stage=4,
+                    form="canopy on two provisional posts",status="assumed",
+                    orientation=[0,-1,0],evidence=witnesses("porch"),
+                    components=[
+                      dict(id="canopy",role="canopy",mesh_ids=["porch-canopy-candidate"],occupied="solid"),
+                      dict(id="deck",role="platform",mesh_ids=["porch-platform-candidate"],occupied="solid"),
+                      *[dict(id=f"post-{i}",role="support",mesh_ids=[f"porch-post-{i}"],occupied="solid") for i in (1,2)],
+                      dict(id="walkway",role="clear_space",occupied="unknown",stage=5,
+                           zone_bounds=[[float(xl+.11*(xr-xl)),float(xr-.11*(xr-xl))],[y-dep,y],[.046*h,float(z)]])],
+                    links=[
+                      *[dict(source=f"post-{i}",target="canopy",relation="supports") for i in (1,2)],
+                      dict(source="canopy",target="walkway",relation="covers")]))
         if tower is not None:
             a,b,c,e=tower
             cx=min(.40*w,max(-.40*w,wu((a+c)/2,w)-w/2)); r=min(.16*w,max(.085*w,wu(c,w)/2-wu(a,w)/2))
@@ -245,6 +264,14 @@ def proposals(manifest,facades,primary,matched):
             ztop=max(h+.32*spec['roof']['rise'],here)
             zrent=min(h*.55,max(.14*h,hz(e,h)))
             parts.append(_turret(cx,-d/2+r*.45,r,zrent,ztop,ztop+.19*h))
+            works.append(dict(id="turret-assembly-hypothesis",kind="turret",stage=4,
+                form="projecting polygonal shaft with cap",status="assumed",evidence=witnesses("tower"),
+                components=[
+                    dict(id="body-and-cap",role="projecting_shell",mesh_ids=["turret-candidate"],occupied="surface"),
+                    dict(id="window-layout",role="opening_group",occupied="unknown",stage=6),
+                    dict(id="internal-occupancy",role="tower_interior",occupied="unknown"),
+                    dict(id="base-connection",role="support",occupied="unknown")],
+                links=[dict(source="body-and-cap",target="window-layout",relation="hosts")]))
         if bay is not None:
             a,b,c,e=bay
             xl,xr=wu(a,w)-w/2,wu(c,w)-w/2;z,Z=hz(e,h),hz(b,h)
@@ -263,6 +290,7 @@ def proposals(manifest,facades,primary,matched):
                 parts.append(_plate('chimney-candidate','chimney','assumed',
                                     [cx-W/2,cx+W/2,-.08*d,.04*d,z,anchor+.18*h],6))
         spec['components']=parts
+        spec['works']=works
         refined.append(spec)
     return refined
 
@@ -370,7 +398,7 @@ def save_cli(args):
     # Test the flat-pure-envelope starting point only when explicitly requested.
     if args.compare_flat:
         control=deepcopy(next(p for p in manifest['proposals'] if p['roof']['kind']=='flat'))
-        control.update(id='mass-only-control',components=[])
+        control.update(id='mass-only-control',components=[],works=[])
         manifest['proposals'].append(control)
         manifest['baseline_id']=control['id']
     result=reconstruct(manifest,review=automatic_visual_rows)

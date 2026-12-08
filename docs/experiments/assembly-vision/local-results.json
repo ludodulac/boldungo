@@ -1,0 +1,248 @@
+{
+  "models": "both infer on loopback only; no external service",
+  "experimental_runs": [
+    {
+      "checkpoint": "SmolVLM2-500M-Video-Instruct-Q8_0.gguf",
+      "runtime": "b13082",
+      "threads": 2,
+      "protocol": "three public A/B comparisons and two free-text cases",
+      "thumbnails_max_side": 672,
+      "pairs": [
+        {
+          "case": "freiwald-roof",
+          "raw_choices": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ],
+          "parsed": [
+            false,
+            false
+          ],
+          "seconds_each": [
+            19.888,
+            9.023
+          ],
+          "order_consistent": false,
+          "accepted": false,
+          "correct_advisory": false
+        },
+        {
+          "case": "freiwald-turret",
+          "raw_choices": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ],
+          "parsed": [
+            false,
+            false
+          ],
+          "seconds_each": [
+            13.962,
+            9.831
+          ],
+          "order_consistent": false,
+          "accepted": false,
+          "correct_advisory": false
+        },
+        {
+          "case": "thorpe-void",
+          "raw_choices": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ],
+          "parsed": [
+            false,
+            false
+          ],
+          "seconds_each": [
+            14.512,
+            12.097
+          ],
+          "order_consistent": false,
+          "accepted": false,
+          "correct_advisory": false
+        }
+      ],
+      "public_open_review": [
+        {
+          "case": "freiwald-observation",
+          "seconds": 53.961,
+          "answer": " Corner tower: roof, porch, triangular roof projection. Open spaces: porch, triangular roof projection. Unknown spaces: roof, triangular roof projection."
+        },
+        {
+          "case": "freiwald-delta",
+          "seconds": 11.264,
+          "answer": " The roof of the first house is a dome with a pointed top, while the second house has a flat roof with a pointed top. The corner tower of the first house is a tall, pointed structure, whereas the second house has a flat, rectangular tower. The porch of the first house is a long, rectangular structure with a pointed top, while the second house has a long, rectangular structure with a flat top."
+        }
+      ]
+    },
+    {
+      "checkpoint": "SmolVLM2-500M-Video-Instruct-Q8_0.gguf",
+      "runtime": "b13082",
+      "threads": 2,
+      "protocol": "compact controlled paired cases",
+      "thumbnails_max_side": 384,
+      "pairs": [
+        {
+          "case": "freiwald-porch-controlled",
+          "raw_choices": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ],
+          "parsed": [
+            false,
+            false
+          ],
+          "seconds_each": [
+            40.019,
+            21.122
+          ],
+          "order_consistent": false,
+          "accepted": false,
+          "correct_advisory": false
+        },
+        {
+          "case": "private case (local, withheld)",
+          "raw_choices": null,
+          "parsed": [
+            false,
+            false
+          ],
+          "seconds_each": [
+            20.238,
+            12.219
+          ],
+          "order_consistent": false,
+          "accepted": false,
+          "correct_advisory": false
+        }
+      ],
+      "public_open_review": [
+        {
+          "case": "freiwald-direct-photo-and-render",
+          "seconds": 8.443,
+          "answer": " The roof is taller and more pointed than the other two. The tower is taller than the porch."
+        }
+      ]
+    },
+    {
+      "checkpoint": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "runtime": "b13082",
+      "threads": 2,
+      "protocol": "compact controlled paired cases",
+      "thumbnails_max_side": 384,
+      "pairs": [
+        {
+          "case": "freiwald-porch-controlled",
+          "raw_choices": [
+            "A",
+            "A"
+          ],
+          "parsed": [
+            true,
+            true
+          ],
+          "seconds_each": [
+            22.765,
+            17.614
+          ],
+          "order_consistent": false,
+          "accepted": false,
+          "correct_advisory": false
+        },
+        {
+          "case": "private case (local, withheld)",
+          "raw_choices": null,
+          "parsed": [
+            true,
+            true
+          ],
+          "seconds_each": [
+            21.554,
+            14.542
+          ],
+          "order_consistent": false,
+          "accepted": false,
+          "correct_advisory": false
+        }
+      ],
+      "public_open_review": [
+        {
+          "case": "freiwald-direct-photo-and-render",
+          "seconds": 29.297,
+          "answer": "Based on the provided images, here are the observed geometric differences:\n\n- **Roof**: The first image shows a complex, multi-sided roof with a prominent gabled section and a central chimney. The second image shows a simpler, flat roof with a single, tall chimney. The roof in the first image is more complex and has a different shape and orientation than the second image.\n\n- **Tower**: The first image features a prominent octagonal tower with a small, pointed roof. The second image shows a tall, rectangular tower with a flat top. The tower in the first image has a different shape and orientation than the second image.\n\n- **Porch**: The first image has a large, covered porch with a distinct roof and a central support column. The second image has a simple, open porch with a flat roof and a single support post."
+        }
+      ]
+    },
+    {
+      "checkpoint": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "runtime": "b13082",
+      "threads": 2,
+      "protocol": "larger images, paired controls; may be incomplete on this CPU",
+      "thumbnails_max_side": 672,
+      "pairs": [
+        {
+          "case": "freiwald-porch-controlled",
+          "raw_choices": [
+            "A",
+            "A"
+          ],
+          "parsed": [
+            true,
+            true
+          ],
+          "seconds_each": [
+            102.403,
+            63.246
+          ],
+          "order_consistent": false,
+          "accepted": false,
+          "correct_advisory": false
+        },
+        {
+          "case": "private case (local, withheld)",
+          "raw_choices": null,
+          "parsed": [
+            true,
+            true
+          ],
+          "seconds_each": [
+            51.777,
+            29.238
+          ],
+          "order_consistent": false,
+          "accepted": false,
+          "correct_advisory": false
+        }
+      ],
+      "public_open_review": []
+    },
+    {
+      "checkpoint": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "runtime": "b13082",
+      "threads": 2,
+      "protocol": "single-image presence controls, not A/B voting",
+      "thumbnails_max_side": 512,
+      "pairs": [],
+      "public_open_review": [
+        {
+          "case": "source-self",
+          "seconds": 11.008,
+          "answer": "UNKNOWN\n\nThe space between the posts is not clearly visible, but there is a solid wall in the plane of the posts. The wall is visible behind the posts, and it is a solid wall."
+        },
+        {
+          "case": "render-open-self",
+          "seconds": 14.974,
+          "answer": "UNKNOWN\n\nOne visible clue is the presence of a small, rectangular window on the upper level of the house, which is located above the posts and appears to be part of the structure. This window is positioned in the space between the posts, suggesting that the wall of the house is not directly behind the posts but is set back slightly."
+        },
+        {
+          "case": "render-blocked-self",
+          "seconds": 16.487,
+          "answer": "UNKNOWN\n\nThe space between the posts below the covered front porch is not clearly visible, and there is no definitive indication of a wall set back behind the posts. The structure appears to be a solid wall in the plane of the posts, but the image does not provide enough detail to confirm this."
+        }
+      ]
+    }
+  ],
+  "interpretation": "proposals require swap consistency and a stable issue, never count as verified",
+  "initial_qwen_672px": "first request returned; second disconnected; this run supplies no pair or score"
+}
