@@ -73,3 +73,15 @@ def developable_mass(state, *, confirmed=False):
     if state=="void" and confirmed:
         raise ValueError("owner observation conflicts with known void; ask before building")
     return state=="solid" or confirmed
+
+
+def exposed_edge_return(shared_guard_end, deck_guard_start, *, tolerance=.015):
+    """The exposed edge interval between two adjacent guards in plan.
+
+    The caller must establish that both guards meet the same edge and that it
+    is not an access path. Never extrapolate this interval across a doorway.
+    """
+    if not all(map(isfinite, (shared_guard_end, deck_guard_start, tolerance))) or tolerance < 0:
+        raise ValueError("invalid edge or tolerance")
+    gap = shared_guard_end - deck_guard_start
+    return (deck_guard_start, shared_guard_end) if gap > tolerance else None

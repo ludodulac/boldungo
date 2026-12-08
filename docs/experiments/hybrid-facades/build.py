@@ -342,6 +342,24 @@ for v1,v2 in zip(v[1:-1],v[2:]):
 px,py = local.get("wood_post_along_facade",.76)*L,-d+.12
 right=x_end-(.54 if variant=="hybride" else 0)
 tips=[px-.52,px+.52]
+if (functional and plan.get("functional_review", {}).get("shared_deck_guard_return")
+        and F["deck"]["edge"] == "oblique"):
+    # The wooden apron overhangs its adjoining concrete deck. Bridge only
+    # their outside interruption, not the walkable interface behind it.
+    gap = rules.exposed_edge_return(y0 + t / 2, -d)
+    if gap:
+        for h in (.06, .81):
+            ob=bar("Lisse de raccord du garde-corps",
+                   (x1,gap[0],deck+h),
+                   (x1,gap[1]+.025,deck+h),.073,"bois",
+                   evidence="supposé",views="P3 P4",
+                   note="joint exact masqué ; retour plausible pour éviter une discontinuité")
+            ob["functional_role"]="guardrail"
+        count=max(1,math.ceil((gap[1]-gap[0])/.17))
+        for j in range(count):
+            y=gap[0]+(gap[1]-gap[0])*(j+.5)/count
+            bar("Barreau de raccord",(x1,y,deck+.06),(x1,y,deck+.81),.047,
+                "bois",evidence="supposé")["functional_role"]="guardrail"
 if functional:
     right=outer_corner[0]
     (px,py),tips=beam_and_post((x1,right),outer_corner,F["post"]["mode"])

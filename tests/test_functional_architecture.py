@@ -34,3 +34,10 @@ def test_ground_bearing_is_not_inferred_from_covered_geometry():
     assert developable_mass("solid")
     with pytest.raises(ValueError):
         developable_mass("void",confirmed=True)
+
+
+def test_exposed_guard_return_only_spans_the_gap():
+    from brickhouse.vision.functional_architecture import exposed_edge_return
+    assert exposed_edge_return(-1.8, -2.0) == (-2.0, -1.8)
+    assert exposed_edge_return(-2.01, -2) is None
+    assert exposed_edge_return(-1.999, -2) is None
