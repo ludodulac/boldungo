@@ -1,0 +1,373 @@
+{
+  "sam": {
+    "public_points": {
+      "results": {
+        "H0-arched-window": {
+          "inside_total": 10,
+          "outside_total": 10,
+          "auto_oracle": {
+            "positive": 0,
+            "negative": 10,
+            "balanced_accuracy": 0.5
+          },
+          "guided": {
+            "positive": 3,
+            "negative": 10,
+            "balanced_accuracy": 0.65
+          },
+          "auto_masks": 12,
+          "auto_seconds": 14.58,
+          "guided_seconds": 2.79,
+          "guided_choice": "highest SAM score before labels",
+          "auto_choice": "maximum balanced accuracy (holdout upper bound)",
+          "guided_foreground_fraction": 0.002951388888888889,
+          "mask_score": 0.9267528057098389
+        }
+      },
+      "device": "cpu",
+      "guard": "Linux seccomp EPERM verified",
+      "peak_mib": 1075.8
+    },
+    "public_points_box": {
+      "results": {
+        "H0-arched-window": {
+          "inside_total": 10,
+          "outside_total": 10,
+          "auto_oracle": {
+            "positive": 0,
+            "negative": 10,
+            "balanced_accuracy": 0.5
+          },
+          "guided": {
+            "positive": 10,
+            "negative": 10,
+            "balanced_accuracy": 1.0
+          },
+          "auto_masks": 12,
+          "auto_seconds": 12.68,
+          "guided_seconds": 2.63,
+          "guided_choice": "highest SAM score before labels",
+          "auto_choice": "maximum balanced accuracy (holdout upper bound)",
+          "guided_foreground_fraction": 0.00953125,
+          "mask_score": 0.9366312623023987
+        },
+        "E1-portico-column": {
+          "inside_total": 10,
+          "outside_total": 10,
+          "auto_oracle": {
+            "positive": 0,
+            "negative": 10,
+            "balanced_accuracy": 0.5
+          },
+          "guided": {
+            "positive": 10,
+            "negative": 10,
+            "balanced_accuracy": 1.0
+          },
+          "auto_masks": 25,
+          "auto_seconds": 13.42,
+          "guided_seconds": 3.6,
+          "guided_choice": "highest SAM score before labels",
+          "auto_choice": "maximum balanced accuracy (holdout upper bound)",
+          "guided_foreground_fraction": 0.0055844907407407406,
+          "mask_score": 0.9025160670280457
+        }
+      },
+      "device": "cpu",
+      "guard": "Linux seccomp EPERM verified",
+      "peak_mib": 1104.6
+    },
+    "private_points": {
+      "results": {
+        "P4-pier-face": {
+          "inside_total": 10,
+          "outside_total": 10,
+          "auto_oracle": {
+            "positive": 0,
+            "negative": 10,
+            "balanced_accuracy": 0.5
+          },
+          "guided": {
+            "positive": 9,
+            "negative": 9,
+            "balanced_accuracy": 0.9
+          },
+          "auto_masks": 9,
+          "auto_seconds": 12.55,
+          "guided_seconds": 2.76,
+          "guided_choice": "highest SAM score before labels",
+          "auto_choice": "maximum balanced accuracy (holdout upper bound)",
+          "guided_foreground_fraction": 0.0756258573388203,
+          "mask_score": 0.735247790813446
+        },
+        "P5-pier-face": {
+          "inside_total": 10,
+          "outside_total": 10,
+          "auto_oracle": {
+            "positive": 1,
+            "negative": 10,
+            "balanced_accuracy": 0.55
+          },
+          "guided": {
+            "positive": 7,
+            "negative": 10,
+            "balanced_accuracy": 0.85
+          },
+          "auto_masks": 10,
+          "auto_seconds": 12.36,
+          "guided_seconds": 2.62,
+          "guided_choice": "highest SAM score before labels",
+          "auto_choice": "maximum balanced accuracy (holdout upper bound)",
+          "guided_foreground_fraction": 0.028973765432098765,
+          "mask_score": 0.6204380393028259
+        }
+      },
+      "device": "cpu",
+      "guard": "Linux seccomp EPERM verified",
+      "peak_mib": 1089.2
+    }
+  },
+  "moge": {
+    "public": {
+      "model": "Ruicheng/moge-2-vits-normal",
+      "load_seconds": 0.74,
+      "network": "seccomp EPERM verified",
+      "device": "cpu-fp32",
+      "views": {
+        "H0": {
+          "seconds": 2.78,
+          "shape_hw": [
+            427,
+            640
+          ],
+          "finite_positive_fraction": 0.9752524882903981
+        },
+        "H1": {
+          "seconds": 2.12,
+          "shape_hw": [
+            427,
+            640
+          ],
+          "finite_positive_fraction": 0.9998609484777518
+        },
+        "H2": {
+          "seconds": 1.98,
+          "shape_hw": [
+            427,
+            640
+          ],
+          "finite_positive_fraction": 1.0
+        }
+      },
+      "weights_sha256": "79a16621928c2bf0ed04659218c55c01075e950507f40bb3332fb4c873d3e1dc",
+      "calibrated_public_transfer": [
+        {
+          "relative_depth_check": "external calibrated triangulation; scale fit in checkerboard A only",
+          "mutual_sift": 540,
+          "scale_fit_points": 273,
+          "held_points": 259,
+          "held_a_median_abs_rel_pct": 1.240412980186778,
+          "held_b_median_abs_rel_pct": 2.694080758381112,
+          "held_normal_abs_orientation_disagreement_median_deg": 9.002399993095315,
+          "held_normal_abs_orientation_disagreement_p90_deg": 20.836420517934346,
+          "held_a_p90_abs_rel_pct": 6.198244222234966,
+          "held_b_p90_abs_rel_pct": 6.621221847760368
+        },
+        {
+          "relative_depth_check": "external calibrated triangulation; scale fit in checkerboard A only",
+          "mutual_sift": 215,
+          "scale_fit_points": 108,
+          "held_points": 99,
+          "held_a_median_abs_rel_pct": 0.9052982789190755,
+          "held_b_median_abs_rel_pct": 8.40936282360204,
+          "held_normal_abs_orientation_disagreement_median_deg": 9.750103762797739,
+          "held_normal_abs_orientation_disagreement_p90_deg": 18.511943549511358,
+          "held_a_p90_abs_rel_pct": 5.1604596330577746,
+          "held_b_p90_abs_rel_pct": 11.361072400666705
+        }
+      ],
+      "peak_mib": 854.7
+    },
+    "private": {
+      "model": "Ruicheng/moge-2-vits-normal",
+      "load_seconds": 0.8,
+      "network": "seccomp EPERM verified",
+      "device": "cpu-fp32",
+      "views": {
+        "P1": {
+          "seconds": 2.64,
+          "shape_hw": [
+            640,
+            288
+          ],
+          "finite_positive_fraction": 0.6921657986111112
+        },
+        "P2": {
+          "seconds": 2.15,
+          "shape_hw": [
+            640,
+            288
+          ],
+          "finite_positive_fraction": 0.9072862413194445
+        },
+        "P3": {
+          "seconds": 1.79,
+          "shape_hw": [
+            288,
+            640
+          ],
+          "finite_positive_fraction": 0.7820855034722223
+        },
+        "P4": {
+          "seconds": 1.91,
+          "shape_hw": [
+            640,
+            288
+          ],
+          "finite_positive_fraction": 0.7873426649305556
+        },
+        "P5": {
+          "seconds": 2.28,
+          "shape_hw": [
+            640,
+            288
+          ],
+          "finite_positive_fraction": 0.7390733506944445
+        }
+      },
+      "weights_sha256": "79a16621928c2bf0ed04659218c55c01075e950507f40bb3332fb4c873d3e1dc",
+      "peak_mib": 929.6
+    }
+  },
+  "local_planarity": {
+    "public_r1": {
+      "H0-arched-window": {
+        "focused": {
+          "state": "degenerate_narrow_plane"
+        },
+        "auto_best": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 1.0,
+          "samples_held": 4000,
+          "median_angle_to_moge_normal_head_deg": 1.1377125600194575
+        }
+      },
+      "H0-facade-masonry": {
+        "photo_guided_polygon": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 0.993,
+          "samples_held": 4000,
+          "median_angle_to_moge_normal_head_deg": 4.799170136445083
+        }
+      }
+    },
+    "public_r2": {
+      "H0-arched-window": {
+        "focused": {
+          "state": "degenerate_narrow_plane"
+        },
+        "auto_best": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 1.0,
+          "samples_held": 4000,
+          "median_angle_to_moge_normal_head_deg": 1.1377125600194575
+        }
+      },
+      "H0-facade-masonry": {
+        "photo_guided_polygon": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 0.993,
+          "samples_held": 4000,
+          "median_angle_to_moge_normal_head_deg": 4.799170136445083
+        }
+      }
+    },
+    "private": {
+      "P1-street-gable-wall": {
+        "photo_guided_polygon": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 0.99625,
+          "samples_held": 4000,
+          "median_angle_to_moge_normal_head_deg": 8.905950073290539
+        }
+      },
+      "P2-street-flank-wall": {
+        "photo_guided_polygon": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 1.0,
+          "samples_held": 4000,
+          "median_angle_to_moge_normal_head_deg": 5.521041608333475
+        }
+      },
+      "P3-garden-upper-wall": {
+        "photo_guided_polygon": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 0.998,
+          "samples_held": 4000,
+          "median_angle_to_moge_normal_head_deg": 3.4871163032671073
+        }
+      },
+      "P4-garden-oblique-upper-wall": {
+        "photo_guided_polygon": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 0.95675,
+          "samples_held": 4000,
+          "median_angle_to_moge_normal_head_deg": 5.867363903159265
+        }
+      },
+      "P4-pier-face": {
+        "focused": {
+          "state": "weak_local_plane",
+          "held_inlier_fraction": 0.624,
+          "samples_held": 4000,
+          "median_angle_to_moge_normal_head_deg": 59.25345189712715
+        },
+        "auto_best": {
+          "state": "insufficient_depth"
+        }
+      },
+      "P4-pier-below-lintel": {
+        "focused": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 1.0,
+          "samples_held": 1595,
+          "median_angle_to_moge_normal_head_deg": 4.484561615631142
+        },
+        "auto_best": {
+          "state": "insufficient_depth"
+        }
+      },
+      "P5-garden-oblique-upper-wall": {
+        "photo_guided_polygon": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 0.810398749022674,
+          "samples_held": 2558,
+          "median_angle_to_moge_normal_head_deg": 8.925239156994424
+        }
+      },
+      "P5-pier-face": {
+        "focused": {
+          "state": "weak_local_plane",
+          "held_inlier_fraction": 0.6947368421052632,
+          "samples_held": 2755,
+          "median_angle_to_moge_normal_head_deg": 67.17677720036578
+        },
+        "auto_best": {
+          "state": "degenerate_narrow_plane"
+        }
+      },
+      "P5-pier-below-lintel": {
+        "focused": {
+          "state": "local_plane_candidate",
+          "held_inlier_fraction": 0.9374433363553943,
+          "samples_held": 1103,
+          "median_angle_to_moge_normal_head_deg": 24.295318797273744
+        },
+        "auto_best": {
+          "state": "degenerate_narrow_plane"
+        }
+      }
+    }
+  },
+  "limit": "Point masks and photo-guided spatial splits: no metric scale, camera registration, or aperture depth certification."
+}

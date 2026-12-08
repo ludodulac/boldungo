@@ -1,0 +1,738 @@
+{
+  "vggt-public": {
+    "backend": "VGGT-1B research",
+    "upstream": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+    "checkpoint_sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+    "input_view_count": 2,
+    "input_edge": 504,
+    "audit_edge": 756,
+    "threads": 2,
+    "fit_uses_owner_dimensions": false,
+    "fit_uses_manual_annotations": false,
+    "inference_seconds": 51.86,
+    "peak_rss_mb": 5701.2,
+    "non_padding_pixels": 338688,
+    "positive_depth_fraction": 1.0,
+    "independent_rgb_pair_checks": [
+      {
+        "first": 1,
+        "second": 2,
+        "status": "checked_reference",
+        "mutual_matches": 471,
+        "reference_inliers": 467,
+        "occupied_cells": [
+          15,
+          13
+        ],
+        "sampson_median_px": 0.13754368017462673,
+        "depth_median_px": 0.48857795852244357,
+        "depth_within_3px": 0.9785867237687366,
+        "depth_front_count": 467
+      }
+    ],
+    "unseen_view_checks": [
+      {
+        "view": 1,
+        "status": "checked_unseen_view",
+        "pose_candidates": 352,
+        "check_candidates": 441,
+        "pose_inliers": 346,
+        "check_median_px": 0.32299971295693236,
+        "check_within_3px": 0.9795918367346939
+      }
+    ],
+    "geometry_status": "relative_experimental_not_metric"
+  },
+  "vggt-public-external": {
+    "pairs": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "relative_rotation_degrees": 0.4879152508799764,
+        "baseline_direction_degrees": 1.5703442880840197,
+        "status": "checked",
+        "matches": 462,
+        "scale_fit_samples": 220,
+        "check_samples": 242,
+        "median_relative_depth_error_first": 0.0075066057618723555,
+        "median_relative_depth_error_second": 0.006205554581396189
+      }
+    ],
+    "depth_scale_policy": "Fit one scalar on tiles of 0001/0002, checked on withheld tiles. Not a metric estimate."
+  },
+  "vggt-p45": {
+    "backend": "VGGT-1B research",
+    "upstream": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+    "checkpoint_sha256": "d15bf50a8615c8225ed48b51ea5cac673d82442ec0309036df555a053253afe0",
+    "input_view_count": 2,
+    "input_edge": 504,
+    "audit_edge": 756,
+    "threads": 2,
+    "fit_uses_owner_dimensions": false,
+    "fit_uses_manual_annotations": false,
+    "inference_seconds": 52.21,
+    "peak_rss_mb": 5770.3,
+    "non_padding_pixels": 228816,
+    "positive_depth_fraction": 1.0,
+    "independent_rgb_pair_checks": [
+      {
+        "first": 1,
+        "second": 2,
+        "status": "checked_reference",
+        "mutual_matches": 38,
+        "reference_inliers": 29,
+        "occupied_cells": [
+          7,
+          7
+        ],
+        "sampson_median_px": 0.6813224050925965,
+        "depth_median_px": 1.5227643542584104,
+        "depth_within_3px": 0.8275862068965517,
+        "depth_front_count": 29
+      }
+    ],
+    "unseen_view_checks": [],
+    "geometry_status": "relative_experimental_not_metric"
+  },
+  "mast": {
+    "model": "mast",
+    "resize_long_edge": 512,
+    "threads": 2,
+    "torch": "2.15.0+cpu",
+    "checkpoint_sha256": "e28f91b488554653e2b46ddae9c78c1143e0bcb2e27d3e26cdb0b717f1568eb2",
+    "upstream": {
+      "mast3r": "f5209afc300cec36239a7ac992263f36847bbba0",
+      "dust3r": "3cc8c88c413bb9e34c41db0e0eef99c2ee010b12",
+      "croco": "d7de0705845239092414480bd829228723bf20de"
+    },
+    "load_seconds": 11.98,
+    "pairs": {
+      "1-2": {
+        "forward_seconds": 9.85,
+        "matches": {
+          "neural": {
+            "reciprocal_matches": 126,
+            "fit_candidates": 90,
+            "reserved_candidates": 36,
+            "reserved_supported": 32,
+            "reserved_off_dominant_homography": 32,
+            "reserved_coverage_both": [
+              0.0287,
+              0.2853
+            ],
+            "fit_supported": 72,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 0,
+            "dominant_homography_fit_inliers": 19,
+            "reserved_median_sampson_px": 0.758
+          },
+          "sift": {
+            "reciprocal_matches": 4,
+            "fit_candidates": 3,
+            "reserved_candidates": 1,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          }
+        },
+        "input_shapes": [
+          [
+            512,
+            224
+          ],
+          [
+            512,
+            224
+          ]
+        ],
+        "self_consistency_camera": [
+          {
+            "held_count": 504,
+            "held_px_median": 0.963,
+            "held_percent_le_2px": 85.91,
+            "positive_depth_fraction": 1.0,
+            "estimated_f_over_long_edge": 0.914
+          },
+          null
+        ],
+        "cloud_pixels_conf_ge_1pt5": 32988
+      },
+      "2-3": {
+        "forward_seconds": 9.72,
+        "matches": {
+          "neural": {
+            "reciprocal_matches": 4,
+            "fit_candidates": 4,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          },
+          "sift": {
+            "reciprocal_matches": 4,
+            "fit_candidates": 4,
+            "reserved_candidates": 0,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          }
+        },
+        "input_shapes": [
+          [
+            512,
+            224
+          ],
+          [
+            224,
+            512
+          ]
+        ],
+        "self_consistency_camera": [
+          {
+            "held_count": 1242,
+            "held_px_median": 0.734,
+            "held_percent_le_2px": 94.28,
+            "positive_depth_fraction": 1.0,
+            "estimated_f_over_long_edge": 0.778
+          },
+          null
+        ],
+        "cloud_pixels_conf_ge_1pt5": 80268
+      },
+      "3-4": {
+        "forward_seconds": 8.46,
+        "matches": {
+          "neural": {
+            "reciprocal_matches": 643,
+            "fit_candidates": 484,
+            "reserved_candidates": 159,
+            "reserved_supported": 159,
+            "reserved_off_dominant_homography": 120,
+            "reserved_coverage_both": [
+              0.3667,
+              0.5041
+            ],
+            "fit_supported": 482,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 39,
+            "dominant_homography_fit_inliers": 123,
+            "reserved_median_sampson_px": 0.223
+          },
+          "sift": {
+            "reciprocal_matches": 5,
+            "fit_candidates": 4,
+            "reserved_candidates": 1,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          }
+        },
+        "input_shapes": [
+          [
+            224,
+            512
+          ],
+          [
+            512,
+            224
+          ]
+        ],
+        "self_consistency_camera": [
+          {
+            "held_count": 1115,
+            "held_px_median": 0.619,
+            "held_percent_le_2px": 98.12,
+            "positive_depth_fraction": 1.0,
+            "estimated_f_over_long_edge": 0.662
+          },
+          {
+            "held_count": 1412,
+            "held_px_median": 3.413,
+            "held_percent_le_2px": 21.81,
+            "positive_depth_fraction": 1.0,
+            "estimated_f_over_long_edge": 0.778
+          }
+        ],
+        "cloud_pixels_conf_ge_1pt5": 71977
+      },
+      "3-5": {
+        "forward_seconds": 8.51,
+        "matches": {
+          "neural": {
+            "reciprocal_matches": 366,
+            "fit_candidates": 247,
+            "reserved_candidates": 119,
+            "reserved_supported": 119,
+            "reserved_off_dominant_homography": 82,
+            "reserved_coverage_both": [
+              0.2184,
+              0.1573
+            ],
+            "fit_supported": 247,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 37,
+            "dominant_homography_fit_inliers": 125,
+            "reserved_median_sampson_px": 0.161
+          },
+          "sift": {
+            "reciprocal_matches": 6,
+            "fit_candidates": 5,
+            "reserved_candidates": 1,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          }
+        },
+        "input_shapes": [
+          [
+            224,
+            512
+          ],
+          [
+            512,
+            224
+          ]
+        ],
+        "self_consistency_camera": [
+          {
+            "held_count": 1079,
+            "held_px_median": 0.632,
+            "held_percent_le_2px": 95.18,
+            "positive_depth_fraction": 1.0,
+            "estimated_f_over_long_edge": 0.662
+          },
+          {
+            "held_count": 1183,
+            "held_px_median": 3.446,
+            "held_percent_le_2px": 24.01,
+            "positive_depth_fraction": 1.0,
+            "estimated_f_over_long_edge": 0.778
+          }
+        ],
+        "cloud_pixels_conf_ge_1pt5": 69586
+      },
+      "4-5": {
+        "forward_seconds": 8.23,
+        "matches": {
+          "neural": {
+            "reciprocal_matches": 1229,
+            "fit_candidates": 925,
+            "reserved_candidates": 304,
+            "reserved_supported": 302,
+            "reserved_off_dominant_homography": 259,
+            "reserved_coverage_both": [
+              0.5685,
+              0.2618
+            ],
+            "fit_supported": 925,
+            "edge_supported": true,
+            "reserved_symmetric_homography_inliers": 43,
+            "dominant_homography_fit_inliers": 206,
+            "reserved_median_sampson_px": 0.136
+          },
+          "sift": {
+            "reciprocal_matches": 22,
+            "fit_candidates": 13,
+            "reserved_candidates": 9,
+            "reserved_supported": 0,
+            "reserved_off_dominant_homography": 0,
+            "reserved_coverage_both": [
+              0.0,
+              0.0
+            ],
+            "fit_supported": 0,
+            "edge_supported": false
+          }
+        },
+        "input_shapes": [
+          [
+            512,
+            224
+          ],
+          [
+            512,
+            224
+          ]
+        ],
+        "self_consistency_camera": [
+          {
+            "held_count": 1255,
+            "held_px_median": 1.167,
+            "held_percent_le_2px": 69.0,
+            "positive_depth_fraction": 1.0,
+            "estimated_f_over_long_edge": 0.914
+          },
+          {
+            "held_count": 979,
+            "held_px_median": 0.981,
+            "held_percent_le_2px": 79.57,
+            "positive_depth_fraction": 1.0,
+            "estimated_f_over_long_edge": 0.914
+          }
+        ],
+        "cloud_pixels_conf_ge_1pt5": 80302
+      }
+    },
+    "max_rss_mib": 5527.1
+  },
+  "targeted-depth": {
+    "scope": "Same-engine cross-view geometry audit; no independent metric or hidden geometry claim",
+    "results": {
+      "focused": [
+        {
+          "source_view": 0,
+          "target_view": 1,
+          "region_pixels": 7946,
+          "fit": {
+            "state": "weak_local_plane",
+            "samples_fit": 4000,
+            "samples_held": 3845,
+            "held_inlier_fraction": 0.6873862158647595,
+            "held_median_relative_depth": 0.008155299616619458,
+            "metric": false
+          },
+          "transfer": {
+            "state": "insufficient_plane",
+            "agreement": null
+          },
+          "moge": {
+            "state": "weak_local_plane",
+            "samples_held": 4000,
+            "held_inlier_fraction": 0.6845
+          }
+        },
+        {
+          "source_view": 1,
+          "target_view": 0,
+          "region_pixels": 2802,
+          "fit": {
+            "state": "local_plane_candidate",
+            "samples_fit": 1242,
+            "samples_held": 1560,
+            "held_inlier_fraction": 0.7185897435897436,
+            "held_median_relative_depth": 0.00765289292657282,
+            "metric": false
+          },
+          "transfer": {
+            "state": "depth_agreement_candidate",
+            "source_candidates": 1121,
+            "target_pixels": 1074,
+            "agreement": 1.0,
+            "closer_possible_occlusion": 0,
+            "farther_surface_or_mismatch": 0,
+            "semantic_identity_verified": false,
+            "independent_sensor": false
+          },
+          "moge": {
+            "state": "local_plane_candidate",
+            "samples_held": 2425,
+            "held_inlier_fraction": 0.8041237113402062
+          },
+          "cross_engine_camera_normal_angle_deg": 13.799638566046152,
+          "vggt_to_moge_normal_head_median_deg": 52.776261497617796
+        }
+      ],
+      "auto_best": [
+        {
+          "source_view": 0,
+          "target_view": 1,
+          "region_pixels": 22318,
+          "fit": {
+            "state": "weak_local_plane",
+            "samples_fit": 4000,
+            "samples_held": 4000,
+            "held_inlier_fraction": 0.21675,
+            "held_median_relative_depth": 0.04149341477961795,
+            "metric": false
+          },
+          "transfer": {
+            "state": "insufficient_plane",
+            "agreement": null
+          },
+          "moge": {
+            "state": "insufficient_depth"
+          }
+        },
+        {
+          "source_view": 1,
+          "target_view": 0,
+          "region_pixels": 415,
+          "fit": {
+            "state": "degenerate_narrow_plane"
+          },
+          "transfer": {
+            "state": "insufficient_plane",
+            "agreement": null
+          },
+          "moge": {
+            "state": "degenerate_narrow_plane"
+          }
+        }
+      ]
+    }
+  },
+  "targeted-partition-depth": {
+    "scope": "Same-engine cross-view geometry audit; no independent metric or hidden geometry claim",
+    "results": {
+      "below_lintel": [
+        {
+          "source_view": 0,
+          "target_view": 1,
+          "region_pixels": 2710,
+          "fit": {
+            "state": "local_plane_candidate",
+            "samples_fit": 1202,
+            "samples_held": 1508,
+            "held_inlier_fraction": 0.9781167108753316,
+            "held_median_relative_depth": 0.006166356376250048,
+            "metric": false
+          },
+          "transfer": {
+            "state": "depth_agreement_candidate",
+            "source_candidates": 1475,
+            "target_pixels": 475,
+            "agreement": 1.0,
+            "closer_possible_occlusion": 0,
+            "farther_surface_or_mismatch": 0,
+            "semantic_identity_verified": false,
+            "independent_sensor": false
+          },
+          "moge": {
+            "state": "local_plane_candidate",
+            "samples_held": 2180,
+            "held_inlier_fraction": 0.9926605504587156
+          },
+          "cross_engine_camera_normal_angle_deg": 12.226242922448737,
+          "vggt_to_moge_normal_head_median_deg": 12.274490805264332
+        },
+        {
+          "source_view": 1,
+          "target_view": 0,
+          "region_pixels": 1007,
+          "fit": {
+            "state": "local_plane_candidate",
+            "samples_fit": 344,
+            "samples_held": 663,
+            "held_inlier_fraction": 1.0,
+            "held_median_relative_depth": 0.006651972447279112,
+            "metric": false
+          },
+          "transfer": {
+            "state": "depth_agreement_candidate",
+            "source_candidates": 663,
+            "target_pixels": 554,
+            "agreement": 1.0,
+            "closer_possible_occlusion": 0,
+            "farther_surface_or_mismatch": 0,
+            "semantic_identity_verified": false,
+            "independent_sensor": false
+          },
+          "moge": {
+            "state": "local_plane_candidate",
+            "samples_held": 906,
+            "held_inlier_fraction": 0.9955849889624724
+          },
+          "cross_engine_camera_normal_angle_deg": 19.67465651416792,
+          "vggt_to_moge_normal_head_median_deg": 17.326577177411973
+        }
+      ],
+      "outer_face": [
+        {
+          "source_view": 0,
+          "target_view": 1,
+          "region_pixels": 1295,
+          "fit": {
+            "state": "degenerate_narrow_plane"
+          },
+          "transfer": {
+            "state": "insufficient_plane",
+            "agreement": null
+          },
+          "moge": {
+            "state": "local_plane_candidate",
+            "samples_held": 1007,
+            "held_inlier_fraction": 1.0
+          }
+        },
+        {
+          "source_view": 1,
+          "target_view": 0,
+          "region_pixels": 391,
+          "fit": {
+            "state": "insufficient_spatial_split",
+            "samples_fit": 60,
+            "samples_held": 331
+          },
+          "transfer": {
+            "state": "insufficient_plane",
+            "agreement": null
+          },
+          "moge": {
+            "state": "degenerate_narrow_plane"
+          }
+        }
+      ],
+      "inner_strip": [
+        {
+          "source_view": 0,
+          "target_view": 1,
+          "region_pixels": 1183,
+          "fit": {
+            "state": "degenerate_narrow_plane"
+          },
+          "transfer": {
+            "state": "insufficient_plane",
+            "agreement": null
+          },
+          "moge": {
+            "state": "degenerate_narrow_plane"
+          }
+        },
+        {
+          "source_view": 1,
+          "target_view": 0,
+          "region_pixels": 476,
+          "fit": {
+            "state": "degenerate_narrow_plane"
+          },
+          "transfer": {
+            "state": "insufficient_plane",
+            "agreement": null
+          },
+          "moge": {
+            "state": "degenerate_narrow_plane"
+          }
+        }
+      ]
+    }
+  },
+  "three-view-closure": {
+    "input_similarity_fits": [
+      {
+        "status": "suggestion_only",
+        "fit_samples": 4479,
+        "held_samples": 1806,
+        "fit_fraction_within_point12": 0.6927885688769815,
+        "held_fraction_within_point12": 0.6849390919158361,
+        "held_median_relative_to_characteristic_radius": 0.0915862099170727,
+        "held_p90_relative_to_characteristic_radius": 0.2071338442329279,
+        "held_tiles_with_inliers": 11,
+        "minimum_to_maximum_axis_spread": 0.2652432873552955,
+        "independent_sensor": false
+      },
+      {
+        "status": "reject_alignment",
+        "fit_samples": 4578,
+        "held_samples": 1454,
+        "fit_fraction_within_point12": 0.45609436435124506,
+        "held_fraction_within_point12": 0.4250343878954608,
+        "held_median_relative_to_characteristic_radius": 0.15106221501843123,
+        "held_p90_relative_to_characteristic_radius": 0.361712648356578,
+        "held_tiles_with_inliers": 6,
+        "minimum_to_maximum_axis_spread": 0.29303214975471015,
+        "independent_sensor": false
+      }
+    ],
+    "third_view_not_used_to_fit_bridge": true,
+    "independent_sensor": false,
+    "metric": false,
+    "status": "reject_merge",
+    "third_view_samples": 66583,
+    "third_view_median_error_relative_spread": 0.32470598852879556,
+    "third_view_p90_error_relative_spread": 0.5421949498796838,
+    "third_view_fraction_within_point12": 0.06398029527056456
+  },
+  "alignment-4-5-0": {
+    "status": "reject_alignment",
+    "fit_samples": 4447,
+    "held_samples": 1800,
+    "fit_fraction_within_point12": 0.5920845513829548,
+    "held_fraction_within_point12": 0.6055555555555555,
+    "held_median_relative_to_characteristic_radius": 0.09982344327176396,
+    "held_p90_relative_to_characteristic_radius": 0.30208257377307646,
+    "held_tiles_with_inliers": 11,
+    "minimum_to_maximum_axis_spread": 0.22484833782298766,
+    "independent_sensor": false,
+    "matched_view_reprojection": {
+      "status": "check_only",
+      "matches": 302,
+      "median_px": 3.1350119212028558,
+      "p90_px": 9.47677971036694,
+      "median_percent_target_unpadded_width": 1.3810625203536808,
+      "fraction_within_2px": 0.18874172185430463,
+      "independent_sensor": false
+    }
+  },
+  "alignment-4-5-1": {
+    "status": "reject_alignment",
+    "fit_samples": 4504,
+    "held_samples": 1456,
+    "fit_fraction_within_point12": 0.5377442273534636,
+    "held_fraction_within_point12": 0.43475274725274726,
+    "held_median_relative_to_characteristic_radius": 0.14140029225803802,
+    "held_p90_relative_to_characteristic_radius": 0.33245006635959407,
+    "held_tiles_with_inliers": 8,
+    "minimum_to_maximum_axis_spread": 0.25876479516500395,
+    "independent_sensor": false,
+    "matched_view_reprojection": {
+      "status": "check_only",
+      "matches": 302,
+      "median_px": 3.1350119212028558,
+      "p90_px": 9.47677971036694,
+      "median_percent_target_unpadded_width": 1.3810625203536808,
+      "fraction_within_2px": 0.18874172185430463,
+      "independent_sensor": false
+    }
+  },
+  "band_sensitivity": {
+    "relative_vertical_shifts": [
+      -0.04,
+      -0.02,
+      0,
+      0.02,
+      0.04
+    ],
+    "forward_target_pixels": [
+      645,
+      575,
+      475,
+      377,
+      262
+    ],
+    "reverse_target_pixels": [
+      558,
+      572,
+      554,
+      null,
+      null
+    ],
+    "comparison": "All measured directions 1.0 at \u00b14%; last two reverse shifts lack plane support."
+  }
+}

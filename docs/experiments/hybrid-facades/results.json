@@ -1,0 +1,169 @@
+{
+  "view_islands": [
+    [
+      "p1"
+    ],
+    [
+      "p2"
+    ],
+    [
+      "p3"
+    ],
+    [
+      "p4",
+      "p5"
+    ]
+  ],
+  "verified_local_links": [
+    {
+      "a": "p4",
+      "b": "p5",
+      "held_matches": 28,
+      "coverage": [
+        0.569,
+        0.262
+      ],
+      "independent_pose": true,
+      "source": "historical VGGT 504 vs separately extracted RGB; coverage refers to spatial MASt3R holdout in same pair; no absolute pose"
+    }
+  ],
+  "proposed_view_links": [
+    {
+      "a": "p3",
+      "b": "p4",
+      "held_matches": 159,
+      "coverage": [
+        0.3667,
+        0.5041
+      ],
+      "independent_pose": false,
+      "source": "historical MASt3R hypothesis; no independent 3D confirmation"
+    },
+    {
+      "a": "p3",
+      "b": "p5",
+      "held_matches": 119,
+      "coverage": [
+        0.2184,
+        0.1573
+      ],
+      "independent_pose": false,
+      "source": "historical MASt3R hypothesis; no independent 3D confirmation"
+    },
+    {
+      "a": "p1",
+      "b": "p2",
+      "held_matches": 32,
+      "coverage": [
+        0.0287,
+        0.2853
+      ],
+      "independent_pose": false,
+      "source": "historical MASt3R false positive / second pose missing"
+    }
+  ],
+  "local_ratios": {
+    "front": [
+      {
+        "aspect": 1.2598672397246404,
+        "rectangular": true,
+        "opposite_direction_error": 0.0011229122181984907,
+        "right_angle_error": 0.07103589617654038,
+        "opposite_span_difference": 0.05743156532358943,
+        "metric": false,
+        "source": "MoGe-2 P1 with tiled held-out checks"
+      }
+    ],
+    "side": [
+      {
+        "aspect": 1.4413055449605958,
+        "rectangular": true,
+        "opposite_direction_error": 0.004963127234267617,
+        "right_angle_error": 0.15198228128245678,
+        "opposite_span_difference": 0.13720405977579825,
+        "metric": false,
+        "source": "MoGe-2 P2 with tiled held-out checks"
+      }
+    ],
+    "garden": [
+      {
+        "aspect": 1.005054413593988,
+        "rectangular": true,
+        "opposite_direction_error": 0.0038951589423975586,
+        "right_angle_error": 0.10909591936934578,
+        "opposite_span_difference": 0.08368441989805056,
+        "metric": false,
+        "source": "MoGe-2 P3 with tiled held-out checks"
+      }
+    ]
+  },
+  "mounting_variants": {
+    "depth": {
+      "central": 1.1999336198623203,
+      "alternatives": [
+        1.14,
+        1.1999336198623203,
+        1.2598672397246404
+      ],
+      "shared_interval": [
+        1.0834858261631908,
+        1.3
+      ],
+      "conflict": false,
+      "families": 2,
+      "metric": false
+    },
+    "length": {
+      "central": 1.2,
+      "alternatives": [
+        1.2,
+        1.223179979277292
+      ],
+      "shared_interval": [
+        1.04,
+        1.4
+      ],
+      "conflict": false,
+      "families": 3,
+      "metric": false
+    }
+  },
+  "near_opening": {
+    "span_to_pier_ratios": [
+      0.5420779036628866,
+      0.5231083144939118
+    ],
+    "angles_to_eave_deg": [
+      84.41161140949114,
+      71.42762237293994
+    ],
+    "lateral_candidate": true,
+    "ratio_proposal": 0.5325931090783992,
+    "metric": false,
+    "independent_sensor": false
+  },
+  "unconstrained_registration_rejected": {
+    "anchor_max_error_over_eave": 0.30535973055835874,
+    "reason": "mixed depth at edges; near opening ratio survives rigid gauge, but absolute coordinates not mounted"
+  },
+  "editable_models": {
+    "initial_lateral": {
+      "parts": 372,
+      "covered_mouth_clear_within_relative_0_9": 9
+    },
+    "frontale": {
+      "parts": 387,
+      "covered_mouth_clear_within_relative_0_9": 12,
+      "approach_clear_count": 12,
+      "upper_landing_plan_join": true
+    },
+    "hybride": {
+      "parts": 396,
+      "covered_mouth_clear_within_relative_0_9": 12,
+      "approach_clear_count": 12,
+      "upper_landing_plan_join": true
+    }
+  },
+  "metric_validated": false,
+  "owner_dimensions_used": false
+}
