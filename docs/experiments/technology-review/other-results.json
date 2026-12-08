@@ -1,0 +1,316 @@
+{
+  "herz_jesu": {
+    "colmap": {
+      "input_views": 3,
+      "versions": {
+        "pycolmap": "4.2.1",
+        "opencv": "4.14.0"
+      },
+      "cpu_wall_s": 5.08,
+      "pair_verified_matches": [
+        {
+          "views": [
+            1,
+            2
+          ],
+          "verified": 1387
+        },
+        {
+          "views": [
+            1,
+            3
+          ],
+          "verified": 661
+        },
+        {
+          "views": [
+            2,
+            3
+          ],
+          "verified": 1212
+        }
+      ],
+      "models": [
+        {
+          "views": [
+            1,
+            2,
+            3
+          ],
+          "points": 1881,
+          "points_at_least_three_views": 706,
+          "median_training_reprojection_px": 0.14148688040225477,
+          "independent_public_relative_pose": [
+            {
+              "views": [
+                0,
+                1
+              ],
+              "relative_rotation_error_deg": 0.16577962921489514,
+              "baseline_direction_error_deg": 0.8694274745702804
+            },
+            {
+              "views": [
+                0,
+                2
+              ],
+              "relative_rotation_error_deg": 0.3975957287537348,
+              "baseline_direction_error_deg": 1.1992299952828527
+            },
+            {
+              "views": [
+                1,
+                2
+              ],
+              "relative_rotation_error_deg": 0.2319326482972482,
+              "baseline_direction_error_deg": 0.49053267475850826
+            }
+          ]
+        }
+      ]
+    },
+    "moge": {
+      "checkpoint": "Ruicheng/moge-2-vits-normal",
+      "license": "MIT",
+      "independent_single_view": true,
+      "torch": "2.15.0+cpu",
+      "threads": 2,
+      "cpu_model_load_seconds": 0.58,
+      "peak_rss_mib": 835.1,
+      "outputs": [
+        {
+          "view": 1,
+          "cpu_seconds": 3.07,
+          "size": [
+            640,
+            427
+          ],
+          "valid_fraction": 0.9752524882903981,
+          "has_normals": true,
+          "normalized_fx": 0.8004863262176514
+        },
+        {
+          "view": 2,
+          "cpu_seconds": 3.13,
+          "size": [
+            640,
+            427
+          ],
+          "valid_fraction": 0.9998609484777518,
+          "has_normals": true,
+          "normalized_fx": 0.7859696745872498
+        },
+        {
+          "view": 3,
+          "cpu_seconds": 3.16,
+          "size": [
+            640,
+            427
+          ],
+          "valid_fraction": 1.0,
+          "has_normals": true,
+          "normalized_fx": 0.8018385171890259
+        }
+      ],
+      "public_relative_depth_tests": [
+        {
+          "views": [
+            1,
+            2
+          ],
+          "relative_depth_check": "external calibrated triangulation; scale fit in checkerboard A only",
+          "mutual_sift": 540,
+          "scale_fit_points": 273,
+          "held_points": 259,
+          "held_a_median_abs_rel_pct": 1.240412980186778,
+          "held_b_median_abs_rel_pct": 2.694080758381112,
+          "held_normal_abs_orientation_disagreement_median_deg": 9.002399993095315,
+          "held_normal_abs_orientation_disagreement_p90_deg": 20.836420517934346,
+          "held_a_p90_abs_rel_pct": 6.198244222234966,
+          "held_b_p90_abs_rel_pct": 6.621221847760368
+        },
+        {
+          "views": [
+            1,
+            3
+          ],
+          "relative_depth_check": "external calibrated triangulation; scale fit in checkerboard A only",
+          "mutual_sift": 215,
+          "scale_fit_points": 108,
+          "held_points": 99,
+          "held_a_median_abs_rel_pct": 0.9052982789190755,
+          "held_b_median_abs_rel_pct": 8.40936282360204,
+          "held_normal_abs_orientation_disagreement_median_deg": 9.750103762797739,
+          "held_normal_abs_orientation_disagreement_p90_deg": 18.511943549511358,
+          "held_a_p90_abs_rel_pct": 5.1604596330577746,
+          "held_b_p90_abs_rel_pct": 11.361072400666705
+        }
+      ],
+      "no_camera_extrinsics": true,
+      "metric_scale_independently_verified": false
+    }
+  },
+  "five_private_views": {
+    "colmap": {
+      "input_views": 5,
+      "versions": {
+        "pycolmap": "4.2.1",
+        "opencv": "4.14.0"
+      },
+      "cpu_wall_s": 4.55,
+      "pair_verified_matches": [
+        {
+          "views": [
+            1,
+            2
+          ],
+          "verified": 0
+        },
+        {
+          "views": [
+            1,
+            3
+          ],
+          "verified": 0
+        },
+        {
+          "views": [
+            1,
+            4
+          ],
+          "verified": 0
+        },
+        {
+          "views": [
+            1,
+            5
+          ],
+          "verified": 0
+        },
+        {
+          "views": [
+            2,
+            3
+          ],
+          "verified": 0
+        },
+        {
+          "views": [
+            2,
+            4
+          ],
+          "verified": 0
+        },
+        {
+          "views": [
+            2,
+            5
+          ],
+          "verified": 0
+        },
+        {
+          "views": [
+            3,
+            4
+          ],
+          "verified": 0
+        },
+        {
+          "views": [
+            3,
+            5
+          ],
+          "verified": 0
+        },
+        {
+          "views": [
+            4,
+            5
+          ],
+          "verified": 64
+        }
+      ],
+      "models": [
+        {
+          "views": [
+            4,
+            5
+          ],
+          "points": 62,
+          "points_at_least_three_views": 0,
+          "median_training_reprojection_px": 0.1804514385073291,
+          "independent_public_relative_pose": null
+        }
+      ]
+    },
+    "moge": {
+      "checkpoint": "Ruicheng/moge-2-vits-normal",
+      "license": "MIT",
+      "independent_single_view": true,
+      "torch": "2.15.0+cpu",
+      "threads": 2,
+      "cpu_model_load_seconds": 0.86,
+      "peak_rss_mib": 878.0,
+      "outputs": [
+        {
+          "view": 1,
+          "cpu_seconds": 2.85,
+          "size": [
+            288,
+            640
+          ],
+          "valid_fraction": 0.6921657986111112,
+          "has_normals": true,
+          "normalized_fx": 2.4229023456573486
+        },
+        {
+          "view": 2,
+          "cpu_seconds": 2.29,
+          "size": [
+            288,
+            640
+          ],
+          "valid_fraction": 0.9072862413194445,
+          "has_normals": true,
+          "normalized_fx": 2.3858230113983154
+        },
+        {
+          "view": 3,
+          "cpu_seconds": 1.93,
+          "size": [
+            640,
+            288
+          ],
+          "valid_fraction": 0.7820855034722223,
+          "has_normals": true,
+          "normalized_fx": 0.6955482363700867
+        },
+        {
+          "view": 4,
+          "cpu_seconds": 2.72,
+          "size": [
+            288,
+            640
+          ],
+          "valid_fraction": 0.7873426649305556,
+          "has_normals": true,
+          "normalized_fx": 1.8077573776245117
+        },
+        {
+          "view": 5,
+          "cpu_seconds": 2.24,
+          "size": [
+            288,
+            640
+          ],
+          "valid_fraction": 0.7390733506944445,
+          "has_normals": true,
+          "normalized_fx": 1.8823283910751343
+        }
+      ],
+      "public_relative_depth_tests": [],
+      "no_camera_extrinsics": true,
+      "metric_scale_independently_verified": false
+    }
+  }
+}

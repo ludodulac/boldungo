@@ -1,0 +1,284 @@
+{
+  "meta_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+  "automatic_public": {
+    "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+    "checkpoint_bytes": 156008466,
+    "torch": "2.15.0+cpu",
+    "device": "cpu-fp32",
+    "threads": 2,
+    "configuration": "configs/sam2.1/sam2.1_hiera_t.yaml",
+    "init_s": 0.775,
+    "grid": 10,
+    "pred_iou_min": 0.8,
+    "stability_min": 0.92,
+    "encoder_size": 1024,
+    "process_peak_mib": 1037.3,
+    "network": "seccomp; IPv4 socket errno EPERM verified before reading images",
+    "views": [
+      {
+        "id": "01",
+        "count": 12,
+        "inference_s": 13.848,
+        "size_wh": [
+          720,
+          480
+        ],
+        "coverage": 0.2649,
+        "max_mask_fraction": 0.1596,
+        "view": "Herz-Jesu-P8/0000"
+      },
+      {
+        "id": "02",
+        "count": 16,
+        "inference_s": 14.379,
+        "size_wh": [
+          720,
+          434
+        ],
+        "coverage": 0.5047,
+        "max_mask_fraction": 0.3038,
+        "view": "red/002"
+      },
+      {
+        "id": "03",
+        "count": 4,
+        "inference_s": 16.405,
+        "size_wh": [
+          720,
+          540
+        ],
+        "coverage": 0.3161,
+        "max_mask_fraction": 0.2239,
+        "view": "gropius/006"
+      },
+      {
+        "id": "04",
+        "count": 8,
+        "inference_s": 13.465,
+        "size_wh": [
+          720,
+          480
+        ],
+        "coverage": 0.0509,
+        "max_mask_fraction": 0.026,
+        "view": "rietveld/006"
+      }
+    ]
+  },
+  "automatic_private": {
+    "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+    "checkpoint_bytes": 156008466,
+    "torch": "2.15.0+cpu",
+    "device": "cpu-fp32",
+    "threads": 2,
+    "configuration": "configs/sam2.1/sam2.1_hiera_t.yaml",
+    "init_s": 0.783,
+    "grid": 10,
+    "pred_iou_min": 0.8,
+    "stability_min": 0.92,
+    "encoder_size": 1024,
+    "process_peak_mib": 1072.8,
+    "network": "seccomp; IPv4 socket errno EPERM verified before reading images",
+    "views": [
+      {
+        "id": "01",
+        "count": 12,
+        "inference_s": 13.249,
+        "size_wh": [
+          324,
+          720
+        ],
+        "coverage": 0.2876,
+        "max_mask_fraction": 0.2052,
+        "view": "P4"
+      },
+      {
+        "id": "02",
+        "count": 9,
+        "inference_s": 12.211,
+        "size_wh": [
+          324,
+          720
+        ],
+        "coverage": 0.5342,
+        "max_mask_fraction": 0.2512,
+        "view": "P5"
+      },
+      {
+        "id": "03",
+        "count": 8,
+        "inference_s": 14.643,
+        "size_wh": [
+          324,
+          720
+        ],
+        "coverage": 0.8331,
+        "max_mask_fraction": 0.3396,
+        "view": "P1"
+      },
+      {
+        "id": "04",
+        "count": 5,
+        "inference_s": 13.215,
+        "size_wh": [
+          324,
+          720
+        ],
+        "coverage": 0.802,
+        "max_mask_fraction": 0.5833,
+        "view": "P2"
+      },
+      {
+        "id": "05",
+        "count": 8,
+        "inference_s": 13.958,
+        "size_wh": [
+          720,
+          324
+        ],
+        "coverage": 0.2894,
+        "max_mask_fraction": 0.2051,
+        "view": "P3"
+      }
+    ]
+  },
+  "reserved_public_points": [
+    {
+      "id": "02",
+      "target": "Red House : pan de toit gauche",
+      "passes_all": 0,
+      "candidates": 16,
+      "positives": 4,
+      "negatives": 4,
+      "matching_mask_indices": [],
+      "largest_passes_all": false
+    },
+    {
+      "id": "02",
+      "target": "Red House : grande fenêtre gauche",
+      "passes_all": 0,
+      "candidates": 16,
+      "positives": 3,
+      "negatives": 4,
+      "matching_mask_indices": [],
+      "largest_passes_all": false
+    },
+    {
+      "id": "03",
+      "target": "Maison Gropius : bande de fenêtres hautes",
+      "passes_all": 0,
+      "candidates": 4,
+      "positives": 3,
+      "negatives": 4,
+      "matching_mask_indices": [],
+      "largest_passes_all": false
+    },
+    {
+      "id": "04",
+      "target": "Maison Schröder : panneau blanc avant",
+      "passes_all": 1,
+      "candidates": 8,
+      "positives": 3,
+      "negatives": 4,
+      "matching_mask_indices": [
+        0
+      ],
+      "largest_passes_all": true
+    }
+  ],
+  "reserved_private_points": [
+    {
+      "id": "01",
+      "target": "P4 : partie visible sous le linteau, hors objets occultants",
+      "passes_all": 0,
+      "candidates": 12,
+      "positives": 3,
+      "negatives": 4,
+      "matching_mask_indices": [],
+      "largest_passes_all": false
+    },
+    {
+      "id": "02",
+      "target": "P5 : partie visible sous le linteau, hors objets occultants",
+      "passes_all": 0,
+      "candidates": 9,
+      "positives": 3,
+      "negatives": 4,
+      "matching_mask_indices": [],
+      "largest_passes_all": false
+    },
+    {
+      "id": "03",
+      "target": "P1 : fenêtre à gauche à l’étage",
+      "passes_all": 0,
+      "candidates": 8,
+      "positives": 3,
+      "negatives": 4,
+      "matching_mask_indices": [],
+      "largest_passes_all": false
+    },
+    {
+      "id": "05",
+      "target": "P3 : garde-corps bois",
+      "passes_all": 1,
+      "candidates": 8,
+      "positives": 3,
+      "negatives": 4,
+      "matching_mask_indices": [
+        1
+      ],
+      "largest_passes_all": false
+    }
+  ],
+  "red_house_grid_16": {
+    "checkpoint_sha256": "7402e0d864fa82708a20fbd15bc84245c2f26dff0eb43a4b5b93452deb34be69",
+    "checkpoint_bytes": 156008466,
+    "torch": "2.15.0+cpu",
+    "device": "cpu-fp32",
+    "threads": 2,
+    "configuration": "configs/sam2.1/sam2.1_hiera_t.yaml",
+    "init_s": 0.558,
+    "grid": 16,
+    "pred_iou_min": 0.8,
+    "stability_min": 0.92,
+    "encoder_size": 1024,
+    "process_peak_mib": 1091.5,
+    "network": "seccomp; IPv4 socket errno EPERM verified before reading images",
+    "views": [
+      {
+        "id": "01",
+        "count": 23,
+        "inference_s": 30.385,
+        "size_wh": [
+          720,
+          434
+        ],
+        "coverage": 0.5358,
+        "max_mask_fraction": 0.3041,
+        "view": "red/002"
+      }
+    ],
+    "reserved_points": [
+      {
+        "id": "01",
+        "target": "Red House : pan de toit gauche",
+        "passes_all": 0,
+        "candidates": 23,
+        "positives": 4,
+        "negatives": 4,
+        "matching_mask_indices": [],
+        "largest_passes_all": false
+      },
+      {
+        "id": "01",
+        "target": "Red House : grande fenêtre gauche",
+        "passes_all": 0,
+        "candidates": 23,
+        "positives": 3,
+        "negatives": 4,
+        "matching_mask_indices": [],
+        "largest_passes_all": false
+      }
+    ]
+  }
+}

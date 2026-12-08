@@ -1,0 +1,6 @@
+[
+  {"id":"02","target":"Red House : pan de toit gauche","inside":[[112,166],[143,144],[165,128],[193,158]],"outside":[[154,242],[144,62],[262,204],[129,297]]},
+  {"id":"02","target":"Red House : grande fenêtre gauche","inside":[[208,266],[208,297],[203,316]],"outside":[[186,272],[235,279],[213,243],[201,336]]},
+  {"id":"03","target":"Maison Gropius : bande de fenêtres hautes","inside":[[349,199],[402,200],[449,200]],"outside":[[381,174],[247,199],[483,193],[402,237]]},
+  {"id":"04","target":"Maison Schröder : panneau blanc avant","inside":[[227,237],[237,258],[242,277]],"outside":[[195,270],[241,336],[306,283],[228,197]]}
+]

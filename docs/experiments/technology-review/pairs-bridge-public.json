@@ -1,0 +1,69 @@
+{
+  "scope": "deformed image points are not independent sensors; plane and angle are approximate",
+  "regions": [
+    {
+      "rank": 1,
+      "dust": {
+        "status": "candidate",
+        "fit": 2200,
+        "held": 2200,
+        "held_fraction": 1.0
+      },
+      "mast": {
+        "status": "candidate",
+        "fit": 2200,
+        "held": 2200,
+        "held_fraction": 1.0
+      },
+      "unoriented_angle_deg": 4.18
+    },
+    {
+      "rank": 2,
+      "dust": {
+        "status": "narrow",
+        "points": 441
+      },
+      "mast": {
+        "status": "candidate",
+        "fit": 1516,
+        "held": 1345,
+        "held_fraction": 0.998
+      }
+    },
+    {
+      "rank": 3,
+      "dust": {
+        "status": "narrow",
+        "points": 469
+      },
+      "mast": {
+        "status": "narrow",
+        "points": 2866
+      }
+    },
+    {
+      "rank": 4,
+      "dust": {
+        "status": "narrow",
+        "points": 487
+      },
+      "mast": {
+        "status": "narrow",
+        "points": 2803
+      }
+    },
+    {
+      "rank": 5,
+      "dust": {
+        "status": "narrow",
+        "points": 385
+      },
+      "mast": {
+        "status": "candidate",
+        "fit": 1201,
+        "held": 1181,
+        "held_fraction": 0.974
+      }
+    }
+  ]
+}
