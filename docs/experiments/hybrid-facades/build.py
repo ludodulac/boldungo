@@ -34,7 +34,7 @@ bpy.ops.object.delete(use_global=False)
 scene = bpy.context.scene
 palette = {
     "enduit": (.85,.84,.78), "mitoyen": (.36,.38,.35), "béton": (.69,.65,.57),
-    "soubassement": (.46,.46,.39), "bois": (.75,.50,.29), "structure": (.44,.31,.21),
+    "soubassement": (.46,.46,.39), "enduit de soubassement": (.76,.75,.70), "bois": (.75,.50,.29), "structure": (.44,.31,.21),
     "vitrage": (.15,.23,.26), "verre diffus": (.29,.40,.44), "encadrement": (.69,.62,.48),
     "châssis": (.86,.86,.81), "zinc": (.22,.25,.28), "parvis": (.47,.48,.47),
     "cour": (.52,.48,.41), "vantail plein": (.29,.33,.32), "poignée": (.71,.69,.56), "enduit sous abri": (.48,.46,.41), "trait de coupe": (.95,.47,.23),
@@ -149,13 +149,17 @@ for k,(length,coords) in mount.items():
     wall_breaks = (max(0.,shadow_min),shadow_max) if k=="garden" else ()
     shade_cap=deck-local.get("slab_drop_over_eave",.125)*H
     xx=sorted({0,length,*wall_breaks,*(v for a,b,*_ in apertures for v in (a,b))})
-    zz=sorted({foot,.32,H,*((shade_cap,) if k=="garden" else ()),*(v for _,_,c,d,_ in apertures for v in (c,d))})
+    band = float(local.get("side_base_band_z", .32)) if k == "side" else .32
+    if not foot < band < H:
+        raise ValueError("side_base_band_z must lie between foot and eave")
+    zz=sorted({foot,band,H,*((shade_cap,) if k=="garden" else ()),*(v for _,_,c,d,_ in apertures for v in (c,d))})
     for a,b in zip(xx,xx[1:]):
         for c,d in zip(zz,zz[1:]):
             if any(l<(a+b)/2<r and low<(c+d)/2<hi for l,r,low,hi,_ in apertures):
                 continue
             cover=k=="garden" and shadow_min<=(a+b)/2<=shadow_max and d<=shade_cap
-            mat="enduit sous abri" if cover else "soubassement" if d<=.32 else "enduit"
+            mat = ("enduit sous abri" if cover else "soubassement" if d <= .32
+                   else "enduit de soubassement" if k == "side" and d <= band else "enduit")
             tile(panel_name[k],a,b,c,d,0,.19,mat,"déduit" if views else "supposé")
     for a,b,c,d,role in apertures:
         style={"door":"Porte simple","french_door":"Porte-fenêtre","window":"Fenêtre",
@@ -205,7 +209,7 @@ box("Parvis",L,L+2.8,0,D,-.31,foot,"parvis")
 poly=rect(0,L+2.8,D,D+3.1)
 extrude("Rue en pente",[(x,y,-.31) for x,y in poly],
         [(x,y,foot+slope*max(0,L-x)) for x,y in poly],"parvis",
-        views="P2",note="signe visuellement plausible, pente non mesurée")
+        views="P2",note="profil relatif, raccordements masqués extrapolés, pente physique inconnue")
 bar("Descente", (L+.023,D+.023,foot),(L+.023,D+.023,H),.055,"zinc",
     evidence="observé",views="P2")
 
@@ -440,7 +444,8 @@ controls={
                        "post":[px,py],"beam_bottom":beam_bottom,"ground_z":foot},
     } if functional else None,
     "shell_units":"relative, scale chosen only for drawing",
-    "closure":"supposée", "variant":variant
+    "closure":"supposée", "variant":variant, "street_slope_relative":slope,
+    "side_render_band_z":local.get("side_base_band_z",.32)
 }
 (out/"checks.json").write_text(json.dumps(controls,indent=2,ensure_ascii=False))
 scene["evaluation"]="Architecture provisoire, pas de cotes du propriétaire, ni métrique ni validée"
