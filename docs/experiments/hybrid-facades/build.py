@@ -16,6 +16,17 @@ plan_file, camera_file, output, variant = sys.argv[sys.argv.index("--") + 1:]
 if variant not in ("lateral", "frontale", "hybride"):
     raise ValueError(variant)
 plan = json.loads(Path(plan_file).read_text())
+functional = plan.get("functional_state")
+F = functional["objects"] if functional else {}
+if functional:
+    from importlib.util import module_from_spec, spec_from_file_location
+    path = Path(__file__).resolve().parents[3] / "backend/brickhouse/vision/functional_architecture.py"
+    spec = spec_from_file_location("functional_architecture", path)
+    rules = module_from_spec(spec)
+    spec.loader.exec_module(rules)
+    beam_and_post, deck_footprint = rules.beam_and_post, rules.deck_footprint
+    developable_mass, opening_base, rake_profile = rules.developable_mass, rules.opening_base, rules.rake_profile
+
 out = Path(output)
 out.mkdir(parents=True, exist_ok=True)
 bpy.ops.object.select_all(action="SELECT")
@@ -26,7 +37,7 @@ palette = {
     "soubassement": (.46,.46,.39), "bois": (.75,.50,.29), "structure": (.44,.31,.21),
     "vitrage": (.15,.23,.26), "verre diffus": (.29,.40,.44), "encadrement": (.69,.62,.48),
     "châssis": (.86,.86,.81), "zinc": (.22,.25,.28), "parvis": (.47,.48,.47),
-    "cour": (.52,.48,.41), "enduit sous abri": (.48,.46,.41), "trait de coupe": (.95,.47,.23),
+    "cour": (.52,.48,.41), "vantail plein": (.29,.33,.32), "poignée": (.71,.69,.56), "enduit sous abri": (.48,.46,.41), "trait de coupe": (.95,.47,.23),
 }
 mats = {}
 for k, rgb in palette.items():
@@ -109,6 +120,7 @@ mount = {
     "closure": (D,lambda u,z,t:(t,D-u,z)),
 }
 wall_openings={}
+opening_controls={}
 for k,(length,coords) in mount.items():
     f=plan["facades"].get(k,{})
     views=wall_views.get(k,"")
@@ -120,10 +132,17 @@ for k,(length,coords) in mount.items():
     apertures=[]
     for a,c,b,d,role in f.get("openings",[]):
         c,d=c*H,d*H
-        if k=="garden" and role=="porte":
-            c=deck
-        if k=="garden" and role=="baie":
-            c=max(c,deck+.11)
+        if k=="garden" and functional and role in {"porte","baie"}:
+            role_key="left" if role=="porte" else "right"
+            role=F[role_key]["role"]
+            c=opening_base(role,c,deck)
+            if role in {"door","french_door"}:
+                d=max(c+.25,d)
+        else:
+            if k=="garden" and role=="porte":
+                c=deck
+            if k=="garden" and role=="baie":
+                c=max(c,deck+.11)
         apertures.append((a*length,b*length,c,d,role))
     wall_openings[k]=apertures
     shadow_min, shadow_max = local.get("mouth_x_over_eave",-.1/H)*H, .275*L
@@ -139,7 +158,17 @@ for k,(length,coords) in mount.items():
             mat="enduit sous abri" if cover else "soubassement" if d<=.32 else "enduit"
             tile(panel_name[k],a,b,c,d,0,.19,mat,"déduit" if views else "supposé")
     for a,b,c,d,role in apertures:
-        tile(role,a,b,c,d,.115,.143,"verre diffus" if role=="pavés de verre" else "vitrage","observé")
+        style={"door":"Porte simple","french_door":"Porte-fenêtre","window":"Fenêtre",
+               "unresolved_aperture":"Baie non tranchée"}.get(role,role)
+        leaf=tile(style,a,b,c,d,.115,.143,
+                  "vantail plein" if role=="door" else "verre diffus" if role=="pavés de verre" else "vitrage","observé")
+        if functional:
+            leaf["functional_role"]={"porte":"door","fenêtre":"window","baie":"unresolved_aperture"}.get(role,role)
+            if k=="garden" and role in {"door","french_door","window","unresolved_aperture"}:
+                slot="left" if (a+b)/2 < length/2 else "right"
+                leaf["architecture_id"]=slot
+                leaf["type_evidence"]="réponse du propriétaire" if slot in functional.get("owner_evidence",{}) else "lecture photographique provisoire"
+                opening_controls[slot]={"position":[(a+b)/2,c,d],"object":leaf.name,"role":role}
         for u,v,w,t in ((a-.055,b+.055,c-.05,c+.02),(a-.055,b+.055,d-.02,d+.06),
                         (a-.06,a+.025,c,d),(b-.025,b+.06,c,d)):
             tile("tableau",u,v,w,t,-.03,.10,"encadrement","déduit")
@@ -149,6 +178,10 @@ for k,(length,coords) in mount.items():
                 tile("joint vertical",x-.012,x+.012,c,d,.070,.101,"encadrement","déduit")
                 z=c+(d-c)*j/5
                 tile("joint horizontal",a,b,z-.012,z+.012,.070,.101,"encadrement","déduit")
+        elif role=="door":
+            x=a+.85*(b-a)
+            h=c+.46*(d-c)
+            tile("Poignée du vantail unique",x-.020,x+.020,h-.024,h+.026,.048,.118,"poignée","supposé")
         else:
             tile("montant",(a+b)/2-.024,(a+b)/2+.024,c,d,.061,.118,"châssis","déduit")
 
@@ -201,16 +234,19 @@ if variant=="frontale":
 else:
     box("Voile côté jardin",x0,x1,y0,y0+.39,bay_bottom,slab_lo,"béton",
         evidence="déduit",views="P4 P5")
-    box("Retour vers mur",x1-.36,x1,y0,0,bay_bottom,slab_lo,"béton",
-        note="fin du volume couvert inconnue")
+    if not functional or developable_mass(F.get("concrete_bay",{}).get("state","unknown")):
+        box("Retour vers mur",x1-.36,x1,y0,0,bay_bottom,slab_lo,"béton",
+            note="fin du volume couvert inconnue")
     mouth=(1,0,x0,(y0+.39)/2)
     lintel=((x0,-.19,slab_lo),(x0,y0+.39,slab_lo))
-box("Parapet du palier",x0+.02,x1,y0,y0+t,deck,deck+.83,"béton",
+landing_rail=box("Parapet du palier",x0+.02,x1,y0,y0+t,deck,deck+.83,"béton",
     evidence="déduit",views="P4 P5")
+landing_rail["functional_role"]="parapet"
 if variant!="frontale":
     turn_edge=min(-.05,max(y0+.46,local.get("stair_turn_y",-.78)+.025)) if variant=="hybride" else y0+.46
-    box("Retour de parapet",x0,x0+t,y0,turn_edge,deck,deck+.83,"béton",
+    return_rail_obj=box("Retour de parapet",x0,x0+t,y0,turn_edge,deck,deck+.83,"béton",
         evidence="déduit",views="P4 P5",note="ne traverse pas la volée haute")
+    return_rail_obj["functional_role"]="parapet"
 
 collection("Escalier | deux volées, raccord intermédiaire provisoire")
 xlow0,xlow1=-1.52,-.65
@@ -238,8 +274,14 @@ for i in range(n1):
         note="nombre exact et détail des marches occultés")
 off=.135
 ring=[(lower_far,foot),(lower_near,foot),(lower_near,turn+.79),(lower_far,foot+.79)]
-extrude("Joue basse maçonnée",[(xlow0-off,y,z) for y,z in ring],[(xlow0,y,z) for y,z in ring],
+lower_rail_obj=extrude("Joue basse maçonnée",[(xlow0-off,y,z) for y,z in ring],[(xlow0,y,z) for y,z in ring],
         "béton",evidence="déduit",views="P5",note="prolongement vers le sol visible, géométrie cachée")
+lower_rail_obj["functional_role"]="parapet"
+if functional:
+    inner_rail=extrude("Deuxième joue de la volée basse",[(xlow1,y,z) for y,z in ring],
+        [(xlow1+off,y,z) for y,z in ring],"béton",evidence="déduit",views="P5",
+        note="deux rives inclinées visibles ; géométrie et fondations non mesurées")
+    inner_rail["functional_role"]="parapet"
 for i in range(n2):
     # Upper flight proceeds along the wall. It is not a solid obstruction.
     start=xlow1 if variant=="hybride" else xlow0
@@ -250,8 +292,27 @@ for i in range(n2):
         evidence="déduit",views="P4 P5",note="support derrière l’ouvrage inconnu")
 if variant=="hybride":
     sr=[(xlow1,turn-.12),(x0,deck-.12),(x0,deck+.81),(xlow1,turn+.81)]
-    extrude("Parapet haut continu",[(x,upper_near,z) for x,z in sr],
-            [(x,upper_near+.12,z) for x,z in sr],"béton",evidence="déduit",views="P4 P5")
+    if functional and F["stairs"]["upper_to_ground"]:
+        sr=rake_profile(xlow1,x0,turn,deck,.81,foot,True)
+    upper_rail_obj=extrude("Joue haute au sol" if functional and F["stairs"]["upper_to_ground"] else "Parapet haut continu",
+            [(x,upper_near,z) for x,z in sr],
+            [(x,upper_near+.12,z) for x,z in sr],"béton",evidence="déduit",views="P4 P5",
+            note="prolongement confirmé par le propriétaire ; profil et appuis hypothétiques" if functional and F["stairs"]["upper_to_ground"]
+            else "bas masqué ; le support n’est pas établi")
+    upper_rail_obj["functional_role"]="parapet"
+    if functional and F["stairs"]["return_rail"]:
+        # Opposite the upper-flight departure: enclosure continues on exposed edges only.
+        rail_height=turn+.79
+        tr=box("Parapet du repos, côté extérieur",xlow0-off,xlow0,turn_near,turn_near+.77,
+               foot,rail_height,"béton",note="retour déduit, trajet ouvert")
+        tr["functional_role"]="parapet"
+        tr=box("Parapet en retour du repos",xlow0-off,xlow1+.06,turn_near+.67,turn_near+.77,
+               foot,rail_height,"béton",note="ne traverse ni la volée ni l’arrivée")
+        tr["functional_role"]="parapet"
+        # Bridge the exposed inner cheek from the lower flight to the upper sloping wall.
+        tr=box("Jonction des deux parapets",xlow1,xlow1+.135,turn_near-.035,turn_near+.124,
+               foot,rail_height,"béton",note="assemblage au changement de direction, réglage provisoire")
+        tr["functional_role"]="parapet"
 else:
     bar("Ligne inclinée du parapet haut",(xlow0,lower_near,turn+.68),(x0,lower_near,deck+.69),
         .15,"béton",evidence="déduit",views="P4 P5")
@@ -263,8 +324,12 @@ x_end=.96*L
 d=local.get("timber_depth_over_eave",.33)*H
 v=[(x1,0), (x1,-d), (x_end-.54,-d), (x_end,-d+.49), (x_end,0)] if variant=="hybride" else [
     (x1,0),(x1,-d),(x_end,-d),(x_end,0)]
+if functional:
+    edge=F["deck"]["edge"]
+    v,outer_corner=deck_footprint(x1,x_end,d,edge,.24 if edge=="oblique" else .49)
 prism("Platelage continu",v,deck-.13,deck,"bois",evidence="déduit",views="P3 P4 P5",
-      note="retour ou pan oblique : variantes, pas une certitude")
+      note="côté oblique confirmé, décalage non mesuré" if functional and edge=="oblique"
+      else "retour ou pan oblique : variantes, pas une certitude")
 for v1,v2 in zip(v[1:-1],v[2:]):
     for h in (.06,.81):
         bar("Lisse",(*v1,deck+h),(*v2,deck+h),.073,"bois",evidence="observé",views="P3")
@@ -275,15 +340,26 @@ for v1,v2 in zip(v[1:-1],v[2:]):
         bar("Barreau",(*q,deck+.06),(*q,deck+.82),.047,"bois",evidence="observé",views="P3")
 # Position is independent of the number of balusters and has positive contacts.
 px,py = local.get("wood_post_along_facade",.76)*L,-d+.12
+right=x_end-(.54 if variant=="hybride" else 0)
+tips=[px-.52,px+.52]
+if functional:
+    right=outer_corner[0]
+    (px,py),tips=beam_and_post((x1,right),outer_corner,F["post"]["mode"])
 beam_bottom=deck-.33
-box("Poutre du front",x1,x_end-(.54 if variant=="hybride" else 0),py-.08,py+.08,beam_bottom,deck-.13,"structure",evidence="déduit",views="P3")
-box("Poteau décalé",px-.085,px+.085,py-.085,py+.085,foot,beam_bottom,"structure",
+beam_ob=box("Poutre du front",x1,right,py-.08,py+.08,beam_bottom,deck-.13,"structure",evidence="déduit",views="P3")
+beam_ob["functional_role"]="beam"
+post_ob=box("Poteau en Y" if functional else "Poteau décalé",px-.085,px+.085,py-.085,py+.085,foot,beam_bottom,"structure",
     evidence="observé",views="P3",note="coordonnées au sol non mesurées")
-for sign in (-1,1):
-    bar("Renfort Y",(px,py,beam_bottom-.53),(px+sign*.52,py,beam_bottom),.09,
-        "structure",evidence="observé",views="P3")
-collection("Contexte | voisin non modélisé")
-box("Mitoyen, masse simplifiée",-3.25,0,.06,D-.08,foot,H-.68,"mitoyen",views="P3 P5")
+post_ob["functional_role"]="support"
+for target in tips:
+    bar("Renfort Y",(px,py,beam_bottom-.53),(target,py,beam_bottom),.09,
+        "structure",evidence="observé",views="P3")["functional_role"]="brace"
+if not functional or developable_mass(F["behind_stairs"]["state"]):
+    collection("Contexte | voisin non modélisé")
+    box("Mitoyen, masse simplifiée",-3.25,0,.06,D-.08,foot,H-.68,"mitoyen",views="P3 P5")["functional_role"]="context_mass"
+if functional and developable_mass(F["below_deck"]["state"]):
+    box("Hypothèse : clôture sous le bois",x1+.08,right-.05,py+.31,py+.45,foot,deck-.13,"béton",
+        note="occultation et fermeture doivent rester distinctes")["functional_role"]="wall"
 
 bpy.context.view_layer.update()
 geometry=[o for o in scene.objects if o.type=="MESH"]
@@ -335,12 +411,24 @@ controls={
     "cheek_top_ends":[[xlow0-off,lower_near,turn+.79],[xlow0-off,lower_far,foot+.79]],
     "wall_shell":[L,D,H],
     "stair_runs":[lower_near-lower_far,x0-(xlow1 if variant=="hybride" else xlow0)],
+    "functional": {
+        "openings":opening_controls,"deck_outline":v,"corner_distance":math.hypot(right-px,-d-py),
+        "walkable_lane_rays": [[y,z,ray((x0-.96,y,z),(1,0,0),1.88)] for y in (y0+.49,y0+.65,y0+.81)
+                               for z in (.24,.73,1.30,1.69)],
+        "under_timber_rays": [[q,z,ray((q,-d-.15,z),(0,1,0),d-.01)]
+                               for q in (x1+.28,(x1+px)/2,px+.19) for z in (.28,.90,1.44)],
+        "coordinates":{"left_edge":x0,"landing_out_y":y0,"upper_near":upper_near,"lower_start":lower_far,
+                       "lower_stop":lower_near,"lower_outer_x":xlow0-off,"lower_inner_x":xlow1,
+                       "post":[px,py],"beam_bottom":beam_bottom,"ground_z":foot},
+    } if functional else None,
     "shell_units":"relative, scale chosen only for drawing",
     "closure":"supposée", "variant":variant
 }
 (out/"checks.json").write_text(json.dumps(controls,indent=2,ensure_ascii=False))
 scene["evaluation"]="Architecture provisoire, pas de cotes du propriétaire, ni métrique ni validée"
 scene["variant"]=variant
+if functional:
+    scene["évidence_propriétaire"]=json.dumps(functional.get("owner_evidence",{}),ensure_ascii=False)
 scene["local_view_islands"]=str(plan["view_islands"])
 scene.render.engine="BLENDER_WORKBENCH"
 shade=scene.display.shading

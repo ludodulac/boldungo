@@ -1,0 +1,169 @@
+{
+  "scope": "rayons identiques dans les trois scènes, témoins owner pour comparaison uniquement; photo P3 pose conditionnelle; aucune estimation métrique",
+  "notes": {
+    "wood_camera_conditioned": "Deux rayons rasent une joue béton quelle que soit la version : recalage/association résiduelle, pas preuve d’un bouchon dans le bois.",
+    "context_excluded_from_house": "Masse exclue comme hors-sujet, pas une négation du voisin visible sur les photos.",
+    "unknown_behind_concrete_mouth": "Sans retour, les trois sondes restent indéterminées : ni traversée complète ni fond observés.",
+    "right_terrace_french_door": "La variante autonome marque la baie de droite indécidable; elle n’est pas comptée comme une mauvaise prédiction.",
+    "rail_wall_at_turn": "Même contact local testé dans les trois variantes; aucun changement à attribuer au cycle.",
+    "upper_wall_to_ground_joint": "Contact d’une section seulement; ne prouve aucune stabilité réglementaire."
+  },
+  "models": {
+    "baseline": {
+      "wood_clearance_design": {
+        "supports": 15,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "wood_camera_conditioned": {
+        "supports": 6,
+        "contradicts": 2,
+        "unresolved": 2
+      },
+      "context_excluded_from_house": {
+        "supports": 0,
+        "contradicts": 6,
+        "unresolved": 0
+      },
+      "unknown_behind_concrete_mouth": {
+        "supports": 0,
+        "contradicts": 0,
+        "unresolved": 3
+      },
+      "left_normal_door": {
+        "supports": 0,
+        "contradicts": 4,
+        "unresolved": 0
+      },
+      "right_terrace_french_door": {
+        "supports": 0,
+        "contradicts": 4,
+        "unresolved": 0
+      },
+      "lower_inner_parapet": {
+        "supports": 0,
+        "contradicts": 3,
+        "unresolved": 0
+      },
+      "upper_wall_goes_to_ground": {
+        "supports": 0,
+        "contradicts": 12,
+        "unresolved": 0
+      },
+      "rail_wall_at_turn": {
+        "supports": 1,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "upper_wall_to_ground_joint": {
+        "supports": 0,
+        "contradicts": 1,
+        "unresolved": 0
+      }
+    },
+    "autonome": {
+      "wood_clearance_design": {
+        "supports": 15,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "wood_camera_conditioned": {
+        "supports": 6,
+        "contradicts": 2,
+        "unresolved": 2
+      },
+      "context_excluded_from_house": {
+        "supports": 6,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "unknown_behind_concrete_mouth": {
+        "supports": 0,
+        "contradicts": 0,
+        "unresolved": 3
+      },
+      "left_normal_door": {
+        "supports": 4,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "right_terrace_french_door": {
+        "supports": 0,
+        "contradicts": 0,
+        "unresolved": 4
+      },
+      "lower_inner_parapet": {
+        "supports": 3,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "upper_wall_goes_to_ground": {
+        "supports": 0,
+        "contradicts": 12,
+        "unresolved": 0
+      },
+      "rail_wall_at_turn": {
+        "supports": 1,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "upper_wall_to_ground_joint": {
+        "supports": 0,
+        "contradicts": 1,
+        "unresolved": 0
+      }
+    },
+    "assistee": {
+      "wood_clearance_design": {
+        "supports": 15,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "wood_camera_conditioned": {
+        "supports": 6,
+        "contradicts": 2,
+        "unresolved": 2
+      },
+      "context_excluded_from_house": {
+        "supports": 6,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "unknown_behind_concrete_mouth": {
+        "supports": 0,
+        "contradicts": 0,
+        "unresolved": 3
+      },
+      "left_normal_door": {
+        "supports": 4,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "right_terrace_french_door": {
+        "supports": 4,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "lower_inner_parapet": {
+        "supports": 3,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "upper_wall_goes_to_ground": {
+        "supports": 12,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "rail_wall_at_turn": {
+        "supports": 1,
+        "contradicts": 0,
+        "unresolved": 0
+      },
+      "upper_wall_to_ground_joint": {
+        "supports": 1,
+        "contradicts": 0,
+        "unresolved": 0
+      }
+    }
+  }
+}

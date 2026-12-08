@@ -1,0 +1,9 @@
+{
+  "objects": {
+    "porch": {"occupancy": "unknown"},
+    "porch-assembly": {"kind": "covered-entry"},
+    "right-opening": {"kind": "unknown"},
+    "roof": {"kind": "gable"}
+  },
+  "depends_on": {"porch-assembly": ["porch"]}
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "porch-opening",
+    "object_id": "porch",
+    "label": "Passage sous le porche",
+    "prompt": "Cet espace permet-il de passer sous le porche ?",
+    "hypotheses": [
+      {"id":"clear","label":"Oui, le passage reste ouvert","effect":"access","diagram":"hollow","probability":0.55,"changes":{"porch":{"occupancy":"clear"}}},
+      {"id":"blocked","label":"Non, un mur ferme le passage","effect":"access","diagram":"solid","probability":0.45,"changes":{"porch":{"occupancy":"solid"}}}
+    ]
+  },
+  {
+    "id": "right-opening",
+    "object_id": "right-opening",
+    "label": "Ouverture à droite",
+    "prompt": "Est-ce une fenêtre ou peut-on passer par cette ouverture ?",
+    "hypotheses": [
+      {"id":"window","label":"Une fenêtre","effect":"access","diagram":"window","probability":0.55,"changes":{"right-opening":{"kind":"window"}}},
+      {"id":"door","label":"Une porte","effect":"access","diagram":"door","probability":0.45,"changes":{"right-opening":{"kind":"door"}}}
+    ]
+  }
+]

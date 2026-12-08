@@ -1,0 +1,116 @@
+{
+  "public": {
+    "inference": {
+      "views": 2,
+      "raster_wh": [
+        504,
+        336
+      ],
+      "weight_sha256": "c5606f982ca7e70ca94deb152107cc105b1db5f45316d25a2f84e2ee212be2f5",
+      "dtype": "torch.float16 (AMP fallback from bf16 request)",
+      "parameters": 563335382,
+      "verified_tied_aliases": 76,
+      "inference_seconds": 60.098,
+      "threads": 2,
+      "load_seconds": 8.126,
+      "max_rss_mib": 5084.88,
+      "positive_depth_fraction": 1.0,
+      "image_only": true,
+      "kernel_network_filter_checked": false,
+      "kernel_filter_used": true
+    },
+    "audit": {
+      "rgb_two_view": {
+        "first": 1,
+        "second": 2,
+        "status": "checked_reference",
+        "mutual_matches": 471,
+        "reference_inliers": 467,
+        "occupied_cells": [
+          12,
+          12
+        ],
+        "sampson_median_px": 0.4765253725514179,
+        "depth_median_px": 1.9015610488543235,
+        "depth_within_3px": 0.6702355460385439,
+        "depth_front_count": 467
+      },
+      "scope": "Image-only model; independent RGB feature audit, not architectural verification.",
+      "external_camera_geometry": {
+        "rotation_error_deg": 0.7847836155857962,
+        "baseline_direction_error_deg": 1.6909373439259383,
+        "predicted_to_reference_baseline_length": 0.837644404156469,
+        "matches_against_external_cameras": 462,
+        "rgb_on_external_matches": {
+          "status": "checked_reference",
+          "sampson_median_px": 0.4748423519361539,
+          "depth_median_px": 1.8981285304596955,
+          "depth_within_3px": 0.6731601731601732,
+          "depth_front_count": 462
+        },
+        "depth_fit_samples": 242,
+        "depth_check_samples": 220,
+        "scale_fitted_to_first": 1.2353061025115992,
+        "depth_check_relative_error_pct": [
+          2.3565175586497067,
+          1.8398810016348688
+        ],
+        "depth_check_unaligned_error_pct": [
+          18.38308218306527,
+          18.169081340573555
+        ]
+      },
+      "unseen_photo": {
+        "status": "checked_unseen_view",
+        "pose_candidates": 441,
+        "check_candidates": 352,
+        "pose_inliers": 404,
+        "check_median_px": 1.3765860987774776,
+        "check_within_3px": 0.9289772727272727
+      }
+    }
+  },
+  "near": {
+    "inference": {
+      "views": 2,
+      "raster_wh": [
+        224,
+        504
+      ],
+      "weight_sha256": "c5606f982ca7e70ca94deb152107cc105b1db5f45316d25a2f84e2ee212be2f5",
+      "dtype": "torch.float16 (AMP fallback from bf16 request)",
+      "parameters": 563335382,
+      "verified_tied_aliases": 76,
+      "inference_seconds": 39.115,
+      "threads": 2,
+      "load_seconds": 7.014,
+      "max_rss_mib": 5012.98,
+      "positive_depth_fraction": 1.0,
+      "image_only": true,
+      "kernel_network_filter_checked": true,
+      "kernel_filter_used": true
+    },
+    "audit": {
+      "rgb_two_view": {
+        "first": 1,
+        "second": 2,
+        "status": "checked_reference",
+        "mutual_matches": 38,
+        "reference_inliers": 29,
+        "occupied_cells": [
+          7,
+          6
+        ],
+        "sampson_median_px": 2.6918655741064432,
+        "depth_median_px": 4.370776707445603,
+        "depth_within_3px": 0.13793103448275862,
+        "depth_front_count": 29
+      },
+      "scope": "Image-only model; independent RGB feature audit, not architectural verification."
+    },
+    "selected_internal_patch_sift_controls": [
+      0,
+      0
+    ]
+  }
+}

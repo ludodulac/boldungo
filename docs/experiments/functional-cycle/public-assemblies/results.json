@@ -1,0 +1,98 @@
+{
+  "entry": {
+    "unknown_filled": {
+      "4": {
+        "projected": 9,
+        "inside_photo_door": 6,
+        "hits_door_or_leaf": 0,
+        "hits_false_block": 6
+      },
+      "3": {
+        "projected": 9,
+        "inside_photo_door": 6,
+        "hits_door_or_leaf": 0,
+        "hits_false_block": 6
+      },
+      "approach": {
+        "tested": 9,
+        "doors_or_leaves": 0,
+        "phantom_wall": 9
+      },
+      "inspection_issues": {
+        "blocked_void": 9,
+        "sample_unknown": 1
+      }
+    },
+    "resolved": {
+      "4": {
+        "projected": 9,
+        "inside_photo_door": 6,
+        "hits_door_or_leaf": 6,
+        "hits_false_block": 0
+      },
+      "3": {
+        "projected": 9,
+        "inside_photo_door": 6,
+        "hits_door_or_leaf": 6,
+        "hits_false_block": 0
+      },
+      "approach": {
+        "tested": 9,
+        "doors_or_leaves": 9,
+        "phantom_wall": 0
+      },
+      "inspection_issues": {
+        "sample_unknown": 1,
+        "void_clear_at_sample": 9
+      }
+    }
+  },
+  "herz": {
+    "unknown_filled": {
+      "4": {
+        "projected": 9,
+        "inside_photo_door": 9,
+        "hits_door_or_leaf": 0,
+        "hits_false_block": 9
+      },
+      "5": {
+        "projected": 9,
+        "inside_photo_door": 9,
+        "hits_door_or_leaf": 0,
+        "hits_false_block": 9
+      },
+      "approach": {
+        "tested": 9,
+        "doors_or_leaves": 0,
+        "phantom_wall": 9
+      },
+      "inspection_issues": {
+        "blocked_void": 9,
+        "sample_unknown": 1
+      }
+    },
+    "resolved": {
+      "4": {
+        "projected": 9,
+        "inside_photo_door": 9,
+        "hits_door_or_leaf": 9,
+        "hits_false_block": 0
+      },
+      "5": {
+        "projected": 9,
+        "inside_photo_door": 9,
+        "hits_door_or_leaf": 9,
+        "hits_false_block": 0
+      },
+      "approach": {
+        "tested": 9,
+        "doors_or_leaves": 9,
+        "phantom_wall": 0
+      },
+      "inspection_issues": {
+        "sample_unknown": 1,
+        "void_clear_at_sample": 9
+      }
+    }
+  }
+}

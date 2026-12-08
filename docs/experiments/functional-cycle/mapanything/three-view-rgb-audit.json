@@ -1,0 +1,32 @@
+{
+  "scope": "Image-only model; independent RGB feature audit, not architectural verification.",
+  "rgb_all_pairs": [
+    {
+      "first": 1,
+      "second": 2,
+      "status": "insufficient_reference",
+      "mutual_matches": 5
+    },
+    {
+      "first": 1,
+      "second": 3,
+      "status": "insufficient_reference",
+      "mutual_matches": 7
+    },
+    {
+      "first": 2,
+      "second": 3,
+      "status": "checked_reference",
+      "mutual_matches": 38,
+      "reference_inliers": 29,
+      "occupied_cells": [
+        7,
+        7
+      ],
+      "sampson_median_px": 1.0330618807696779,
+      "depth_median_px": 2.324653019723786,
+      "depth_within_3px": 0.8275862068965517,
+      "depth_front_count": 29
+    }
+  ]
+}
