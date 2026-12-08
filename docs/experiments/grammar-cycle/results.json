@@ -1,0 +1,533 @@
+{
+  "variants": {
+    "l-side": {
+      "rays_clear": 12,
+      "rays_total": 12,
+      "approach_clear": 3,
+      "approach_total": 9,
+      "ray_stop_types": [
+        "Retour maçonné vers bois"
+      ],
+      "parts": 367,
+      "geometry_only": {
+        "covered_bay": "mismatch",
+        "bay_void": "mismatch",
+        "exit_verified": false,
+        "deck": "compatible_model_checks_only",
+        "stair": "compatible_model_checks_only",
+        "hypotheses": 2,
+        "stair_checks": {
+          "('lower', 'lower_level')": "compatible",
+          "('upper', 'upper_level')": "compatible",
+          "('first_arrival', 'landing')": "compatible",
+          "('last_departure', 'landing')": "compatible"
+        }
+      },
+      "proportion_screen": {
+        "groups": {
+          "stair-0": [
+            [
+              0.6801619433198381,
+              1.3036437246963566
+            ],
+            [
+              0.6194690265486726,
+              1.1150442477876106
+            ]
+          ],
+          "stair-1": [
+            [
+              0.6967741935483871,
+              1.335483870967742
+            ],
+            [
+              0.6545454545454545,
+              1.178181818181818
+            ]
+          ],
+          "street-door": [
+            [
+              0.812807881773399,
+              1.2068965517241381
+            ]
+          ],
+          "deck-guard": [
+            [
+              0.8152173913043478,
+              1.358695652173913
+            ]
+          ]
+        },
+        "agreement": [
+          0.8152173913043478,
+          1.1150442477876106
+        ],
+        "state": "soft_agreement",
+        "assign_metric_scale": false
+      }
+    },
+    "l-front": {
+      "rays_clear": 12,
+      "rays_total": 12,
+      "approach_clear": 9,
+      "approach_total": 9,
+      "ray_stop_types": [
+        "Jardin",
+        "Mitoyen, contexte non reconstruit"
+      ],
+      "parts": 366,
+      "geometry_only": {
+        "covered_bay": "compatible_model_checks_only",
+        "bay_void": "clear_sample_in_model",
+        "exit_verified": false,
+        "deck": "compatible_model_checks_only",
+        "stair": "compatible_model_checks_only",
+        "hypotheses": 2,
+        "stair_checks": {
+          "('lower', 'lower_level')": "compatible",
+          "('upper', 'upper_level')": "compatible",
+          "('first_arrival', 'landing')": "compatible",
+          "('last_departure', 'landing')": "compatible"
+        }
+      },
+      "proportion_screen": {
+        "groups": {
+          "stair-0": [
+            [
+              0.6801619433198381,
+              1.3036437246963566
+            ],
+            [
+              0.6194690265486726,
+              1.1150442477876106
+            ]
+          ],
+          "stair-1": [
+            [
+              0.6967741935483871,
+              1.335483870967742
+            ],
+            [
+              0.6545454545454545,
+              1.178181818181818
+            ]
+          ],
+          "street-door": [
+            [
+              0.812807881773399,
+              1.2068965517241381
+            ]
+          ],
+          "deck-guard": [
+            [
+              0.8152173913043478,
+              1.358695652173913
+            ]
+          ]
+        },
+        "agreement": [
+          0.8152173913043478,
+          1.1150442477876106
+        ],
+        "state": "soft_agreement",
+        "assign_metric_scale": false
+      }
+    },
+    "u-side": {
+      "rays_clear": 8,
+      "rays_total": 12,
+      "approach_clear": 3,
+      "approach_total": 9,
+      "ray_stop_types": [
+        "Retour maçonné vers bois",
+        "Volée haute"
+      ],
+      "parts": 366,
+      "geometry_only": {
+        "covered_bay": "mismatch",
+        "bay_void": "mismatch",
+        "exit_verified": false,
+        "deck": "compatible_model_checks_only",
+        "stair": "compatible_model_checks_only",
+        "hypotheses": 2,
+        "stair_checks": {
+          "('lower', 'lower_level')": "compatible",
+          "('upper', 'upper_level')": "compatible",
+          "('first_arrival', 'landing')": "compatible",
+          "('last_departure', 'landing')": "compatible"
+        }
+      },
+      "proportion_screen": {
+        "groups": {
+          "stair-0": [
+            [
+              0.6801619433198381,
+              1.3036437246963566
+            ],
+            [
+              0.6086956521739131,
+              1.0956521739130434
+            ]
+          ],
+          "stair-1": [
+            [
+              0.6967741935483871,
+              1.335483870967742
+            ],
+            [
+              0.6428571428571429,
+              1.157142857142857
+            ]
+          ],
+          "street-door": [
+            [
+              0.812807881773399,
+              1.2068965517241381
+            ]
+          ],
+          "deck-guard": [
+            [
+              0.8152173913043478,
+              1.358695652173913
+            ]
+          ]
+        },
+        "agreement": [
+          0.8152173913043478,
+          1.0956521739130434
+        ],
+        "state": "soft_agreement",
+        "assign_metric_scale": false
+      }
+    },
+    "l-return": {
+      "rays_clear": 12,
+      "rays_total": 12,
+      "approach_clear": 9,
+      "approach_total": 9,
+      "ray_stop_types": [
+        "Jardin",
+        "Mitoyen, contexte non reconstruit"
+      ],
+      "parts": 368,
+      "geometry_only": {
+        "covered_bay": "compatible_model_checks_only",
+        "bay_void": "clear_sample_in_model",
+        "exit_verified": false,
+        "deck": "compatible_model_checks_only",
+        "stair": "mismatch",
+        "hypotheses": 2,
+        "stair_checks": {
+          "('lower', 'lower_level')": "compatible",
+          "('upper', 'upper_level')": "compatible",
+          "('first_arrival', 'landing')": "mismatch",
+          "('last_departure', 'landing')": "compatible"
+        }
+      },
+      "proportion_screen": {
+        "groups": {
+          "stair-0": [
+            [
+              0.6801619433198381,
+              1.3036437246963566
+            ],
+            [
+              0.7161523502868898,
+              1.2890742305164016
+            ]
+          ],
+          "stair-1": [
+            [
+              0.6967741935483871,
+              1.335483870967742
+            ],
+            [
+              0.7725321888412018,
+              1.390557939914163
+            ]
+          ],
+          "street-door": [
+            [
+              0.812807881773399,
+              1.2068965517241381
+            ]
+          ],
+          "deck-guard": [
+            [
+              0.8152173913043478,
+              1.358695652173913
+            ]
+          ]
+        },
+        "agreement": [
+          0.8152173913043478,
+          1.2068965517241381
+        ],
+        "state": "soft_agreement",
+        "assign_metric_scale": false
+      }
+    },
+    "l-final": {
+      "rays_clear": 12,
+      "rays_total": 12,
+      "approach_clear": 9,
+      "approach_total": 9,
+      "ray_stop_types": [
+        "Jardin",
+        "Mitoyen, contexte non reconstruit"
+      ],
+      "parts": 366,
+      "geometry_only": {
+        "covered_bay": "compatible_model_checks_only",
+        "bay_void": "clear_sample_in_model",
+        "exit_verified": false,
+        "deck": "compatible_model_checks_only",
+        "stair": "compatible_model_checks_only",
+        "hypotheses": 2,
+        "stair_checks": {
+          "('lower', 'lower_level')": "compatible",
+          "('upper', 'upper_level')": "compatible",
+          "('first_arrival', 'landing')": "compatible",
+          "('last_departure', 'landing')": "compatible"
+        }
+      },
+      "proportion_screen": {
+        "groups": {
+          "stair-0": [
+            [
+              0.6801619433198381,
+              1.3036437246963566
+            ],
+            [
+              0.7329842931937173,
+              1.3193717277486912
+            ]
+          ],
+          "stair-1": [
+            [
+              0.6967741935483871,
+              1.335483870967742
+            ],
+            [
+              0.6569343065693432,
+              1.1824817518248176
+            ]
+          ],
+          "street-door": [
+            [
+              0.812807881773399,
+              1.2068965517241381
+            ]
+          ],
+          "deck-guard": [
+            [
+              0.8152173913043478,
+              1.358695652173913
+            ]
+          ]
+        },
+        "agreement": [
+          0.8152173913043478,
+          1.1824817518248176
+        ],
+        "state": "soft_agreement",
+        "assign_metric_scale": false
+      }
+    }
+  },
+  "reject_u": {
+    "status": "rejected",
+    "axes": {
+      "visual": {
+        "state": "unknown",
+        "delta": null
+      },
+      "proportions": {
+        "state": "unknown",
+        "delta": null
+      },
+      "identity": {
+        "state": "unknown",
+        "delta": null
+      },
+      "orientation": {
+        "state": "unknown",
+        "delta": null
+      },
+      "relations": {
+        "state": "unknown",
+        "delta": null
+      },
+      "voids": {
+        "state": "lost",
+        "delta": -0.33333333333333337
+      },
+      "construction": {
+        "state": "unknown",
+        "delta": null
+      },
+      "multiview": {
+        "state": "unknown",
+        "delta": null
+      }
+    },
+    "critical_vetoes": [
+      "voids"
+    ],
+    "unresolved": [
+      "visual",
+      "proportions",
+      "identity",
+      "orientation",
+      "relations",
+      "construction",
+      "multiview"
+    ],
+    "total_score": null
+  },
+  "automatic_cues": [
+    {
+      "view": "P1",
+      "segments": 118,
+      "junctions": 32,
+      "directions": [
+        {
+          "axis": "across_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 39,
+          "hold": 26,
+          "parallel_hold_support": 14,
+          "parallel_hold_median_deg": 3.6322686807769307,
+          "hold_supported": 17,
+          "hold_median_angle_deg": 2.2530399238652654,
+          "finite_beats_parallel": true
+        },
+        {
+          "axis": "uprights_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 27,
+          "hold": 32,
+          "parallel_hold_support": 29,
+          "parallel_hold_median_deg": 1.548753848663479,
+          "hold_supported": 30,
+          "hold_median_angle_deg": 0.5130806839288876,
+          "finite_beats_parallel": false
+        }
+      ]
+    },
+    {
+      "view": "P2",
+      "segments": 110,
+      "junctions": 12,
+      "directions": [
+        {
+          "axis": "across_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 12,
+          "hold": 32,
+          "parallel_hold_support": 6,
+          "parallel_hold_median_deg": 9.603381946235938,
+          "hold_supported": 13,
+          "hold_median_angle_deg": 7.346736017811246,
+          "finite_beats_parallel": true
+        },
+        {
+          "axis": "uprights_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 42,
+          "hold": 45,
+          "parallel_hold_support": 32,
+          "parallel_hold_median_deg": 2.634002894147314,
+          "hold_supported": 43,
+          "hold_median_angle_deg": 1.673458551242785,
+          "finite_beats_parallel": true
+        }
+      ]
+    },
+    {
+      "view": "P3",
+      "segments": 93,
+      "junctions": 27,
+      "directions": [
+        {
+          "axis": "across_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 34,
+          "hold": 40,
+          "parallel_hold_support": 15,
+          "parallel_hold_median_deg": 5.870668907438546,
+          "hold_supported": 18,
+          "hold_median_angle_deg": 4.435372811874133,
+          "finite_beats_parallel": true
+        },
+        {
+          "axis": "uprights_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 23,
+          "hold": 52,
+          "parallel_hold_support": 29,
+          "parallel_hold_median_deg": 3.6661098267668475,
+          "hold_supported": 48,
+          "hold_median_angle_deg": 0.7728261559043496,
+          "finite_beats_parallel": true
+        }
+      ]
+    },
+    {
+      "view": "P4",
+      "segments": 86,
+      "junctions": 11,
+      "directions": [
+        {
+          "axis": "across_image",
+          "status": "parallel_image_direction",
+          "fit": 20,
+          "hold": 19,
+          "parallel_hold_support": 4,
+          "parallel_hold_median_deg": 11.390662600769605,
+          "hold_supported": 4
+        },
+        {
+          "axis": "uprights_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 57,
+          "hold": 43,
+          "parallel_hold_support": 26,
+          "parallel_hold_median_deg": 2.773500218692424,
+          "hold_supported": 29,
+          "hold_median_angle_deg": 1.6567753366381914,
+          "finite_beats_parallel": true
+        }
+      ]
+    },
+    {
+      "view": "P5",
+      "segments": 79,
+      "junctions": 9,
+      "directions": [
+        {
+          "axis": "across_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 18,
+          "hold": 22,
+          "parallel_hold_support": 3,
+          "parallel_hold_median_deg": 19.614543345760097,
+          "hold_supported": 8,
+          "hold_median_angle_deg": 7.580142114922516,
+          "finite_beats_parallel": true
+        },
+        {
+          "axis": "uprights_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 36,
+          "hold": 40,
+          "parallel_hold_support": 26,
+          "parallel_hold_median_deg": 2.07066981866719,
+          "hold_supported": 28,
+          "hold_median_angle_deg": 1.5105189555460403,
+          "finite_beats_parallel": true
+        }
+      ]
+    }
+  ]
+}

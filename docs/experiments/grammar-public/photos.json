@@ -1,0 +1,140 @@
+{
+  "red": [
+    {
+      "id": "002",
+      "url": "https://commons.wikimedia.org/wiki/File:Philip_Webb%27s_Red_House_in_Upton.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Philip_Webb%27s_Red_House_in_Upton.jpg",
+      "author": "Ethan Doyle White",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "role": "reference",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Philip_Webb%27s_Red_House_in_Upton.jpg/960px-Philip_Webb%27s_Red_House_in_Upton.jpg",
+      "local_jpeg_sha256": "4478a85b0579b91f32d669a8274b45827b18f43fdcd3980afd2b66907481883b"
+    },
+    {
+      "id": "004",
+      "url": "https://commons.wikimedia.org/wiki/File:1064203_II_RED_HOUSE,_RED_HOUSE_LANE,_E_side_Bexley_London_20250612_0002.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/1064203_II_RED_HOUSE%2C_RED_HOUSE_LANE%2C_E_side_Bexley_London_20250612_0002.jpg",
+      "author": "Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "role": "reference",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/1064203_II_RED_HOUSE%2C_RED_HOUSE_LANE%2C_E_side_Bexley_London_20250612_0002.jpg/960px-1064203_II_RED_HOUSE%2C_RED_HOUSE_LANE%2C_E_side_Bexley_London_20250612_0002.jpg",
+      "local_jpeg_sha256": "7a5825b994efec30280ed81c1b441561ef2056df2df4087f6fcb4024c4633844"
+    },
+    {
+      "id": "008",
+      "url": "https://commons.wikimedia.org/wiki/File:1064203_II_RED_HOUSE,_RED_HOUSE_LANE,_E_side_Bexley_London_20250612_0006.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/1064203_II_RED_HOUSE%2C_RED_HOUSE_LANE%2C_E_side_Bexley_London_20250612_0006.jpg",
+      "author": "Tilman2007",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "role": "reference",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/1064203_II_RED_HOUSE%2C_RED_HOUSE_LANE%2C_E_side_Bexley_London_20250612_0006.jpg/960px-1064203_II_RED_HOUSE%2C_RED_HOUSE_LANE%2C_E_side_Bexley_London_20250612_0006.jpg",
+      "local_jpeg_sha256": "307b5b09c4b035b303aa4918a4fb0527137152bf19a0393277c28321af901ec6"
+    },
+    {
+      "id": "001",
+      "url": "https://commons.wikimedia.org/wiki/File:Front_of_Red_House,_Bexleyheath,_Kent_-_geograph.org.uk_-_1003172.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Front_of_Red_House%2C_Bexleyheath%2C_Kent_-_geograph.org.uk_-_1003172.jpg",
+      "author": "David Hillas",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "role": "reserved",
+      "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Front_of_Red_House%2C_Bexleyheath%2C_Kent_-_geograph.org.uk_-_1003172.jpg",
+      "local_jpeg_sha256": "f9f6d1418d8be1d6a59930d8b8c303f3ef92c792924c0bb4a262c99f06e826d3"
+    }
+  ],
+  "gropius": [
+    {
+      "id": "006",
+      "url": "https://commons.wikimedia.org/wiki/File:Gropius_house_2.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Gropius_house_2.jpg",
+      "author": "victorgrigas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "role": "reference",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Gropius_house_2.jpg/960px-Gropius_house_2.jpg",
+      "local_jpeg_sha256": "d7535a10d123ed63ab7e823077efb2e5b558786610f6409d97a1e981263cf9c5"
+    },
+    {
+      "id": "012",
+      "url": "https://commons.wikimedia.org/wiki/File:Gropius_house_8.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gropius_house_8.jpg",
+      "author": "victorgrigas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "role": "reference",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Gropius_house_8.jpg/960px-Gropius_house_8.jpg",
+      "local_jpeg_sha256": "9b69a033cef589d882be5bf90d19f64bea376cf07041e2c42d30f7c9c9d3ba07"
+    },
+    {
+      "id": "016",
+      "url": "https://commons.wikimedia.org/wiki/File:Gropius_House_in_snow.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Gropius_House_in_snow.jpg",
+      "author": "Percival Kestreltail",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "role": "reference",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Gropius_House_in_snow.jpg/960px-Gropius_House_in_snow.jpg",
+      "local_jpeg_sha256": "6031e98c5237e727836a73064dea95e574bdf9e494911b967a497517da4ae2ad"
+    },
+    {
+      "id": "015",
+      "url": "https://commons.wikimedia.org/wiki/File:Gropius_House_front.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Gropius_House_front.jpg",
+      "author": "Percival Kestreltail",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "role": "reserved",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gropius_House_front.jpg/960px-Gropius_House_front.jpg",
+      "local_jpeg_sha256": "bbfd3d300dbffcec36b77f1fa938fef64e6a27491038938deb57fe99f4dff5f8"
+    }
+  ],
+  "rietveld": [
+    {
+      "id": "000",
+      "url": "https://commons.wikimedia.org/wiki/File:Casa_Rietveld_Schr%C3%B6der_01.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Casa_Rietveld_Schr%C3%B6der_01.jpg",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "role": "reference",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Casa_Rietveld_Schr%C3%B6der_01.jpg/960px-Casa_Rietveld_Schr%C3%B6der_01.jpg",
+      "local_jpeg_sha256": "73a82b050c8ea3bcb8fcd503651616de00955083c1c584cd7b83025967a44f9e"
+    },
+    {
+      "id": "006",
+      "url": "https://commons.wikimedia.org/wiki/File:Casa_Rietveld_Schr%C3%B6der_07.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Casa_Rietveld_Schr%C3%B6der_07.jpg",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "role": "reference",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Casa_Rietveld_Schr%C3%B6der_07.jpg/960px-Casa_Rietveld_Schr%C3%B6der_07.jpg",
+      "local_jpeg_sha256": "289adcf9ab7de0a5f6f084b0eff07a77251148c517e7128b1c4249145c615a15"
+    },
+    {
+      "id": "016",
+      "url": "https://commons.wikimedia.org/wiki/File:Exterieur_overzicht_zuidwest-_en_zuidoostgevel_-_Utrecht_-_20322899_-_RCE.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Exterieur_overzicht_zuidwest-_en_zuidoostgevel_-_Utrecht_-_20322899_-_RCE.jpg",
+      "author": "A. J. van der Wal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "role": "reference",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Exterieur_overzicht_zuidwest-_en_zuidoostgevel_-_Utrecht_-_20322899_-_RCE.jpg/960px-Exterieur_overzicht_zuidwest-_en_zuidoostgevel_-_Utrecht_-_20322899_-_RCE.jpg",
+      "local_jpeg_sha256": "e2e3cc6ead499ca3c189f59dae9d2870df3250e3fc4e6aea53e64b1b16674162"
+    },
+    {
+      "id": "019",
+      "url": "https://commons.wikimedia.org/wiki/File:Exterieur_Rietveld_Schroderhuis_in_Utrecht,_Bestanddeelnr_933-9354.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Exterieur_Rietveld_Schroderhuis_in_Utrecht%2C_Bestanddeelnr_933-9354.jpg",
+      "author": "Bart Molendijk / Anefo",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "role": "reserved",
+      "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Exterieur_Rietveld_Schroderhuis_in_Utrecht%2C_Bestanddeelnr_933-9354.jpg/960px-Exterieur_Rietveld_Schroderhuis_in_Utrecht%2C_Bestanddeelnr_933-9354.jpg",
+      "local_jpeg_sha256": "6904b30e006331123bd6f5aae520113a9b35b8de3b2ef1e5b91d5a9a907e9723"
+    }
+  ]
+}
