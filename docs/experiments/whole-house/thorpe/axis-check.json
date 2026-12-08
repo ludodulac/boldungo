@@ -1,0 +1,92 @@
+{
+  "far_window_width": {
+    "prior": 0.18125,
+    "trial": 0.15304281437885348,
+    "held": 0.13004914818955848,
+    "conditional_error_before": 0.05120085181044151,
+    "conditional_error_after": 0.022993666189294992,
+    "train_edges": [
+      871,
+      1057
+    ],
+    "held_edges": [
+      976,
+      1100
+    ]
+  },
+  "method": "manual visual correspondences; 1D projectivity, only monotone along fa\u00e7ade with verified semantic identity, conditional on porch fraction; no scale",
+  "input": {
+    "image": "P2",
+    "wh": [
+      1200,
+      780
+    ],
+    "anchors": [
+      82,
+      268,
+      1076
+    ],
+    "aperture_centers": [
+      537,
+      969
+    ]
+  },
+  "held": {
+    "image": "reserve_est",
+    "wh": [
+      1500,
+      1000
+    ],
+    "anchors": [
+      280,
+      450,
+      1120
+    ],
+    "aperture_centers": [
+      696,
+      1034
+    ]
+  },
+  "expected_anchor_u": [
+    0,
+    0.2285714285714286,
+    1
+  ],
+  "components": [
+    "east_shutter_near",
+    "east_shutter_far"
+  ],
+  "before": [
+    0.43928571428571433,
+    0.8142857142857143
+  ],
+  "proposed": [
+    0.5207385722819742,
+    0.91431020829154
+  ],
+  "held_estimate": [
+    0.5339565892066899,
+    0.9110180380417385
+  ],
+  "previous_held_error": [
+    0.09467087492097553,
+    0.09673232375602425
+  ],
+  "candidate_held_error": [
+    0.013218016924715692,
+    0.0032921702498014405
+  ],
+  "applied": [
+    0.5207385722819742,
+    0.91431020829154
+  ],
+  "sensitivity_5th_percentile_improvement": [
+    0.01934440005517357,
+    0.041017049129260755
+  ],
+  "robustly_supported": [
+    true,
+    true
+  ],
+  "limitations": "Rolled verticals estimated visually; fascia anchor depth, awnings and crop introduce ambiguity. Held photo has separate photographer. Porch fraction is an unverified prior. No camera pose or global depth inferred."
+}

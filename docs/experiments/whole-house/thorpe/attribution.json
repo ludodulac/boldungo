@@ -1,0 +1,93 @@
+[
+  {
+    "id": "P1",
+    "file": "Alfred and Olive Thorpe Lustron House--facade angle.jpg",
+    "author": "MrBill3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfred_and_Olive_Thorpe_Lustron_House--facade_angle.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Alfred_and_Olive_Thorpe_Lustron_House--facade_angle.jpg",
+    "source_sha256": "5772f7ca73d1ea0c80a78bde2e2a8b7599a67fbb8833f40557ee8cd1dcc80e7c",
+    "rgb_sha256": "a7553a752ddf94cd81f77613ec85e1ccd75ce53690763da9baa21174eacbd123",
+    "transform": "orientation EXIF appliquée aux pixels puis redimensionnement RGB, sans EXIF fourni au moteur",
+    "attributes_verified_from_imageinfo": true
+  },
+  {
+    "id": "P2",
+    "file": "Alfred and Olive Thorpe Lustron House--side.jpg",
+    "author": "MrBill3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfred_and_Olive_Thorpe_Lustron_House--side.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Alfred_and_Olive_Thorpe_Lustron_House--side.jpg",
+    "source_sha256": "e59c9082f808dbbf6b62060ac6d6adb3965cea1ae79df334c81c505124c272e7",
+    "rgb_sha256": "e4fe0de01e1688aa527957ebbeb9a1335215f3c606db460b62af474191a0291f",
+    "transform": "orientation EXIF appliquée aux pixels puis redimensionnement RGB, sans EXIF fourni au moteur",
+    "attributes_verified_from_imageinfo": true
+  },
+  {
+    "id": "P3",
+    "file": "Alfred and Olive Thorpe Lustron House--back and side view .jpg",
+    "author": "MrBill3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfred_and_Olive_Thorpe_Lustron_House--back_and_side_view_.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Alfred_and_Olive_Thorpe_Lustron_House--back_and_side_view_.jpg",
+    "source_sha256": "3e91aac8f244b5d6d1cfe725b5ccbc3bbfec4565f2553e8ab02079376bfb4dea",
+    "rgb_sha256": "33f8ef391bb683ee9151056cc90820f3e768e9754515b2ea8ad4efbefe108a56",
+    "transform": "orientation EXIF appliquée aux pixels puis redimensionnement RGB, sans EXIF fourni au moteur",
+    "attributes_verified_from_imageinfo": true
+  },
+  {
+    "id": "P4",
+    "file": "Alfred and Olive Thorpe Lustron House--from street .jpg",
+    "author": "MrBill3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfred_and_Olive_Thorpe_Lustron_House--from_street_.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Alfred_and_Olive_Thorpe_Lustron_House--from_street_.jpg",
+    "source_sha256": "39f83d4b069d0b3f9a85ae9fa4d7b094670ed74164aab02da56fad4c9f8ab3af",
+    "rgb_sha256": "807c2da3cb232b1fdc48ef7823c6d491a10b969e5abbf78252365adfac112ea2",
+    "transform": "orientation EXIF appliquée aux pixels puis redimensionnement RGB, sans EXIF fourni au moteur",
+    "attributes_verified_from_imageinfo": true
+  },
+  {
+    "id": "P5",
+    "file": "Alfred and Olive Thorpe Lustron House--side view .jpg",
+    "author": "MrBill3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfred_and_Olive_Thorpe_Lustron_House--side_view_.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Alfred_and_Olive_Thorpe_Lustron_House--side_view_.jpg",
+    "source_sha256": "56a9e3efa138812f05b8ff0a403e5de06cfc5c4202af13640dcdb81a80244a3b",
+    "rgb_sha256": "bb1a34d60c0e8ddf292d4f151639e0907a07f41743817db880ea8379f337fba8",
+    "transform": "orientation EXIF appliquée aux pixels puis redimensionnement RGB, sans EXIF fourni au moteur",
+    "attributes_verified_from_imageinfo": true
+  },
+  {
+    "id": "reserve",
+    "file": "Alfred and Olive Thorpe Lustron House--facade .jpg",
+    "author": "MrBill3",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfred_and_Olive_Thorpe_Lustron_House--facade_.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Alfred_and_Olive_Thorpe_Lustron_House--facade_.jpg",
+    "source_sha256": "58d5ae6dd87735abdea5c70ddea2222913e34814bed231303cf07e15317942a7",
+    "rgb_sha256": "c7b3fac8d558d49f8ba21bf0bd94d7625ec7b4acf8e8def643f1a685ab83ca9c",
+    "transform": "orientation EXIF appliquée aux pixels puis redimensionnement RGB, sans EXIF fourni au moteur",
+    "attributes_verified_from_imageinfo": true
+  },
+  {
+    "id": "reserve_est",
+    "file": "Lustron House Ft. Lauderdale (15374201323).jpg",
+    "author": "Phillip Pessar from Miami, USA",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lustron_House_Ft._Lauderdale_%2815374201323%29.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Lustron_House_Ft._Lauderdale_%2815374201323%29.jpg",
+    "source_sha256": "8fd9aa8b2f703114ba1a4ee8eacf45deb66d8f9a65f3a3f9a2656b0b8de49af4",
+    "rgb_sha256": "17a4c81cfc17c50b63be27707950390ad2e0cb95ee4c2575eac7ceabdebbdebf",
+    "transform": "orientation EXIF appliquée aux pixels puis redimensionnement RGB, sans EXIF fourni au moteur",
+    "attributes_verified_from_imageinfo": true
+  }
+]

@@ -1,0 +1,965 @@
+{
+  "horn": {
+    "label": "Haus am Horn",
+    "size": [
+      10,
+      9.3,
+      2.9
+    ],
+    "alt": [
+      10,
+      7.3,
+      3.8
+    ],
+    "roof": "flat",
+    "alt_roof": "hip",
+    "rise": 0.0,
+    "axis": "x",
+    "levels": [],
+    "cue_height": [
+      0.24,
+      0.34
+    ],
+    "cue_ratio": [
+      0.95,
+      1.3
+    ],
+    "sides": {
+      "south": "observed",
+      "east": "observed",
+      "west": "observed"
+    },
+    "extras": [
+      {
+        "id": "lanternon-central",
+        "role": "clerestory",
+        "bounds": [
+          -2.45,
+          2.45,
+          -1.85,
+          1.85,
+          2.9,
+          3.95
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "bande-vitree-haute",
+        "role": "window",
+        "bounds": [
+          -1.95,
+          1.95,
+          -1.865,
+          -1.85,
+          3.12,
+          3.73
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "debord-toit-bas",
+        "role": "fascia",
+        "bounds": [
+          -5.21,
+          5.21,
+          -4.86,
+          4.86,
+          2.88,
+          3.015
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "debord-du-lanternon",
+        "role": "fascia",
+        "bounds": [
+          -2.55,
+          2.55,
+          -1.95,
+          1.95,
+          3.93,
+          4.03
+        ],
+        "status": "deduced"
+      }
+    ],
+    "notes": [
+      "Trois baies de tailles inégales et un bandeau haut se répètent sur les cinq vues ; les orientations des retours distinguent trois façades.",
+      "P2/P3 : le même retrait supérieur ressemble à un lanternon, non à un étage complet.",
+      "P1/P4 : escalier au bord du terrain ; ne pas le souder au bâtiment.",
+      "Face arrière et organisation intérieure non vérifiées."
+    ],
+    "landmarks": [
+      [
+        "petite-gauche",
+        "window",
+        0.18,
+        0.62,
+        0.1,
+        0.42
+      ],
+      [
+        "bandeau-central",
+        "window",
+        0.49,
+        0.6,
+        0.16,
+        0.38
+      ],
+      [
+        "petite-droite",
+        "window",
+        0.66,
+        0.58,
+        0.08,
+        0.38
+      ]
+    ],
+    "controls": {
+      "training": {
+        "view": "P2",
+        "quad": [
+          [
+            456,
+            175
+          ],
+          [
+            808,
+            170
+          ],
+          [
+            810,
+            92
+          ],
+          [
+            458,
+            83
+          ]
+        ],
+        "boxes": [
+          [
+            501,
+            95,
+            541,
+            135
+          ],
+          [
+            589,
+            99,
+            649,
+            135
+          ],
+          [
+            680,
+            101,
+            710,
+            134
+          ]
+        ]
+      },
+      "reserve": {
+        "view": "P3",
+        "quad": [
+          [
+            875,
+            154
+          ],
+          [
+            1202,
+            150
+          ],
+          [
+            1202,
+            81
+          ],
+          [
+            876,
+            70
+          ]
+        ],
+        "centres": [
+          [
+            929,
+            98
+          ],
+          [
+            1026,
+            99
+          ],
+          [
+            1095,
+            103
+          ]
+        ]
+      }
+    },
+    "tracks": [
+      [
+        "P1",
+        "window",
+        "bandeau-central",
+        "south"
+      ],
+      [
+        "P2",
+        "window",
+        "bandeau-central",
+        "south"
+      ],
+      [
+        "P3",
+        "window",
+        "bandeau-central",
+        "south"
+      ],
+      [
+        "P4",
+        "window",
+        "bandeau-central",
+        "south"
+      ],
+      [
+        "P5",
+        "window",
+        "bandeau-central",
+        "south"
+      ],
+      [
+        "P1",
+        "clerestory",
+        "bandeau-haut-en-retrait",
+        "south"
+      ],
+      [
+        "P5",
+        "clerestory",
+        "bandeau-haut-en-retrait",
+        "south"
+      ]
+    ],
+    "secondary_openings": [
+      [
+        "acces-lateral",
+        "door",
+        "west",
+        0.57,
+        0.38,
+        0.085,
+        0.72
+      ],
+      [
+        "fenetre-laterale",
+        "window",
+        "west",
+        0.78,
+        0.53,
+        0.09,
+        0.49
+      ],
+      [
+        "fenetre-retour-near",
+        "window",
+        "east",
+        0.23,
+        0.57,
+        0.14,
+        0.51
+      ],
+      [
+        "fenetre-retour-far",
+        "window",
+        "east",
+        0.55,
+        0.58,
+        0.22,
+        0.53
+      ]
+    ],
+    "angles": [
+      [
+        0.82,
+        -1.7,
+        0.67
+      ],
+      [
+        -0.9,
+        -1.7,
+        0.52
+      ]
+    ],
+    "colors": {
+      "wall": [
+        0.86,
+        0.8,
+        0.67
+      ],
+      "roof": [
+        0.48,
+        0.49,
+        0.48
+      ],
+      "fascia": [
+        0.75,
+        0.71,
+        0.64
+      ]
+    },
+    "training_frame": [
+      425,
+      0,
+      410,
+      273
+    ]
+  },
+  "brew": {
+    "label": "Brewster House",
+    "size": [
+      10,
+      6.1,
+      2.85
+    ],
+    "alt": [
+      10,
+      8.5,
+      4.0
+    ],
+    "roof": "gable",
+    "alt_roof": "hip",
+    "rise": 2.65,
+    "axis": "x",
+    "levels": [
+      2.45
+    ],
+    "cue_height": [
+      0.23,
+      0.35
+    ],
+    "cue_ratio": [
+      1.35,
+      2.1
+    ],
+    "sides": {
+      "south": "observed",
+      "east": "observed"
+    },
+    "extras": [
+      {
+        "id": "cheminee-ouest",
+        "role": "chimney",
+        "bounds": [
+          -2.8,
+          -2.35,
+          -0.25,
+          0.25,
+          4.88,
+          6.1
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "cheminee-est",
+        "role": "chimney",
+        "bounds": [
+          4.4,
+          4.9,
+          -0.25,
+          0.25,
+          5.08,
+          6.5
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "baie-comble-1",
+        "role": "window",
+        "bounds": [
+          5.0,
+          5.02,
+          -1.14,
+          -0.82,
+          3.04,
+          3.7
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "baie-comble-2",
+        "role": "window",
+        "bounds": [
+          5.0,
+          5.02,
+          -0.16,
+          0.16,
+          3.04,
+          3.7
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "baie-comble-3",
+        "role": "window",
+        "bounds": [
+          5.0,
+          5.02,
+          0.88,
+          1.2,
+          3.04,
+          3.7
+        ],
+        "status": "deduced"
+      }
+    ],
+    "notes": [
+      "Longue rive basse et pignon droit revêtu du même matériau : privilégier un volume continu plutôt que deux murs flottants.",
+      "P2/P5 : baies hautes dans le pignon, compatibles avec un comble ; elles ne suffisent pas à établir le plancher intérieur.",
+      "P3/P4 : haies devant l'élévation ; la zone sombre ne prouve ni vide ni saillie.",
+      "Orts arrière et éventuelle asymétrie des deux pans non confirmés."
+    ],
+    "landmarks": [
+      [
+        "baie-gauche",
+        "window",
+        0.25,
+        0.57,
+        0.059,
+        0.46
+      ],
+      [
+        "baie-avant-droit",
+        "window",
+        0.72,
+        0.54,
+        0.065,
+        0.47
+      ],
+      [
+        "baie-finale",
+        "window",
+        0.87,
+        0.54,
+        0.072,
+        0.51
+      ]
+    ],
+    "controls": {
+      "training": {
+        "view": "P3",
+        "quad": [
+          [
+            883,
+            217
+          ],
+          [
+            1075,
+            243
+          ],
+          [
+            1074,
+            105
+          ],
+          [
+            880,
+            142
+          ]
+        ],
+        "boxes": [
+          [
+            916,
+            158,
+            934,
+            188
+          ],
+          [
+            998,
+            153,
+            1026,
+            199
+          ],
+          [
+            1032,
+            147,
+            1057,
+            201
+          ]
+        ]
+      },
+      "reserve": {
+        "view": "P4",
+        "quad": [
+          [
+            42,
+            627
+          ],
+          [
+            218,
+            648
+          ],
+          [
+            217,
+            555
+          ],
+          [
+            43,
+            581
+          ]
+        ],
+        "centres": [
+          [
+            76,
+            608
+          ],
+          [
+            170,
+            606
+          ],
+          [
+            198,
+            606
+          ]
+        ]
+      },
+      "approximate_grade": true
+    },
+    "tracks": [
+      [
+        "P2",
+        "roof",
+        "rive-longue",
+        "south"
+      ],
+      [
+        "P3",
+        "roof",
+        "rive-longue",
+        "south"
+      ],
+      [
+        "P4",
+        "roof",
+        "rive-longue",
+        "south"
+      ],
+      [
+        "P5",
+        "roof",
+        "rive-longue",
+        "south"
+      ],
+      [
+        "P2",
+        "gable",
+        "trois-baies-hautes",
+        "east"
+      ],
+      [
+        "P5",
+        "gable",
+        "trois-baies-hautes",
+        "east"
+      ]
+    ],
+    "secondary_openings": [
+      [
+        "baie-pignon-1",
+        "window",
+        "east",
+        0.33,
+        0.53,
+        0.105,
+        0.52
+      ],
+      [
+        "baie-pignon-2",
+        "window",
+        "east",
+        0.83,
+        0.56,
+        0.11,
+        0.44
+      ],
+      [
+        "baie-facade-1",
+        "window",
+        "south",
+        0.09,
+        0.55,
+        0.06,
+        0.42
+      ],
+      [
+        "baie-facade-2",
+        "window",
+        "south",
+        0.48,
+        0.51,
+        0.055,
+        0.47
+      ],
+      [
+        "porte-facade",
+        "door",
+        "south",
+        0.54,
+        0.4,
+        0.06,
+        0.76
+      ]
+    ],
+    "angles": [
+      [
+        0.82,
+        -1.7,
+        0.48
+      ],
+      [
+        1.16,
+        -0.9,
+        0.5
+      ]
+    ],
+    "colors": {
+      "wall": [
+        0.48,
+        0.33,
+        0.23
+      ],
+      "roof": [
+        0.38,
+        0.33,
+        0.26
+      ],
+      "gable": [
+        0.52,
+        0.38,
+        0.26
+      ]
+    },
+    "training_frame": [
+      845,
+      0,
+      410,
+      308
+    ]
+  },
+  "betsy": {
+    "label": "Betsy Ross House",
+    "size": [
+      5.0,
+      6.9,
+      5.35
+    ],
+    "alt": [
+      5.0,
+      5.2,
+      4.2
+    ],
+    "roof": "gable",
+    "alt_roof": "gable",
+    "rise": 2.05,
+    "axis": "x",
+    "levels": [
+      2.56
+    ],
+    "cue_height": [
+      0.86,
+      1.22
+    ],
+    "cue_ratio": [
+      0.62,
+      0.91
+    ],
+    "sides": {
+      "south": "observed",
+      "east": "observed",
+      "west": "observed"
+    },
+    "extras": [
+      {
+        "id": "lucarne",
+        "role": "dormer",
+        "bounds": [
+          -0.64,
+          0.64,
+          -2.88,
+          -1.73,
+          6.08,
+          7.1
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "baie-lucarne",
+        "role": "window",
+        "bounds": [
+          -0.43,
+          0.43,
+          -2.903,
+          -2.88,
+          6.38,
+          6.96
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "bandeau-intermediaire",
+        "role": "pent-roof",
+        "bounds": [
+          -2.59,
+          2.59,
+          -3.74,
+          -3.45,
+          2.55,
+          2.86
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "cheminee-gauche",
+        "role": "chimney",
+        "bounds": [
+          -2.04,
+          -1.47,
+          -0.3,
+          0.22,
+          7.08,
+          8.18
+        ],
+        "status": "deduced"
+      },
+      {
+        "id": "corniche-haute",
+        "role": "fascia",
+        "bounds": [
+          -2.59,
+          2.59,
+          -3.62,
+          -3.45,
+          5.21,
+          5.36
+        ],
+        "status": "deduced"
+      }
+    ],
+    "notes": [
+      "Brique en façade, pignon latéral plein clair et lucarne tournée vers la rue. Le grand bloc mitoyen n'est pas le volume principal.",
+      "Deux registres verticaux de baies et une petite toiture intermédiaire perceptibles sur P2/P3/P4.",
+      "Le côté ne permet pas de confirmer la profondeur de l'arrière ; les deux valeurs restent provisoires.",
+      "Le revers et l'usage des niveaux intérieurs restent inconnus."
+    ],
+    "landmarks": [
+      [
+        "baie-basse",
+        "window",
+        0.32,
+        0.26,
+        0.29,
+        0.3
+      ],
+      [
+        "porte",
+        "door",
+        0.8,
+        0.19,
+        0.2,
+        0.37
+      ],
+      [
+        "baie-haute-gauche",
+        "window",
+        0.3,
+        0.77,
+        0.24,
+        0.27
+      ],
+      [
+        "baie-haute-droite",
+        "window",
+        0.62,
+        0.77,
+        0.24,
+        0.27
+      ]
+    ],
+    "controls": {
+      "training": {
+        "view": "P2",
+        "quad": [
+          [
+            545,
+            322
+          ],
+          [
+            721,
+            321
+          ],
+          [
+            721,
+            132
+          ],
+          [
+            548,
+            135
+          ]
+        ],
+        "boxes": [
+          [
+            571,
+            239,
+            623,
+            294
+          ],
+          [
+            664,
+            242,
+            703,
+            319
+          ],
+          [
+            565,
+            144,
+            607,
+            193
+          ],
+          [
+            627,
+            143,
+            671,
+            193
+          ]
+        ]
+      },
+      "reserve": {
+        "view": "P3",
+        "quad": [
+          [
+            987,
+            291
+          ],
+          [
+            1099,
+            284
+          ],
+          [
+            1113,
+            130
+          ],
+          [
+            995,
+            153
+          ]
+        ],
+        "centres": [
+          [
+            1024,
+            247
+          ],
+          [
+            1085,
+            251
+          ],
+          [
+            1028,
+            183
+          ],
+          [
+            1067,
+            172
+          ]
+        ]
+      }
+    },
+    "tracks": [
+      [
+        "P1",
+        "dormer",
+        "lucarne-unique",
+        "south"
+      ],
+      [
+        "P2",
+        "dormer",
+        "lucarne-unique",
+        "south"
+      ],
+      [
+        "P3",
+        "dormer",
+        "lucarne-unique",
+        "south"
+      ],
+      [
+        "P4",
+        "dormer",
+        "lucarne-unique",
+        "south"
+      ],
+      [
+        "P2",
+        "door",
+        "porte-basse-droite",
+        "south"
+      ],
+      [
+        "P3",
+        "door",
+        "porte-basse-droite",
+        "south"
+      ],
+      [
+        "P4",
+        "door",
+        "porte-basse-droite",
+        "south"
+      ]
+    ],
+    "angles": [
+      [
+        0.62,
+        -1.7,
+        0.31
+      ],
+      [
+        -0.62,
+        -1.7,
+        0.4
+      ]
+    ],
+    "ambiguous_depth": 5.65,
+    "front_at_grade": [
+      "porte"
+    ],
+    "colors": {
+      "wall-south": [
+        0.58,
+        0.33,
+        0.23
+      ],
+      "wall-east": [
+        0.86,
+        0.81,
+        0.72
+      ],
+      "wall-west": [
+        0.76,
+        0.7,
+        0.65
+      ],
+      "gable": [
+        0.84,
+        0.77,
+        0.68
+      ],
+      "fascia": [
+        0.83,
+        0.77,
+        0.67
+      ]
+    },
+    "training_frame": [
+      500,
+      0,
+      260,
+      355
+    ]
+  }
+}

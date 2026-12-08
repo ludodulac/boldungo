@@ -1,0 +1,417 @@
+{
+  "recessed-porch-open-carport": {
+    "mesh_count": 55,
+    "rays": {
+      "porch": {
+        "clear": 9,
+        "total": 9,
+        "values": [
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          }
+        ]
+      },
+      "carport": {
+        "clear": 9,
+        "total": 9,
+        "values": [
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          }
+        ]
+      }
+    }
+  },
+  "continuous-box-shallow-canopy": {
+    "mesh_count": 51,
+    "rays": {
+      "porch": {
+        "clear": 0,
+        "total": 9,
+        "values": [
+          {
+            "clear": false,
+            "hit": "entry"
+          },
+          {
+            "clear": false,
+            "hit": "entry"
+          },
+          {
+            "clear": false,
+            "hit": "entry"
+          },
+          {
+            "clear": false,
+            "hit": "south_last_pier"
+          },
+          {
+            "clear": false,
+            "hit": "south_last_pier"
+          },
+          {
+            "clear": false,
+            "hit": "south_last_pier"
+          },
+          {
+            "clear": false,
+            "hit": "south_last_pier"
+          },
+          {
+            "clear": false,
+            "hit": "south_last_pier"
+          },
+          {
+            "clear": false,
+            "hit": "south_last_pier"
+          }
+        ]
+      },
+      "carport": {
+        "clear": 9,
+        "total": 9,
+        "values": [
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          }
+        ]
+      }
+    }
+  },
+  "recessed-porch-filled-wing": {
+    "mesh_count": 42,
+    "rays": {
+      "porch": {
+        "clear": 9,
+        "total": 9,
+        "values": [
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          }
+        ]
+      },
+      "carport": {
+        "clear": 0,
+        "total": 9,
+        "values": [
+          {
+            "clear": false,
+            "hit": "attached-wing"
+          },
+          {
+            "clear": false,
+            "hit": "attached-wing"
+          },
+          {
+            "clear": false,
+            "hit": "attached-wing"
+          },
+          {
+            "clear": false,
+            "hit": "attached-wing"
+          },
+          {
+            "clear": false,
+            "hit": "attached-wing"
+          },
+          {
+            "clear": false,
+            "hit": "attached-wing"
+          },
+          {
+            "clear": false,
+            "hit": "attached-wing"
+          },
+          {
+            "clear": false,
+            "hit": "attached-wing"
+          },
+          {
+            "clear": false,
+            "hit": "attached-wing"
+          }
+        ]
+      }
+    }
+  },
+  "hybrid-semantic-facade-check": {
+    "mesh_count": 55,
+    "rays": {
+      "porch": {
+        "clear": 9,
+        "total": 9,
+        "values": [
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          }
+        ]
+      },
+      "carport": {
+        "clear": 9,
+        "total": 9,
+        "values": [
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          },
+          {
+            "clear": true,
+            "hit": null
+          }
+        ]
+      }
+    },
+    "identical_objects": [
+      "carport_corner_inner_pier",
+      "carport_front_far_pier",
+      "carport_front_near_pier",
+      "carport_inner_pier",
+      "carport_lintel",
+      "carport_roof",
+      "carport_screen_bar_0",
+      "carport_screen_bar_1",
+      "carport_screen_bar_2",
+      "carport_screen_cap",
+      "carport_screen_curb",
+      "carport_screen_jamb_0",
+      "carport_screen_jamb_1",
+      "carport_screen_jamb_2",
+      "carport_screen_jamb_3",
+      "entry_shutter",
+      "entry_shutter_lintel",
+      "entry_shutter_sill",
+      "gable_-1",
+      "gable_1",
+      "north_last_pier",
+      "north_pier_0",
+      "north_pier_1",
+      "north_shutter_east",
+      "north_shutter_east_lintel",
+      "north_shutter_east_sill",
+      "north_shutter_west",
+      "north_shutter_west_lintel",
+      "north_shutter_west_sill",
+      "porch_back_last_pier",
+      "porch_back_pier_0",
+      "porch_front_post",
+      "porch_return",
+      "porch_tiled_slab",
+      "recessed_entry",
+      "recessed_entry_lintel",
+      "recessed_entry_sill",
+      "roof_-1",
+      "roof_1",
+      "south_last_pier",
+      "south_pier_0",
+      "west_last_pier",
+      "west_pier_0",
+      "west_return_shutter",
+      "west_return_shutter_lintel",
+      "west_return_shutter_sill"
+    ],
+    "changed_objects": [
+      "east_last_pier",
+      "east_pier_0",
+      "east_pier_1",
+      "east_shutter_far",
+      "east_shutter_far_lintel",
+      "east_shutter_far_sill",
+      "east_shutter_near",
+      "east_shutter_near_lintel",
+      "east_shutter_near_sill"
+    ]
+  }
+}

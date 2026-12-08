@@ -1,0 +1,225 @@
+{
+  "horn": {
+    "matched_fragments": [
+      null,
+      {
+        "fragment": "P2.opening3",
+        "iou": 0.9412
+      },
+      null
+    ],
+    "descendante": {
+      "meshes": 17,
+      "opening_layout_error_percent": {
+        "petite-gauche": 4.8083,
+        "bandeau-central": 7.871,
+        "petite-droite": 3.372
+      },
+      "rejected": [],
+      "unknown": [
+        "wall-north"
+      ]
+    },
+    "hybride": {
+      "meshes": 17,
+      "opening_layout_error_percent": {
+        "petite-gauche": 2.1939,
+        "bandeau-central": 1.0759,
+        "petite-droite": 0.9709
+      },
+      "rejected": [],
+      "unknown": [
+        "wall-north"
+      ]
+    },
+    "decision": "hybrid_supported_locally",
+    "questions": []
+  },
+  "brew": {
+    "matched_fragments": [
+      null,
+      null,
+      {
+        "fragment": "P3.opening4",
+        "iou": 0.7748
+      }
+    ],
+    "descendante": {
+      "meshes": 22,
+      "opening_layout_error_percent": {
+        "baie-gauche": 5.9896,
+        "baie-avant-droit": 15.2008,
+        "baie-finale": 11.2689
+      },
+      "rejected": [],
+      "unknown": [
+        "wall-north",
+        "wall-west"
+      ]
+    },
+    "hybride": {
+      "meshes": 22,
+      "opening_layout_error_percent": {
+        "baie-gauche": 4.4416,
+        "baie-avant-droit": 6.8128,
+        "baie-finale": 5.9708
+      },
+      "rejected": [],
+      "unknown": [
+        "wall-north",
+        "wall-west"
+      ]
+    },
+    "decision": "hybrid_supported_locally",
+    "questions": []
+  },
+  "betsy": {
+    "matched_fragments": [
+      {
+        "fragment": "P2.opening2",
+        "iou": 0.6169
+      },
+      {
+        "fragment": "P2.opening4",
+        "iou": 0.673
+      },
+      {
+        "fragment": "P2.opening1",
+        "iou": 0.7625
+      },
+      {
+        "fragment": "P2.opening3",
+        "iou": 0.7456
+      }
+    ],
+    "descendante": {
+      "meshes": 18,
+      "opening_layout_error_percent": {
+        "baie-basse": 2.9551,
+        "porte": 5.1703,
+        "baie-haute-gauche": 1.7497,
+        "baie-haute-droite": 2.5289
+      },
+      "rejected": [],
+      "unknown": [
+        "wall-north"
+      ]
+    },
+    "hybride": {
+      "meshes": 18,
+      "opening_layout_error_percent": {
+        "baie-basse": 1.2091,
+        "porte": 3.8337,
+        "baie-haute-gauche": 6.797,
+        "baie-haute-droite": 4.1531
+      },
+      "rejected": [],
+      "unknown": [
+        "wall-north"
+      ]
+    },
+    "decision": "retain_descending_due_to_regression",
+    "questions": [
+      {
+        "property": "width/depth",
+        "changed_properties": [
+          "width/depth"
+        ],
+        "prompt": "Quelle emprise au sol ressemble le plus à la maison ?",
+        "coupled": false,
+        "impact": 3,
+        "score_gap": 0.0,
+        "score_kind": "uncalibrated_consistency",
+        "options": [
+          {
+            "id": "descendante",
+            "value": 0.7246376811594203
+          },
+          {
+            "id": "profondeur-alternative",
+            "value": 0.8849557522123893
+          }
+        ],
+        "abstention": "Je ne sais pas"
+      }
+    ]
+  },
+  "thorpe": {
+    "patch_count": 29,
+    "input_sha256": [
+      "a7553a752ddf94cd81f77613ec85e1ccd75ce53690763da9baa21174eacbd123",
+      "e4fe0de01e1688aa527957ebbeb9a1335215f3c606db460b62af474191a0291f",
+      "33f8ef391bb683ee9151056cc90820f3e768e9754515b2ea8ad4efbefe108a56",
+      "807c2da3cb232b1fdc48ef7823c6d491a10b969e5abbf78252365adfac112ea2",
+      "bb1a34d60c0e8ddf292d4f151639e0907a07f41743817db880ea8379f337fba8"
+    ],
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ]
+    ],
+    "visible_shells": [
+      {
+        "view": 1,
+        "faces": 7196,
+        "coverage": 0.6186,
+        "scope": "localized visible surface; unverified instance"
+      },
+      {
+        "view": 2,
+        "faces": 3650,
+        "coverage": 0.6017,
+        "scope": "localized visible surface; unverified instance"
+      },
+      {
+        "view": 3,
+        "faces": 10184,
+        "coverage": 0.6948,
+        "scope": "localized visible surface; unverified instance"
+      },
+      {
+        "view": 4,
+        "faces": 2642,
+        "coverage": 0.4702,
+        "scope": "localized visible surface; unverified instance"
+      }
+    ],
+    "holdout": {
+      "registered": false,
+      "reason": "insufficient independent source matches",
+      "holdout_sha256": "c7b3fac8d558d49f8ba21bf0bd94d7625ec7b4acf8e8def643f1a685ab83ca9c",
+      "geometry_sha256": "c434553278909dd2071c4c7896de35f83ee4e71e132e22137cbb9b1c73b1ae07"
+    },
+    "mapanything_run": {
+      "views": 5,
+      "raster_wh": [
+        252,
+        252
+      ],
+      "weight_sha256": "c5606f982ca7e70ca94deb152107cc105b1db5f45316d25a2f84e2ee212be2f5",
+      "dtype": "torch.float16",
+      "parameters": 563335382,
+      "verified_tied_aliases": 76,
+      "inference_seconds": 63.086,
+      "threads": 2,
+      "hash_verify_seconds": 1.887,
+      "load_seconds": 8.056,
+      "max_rss_mib": 4834.4,
+      "positive_depth_fraction": 1.0,
+      "image_only": true,
+      "kernel_network_filter_checked": false
+    }
+  }
+}
