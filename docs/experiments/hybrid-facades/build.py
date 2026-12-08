@@ -112,6 +112,13 @@ slope = local.get("slope_prior",.055)
 deck = local.get("deck_height_over_eave",.355)*H
 turn = deck*local.get("turn_over_deck",.48)
 foot = -.12
+def bounded_proportion(key, default, low, high):
+    value = float(local.get(key, default))
+    if not math.isfinite(value) or not low <= value <= high:
+        raise ValueError(f"{key} must remain in [{low}, {high}]")
+    return value
+
+
 wall_views = {k:r["view"].upper() for k,r in plan["facades"].items()}
 mount = {
     "front": (D,lambda u,z,t:(L-t,u,z)),
@@ -261,8 +268,8 @@ upper_near=lower_near
 if variant=="hybride":
     # Separate the pedestrian route to the doorway from the raised turn.
     xlow0=local.get("low_stair_x",-2.5)
-    xlow1=xlow0+.91
-    lower_far=y0-.23
+    xlow1=xlow0+bounded_proportion("low_stair_width", .91, .55, 1.5)
+    lower_far=y0-bounded_proportion("low_stair_foot_offset", .23, .04, 1.15)
     lower_near=local.get("stair_turn_y",-.78)
     turn_near=upper_near=lower_near
     turn_width=.77
@@ -334,14 +341,18 @@ if functional:
 prism("Platelage continu",v,deck-.13,deck,"bois",evidence="déduit",views="P3 P4 P5",
       note="côté oblique confirmé, décalage non mesuré" if functional and edge=="oblique"
       else "retour ou pan oblique : variantes, pas une certitude")
+guard_height=bounded_proportion("timber_guard_height", .81, .55, 1.25)
+post_setback=bounded_proportion("timber_post_setback", .32, .20, .75)
+brace_extension=bounded_proportion("timber_brace_extension", .52, .31, 1.)
+brace_drop=bounded_proportion("timber_brace_drop", .53, .30, .85)
 for v1,v2 in zip(v[1:-1],v[2:]):
-    for h in (.06,.81):
+    for h in (.06,guard_height):
         bar("Lisse",(*v1,deck+h),(*v2,deck+h),.073,"bois",evidence="observé",views="P3")
     n=max(1,math.ceil(math.dist(v1,v2)/.17))
     for j in range(n+1):
         u=j/n
         q=tuple((1-u)*a+u*b for a,b in zip(v1,v2))
-        bar("Barreau",(*q,deck+.06),(*q,deck+.82),.047,"bois",evidence="observé",views="P3")
+        bar("Barreau",(*q,deck+.06),(*q,deck+guard_height+.01),.047,"bois",evidence="observé",views="P3")
 # Position is independent of the number of balusters and has positive contacts.
 px,py = local.get("wood_post_along_facade",.76)*L,-d+.12
 right=x_end-(.54 if variant=="hybride" else 0)
@@ -352,7 +363,7 @@ if (functional and plan.get("functional_review", {}).get("shared_deck_guard_retu
     # their outside interruption, not the walkable interface behind it.
     gap = rules.exposed_edge_return(y0 + t / 2, -d)
     if gap:
-        for h in (.06, .81):
+        for h in (.06, guard_height):
             ob=bar("Lisse de raccord du garde-corps",
                    (x1,gap[0],deck+h),
                    (x1,gap[1]+.025,deck+h),.073,"bois",
@@ -362,11 +373,13 @@ if (functional and plan.get("functional_review", {}).get("shared_deck_guard_retu
         count=max(1,math.ceil((gap[1]-gap[0])/.17))
         for j in range(count):
             y=gap[0]+(gap[1]-gap[0])*(j+.5)/count
-            bar("Barreau de raccord",(x1,y,deck+.06),(x1,y,deck+.81),.047,
+            bar("Barreau de raccord",(x1,y,deck+.06),(x1,y,deck+guard_height),.047,
                 "bois",evidence="supposé")["functional_role"]="guardrail"
 if functional:
     right=outer_corner[0]
-    (px,py),tips=beam_and_post((x1,right),outer_corner,F["post"]["mode"])
+    (px,py),tips=beam_and_post((x1,right),outer_corner,F["post"]["mode"],inset=post_setback)
+    if "timber_brace_extension" in local:
+        tips=(max(x1+.035,px-brace_extension),min(right-.035,px+brace_extension))
 beam_bottom=deck-.33
 beam_ob=box("Poutre du front",x1,right,py-.08,py+.08,beam_bottom,deck-.13,"structure",evidence="déduit",views="P3")
 beam_ob["functional_role"]="beam"
@@ -374,7 +387,7 @@ post_ob=box("Poteau en Y" if functional else "Poteau décalé",px-.085,px+.085,p
     evidence="observé",views="P3",note="coordonnées au sol non mesurées")
 post_ob["functional_role"]="support"
 for target in tips:
-    bar("Renfort Y",(px,py,beam_bottom-.53),(target,py,beam_bottom),.09,
+    bar("Renfort Y",(px,py,beam_bottom-brace_drop),(target,py,beam_bottom),.09,
         "structure",evidence="observé",views="P3")["functional_role"]="brace"
 if not functional or developable_mass(F["behind_stairs"]["state"]):
     collection("Contexte | voisin non modélisé")

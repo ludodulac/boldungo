@@ -1,0 +1,18 @@
+{
+  "id":"visually-reviewed-alternative",
+  "width":10.0,
+  "depth":7.5,
+  "height":5.95,
+  "roof":{"kind":"hip","axis":"x","rise":1.55,"status":"deduced"},
+  "sides":{"south":"deduced","east":"deduced","west":"unknown","north":"unknown"},
+  "levels":[{"z":2.95,"status":"deduced"}],
+  "openings":[
+    {"id":"lower-right-1","side":"south","u":7.0,"z":1.22,"width":0.76,"height":1.28,"status":"deduced","role":"window"},
+    {"id":"lower-right-2","side":"south","u":8.96,"z":1.26,"width":0.72,"height":1.25,"status":"deduced","role":"window"},
+    {"id":"upper-small","side":"south","u":4.05,"z":4.21,"width":0.79,"height":0.65,"status":"deduced","role":"window"},
+    {"id":"upper-right-1","side":"south","u":7.06,"z":4.10,"width":0.75,"height":1.25,"status":"deduced","role":"window"},
+    {"id":"upper-right-2","side":"south","u":8.95,"z":4.05,"width":0.72,"height":1.25,"status":"deduced","role":"window"}
+  ],
+  "unknowns":["arrière et emprise", "plan intérieur", "jonction haute exacte entre la tourelle et le toit"],
+  "method":"Manually structured multimodal comparison AFTER frozen blind run; photograph P7 confirms a visible projecting gable, not entire roof topology"
+}

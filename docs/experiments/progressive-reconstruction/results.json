@@ -1,0 +1,600 @@
+{
+  "unknown_public_house": {
+    "input_diagnostics": {
+      "primary": "P1",
+      "metric_registration": false,
+      "groups": [
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "accepted_pairs": [
+        {
+          "a": 1,
+          "b": 2,
+          "mutual": 21,
+          "inliers": 15,
+          "usable_depth": 15,
+          "median_diag": 0.0048,
+          "fraction_within_limit": 0.73333,
+          "passes": true
+        },
+        {
+          "a": 4,
+          "b": 5,
+          "mutual": 33,
+          "inliers": 21,
+          "usable_depth": 21,
+          "median_diag": 0.01356,
+          "fraction_within_limit": 0.95238,
+          "passes": true
+        }
+      ],
+      "rgb_checks": [
+        {
+          "a": 1,
+          "b": 2,
+          "mutual": 21,
+          "inliers": 15,
+          "usable_depth": 15,
+          "median_diag": 0.0048,
+          "fraction_within_limit": 0.73333,
+          "passes": true
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "mutual": 21,
+          "inliers": 11,
+          "usable_depth": 11,
+          "median_diag": 0.30304,
+          "fraction_within_limit": 0.0,
+          "passes": false
+        },
+        {
+          "a": 1,
+          "b": 4,
+          "mutual": 9,
+          "inliers": 0,
+          "usable_depth": 0,
+          "median_diag": null,
+          "fraction_within_limit": null,
+          "passes": false
+        },
+        {
+          "a": 1,
+          "b": 5,
+          "mutual": 11,
+          "inliers": 0,
+          "usable_depth": 0,
+          "median_diag": null,
+          "fraction_within_limit": null,
+          "passes": false
+        },
+        {
+          "a": 2,
+          "b": 3,
+          "mutual": 5,
+          "inliers": 0,
+          "usable_depth": 0,
+          "median_diag": null,
+          "fraction_within_limit": null,
+          "passes": false
+        },
+        {
+          "a": 2,
+          "b": 4,
+          "mutual": 9,
+          "inliers": 0,
+          "usable_depth": 0,
+          "median_diag": null,
+          "fraction_within_limit": null,
+          "passes": false
+        },
+        {
+          "a": 2,
+          "b": 5,
+          "mutual": 4,
+          "inliers": 0,
+          "usable_depth": 0,
+          "median_diag": null,
+          "fraction_within_limit": null,
+          "passes": false
+        },
+        {
+          "a": 3,
+          "b": 4,
+          "mutual": 3,
+          "inliers": 0,
+          "usable_depth": 0,
+          "median_diag": null,
+          "fraction_within_limit": null,
+          "passes": false
+        },
+        {
+          "a": 3,
+          "b": 5,
+          "mutual": 8,
+          "inliers": 0,
+          "usable_depth": 0,
+          "median_diag": null,
+          "fraction_within_limit": null,
+          "passes": false
+        },
+        {
+          "a": 4,
+          "b": 5,
+          "mutual": 33,
+          "inliers": 21,
+          "usable_depth": 21,
+          "median_diag": 0.01356,
+          "fraction_within_limit": 0.95238,
+          "passes": true
+        }
+      ],
+      "aperture_counts": [
+        5,
+        3,
+        8,
+        3,
+        5
+      ],
+      "apparent_rows": [
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "component_views": {
+        "tower": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "porch": [
+          1
+        ],
+        "chimney": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "bay": [
+          1,
+          3,
+          5
+        ],
+        "dormer": [
+          3
+        ]
+      }
+    },
+    "ranked": [
+      {
+        "id": "flat-x-compact",
+        "score": 0.5,
+        "supported": [
+          {
+            "group": "RGB island 1",
+            "property": "height/width",
+            "weight": 0.5,
+            "sources": [
+              "P1/apparent-proportion"
+            ]
+          },
+          {
+            "group": "RGB island 1",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P1/repeated-window-rows"
+            ]
+          }
+        ],
+        "contradicted": [
+          {
+            "group": "RGB island 2",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P3/repeated-window-rows"
+            ]
+          }
+        ],
+        "missing": []
+      },
+      {
+        "id": "flat-x-deep",
+        "score": 0.5,
+        "supported": [
+          {
+            "group": "RGB island 1",
+            "property": "height/width",
+            "weight": 0.5,
+            "sources": [
+              "P1/apparent-proportion"
+            ]
+          },
+          {
+            "group": "RGB island 1",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P1/repeated-window-rows"
+            ]
+          }
+        ],
+        "contradicted": [
+          {
+            "group": "RGB island 2",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P3/repeated-window-rows"
+            ]
+          }
+        ],
+        "missing": []
+      },
+      {
+        "id": "gable-x-compact",
+        "score": 0.5,
+        "supported": [
+          {
+            "group": "RGB island 1",
+            "property": "height/width",
+            "weight": 0.5,
+            "sources": [
+              "P1/apparent-proportion"
+            ]
+          },
+          {
+            "group": "RGB island 1",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P1/repeated-window-rows"
+            ]
+          }
+        ],
+        "contradicted": [
+          {
+            "group": "RGB island 2",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P3/repeated-window-rows"
+            ]
+          }
+        ],
+        "missing": []
+      },
+      {
+        "id": "gable-x-deep",
+        "score": 0.5,
+        "supported": [
+          {
+            "group": "RGB island 1",
+            "property": "height/width",
+            "weight": 0.5,
+            "sources": [
+              "P1/apparent-proportion"
+            ]
+          },
+          {
+            "group": "RGB island 1",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P1/repeated-window-rows"
+            ]
+          }
+        ],
+        "contradicted": [
+          {
+            "group": "RGB island 2",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P3/repeated-window-rows"
+            ]
+          }
+        ],
+        "missing": []
+      },
+      {
+        "id": "gable-y-compact",
+        "score": 0.5,
+        "supported": [
+          {
+            "group": "RGB island 1",
+            "property": "height/width",
+            "weight": 0.5,
+            "sources": [
+              "P1/apparent-proportion"
+            ]
+          },
+          {
+            "group": "RGB island 1",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P1/repeated-window-rows"
+            ]
+          }
+        ],
+        "contradicted": [
+          {
+            "group": "RGB island 2",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P3/repeated-window-rows"
+            ]
+          }
+        ],
+        "missing": []
+      },
+      {
+        "id": "gable-y-deep",
+        "score": 0.5,
+        "supported": [
+          {
+            "group": "RGB island 1",
+            "property": "height/width",
+            "weight": 0.5,
+            "sources": [
+              "P1/apparent-proportion"
+            ]
+          },
+          {
+            "group": "RGB island 1",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P1/repeated-window-rows"
+            ]
+          }
+        ],
+        "contradicted": [
+          {
+            "group": "RGB island 2",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P3/repeated-window-rows"
+            ]
+          }
+        ],
+        "missing": []
+      },
+      {
+        "id": "hip-x-compact",
+        "score": 0.5,
+        "supported": [
+          {
+            "group": "RGB island 1",
+            "property": "height/width",
+            "weight": 0.5,
+            "sources": [
+              "P1/apparent-proportion"
+            ]
+          },
+          {
+            "group": "RGB island 1",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P1/repeated-window-rows"
+            ]
+          }
+        ],
+        "contradicted": [
+          {
+            "group": "RGB island 2",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P3/repeated-window-rows"
+            ]
+          }
+        ],
+        "missing": []
+      },
+      {
+        "id": "hip-x-deep",
+        "score": 0.5,
+        "supported": [
+          {
+            "group": "RGB island 1",
+            "property": "height/width",
+            "weight": 0.5,
+            "sources": [
+              "P1/apparent-proportion"
+            ]
+          },
+          {
+            "group": "RGB island 1",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P1/repeated-window-rows"
+            ]
+          }
+        ],
+        "contradicted": [
+          {
+            "group": "RGB island 2",
+            "property": "levels.count",
+            "weight": 0.5,
+            "sources": [
+              "P3/repeated-window-rows"
+            ]
+          }
+        ],
+        "missing": []
+      }
+    ],
+    "final": "flat-x-compact",
+    "abstentions": [
+      {
+        "property": "roof.kind",
+        "changed_properties": [
+          "roof.kind"
+        ],
+        "prompt": "Quelle forme de toit correspond à ta maison ?",
+        "coupled": false,
+        "impact": 3,
+        "score_gap": 0.0,
+        "score_kind": "uncalibrated_consistency",
+        "options": [
+          {
+            "id": "flat-x-compact",
+            "value": "flat"
+          },
+          {
+            "id": "gable-x-compact",
+            "value": "gable"
+          }
+        ],
+        "abstention": "Je ne sais pas"
+      },
+      {
+        "property": "roof.kind",
+        "changed_properties": [
+          "roof.kind",
+          "width/depth"
+        ],
+        "prompt": "Quelle maquette ressemble le plus à ta maison ?",
+        "coupled": true,
+        "impact": 3,
+        "score_gap": 0.0,
+        "score_kind": "uncalibrated_consistency",
+        "options": [
+          {
+            "id": "flat-x-compact",
+            "value": "flat"
+          },
+          {
+            "id": "gable-x-deep",
+            "value": "gable"
+          }
+        ],
+        "abstention": "Je ne sais pas"
+      }
+    ],
+    "scale": {
+      "bounds": null,
+      "centre": null,
+      "family_bounds": {
+        "door": [
+          1.5251353217343282,
+          3.3968923074991855
+        ]
+      },
+      "references": [
+        "candidate-opening-1"
+      ],
+      "interpretation": "plausibility, not a calibrated probability",
+      "status": "insufficient_families",
+      "nominal_geometry_unchanged": true
+    },
+    "negative_control_events": [
+      {
+        "action": "rollback",
+        "phase": 4,
+        "rejected": "mass-only-control",
+        "replacement": "flat-x-compact",
+        "target_stage": 1
+      }
+    ],
+    "mapanything": {
+      "views": 5,
+      "raster_wh": [
+        252,
+        252
+      ],
+      "weight_sha256": "c5606f982ca7e70ca94deb152107cc105b1db5f45316d25a2f84e2ee212be2f5",
+      "dtype": "torch.float32",
+      "parameters": 563335382,
+      "verified_tied_aliases": 76,
+      "inference_seconds": 16.803,
+      "threads": 2,
+      "hash_verify_seconds": 3.169,
+      "load_seconds": 6.416,
+      "max_rss_mib": 4941.26,
+      "positive_depth_fraction": 1.0,
+      "image_only": true,
+      "kernel_network_filter_checked": false
+    }
+  },
+  "thorpe_gate": {
+    "events": [
+      {
+        "action": "rollback",
+        "phase": 5,
+        "rejected": "recessed-porch-filled-wing",
+        "replacement": "recessed-porch-open-carport",
+        "target_stage": 4
+      }
+    ],
+    "review_log": [
+      {
+        "stage": 5,
+        "candidate_id": "recessed-porch-filled-wing",
+        "target_stage": 4,
+        "verdict": "contradicts",
+        "source": "Thorpe P4: luminous drive-through between piers, accepted in a guided read",
+        "verified": true,
+        "summary": "0/9 bounded witness patches visible in simulated rays",
+        "claim_limit": "Model space under a photo-guided interpretation, not a measured physical clearance"
+      },
+      {
+        "stage": 5,
+        "candidate_id": "recessed-porch-open-carport",
+        "target_stage": 4,
+        "verdict": "supports",
+        "source": "Thorpe P4: luminous drive-through between piers, accepted in a guided read",
+        "verified": true,
+        "summary": "9/9 bounded witness patches visible in simulated rays",
+        "claim_limit": "Model space under a photo-guided interpretation, not a measured physical clearance"
+      }
+    ]
+  },
+  "editable_details": {
+    "horn": {
+      "opening_parts": 33,
+      "cladding_segments": 0,
+      "original_meshes_preserved": 17
+    },
+    "brew": {
+      "opening_parts": 57,
+      "cladding_segments": 63,
+      "original_meshes_preserved": 22
+    },
+    "betsy": {
+      "opening_parts": 52,
+      "cladding_segments": 0,
+      "original_meshes_preserved": 18
+    },
+    "thorpe": {
+      "mesh_additions": 6,
+      "preserved_original": 55,
+      "free_before": 18,
+      "free_after": 18,
+      "tested": 18
+    }
+  }
+}

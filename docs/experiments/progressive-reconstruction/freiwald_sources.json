@@ -1,0 +1,93 @@
+[
+  {
+    "id": "P1",
+    "title": "Gustav_Freiwald_House_-_Portland_Oregon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustav_Freiwald_House_-_Portland_Oregon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Gustav_Freiwald_House_-_Portland_Oregon.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Gustav_Freiwald_House_-_Portland_Oregon.jpg/960px-Gustav_Freiwald_House_-_Portland_Oregon.jpg",
+    "sha256": "939041a3270252206a9577de2f610a100aa8ef150e620d0195b6e4241237f7ba",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Ian Poellet",
+    "holdout": false,
+    "derivative": "Orientation applied, RGB resized, EXIF discarded for trial",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "P2",
+    "title": "Gustav_Freiwald_House_-_corner_-_Portland_Oregon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustav_Freiwald_House_-_corner_-_Portland_Oregon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Gustav_Freiwald_House_-_corner_-_Portland_Oregon.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Gustav_Freiwald_House_-_corner_-_Portland_Oregon.jpg/960px-Gustav_Freiwald_House_-_corner_-_Portland_Oregon.jpg",
+    "sha256": "f1ed4178c10b2e931f82786fe09c7d1878ff58b5a3b35db2b6234b28ad3f1f71",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "author": "Tedder",
+    "holdout": false,
+    "derivative": "Orientation applied, RGB resized, EXIF discarded for trial",
+    "license": "CC BY 3.0"
+  },
+  {
+    "id": "P3",
+    "title": "Gustav_Freiwald_House_high_angle_-_Portland_Oregon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustav_Freiwald_House_high_angle_-_Portland_Oregon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Gustav_Freiwald_House_high_angle_-_Portland_Oregon.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Gustav_Freiwald_House_high_angle_-_Portland_Oregon.jpg/960px-Gustav_Freiwald_House_high_angle_-_Portland_Oregon.jpg",
+    "sha256": "78afb60e3a43a9c9c0fd387d07bb85665b7400a2382b147b6d09cab55fd9ff84",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Ian Poellet",
+    "holdout": false,
+    "derivative": "Orientation applied, RGB resized, EXIF discarded for trial",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "P4",
+    "title": "Gustav_Freiwald_House-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustav_Freiwald_House-1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Gustav_Freiwald_House-1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Gustav_Freiwald_House-1.jpg/960px-Gustav_Freiwald_House-1.jpg",
+    "sha256": "cb09bca10e44112c718f500facea76f4049aec1890b2cf0dea0c81e88f1fe85a",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "author": "Visitor7",
+    "holdout": false,
+    "derivative": "Orientation applied, RGB resized, EXIF discarded for trial",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "id": "P5",
+    "title": "Gustav_Freiwald_House-4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustav_Freiwald_House-4.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Gustav_Freiwald_House-4.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gustav_Freiwald_House-4.jpg/960px-Gustav_Freiwald_House-4.jpg",
+    "sha256": "274323fbe9d41d73c8a7b529b303f2a5e3fa84802b2d2939d46219bfb6569549",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "author": "Visitor7",
+    "holdout": false,
+    "derivative": "Orientation applied, RGB resized, EXIF discarded for trial",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "id": "P6",
+    "title": "Gustav_Freiwald_House-2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustav_Freiwald_House-2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Gustav_Freiwald_House-2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gustav_Freiwald_House-2.jpg/960px-Gustav_Freiwald_House-2.jpg",
+    "sha256": "a137195f836c1e31a619d2c60eb9d58007241da0d27d88711091fb3327d3dc17",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "author": "Visitor7",
+    "holdout": true,
+    "derivative": "Orientation applied, RGB resized, EXIF discarded for trial",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "id": "P7",
+    "title": "Gustav_Freiwald_House_-_detail_1_-_Portland_Oregon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustav_Freiwald_House_-_detail_1_-_Portland_Oregon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Gustav_Freiwald_House_-_detail_1_-_Portland_Oregon.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Gustav_Freiwald_House_-_detail_1_-_Portland_Oregon.jpg/960px-Gustav_Freiwald_House_-_detail_1_-_Portland_Oregon.jpg",
+    "sha256": "0ddc136874530a7da9466e5c9171a7f51fcc45fbd98b7780db41fd08d22e1fe6",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "author": "Tedder",
+    "holdout": true,
+    "derivative": "Orientation applied, RGB resized, EXIF discarded for trial",
+    "license": "CC BY 3.0"
+  }
+]
