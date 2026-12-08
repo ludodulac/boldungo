@@ -1,0 +1,201 @@
+{
+  "horn": {
+    "label": "Haus am Horn",
+    "source_category": "https://commons.wikimedia.org/wiki/Category:Haus_am_Horn",
+    "input": [
+      {
+        "name": "Haus_am_Horn-0.jpg",
+        "title": "Haus_am_Horn_04.JPG",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Haus_am_Horn_04.JPG",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Haus_am_Horn_04.JPG",
+        "sha256": "957be426ab115741a0ecf2fd9e50a5e3a83017c1ec24a7c060ed32b2370f4fb7",
+        "credit": "sailko",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "name": "Haus_am_Horn-7.jpg",
+        "title": "Weimar_0500_59.jpg",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Weimar_0500_59.jpg",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Weimar_0500_59.jpg",
+        "sha256": "4764365cf4762f1a762e03d3f125f427baf3251c192eb065857aa0e99ef537cc",
+        "credit": "FrDr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "name": "Haus_am_Horn-8.jpg",
+        "title": "Weimar_0500_60.jpg",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Weimar_0500_60.jpg",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Weimar_0500_60.jpg",
+        "sha256": "d9c2035320e8a679db4283c057b77a7f948b759180395fcfda2b4d1de66549a3",
+        "credit": "FrDr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "name": "Haus_am_Horn-9.jpg",
+        "title": "Weimar_0500_61.jpg",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Weimar_0500_61.jpg",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Weimar_0500_61.jpg",
+        "sha256": "de644773e42a60a64291e5e88345de9d8d355d623b814e14cc7dd5845ab653a5",
+        "credit": "FrDr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "name": "Haus_am_Horn-10.jpg",
+        "title": "Weimar_0500_62.jpg",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Weimar_0500_62.jpg",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Weimar_0500_62.jpg",
+        "sha256": "b3fbbba97a501c0f8dd3bd34856a92c743dbd152a25422e26df52c65b1e729cf",
+        "credit": "FrDr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ],
+    "holdout": {
+      "name": "horn-held-2.jpg",
+      "title": "Haus_am_Horn,_Weimar_(Südansicht).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/42/Haus_am_Horn%2C_Weimar_%28S%C3%BCdansicht%29.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Haus_am_Horn%2C_Weimar_%28S%C3%BCdansicht%29.jpg",
+      "sha256": "4fbe284387602967da968c5230edd1a80a6a24137fa28201abaeb4214e087d54",
+      "credit": "Most Curious",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Haus_am_Horn%2C_Weimar_%28S%C3%BCdansicht%29.jpg/960px-Haus_am_Horn%2C_Weimar_%28S%C3%BCdansicht%29.jpg"
+    }
+  },
+  "brew": {
+    "label": "Brewster House",
+    "source_category": "https://commons.wikimedia.org/wiki/Category:Brewster_House",
+    "input": [
+      {
+        "name": "Brewster_House-11.jpg",
+        "title": "Brewster_House;_East_Setauket,_NY.JPG",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/b/be/Brewster_House%3B_East_Setauket%2C_NY.JPG",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Brewster_House%3B_East_Setauket%2C_NY.JPG",
+        "sha256": "7b7c0f3e799f1f6f52b7b0d47ee58064e459bca39e93c5a050403b2fb45d6c34",
+        "credit": "DanTD",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "name": "Brewster_House-12.jpg",
+        "title": "Brewster_House_1.png",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/Brewster_House_1.png",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Brewster_House_1.png",
+        "sha256": "7e52975a6dd88ced3476928c1adcde489a5146b919a6e60f47d6871869fcaad5",
+        "credit": "Leah Fallica",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "name": "Brewster_House-13.jpg",
+        "title": "Brewster_house_closeup_from_northeast.jpg",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Brewster_house_closeup_from_northeast.jpg",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Brewster_house_closeup_from_northeast.jpg",
+        "sha256": "6832a1519b21ef703f996236c2d0dce472eb59c08da2947efbb4a886438621c8",
+        "credit": "Springfulutopia",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "name": "Brewster_House-14.jpg",
+        "title": "Brewster_house_from_northeast.jpg",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Brewster_house_from_northeast.jpg",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Brewster_house_from_northeast.jpg",
+        "sha256": "2019bd152a9618f70ae785be1431c182306e7f182103d99fc5852c3038f6ce39",
+        "credit": "Springfulutopia",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "name": "Brewster_House-15.jpg",
+        "title": "Brewster_house_from_southwest.jpg",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Brewster_house_from_southwest.jpg",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Brewster_house_from_southwest.jpg",
+        "sha256": "7e1672335644c648d91fa341f96435fe731115b36109455a0374087b22a24bfa",
+        "credit": "Springfulutopia",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ],
+    "holdout": {
+      "name": "Brewster_House-16.jpg",
+      "title": "Brewster_House,_Setauket.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Brewster_House%2C_Setauket.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Brewster_House%2C_Setauket.jpg",
+      "sha256": "0288a486de203021d3c43000f1070d6a763a901f8493b4955458cfb8a9c28eb2",
+      "credit": "Iracaz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "betsy": {
+    "label": "Betsy Ross House",
+    "source_category": "https://commons.wikimedia.org/wiki/Category:Betsy_Ross_House",
+    "input": [
+      {
+        "name": "Betsy_Ross_House-19.jpg",
+        "title": "Betsy_Ross_House_from_Arch_Street_in_Philadelphia.jpeg",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Betsy_Ross_House_from_Arch_Street_in_Philadelphia.jpeg",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Betsy_Ross_House_from_Arch_Street_in_Philadelphia.jpeg",
+        "sha256": "784f0e5491feab644e05f6fbb597933a558911e74f3cf27c4dd3daf0eddecd6c",
+        "credit": "Dough4872",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "name": "Betsy_Ross_House-20.jpg",
+        "title": "Betsy_Ross_House,_Philadelphia,_PA.JPG",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/6/60/Betsy_Ross_House%2C_Philadelphia%2C_PA.JPG",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Betsy_Ross_House%2C_Philadelphia%2C_PA.JPG",
+        "sha256": "9d4c39bc0c1e1e8e2c96f32383309c4944c81b06caed141215f66faaa1e6bcd4",
+        "credit": "ProfReader",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "name": "Betsy_Ross_House-22.jpg",
+        "title": "Betsy-Ross-House.JPG",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Betsy-Ross-House.JPG",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Betsy-Ross-House.JPG",
+        "sha256": "8f584efb8ea366328c532c6e15421f3d0eea496938f4671f624c5d7ebf9b5b69",
+        "credit": "Wolle8ball",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0"
+      },
+      {
+        "name": "Betsy_Ross_House-23.jpg",
+        "title": "Betsy1.JPG",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Betsy1.JPG",
+        "file_page": "https://commons.wikimedia.org/wiki/File:Betsy1.JPG",
+        "sha256": "99ba2e05c030c7001377ff413bea24cc939068bfbf5340d71e2544fb2886cf1b",
+        "credit": "Artico2",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "name": "Betsy_Ross_House-25.jpg",
+        "title": "BRHmorninglight.jpg",
+        "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/BRHmorninglight.jpg",
+        "file_page": "https://commons.wikimedia.org/wiki/File:BRHmorninglight.jpg",
+        "sha256": "379dbea5e31a64c144f612bb02fd43e5e28526394200af335131d000bc7ab1ec",
+        "credit": "Kimastaub",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ],
+    "holdout": {
+      "name": "Betsy_Ross_House-24.jpg",
+      "title": "Betsyrosshouse.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Betsyrosshouse.jpg",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Betsyrosshouse.jpg",
+      "sha256": "db26cb42469e106537590747e9dca22a979e77c45737609cb4ace1e61736f9fc",
+      "credit": "Coolcaesar",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  }
+}
