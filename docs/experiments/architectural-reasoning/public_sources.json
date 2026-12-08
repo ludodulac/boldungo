@@ -1,0 +1,180 @@
+{
+  "jacobs": [
+    {
+      "view": "P1",
+      "source": "https://commons.wikimedia.org/wiki/File:Herbert_and_Katherine_Jacobs_House_I,_Toepfer_Avenue_and_Birch_Avenue,_Westmorland,_Madison,_WI_-_52787240677.jpg",
+      "sha256": "e4583e95d8c1b921bf09916f3b275d24704a7c837e2f818f113cb7fc716cb3b0",
+      "pixels": [
+        960,
+        720
+      ],
+      "input": true,
+      "author": "w_lemay",
+      "license": "CC BY-SA 2.0",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Herbert_and_Katherine_Jacobs_House_I%2C_Toepfer_Avenue_and_Birch_Avenue%2C_Westmorland%2C_Madison%2C_WI_-_52787240677.jpg/960px-Herbert_and_Katherine_Jacobs_House_I%2C_Toepfer_Avenue_and_Birch_Avenue%2C_Westmorland%2C_Madison%2C_WI_-_52787240677.jpg"
+    },
+    {
+      "view": "P2",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacobs_First_House_-_front.jpg",
+      "sha256": "8ba5eeee4077475ada96d6bd85bbe99e4cc3c0df832c631ef3878f5e49130d3c",
+      "pixels": [
+        250,
+        187
+      ],
+      "input": true,
+      "author": "James Steakley",
+      "license": "CC BY-SA 3.0",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Jacobs_First_House_-_front.jpg/250px-Jacobs_First_House_-_front.jpg"
+    },
+    {
+      "view": "P3",
+      "source": "https://commons.wikimedia.org/wiki/File:Herbert_and_Katherine_Jacobs_First_House_(7398383968).jpg",
+      "sha256": "9b4f0ad5e94bb29e6e7af8bd21687d03725651e4f910819a17075da08cd4c270",
+      "pixels": [
+        960,
+        601
+      ],
+      "input": true,
+      "author": "Teemu008 from Palatine, Illinois",
+      "license": "CC BY-SA 2.0",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Herbert_and_Katherine_Jacobs_First_House_%287398383968%29.jpg/960px-Herbert_and_Katherine_Jacobs_First_House_%287398383968%29.jpg"
+    },
+    {
+      "view": "P4",
+      "source": "https://commons.wikimedia.org/wiki/File:Herbert_and_Katherine_Jacobs_House_I,_Toepfer_Avenue_and_Birch_Avenue,_Westmorland,_Madison,_WI_-_52787238922.jpg",
+      "sha256": "fecdb467334f8cecf0e95e781933d746e6a493bb5842282cf75f4c5549d34d04",
+      "pixels": [
+        960,
+        720
+      ],
+      "input": true,
+      "author": "w_lemay",
+      "license": "CC BY-SA 2.0",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Herbert_and_Katherine_Jacobs_House_I%2C_Toepfer_Avenue_and_Birch_Avenue%2C_Westmorland%2C_Madison%2C_WI_-_52787238922.jpg/960px-Herbert_and_Katherine_Jacobs_House_I%2C_Toepfer_Avenue_and_Birch_Avenue%2C_Westmorland%2C_Madison%2C_WI_-_52787238922.jpg"
+    },
+    {
+      "view": "P5",
+      "source": "https://commons.wikimedia.org/wiki/File:Herbert_and_Katherine_Jacobs_House_I,_Toepfer_Avenue_and_Birch_Avenue,_Westmorland,_Madison,_WI_-_52787239727.jpg",
+      "sha256": "fa8b86e25b347e2556ef7bf9526037e7af82485ca22cb045a12a952768a387e1",
+      "pixels": [
+        960,
+        720
+      ],
+      "input": true,
+      "author": "w_lemay",
+      "license": "CC BY-SA 2.0",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Herbert_and_Katherine_Jacobs_House_I%2C_Toepfer_Avenue_and_Birch_Avenue%2C_Westmorland%2C_Madison%2C_WI_-_52787239727.jpg/960px-Herbert_and_Katherine_Jacobs_House_I%2C_Toepfer_Avenue_and_Birch_Avenue%2C_Westmorland%2C_Madison%2C_WI_-_52787239727.jpg"
+    },
+    {
+      "view": "P6",
+      "source": "https://commons.wikimedia.org/wiki/File:Herbert_and_Katherine_Jacobs_House_-_51334144391.jpg",
+      "sha256": "76038631f325a978e021dfbab58d479dda80767bde07fbd104346643b97c40d0",
+      "pixels": [
+        960,
+        381
+      ],
+      "input": false,
+      "author": "dwhartwig (Daniel Hartwig)",
+      "license": "CC BY 2.0",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Herbert_and_Katherine_Jacobs_House_-_51334144391.jpg/960px-Herbert_and_Katherine_Jacobs_House_-_51334144391.jpg"
+    }
+  ],
+  "venturi": [
+    {
+      "view": "P1",
+      "source": "https://commons.wikimedia.org/wiki/File:V_Venturi_H_720am.JPG",
+      "sha256": "c0ce040ab1dfef2c510e2f868e0e2f66c61656c69b675f16f6944354404ec602",
+      "pixels": [
+        960,
+        640
+      ],
+      "input": true,
+      "author": "Smallbones",
+      "license": "Public domain",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/V_Venturi_H_720am.JPG/960px-V_Venturi_H_720am.JPG"
+    },
+    {
+      "view": "P2",
+      "source": "https://commons.wikimedia.org/wiki/File:V_Venturi_H_1.JPG",
+      "sha256": "0345e9790e4d5da6c5816f03c3f3d8b00dd1df127a94d7138b9edc11cd8d9a5d",
+      "pixels": [
+        960,
+        720
+      ],
+      "input": true,
+      "author": "Smallbones",
+      "license": "Public domain",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/V_Venturi_H_1.JPG/960px-V_Venturi_H_1.JPG"
+    },
+    {
+      "view": "P3",
+      "source": "https://commons.wikimedia.org/wiki/File:V_Venturi_H_3.JPG",
+      "sha256": "6b7dfb9d4eec9312586b2f845d1d51d9b7609509fa69ab1ae9414cbc0217a0e4",
+      "pixels": [
+        960,
+        720
+      ],
+      "input": true,
+      "author": "Smallbones",
+      "license": "Public domain",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/V_Venturi_H_3.JPG/960px-V_Venturi_H_3.JPG"
+    },
+    {
+      "view": "P4",
+      "source": "https://commons.wikimedia.org/wiki/File:V_Venturi_H_4.JPG",
+      "sha256": "9a46918455ebb3d665ccecf8b8278957d440b8c8fd1a5df5a328cd8c5b3a9191",
+      "pixels": [
+        960,
+        720
+      ],
+      "input": true,
+      "author": "Smallbones",
+      "license": "Public domain",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/V_Venturi_H_4.JPG/960px-V_Venturi_H_4.JPG"
+    },
+    {
+      "view": "P5",
+      "source": "https://commons.wikimedia.org/wiki/File:V_Venturi_H_5.JPG",
+      "sha256": "d377493ab8792a65bd06b0f64ee6de3358a146bb1ab8e31aadd568dce6517626",
+      "pixels": [
+        960,
+        720
+      ],
+      "input": true,
+      "author": "Smallbones",
+      "license": "Public domain",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/V_Venturi_H_5.JPG/960px-V_Venturi_H_5.JPG"
+    },
+    {
+      "view": "P6",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Vanna_Venturi_House,_one_of_the_first_prominent_works_of_the_postmodern_architecture_movement,_is_located_in_the_suburban_neighborhood_of_Chestnut_Hill_in_Philadelphia,_Pennsylvania_LCCN2011633216.tif",
+      "sha256": "eca094cfa0228adda437b6c9eba4cdcc67f75c661fd70578728f1206677456e7",
+      "pixels": [
+        120,
+        94
+      ],
+      "input": false,
+      "author": "Carol M. Highsmith",
+      "license": "Public domain",
+      "changes": "Resized, visually cropped for comparative assembly boards. No third-party photos embedded in the 3D files.",
+      "raster_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/The_Vanna_Venturi_House%2C_one_of_the_first_prominent_works_of_the_postmodern_architecture_movement%2C_is_located_in_the_suburban_neighborhood_of_Chestnut_Hill_in_Philadelphia%2C_Pennsylvania_LCCN2011633216.tif/lossy-page1-120px-thumbnail.tif.jpg"
+    }
+  ]
+}

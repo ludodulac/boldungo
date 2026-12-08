@@ -1,0 +1,382 @@
+{
+  "scope": "only two public architectural cases, conditionally reproducible",
+  "runs": {
+    "liquid-compact": {
+      "weights": "LFM2.5-VL-1.6B-Q4_K_M.gguf",
+      "projector": "mmproj-LFM2.5-VL-1.6b-Q8_0.gguf",
+      "tile": 350,
+      "max_side": 640,
+      "cases": [
+        {
+          "id": "jacobs",
+          "seconds": 28.083,
+          "answer": "{ \"d\": 1, \"h\": 0, \"roof\": \"unknown\", \"axis\": \"unknown\",\n  \"rise\": 0,\n  \"front\": 1,\n  \"roof_cue\": \"unknown\",\n  \"gap_cue\": \"unknown\" }",
+          "compiled": false,
+          "error": "unresolved roof form; do not emit a visual success"
+        },
+        {
+          "id": "venturi",
+          "seconds": 21.712,
+          "answer": "{ \"d\": 1, \"h\": 0, \"roof\": \"unknown\", \"axis\": \"unknown\",\n  \"rise\": 0,\n  \"front\": 1,\n  \"roof_cue\": \"unknown\",\n  \"gap_cue\": \"unknown\" }",
+          "compiled": false,
+          "error": "unresolved roof form; do not emit a visual success"
+        }
+      ]
+    },
+    "liquid-describe": {
+      "weights": "LFM2.5-VL-1.6B-Q4_K_M.gguf",
+      "projector": "mmproj-LFM2.5-VL-1.6b-Q8_0.gguf",
+      "tile": 350,
+      "max_side": 800,
+      "cases": [
+        {
+          "id": "jacobs",
+          "description": "1. Roof shape and direction: Sloping from left to right\n2. Relative height and footprint: Low and wide\n3. Main openings: Rectangular, centered\n4. An attached work and what supports it: Garage, supported by pillars\n5. A gap that should stay open, with the photo number that shows it: 4",
+          "seconds": 18.531
+        },
+        {
+          "id": "venturi",
+          "description": "1. Roof shape and direction: Steeply pitched, sloping from left to right.  \n2. Relative height and footprint: Moderately tall, with a wide footprint.  \n3. Main openings: Large, central door on the left; smaller windows on the right.  \n4. An attached work and what supports it: Garage on the left side, supported by a single column.  \n5. A gap that should stay open, with the photo number that shows it: 4.",
+          "seconds": 20.643
+        }
+      ]
+    },
+    "liquid-jacobs": {
+      "weights": "LFM2.5-VL-1.6B-Q4_K_M.gguf",
+      "projector": "mmproj-LFM2.5-VL-1.6b-Q8_0.gguf",
+      "tile": 350,
+      "max_side": 800,
+      "cases": [
+        {
+          "id": "jacobs",
+          "seconds": 33.547,
+          "answer": "```json\n{\n  \"obs\": [\n    {\n      \"v\": 1,\n      \"k\": \"roof\",\n      \"axis\": \"y\",\n      \"rise\": \"0\",\n      \"front\": 1,\n      \"openings\": [],\n      \"works\": []\n    },\n    {\n      \"v\": 2,\n      \"k\": \"facade\",\n      \"axis\": \"y\",\n      \"rise\": \"0\",\n      \"front\": 1,\n      \"openings\": [],\n      \"works\": []\n    },\n    {\n      \"v\": 3,\n      \"k\": \"roof\",\n      \"axis\": \"y\",\n      \"rise\": \"0\",\n      \"front\": 1,\n      \"openings\": [],\n      \"works\": []\n    },\n    {\n      \"v\": 4,\n      \"k\": \"support\",\n      \"axis\": \"x\",\n      \"rise\": \"0\",\n      \"front\": 1,\n      \"openings\": [],\n      \"works\": []\n    },\n    {\n      \"v\": 5,\n      \"k\": \"space\",\n      \"axis\": \"x\",\n      \"rise\": \"0\",\n      \"front\": 1,\n      \"openings\": [],\n      \"works\": []\n    }\n  ],\n  \"plan\": {\n    \"d\": 20,\n    \"h\": 10,\n    \"roof\": \"gable\",\n    \"axis\": \"y\",\n    \"rise\": \"0\",\n    \"front\": 1,\n    \"openings\": [\n      [\n        \"support\",\n        \"door\",\n        \"horizontal centre fraction: 0.5\",\n        \"sill fraction: 0.5\",\n        \"width fraction: 0.5\",\n        \"height fraction: 0.5\"\n      ]\n    ],\n    \"works\": [\n      [\n        \"facade\",\n        \"canopy\",\n        \"wing\",\n        \"terrace\",\n        \"x centre fraction: 0.5\",\n        \"width fraction: 0.5\",\n        \"outward depth fraction: 0.5\",\n        \"photographed view\"\n      ]\n    ]\n  }\n}\n```",
+          "compiled": true,
+          "warnings": [
+            "depth unresolved; dimensionless scaffold default .75",
+            "height unresolved; dimensionless scaffold default .55",
+            "roof rise unresolved; provisional .24 scenario",
+            "malformed opening withheld",
+            "malformed work withheld"
+          ],
+          "meshes": 9,
+          "apertures": 0,
+          "work_count": 0
+        }
+      ]
+    },
+    "liquid-review-jacobs": {
+      "weights": "LFM2.5-VL-1.6B-Q4_K_M.gguf",
+      "projector": "mmproj-LFM2.5-VL-1.6b-Q8_0.gguf",
+      "tile": 350,
+      "max_side": 640,
+      "cases": [
+        {
+          "id": "jacobs",
+          "review": "1. Photo 1: The roof is slightly overhanging the house, which is not typical for modern architecture. The visible clue is the overhanging roof. The rendered error is the overhang. The alternative construction could be a more traditional roofline.\n\n2. Photo 2: The roof is not properly aligned with the house, indicating a wrong direction or proportion. The visible clue is the misalignment. The rendered error is the misalignment. The alternative construction could be a straight roofline.\n\n3. Photo 3: The roof is not properly integrated with the house, indicating a wrong overall mass. The visible clue is the disconnect between the roof and the house. The rendered error is the disconnect. The alternative construction could be a more integrated roof design.\n\n4. Photo 4: The roof is not properly aligned with the house, indicating a wrong direction or proportion. The visible clue is the misalignment. The rendered error is the misalignment. The alternative construction could be a straight roofline.\n\n5. Photo 5: The roof is not properly integrated with the house, indicating a wrong overall mass. The visible clue is the disconnect between the roof and the house. The rendered error is the disconnect. The alternative construction could be a",
+          "seconds": 49.842
+        }
+      ]
+    },
+    "liquid-venturi": {
+      "weights": "LFM2.5-VL-1.6B-Q4_K_M.gguf",
+      "projector": "mmproj-LFM2.5-VL-1.6b-Q8_0.gguf",
+      "tile": 350,
+      "max_side": 760,
+      "cases": [
+        {
+          "id": "venturi",
+          "seconds": 51.657,
+          "answer": "```json\n{\n  \"obs\": [\n    {\n      \"v\": 1,\n      \"k\": \"roof\",\n      \"face\": \"south\",\n      \"support\": \"none\",\n      \"space\": \"none\",\n      \"opening\": [],\n      \"extension\": [],\n      \"n\": \"none\"\n    },\n    {\n      \"v\": 2,\n      \"k\": \"roof\",\n      \"face\": \"south\",\n      \"support\": \"none\",\n      \"space\": \"none\",\n      \"opening\": [],\n      \"extension\": [],\n      \"n\": \"none\"\n    },\n    {\n      \"v\": 3,\n      \"k\": \"roof\",\n      \"face\": \"south\",\n      \"support\": \"none\",\n      \"space\": \"none\",\n      \"opening\": [],\n      \"extension\": [],\n      \"n\": \"none\"\n    },\n    {\n      \"v\": 4,\n      \"k\": \"roof\",\n      \"face\": \"south\",\n      \"support\": \"none\",\n      \"space\": \"none\",\n      \"opening\": [],\n      \"extension\": [],\n      \"n\": \"none\"\n    },\n    {\n      \"v\": 5,\n      \"k\": \"roof\",\n      \"face\": \"south\",\n      \"support\": \"none\",\n      \"space\": \"none\",\n      \"opening\": [],\n      \"extension\": [],\n      \"n\": \"none\"\n    }\n  ],\n  \"plan\": {\n    \"d\": 12,\n    \"h\": 6,\n    \"roof\": \"gable\",\n    \"axis\": \"y\",\n    \"rise\": 6,\n    \"front\": 1,\n    \"openings\": [\n      [\n        [\"west\", \"door\", \"0.5\", \"0.5\", \"0.5\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"0\", \"",
+          "compiled": false,
+          "error": "model answer is not one JSON object"
+        }
+      ]
+    },
+    "mistral-compact": {
+      "weights": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+      "projector": "Ministral-3-3B-Instruct-2512-BF16-mmproj.gguf",
+      "tile": 350,
+      "max_side": 448,
+      "cases": [
+        {
+          "id": "jacobs",
+          "seconds": 55.597,
+          "answer": "{\n  \"d\": 1.0,\n  \"h\": 0.8,\n  \"roof\": \"gable\",\n  \"axis\": \"x\",\n  \"rise\": 0.6,\n  \"front\": 1,\n  \"roof_cue\": \"left edge visible, right edge obscured\",\n  \"gap_cue\": \"empty space at right side\"\n}",
+          "compiled": true,
+          "warnings": [],
+          "meshes": 9,
+          "apertures": 0,
+          "work_count": 0
+        },
+        {
+          "id": "venturi",
+          "seconds": 26.498,
+          "answer": "{\n  \"d\": 0.8, \"h\": 0.6, \"roof\": \"gable\", \"axis\": \"x\",\n  \"rise\": 0.4, \"front\": 1,\n  \"roof_cue\": \"left edge visible, right edge obscured\",\n  \"gap_cue\": \"empty space at right side\"\n\n  }",
+          "compiled": true,
+          "warnings": [],
+          "meshes": 9,
+          "apertures": 0,
+          "work_count": 0
+        }
+      ]
+    },
+    "mistral-review": {
+      "weights": "Ministral-3-3B-Instruct-2512-Q4_K_M.gguf",
+      "projector": "Ministral-3-3B-Instruct-2512-BF16-mmproj.gguf",
+      "tile": 350,
+      "max_side": 410,
+      "cases": [
+        {
+          "id": "jacobs",
+          "review": "Here’s an analysis of the geometric discrepancies between the original photos (top group) and the 3D renderings (bottom group), focusing on structural and spatial inaccuracies:\n\n---\n\n### **1. Roof/Overall Mass Discrepancies**\n- **Photo #1 (Top-left):**\n  - **Visible Clue:** The roof appears to have a slight pitch and overhang, but the rendered model lacks this curvature.\n  - **Rendered Error:** The roof is depicted as a flat, boxy structure without visible pitch or overhang, making it look less integrated with the surroundings.\n  - **Alternative Construction:** The roof should be slightly sloped (e.g., 5–10° pitch) to match the natural gradient of the terrain and allow rainwater runoff. The overhang should extend beyond the walls to shade the entrance.\n\n---\n\n### **2. Direction/Proportional Misalignment**\n- **Photo #2 (Top-middle):**\n  - **Visible Clue:** The structure’s orientation suggests a slight tilt or asymmetry in the walls, particularly in the alignment of the windows or door.\n  - **Rendered Error:** The rendered model appears perfectly vertical and lacks any subtle tilt or asymmetry, which may be intentional but could also be a mistake.\n ",
+          "seconds": 75.403
+        },
+        {
+          "id": "venturi",
+          "review": "Here’s an analysis of the geometric discrepancies between the original photos (top group) and the 3D renderings (bottom group), focusing on structural and spatial inaccuracies:\n\n---\n\n### **1. Roof/Overall Mass Geometry**\n- **Photo #1 (Top-left):**\n  - **Visible Clue:** The roof appears to have a **single, sloped section** with a gable end, but the render shows a **flat roof with a central dome-like protrusion** (likely a chimney or skylight).\n  - **Rendered Error:** The roof’s pitch and alignment are inconsistent with the visible slope in the photo. The render lacks the correct gable end and overhang.\n  - **Alternative Construction:**\n    - Retain the **single sloped roof** with a **properly pitched gable end** (matching the visible overhang and chimney placement).\n    - Ensure the **roof extends beyond the walls** by the same visible margin (e.g., 1–2 feet) to avoid a \"flat\" look.\n    - Add a **small, correctly proportioned chimney** (not a dome) at the center if needed.\n\n---\n\n### **2. Direction/Proportion of Walls**\n- **Photo #2 (",
+          "seconds": 77.402
+        }
+      ]
+    },
+    "qwen-compact": {
+      "weights": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "projector": "mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf",
+      "tile": 350,
+      "max_side": 460,
+      "cases": [
+        {
+          "id": "jacobs",
+          "seconds": 13.343,
+          "answer": "{ \"d\": 1, \"h\": 1, \"roof\": \"gable\", \"axis\": \"x\", \"rise\": 0, \"front\": 1, \"roof_cue\": \"left edge\", \"gap_cue\": \"left\" }",
+          "compiled": true,
+          "warnings": [
+            "roof rise unresolved; provisional .24 scenario"
+          ],
+          "meshes": 9,
+          "apertures": 0,
+          "work_count": 0
+        },
+        {
+          "id": "venturi",
+          "seconds": 10.281,
+          "answer": "{ \"d\": 1, \"h\": 1, \"roof\": \"gable\", \"axis\": \"x\", \"rise\": 1, \"front\": 1, \"roof_cue\": \"gabled\", \"gap_cue\": \"left\" }",
+          "compiled": true,
+          "warnings": [
+            "roof rise unresolved; provisional .24 scenario"
+          ],
+          "meshes": 9,
+          "apertures": 0,
+          "work_count": 0
+        }
+      ]
+    }
+  },
+  "hybrids": {
+    "jacobs": [
+      {
+        "cycle": 1,
+        "status": "rejected",
+        "candidate": "filled-negative-control",
+        "revision": {
+          "id": "filled-negative-control",
+          "note": "Deliberate counterexample: solid fill in a photo-guided bounded void.",
+          "evidence": [
+            "review-roof-carport",
+            "review-carport-clear",
+            "review-return-street",
+            "review-low-boards",
+            "review-flat-eaves",
+            "review-clerestory",
+            "review-garden-glass",
+            "review-garden-corner",
+            "review-garden-wing",
+            "review-hidden-carport-rear"
+          ]
+        },
+        "errors": {
+          "canopy-over-lane": {
+            "source": "P1 car shelter is open between thin overhead plane and pavement, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          },
+          "envelope-height-bracket": {
+            "source": "Direct relative eave-height bracket, same photos, nominal assumptions",
+            "before": 0.37000000000000005,
+            "after": 0.0
+          },
+          "free-lane": {
+            "source": "P1 car shelter is open between thin overhead plane and pavement, photo-guided interpretation",
+            "before": 0.0,
+            "after": 1.0
+          },
+          "grounded-post": {
+            "source": "P1 car shelter is open between thin overhead plane and pavement, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          },
+          "main-roof-shape": {
+            "source": "P1 car shelter is open between thin overhead plane and pavement, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          }
+        },
+        "reason": "an independent check regressed"
+      },
+      {
+        "cycle": 2,
+        "status": "accepted_provisional",
+        "candidate": "hybrid-reviewed",
+        "revision": {
+          "id": "hybrid-reviewed",
+          "note": "Local programme revised from a direct visual reading of the same input photos.",
+          "evidence": [
+            "review-roof-carport",
+            "review-carport-clear",
+            "review-return-street",
+            "review-low-boards",
+            "review-flat-eaves",
+            "review-clerestory",
+            "review-garden-glass",
+            "review-garden-corner",
+            "review-garden-wing",
+            "review-hidden-carport-rear"
+          ]
+        },
+        "errors": {
+          "canopy-over-lane": {
+            "source": "P1 car shelter is open between thin overhead plane and pavement, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          },
+          "envelope-height-bracket": {
+            "source": "Direct relative eave-height bracket, same photos, nominal assumptions",
+            "before": 0.37000000000000005,
+            "after": 0.0
+          },
+          "free-lane": {
+            "source": "P1 car shelter is open between thin overhead plane and pavement, photo-guided interpretation",
+            "before": 0.0,
+            "after": 0.0
+          },
+          "grounded-post": {
+            "source": "P1 car shelter is open between thin overhead plane and pavement, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          },
+          "main-roof-shape": {
+            "source": "P1 car shelter is open between thin overhead plane and pavement, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          }
+        },
+        "rollback_to_stage": 1
+      }
+    ],
+    "venturi": [
+      {
+        "cycle": 1,
+        "status": "rejected",
+        "candidate": "filled-negative-control",
+        "revision": {
+          "id": "filled-negative-control",
+          "note": "Deliberate counterexample: solid fill in a photo-guided bounded void.",
+          "evidence": [
+            "review-front-split",
+            "review-recess",
+            "review-asym-openings",
+            "review-arch-line",
+            "review-rear-rise",
+            "review-brick-flue",
+            "review-side-plane",
+            "review-side-threshold",
+            "review-front-side-join",
+            "review-rear-light",
+            "review-hidden-east"
+          ]
+        },
+        "errors": {
+          "apex-space": {
+            "source": "P1 split screen and bounded central recess, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          },
+          "envelope-height-bracket": {
+            "source": "Direct relative eave-height bracket, same photos, nominal assumptions",
+            "before": 0.37,
+            "after": 0.0
+          },
+          "no-through-passage": {
+            "source": "P1 split screen and bounded central recess, photo-guided interpretation",
+            "before": 0.0,
+            "after": 0.0
+          },
+          "opening-visible": {
+            "source": "P1 split screen and bounded central recess, photo-guided interpretation",
+            "before": 1.0,
+            "after": 1.0
+          },
+          "split-screen-material": {
+            "source": "P1 split screen and bounded central recess, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          }
+        },
+        "reason": "a required independent control still fails"
+      },
+      {
+        "cycle": 2,
+        "status": "accepted_provisional",
+        "candidate": "hybrid-reviewed",
+        "revision": {
+          "id": "hybrid-reviewed",
+          "note": "Local programme revised from a direct visual reading of the same input photos.",
+          "evidence": [
+            "review-front-split",
+            "review-recess",
+            "review-asym-openings",
+            "review-arch-line",
+            "review-rear-rise",
+            "review-brick-flue",
+            "review-side-plane",
+            "review-side-threshold",
+            "review-front-side-join",
+            "review-rear-light",
+            "review-hidden-east"
+          ]
+        },
+        "errors": {
+          "apex-space": {
+            "source": "P1 split screen and bounded central recess, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          },
+          "envelope-height-bracket": {
+            "source": "Direct relative eave-height bracket, same photos, nominal assumptions",
+            "before": 0.37,
+            "after": 0.0
+          },
+          "no-through-passage": {
+            "source": "P1 split screen and bounded central recess, photo-guided interpretation",
+            "before": 0.0,
+            "after": 0.0
+          },
+          "opening-visible": {
+            "source": "P1 split screen and bounded central recess, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          },
+          "split-screen-material": {
+            "source": "P1 split screen and bounded central recess, photo-guided interpretation",
+            "before": 1.0,
+            "after": 0.0
+          }
+        },
+        "rollback_to_stage": 1
+      }
+    ]
+  },
+  "sources": [
+    "see public_sources.json; same ordered P1-P5 by case"
+  ]
+}

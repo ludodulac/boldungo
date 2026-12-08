@@ -99,6 +99,10 @@ def build(base, ref, spec, cams, out):
         raise ValueError("turn height must be between grade and deck")
     t = spec["masonry_side"]
     guard = spec["rail_height"]
+    timber_guard = spec.get("timber_rail_height",guard)
+    landing_guard = spec.get("landing_guard_height",guard)
+    if min(timber_guard,landing_guard) <= .14:
+        raise ValueError("the timber guard must have a positive usable height")
     if not deck_y < pier_y or not foot_y < turn_y < -.04-width or not outer_x < inner_x < gx < tie_x < end_x <= wall_x:
         raise ValueError("inconsistent approach, width, or joint anchors")
 
@@ -141,9 +145,9 @@ def build(base, ref, spec, cams, out):
     if lintel_z < slab_z:
         box("Linteau rapporté côté bouche",gx,gx+spec["lintel_depth"],jamb_inner,-.19,lintel_z,slab_z,
              "Palier béton","béton","lintel","P4 P5")
-    box("Parapet droit du palier",gx,tie_x,pier_y,pier_y+t,deck_z,deck_z+guard,"Palier béton","béton","parapet","P4 P5")
+    box("Parapet droit du palier",gx,tie_x,pier_y,pier_y+t,deck_z,deck_z+landing_guard,"Palier béton","béton","parapet","P4 P5")
     if turn_y-t>pier_y+t:
-        box("Parapet en retour du palier",gx,gx+t,pier_y+t,turn_y-t,deck_z,deck_z+guard,"Palier béton","béton","parapet","P4 P5")
+        box("Parapet en retour du palier",gx,gx+t,pier_y+t,turn_y-t,deck_z,deck_z+landing_guard,"Palier béton","béton","parapet","P4 P5")
     if spec.get("sealed_control"):
         box("CONTRE-EXEMPLE : vide condamné",gx+.015,gx+.14,jamb_inner,-.19,gz,slab_z,
             "Palier béton","béton","counterexample","aucune observation")
@@ -166,6 +170,14 @@ def build(base, ref, spec, cams, out):
         pr(f"Lame continue {i+1:02d}",xy(x1,x2,deck_y,0),deck_lo,deck_z,"Terrasse","bois","deck_board","P3")
     pr("Lame de rive est recoupée sur une arête",[(corner,deck_y),(end_x,0),(corner,0)],
        deck_lo,deck_z,"Terrasse","bois","deck_board","P3")
+    if spec.get("timber_fascia"):
+        fascia=float(spec["timber_fascia"])
+        if not 0 < fascia < deck_z-beam_low:
+            raise ValueError("fascia should not extend below the supported beam")
+        for i,(a,b) in enumerate(zip(profile[1:],profile[2:])):
+            ox,oy=tuple(Vector((b[1]-a[1],a[0]-b[0])).normalized()*.055)
+            pr(f"Planche de rive extérieure {i+1}",[a,b,(b[0]+ox,b[1]+oy),(a[0]+ox,a[1]+oy)],
+               deck_z-fascia,deck_z,"Terrasse","structure","rim_board","P3")
     for j in range(7):
         y=deck_y+.12+j*(-.24-deck_y)/6
         box(f"Solive {j+1:02d}",tie_x,right_at_y(y-.042)-.015,y-.042,y+.042,beam_low+.04,deck_lo,
@@ -181,18 +193,21 @@ def build(base, ref, spec, cams, out):
 
     rail_start=(tie_x,pier_y+t*.5)
     border=[rail_start,*profile[1:]]
+    rail_heights=(.072,timber_guard)
+    if spec.get("timber_midrail"):
+        rail_heights=(.072,.53*timber_guard,timber_guard)
     for i,(a,b) in enumerate(zip(border,border[1:])):
-        for j,h in enumerate((.072,guard)):
+        for j,h in enumerate(rail_heights):
             bar(f"Lisse {i+1}.{j+1}",(*a,deck_z+h),(*b,deck_z+h),rail_width,
                 "Terrasse","bois","guardrail","P3")
         n=max(1,math.ceil(math.dist(a,b)/.16))
         for j in range(n):
             u=(j+.50)/n
             p=tuple((1-u)*a0+u*b0 for a0,b0 in zip(a,b))
-            bar(f"Barreau {i+1}.{j+1}",(*p,deck_z+.05),(*p,deck_z+guard+.025),.045,
+            bar(f"Barreau {i+1}.{j+1}",(*p,deck_z+.05),(*p,deck_z+timber_guard+.025),.045,
                 "Terrasse","bois","baluster","P3")
     for i,(x,y) in enumerate(border):
-        bar(f"Montant de bord {i+1}",(x,y,deck_z),(x,y,deck_z+guard+.036),.091,
+        bar(f"Montant de bord {i+1}",(x,y,deck_z),(x,y,deck_z+timber_guard+.036),.091,
             "Terrasse","structure","guardpost","P3")
     bpy.context.view_layer.update()
     unchanged=all([tuple(scene.objects[name].matrix_world@v.co) for v in scene.objects[name].data.vertices] == vertices
@@ -233,17 +248,17 @@ def build(base, ref, spec, cams, out):
         "door_levels":{k:x["position"][1]-deck_z for k,x in ref["functional"]["openings"].items()},
         "riser": [(landing_top-gz)/counts[0],(deck_z-landing_top)/counts[1]],
         "tread": [(turn_y-foot_y)/counts[0],(gx-inner_x)/counts[1]],
-        "dimensions_relative":dict(rail=guard,stairs=counts,landing_depth=-pier_y,portal_lintel=lintel_z-gz),
+        "dimensions_relative":dict(rail=timber_guard,concrete_guard=guard,landing_guard=landing_guard,stairs=counts,landing_depth=-pier_y,portal_lintel=lintel_z-gz),
         "projective_anchors":{
-            "rail_concrete_top":[tie_x,deck_y,deck_z+guard],"rail_bend_top":[corner,deck_y,deck_z+guard],
-            "rail_back_top":[end_x,0,deck_z+guard],
+            "rail_concrete_top":[tie_x,deck_y,deck_z+timber_guard],"rail_bend_top":[corner,deck_y,deck_z+timber_guard],
+            "rail_back_top":[end_x,0,deck_z+timber_guard],
             "rail_concrete_base":[tie_x,deck_y,deck_z],"rail_bend_base":[corner,deck_y,deck_z],
             "rail_back_base":[end_x,0,deck_z],
             "brace_joint":brace_origin,"brace_left":[post_x-spec["brace_span"],align,beam_low],
             "brace_right":[min(corner-.065,post_x+spec["brace_span"]),align,beam_low],
             "post_gnd":[post_x,align,gz],
             **dict(zip(("portal_out_upper_outer","portal_out_upper_inner","portal_out_bottom_outer"),wall_points)),
-            "pier_out_top":[gx,pier_y,deck_z+guard],"pier_out_bottom":[gx,pier_y,gz],
+            "pier_out_top":[gx,pier_y,deck_z+landing_guard],"pier_out_bottom":[gx,pier_y,gz],
             "lower_foot":[inner_x,foot_y,gz],"lower_top":[inner_x,turn_y,landing_top+guard],
         },
     }

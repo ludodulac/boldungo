@@ -55,9 +55,11 @@ class LoopbackVLM:
             raise ValueError("a local server key is required")
         self.port, self.api_key, self.timeout = port, api_key, timeout
 
-    def ask(self, prompt, frames, *, max_tokens=192):
+    def ask(self, prompt, frames, *, max_tokens=192, response_format=None):
         request = {"model": "local", "messages": _message(prompt, frames),
                    "temperature": 0, "max_tokens": max_tokens, "stream": False}
+        if response_format is not None:
+            request["response_format"] = response_format
         timer = monotonic()
         con = http.client.HTTPConnection("127.0.0.1", self.port, timeout=self.timeout)
         try:
