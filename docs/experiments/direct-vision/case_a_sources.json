@@ -1,0 +1,68 @@
+[
+  {
+    "view": "P1",
+    "training": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Contextual_view_of_quarters_P%3B_camera_facing_southwest._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_HABS_CAL%2C48-MARI%2C1AN-1.tif",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Contextual_view_of_quarters_P%3B_camera_facing_southwest._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_HABS_CAL%2C48-MARI%2C1AN-1.tif/lossy-page1-960px-thumbnail.tif.jpg",
+    "sha256": "669b16b81b5a6732df02118537bc0cb16bdc4e467c7dd844c66e823c16dfd912",
+    "size": [
+      960,
+      769
+    ]
+  },
+  {
+    "view": "P2",
+    "training": true,
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_front_elevation%3B_camera_facing_west._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_Solano_County%2C_HABS_CAL%2C48-MARI%2C1AN-2.tif",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/View_of_front_elevation%3B_camera_facing_west._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_Solano_County%2C_HABS_CAL%2C48-MARI%2C1AN-2.tif/lossy-page1-960px-thumbnail.tif.jpg",
+    "sha256": "af0e7c78e5874fb7ee735fe3ad6a9be8b0baf146f4fcf49f9acd317c913a4ef4",
+    "size": [
+      960,
+      768
+    ]
+  },
+  {
+    "view": "P3",
+    "training": true,
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_rear_elevation%3B_camera_facing_east._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_Solano_County%2C_HABS_CAL%2C48-MARI%2C1AN-3.tif",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/View_of_rear_elevation%3B_camera_facing_east._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_Solano_County%2C_HABS_CAL%2C48-MARI%2C1AN-3.tif/lossy-page1-960px-thumbnail.tif.jpg",
+    "sha256": "e48e38af7a2d28adcdc7f874f69f588f94e253cda38948e0f42a7ac6e66c74a7",
+    "size": [
+      960,
+      770
+    ]
+  },
+  {
+    "view": "P4",
+    "training": true,
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_side_elevation%3B_camera_facing_north._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_Solano_County%2C_HABS_CAL%2C48-MARI%2C1AN-4.tif",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/View_of_side_elevation%3B_camera_facing_north._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_Solano_County%2C_HABS_CAL%2C48-MARI%2C1AN-4.tif/lossy-page1-960px-thumbnail.tif.jpg",
+    "sha256": "6d534a679fa89af0eaa370d3b7e2c71fe0b525557a36a42d83ff33ed045e847f",
+    "size": [
+      960,
+      773
+    ]
+  },
+  {
+    "view": "P5",
+    "training": true,
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_northwest_corner._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_Solano_County%2C_CA_HABS_CAL%2C48-MARI%2C1AN-5.tif",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/View_of_northwest_corner._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_Solano_County%2C_CA_HABS_CAL%2C48-MARI%2C1AN-5.tif/lossy-page1-960px-thumbnail.tif.jpg",
+    "sha256": "7773bdc80c3dbc0dd147efabd4b526b903cf5f8edaf3f3e6d4bddbd2f0b90869",
+    "size": [
+      960,
+      764
+    ]
+  },
+  {
+    "view": "P6",
+    "training": false,
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_exterior_detail%3B_front_gable_element_and_porch._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_HABS_CAL%2C48-MARI%2C1AN-6.tif",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/View_of_exterior_detail%3B_front_gable_element_and_porch._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_HABS_CAL%2C48-MARI%2C1AN-6.tif/lossy-page1-960px-thumbnail.tif.jpg",
+    "sha256": "abc6b1adb440f00b9421874bc3558e23efb85269118e6ef720a940ee6389b4d1",
+    "size": [
+      956,
+      1200
+    ]
+  }
+]

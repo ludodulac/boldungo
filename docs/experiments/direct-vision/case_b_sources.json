@@ -1,0 +1,50 @@
+[
+  {
+    "view": "P1",
+    "source": "https://www.loc.gov/pictures/item/wi0173.photos.170255p/",
+    "raster": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wi/wi0100/wi0173/photos/170255pv.jpg",
+    "license": "HABS/LoC U.S. federal public domain",
+    "sha256": "3984c94e461dbef0910ac755c3222990578515fc10e7557cf4db85503909722a",
+    "input": true
+  },
+  {
+    "view": "P2",
+    "source": "https://www.loc.gov/pictures/item/wi0173.photos.170256p/",
+    "raster": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wi/wi0100/wi0173/photos/170256pv.jpg",
+    "license": "HABS/LoC U.S. federal public domain",
+    "sha256": "fab93c58fd741f5f58698f2df360c65cea1d6d2f5e7630505644237e0b5d0323",
+    "input": true
+  },
+  {
+    "view": "P3",
+    "source": "https://www.loc.gov/pictures/item/wi0173.photos.170254p/",
+    "raster": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wi/wi0100/wi0173/photos/170254pv.jpg",
+    "license": "HABS/LoC U.S. federal public domain",
+    "sha256": "d664c8483d1b85d37ea38c65f845a7e30428a25271435b1551d01c1729a063d3",
+    "input": true
+  },
+  {
+    "view": "P4",
+    "source": "https://www.loc.gov/pictures/item/wi0173.photos.170257p/",
+    "raster": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wi/wi0100/wi0173/photos/170257pv.jpg",
+    "license": "HABS/LoC U.S. federal public domain",
+    "sha256": "02e1791b2f4137f8d4b652f66dff8f984ec427406efa0c64e24043f356d2373e",
+    "input": true
+  },
+  {
+    "view": "P5",
+    "source": "https://www.loc.gov/pictures/item/wi0173.photos.170258p/",
+    "raster": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wi/wi0100/wi0173/photos/170258pv.jpg",
+    "license": "HABS/LoC U.S. federal public domain",
+    "sha256": "21d4a5a127c6e6ae64aadd56d9c078be1032a6578cbcd4c47570699d97834c8a",
+    "input": true
+  },
+  {
+    "view": "P6",
+    "source": "https://www.loc.gov/pictures/item/wi0173.photos.170253p/",
+    "raster": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wi/wi0100/wi0173/photos/170253pv.jpg",
+    "license": "HABS/LoC U.S. federal public domain",
+    "sha256": "08c6c25185fff38e08de9e5a2b1106857a933ff12f6ff078b1a9a0c55b2a3e6e",
+    "input": false
+  }
+]

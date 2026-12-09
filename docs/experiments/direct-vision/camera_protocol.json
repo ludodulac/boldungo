@@ -1,0 +1,55 @@
+{
+  "scope": "Manual public P2 witness replay, deliberately not the full Case A reconstruction. Both front-envelope hypotheses are dimensionless exploratory models. Coordinates hand read from the same viewed P2 source, so no geometry or photo independence claim; the named reserved groups are independent only from camera fitting and focal selection.",
+  "photo": {
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_front_elevation%3B_camera_facing_west._-_Mare_Island_Naval_Shipyard%2C_Quarters_P%2C_Walnut_Avenue%2C_northwest_corner_of_Walnut_Avenue_and_Fifth_Street%2C_Vallejo%2C_Solano_County%2C_HABS_CAL%2C48-MARI%2C1AN-2.tif",
+    "sha256": "af0e7c78e5874fb7ee735fe3ad6a9be8b0baf146f4fcf49f9acd317c913a4ef4",
+    "license": "HABS LOC public domain"
+  },
+  "observations": {
+    "P2": {
+      "fit": {
+        "eave-left": [112,426], "eave-right": [545,426],
+        "window-left-tl": [184,469], "window-left-tr": [229,469],
+        "window-left-bl": [184,558], "window-left-br": [230,558],
+        "window-right-tl": [431,469], "window-right-tr": [473,469]
+      },
+      "reserved": {
+        "left-clip": [286,259], "right-clip": [372,259],
+        "upper-tl": [297,301], "upper-br": [360,377],
+        "porch-left": [224,457], "porch-right": [406,457], "porch-apex": [319,406]
+      },
+      "groups": {
+        "eave-left":"sidewall-joints", "eave-right":"sidewall-joints",
+        "window-left-tl":"left-window", "window-left-tr":"left-window",
+        "window-left-bl":"left-window", "window-left-br":"left-window",
+        "window-right-tl":"right-window", "window-right-tr":"right-window",
+        "left-clip":"roof-front-cut", "right-clip":"roof-front-cut",
+        "upper-tl":"upper-window", "upper-br":"upper-window",
+        "porch-left":"porch-roof", "porch-right":"porch-roof", "porch-apex":"porch-roof"
+      }
+    }
+  },
+  "priors": {"P2":{"image_size":[960,768],"focal_px_options":[700,900,1200,1550],
+                         "center_bounds":[[-12,-45,-2],[15,-4,12]]}},
+  "thresholds":{"min_gain_px":4,"max_group_regression_px":3,"sigma_px":3},
+  "hypotheses": {
+    "shallow-porch-narrow-clip": {
+      "eave-left":[-4,0,3.0],"eave-right":[4,0,3.0],
+      "window-left-tl":[-2.67,0,2.24],"window-left-tr":[-1.82,0,2.24],
+      "window-left-bl":[-2.67,0,0.62],"window-left-br":[-1.82,0,0.62],
+      "window-right-tl":[1.90,0,2.24],"window-right-tr":[2.69,0,2.24],
+      "left-clip":[-0.62,0,5.92],"right-clip":[0.72,0,5.92],
+      "upper-tl":[-0.59,0,5.39],"upper-br":[0.58,0,3.96],
+      "porch-left":[-1.80,-0.92,2.44],"porch-right":[1.49,-0.92,2.44],"porch-apex":[-0.20,-0.26,3.43]
+    },
+    "deeper-porch-wide-clip": {
+      "eave-left":[-4,0,3.18],"eave-right":[4,0,3.18],
+      "window-left-tl":[-2.67,0,2.38],"window-left-tr":[-1.82,0,2.38],
+      "window-left-bl":[-2.67,0,0.71],"window-left-br":[-1.82,0,0.71],
+      "window-right-tl":[1.90,0,2.38],"window-right-tr":[2.69,0,2.38],
+      "left-clip":[-0.81,0,6.27],"right-clip":[0.83,0,6.27],
+      "upper-tl":[-0.62,0,5.43],"upper-br":[0.61,0,4.02],
+      "porch-left":[-1.88,-1.62,2.71],"porch-right":[1.53,-1.62,2.71],"porch-apex":[-0.17,-0.55,3.50]
+    }
+  }
+}

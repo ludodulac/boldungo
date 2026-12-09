@@ -1,0 +1,186 @@
+{
+  "scope": "Jackson same P3 previously available to the visual reconstruction; only held from the camera fit. Manually traced on working 440x550 derivative. Faces coplanar; no global or metric registration.",
+  "observations": {
+    "P3": {
+      "fit": {
+        "window_left_TL": [
+          106,
+          198
+        ],
+        "window_left_BR": [
+          144,
+          257
+        ],
+        "window_mid_TL": [
+          194,
+          181
+        ],
+        "window_mid_BR": [
+          231,
+          249
+        ],
+        "window_right_TL": [
+          281,
+          167
+        ],
+        "window_right_BR": [
+          322,
+          242
+        ]
+      },
+      "reserved": {
+        "gable_apex": [
+          204,
+          65
+        ],
+        "door_left_head": [
+          69,
+          302
+        ],
+        "door_right_head": [
+          143,
+          295
+        ]
+      },
+      "groups": {
+        "window_left_TL": "window_left",
+        "window_left_BR": "window_left",
+        "window_mid_TL": "window_mid",
+        "window_mid_BR": "window_mid",
+        "window_right_TL": "window_right",
+        "window_right_BR": "window_right",
+        "gable_apex": "gable",
+        "door_left_head": "entry",
+        "door_right_head": "entry"
+      }
+    }
+  },
+  "priors": {
+    "P3": {
+      "image_size": [
+        440,
+        550
+      ],
+      "focal_px_options": [
+        350,
+        430,
+        550,
+        750,
+        950
+      ],
+      "center_bounds": [
+        [
+          -36,
+          -12,
+          0.6
+        ],
+        [
+          -8,
+          12,
+          10
+        ]
+      ]
+    }
+  },
+  "thresholds": {
+    "min_gain_px": 4,
+    "max_group_regression_px": 3,
+    "sigma_px": 3
+  },
+  "hypotheses": {
+    "first-low-gable": {
+      "window_left_TL": [
+        -5.0,
+        2.365,
+        4.01
+      ],
+      "window_left_BR": [
+        -5.0,
+        1.5750000000000002,
+        2.78
+      ],
+      "window_mid_TL": [
+        -5.0,
+        0.40500000000000025,
+        4.01
+      ],
+      "window_mid_BR": [
+        -5.0,
+        -0.3849999999999998,
+        2.78
+      ],
+      "window_right_TL": [
+        -5.0,
+        -1.4850000000000003,
+        4.01
+      ],
+      "window_right_BR": [
+        -5.0,
+        -2.2749999999999995,
+        2.78
+      ],
+      "door_left_head": [
+        -5.0,
+        2.5700000000000003,
+        2.31
+      ],
+      "door_right_head": [
+        -5.0,
+        1.35,
+        2.31
+      ],
+      "gable_apex": [
+        -5.0,
+        0,
+        5.84
+      ]
+    },
+    "revised-higher-gable": {
+      "window_left_TL": [
+        -5.0,
+        2.365,
+        4.01
+      ],
+      "window_left_BR": [
+        -5.0,
+        1.5750000000000002,
+        2.78
+      ],
+      "window_mid_TL": [
+        -5.0,
+        0.40500000000000025,
+        4.01
+      ],
+      "window_mid_BR": [
+        -5.0,
+        -0.3849999999999998,
+        2.78
+      ],
+      "window_right_TL": [
+        -5.0,
+        -1.4850000000000003,
+        4.01
+      ],
+      "window_right_BR": [
+        -5.0,
+        -2.2749999999999995,
+        2.78
+      ],
+      "door_left_head": [
+        -5.0,
+        2.7350000000000003,
+        2.31
+      ],
+      "door_right_head": [
+        -5.0,
+        1.185,
+        2.31
+      ],
+      "gable_apex": [
+        -5.0,
+        0,
+        6.1
+      ]
+    }
+  }
+}

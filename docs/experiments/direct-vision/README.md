@@ -1,0 +1,26 @@
+# Lecture architecturale directe et caméras par hypothèse
+
+Point de départ : `61b4947`. Trois travaux distincts : reconstruction guidée de deux maisons publiques ordinaires, recalage séparé pour plusieurs hypothèses et inspection multimodale locale expérimentale. La reconstruction guidée ne devient pas une inférence autonome sous prétexte qu'elle passe par le moteur.
+
+## Deux séries en six étapes
+
+- [Quarters P, Californie](case_a_report.md), [photos et empreintes](case_a_sources.json) : trois cycles. Toit simple et petit chien-assis, puis demi-croupes et chien-assis à cinq baies, enfin reprise des volumes latéraux, des vitrages et de l'approche. On distingue la baie en saillie et l'aile basse du portique. Le contrôle P6 ouvert après gel confirme des relations visibles et révèle les panneaux latéraux croisés absents du rendu. 9/9 rayons de dégagement du porche et 9/9 tests de contact cheminée/couverture dans la géométrie, sans interprétation de conformité.
+- [Maison Jackson, Wisconsin](case_b_jackson.md), [photos et empreintes](case_b_sources.json) : deux cycles. Pignons dissymétriques, deux rangs de baies et deux accès non interchangeables. Retrait de deux poteaux au sol remplacés par des consoles murales d'auvent, ajout du vitrage, modification des répartitions latérales. La vue P5 est un détail de porte et de marches, pas une vue globale indépendante ; P6 n'a pas servi à construire et les arbres limitent ce qu'elle contrôle. Le niveau d'étage à l'étape 2 s'inscrit en sémantique sans dalle inventée. L'intérieur, les parties arrière masquées et la précision métrique ne sont pas établis.
+
+Les deux bâtiments sont issus des archives HABS, pas d'un échantillon de logements contemporains. Les variantes sont issues de la lecture des photos, sans plan. Les bandes de couleur illustrent des surfaces; elles n'infèrent pas la peinture d'origine à partir de clichés en noir et blanc. Geler les vues de contrôle avant la reconstruction et ne pas les invoquer à nouveau pour retoucher la maquette qui vient d'être évaluée.
+
+## Distinguer une mauvaise géométrie d'une caméra trompeuse
+
+[Protocole, réserve et replay](camera_notes.md). Les paramètres sont ajustés de nouveau pour chaque couple caméra/géométrie avec les mêmes possibilités. Les groupes réservés sont distincts des groupes ajustés sur toutes les vues; un point n'est pas réintroduit par un autre nom. Ce garde-fou dépend d'une attribution honnête des correspondances sémantiques. Les réserves géométriques prises sur des photos déjà vues testent **le recalage seulement**; elles ne constituent pas une nouvelle photographie ni une hypothèse entièrement à l'aveugle.
+
+Mare Island P2 : l'alternative à coupe large gagne sur le capuchon, pas sur le porche. La focale varie fortement avec des résidus d'ajustement voisins. Pas de vainqueur. Jackson P3 : [rejouer](camera_jackson_protocol.json) le gable relevé en gardant les trois paires de marques de fenêtres pour ajuster, et l'apex et l'entrée pour éprouver. L'écart groupé réservé favorise la révision de 3,17 pixels au total, sous le seuil de 4 pixels de cette passe. La préférence visuelle reste provisoire. Ni profondeur absolue ni calibration commune ne sont déduites de ces silhouettes.
+
+Maison privée : quatre vues sur cinq permettent d'essayer la procédure, pas de conclure sur une pose commune. Les cinq modèles différencient vraiment les deux volées, leurs parapets, le palier et deux hypothèses de proportions générales. Les deux photos de jardin décisives ne désignent pas la même variante. Peu de marches sont directement visibles ; la pente image des parapets n'est pas la pente dans l'espace. Une référence topologique informée par le propriétaire a été ouverte seulement après gel. Aucun des essais n'en retrouve le décompte. Aucun scan privé ni paramètre privé n'est ajouté dans ce cycle; aucun relevé n'a orienté la construction.
+
+## Essai gratuit à 4 milliards de paramètres
+
+[Qwen3-VL-4B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct-GGUF), Apache 2.0, révision `1cd86afb9a95c410a6038ab3b40d8b578c892266`, poids Q4_K_M et projection Q8_0. Calcul CPU via llama.cpp b13082 et interface IPv4 loopback, sans API distante. Le 2B antérieur est repassé sur les mêmes comparaisons publiques : [réponses brutes et conclusions](spatial_probe_results.json). Le format des deux images ou cinq images en planche, la résolution et le texte sont conservés dans le journal; les essais recadrés sont une manipulation séparée, pas un nouveau classement. Les limites de sortie peuvent tronquer des réponses.
+
+Le 4B identifie un espace d'entrée sous un toit et des poteaux, mais relie à tort le petit porche au faîtage principal de Quarters P et ne détecte pas le témoin volontairement rempli de Freiwald. Le recadrage ciblé montre encore des hallucinations d'absence de dalle ou de plafond. Le meilleur prochain investissement est d'expliciter quelles surfaces au premier plan masquent quoi et de conserver un contrôle extérieur hors ajustement, pas de promouvoir ces commentaires en commandes de reconstruction.
+
+Tests : interface existante à six niveaux, compilation, mesures/échelles, réserves caméra et géométrie. Les preuves visuelles et d'occupation de l'espace restent séparées du compte des tests. Aucune fusion, aucun déploiement, aucun frais et aucune photo privée transmise hors du cadre demandé.

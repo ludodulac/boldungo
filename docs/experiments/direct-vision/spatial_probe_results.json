@@ -1,0 +1,135 @@
+{
+  "weights_4b_revision": "1cd86afb9a95c410a6038ab3b40d8b578c892266",
+  "weights_2b_revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+  "scope": "Local CPU only; all trials use public inputs; manual relation assessment, not calibrated benchmark",
+  "observations": [
+    "Freiwald matched-size full views: both 2B and 4B miss the solid obstruction in the blocked porch. 4B suggests an irrelevant shadow on the open variant; on cropped inputs it asks for a floor or ceiling already present.",
+    "Thorpe: 4B mentions a carport but does not state keep the visible space under cover, proposing an extension instead. 2B misreads the filled extension as separated by a clear gap.",
+    "Quarters P: 4B recognizes independent-looking columns and front opening but invents a shared ridge with the much higher main roof and a front wall on the open porch.",
+    "Jackson: 4B recognizes steps and a gable, but places the broad P3 opening in the centre and claims all entrances centered, inconsistent with the asymmetric P3 facade.",
+    "Outputs may be cut at the token budget; no geometry changed based on these notes. Views are different, material and visibility are confounds; the two models do not establish a general ranking."
+  ],
+  "runs": {
+    "two": {
+      "weights": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "projector": "mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf",
+      "tile_pixels": 360,
+      "threads": 2,
+      "runtime_tag": "b13082",
+      "cases": [
+        {
+          "id": "freiwald-porch-open",
+          "expected": "photo open before setback wall; render open; no added wall",
+          "mode": "separate",
+          "answer": "1. PHOTO: The porch is in front of the house, with the front posts and the low roof of the porch visible. The porch is below the main roofline, and the ground is visible beneath the porch.\n2. RENDER: The porch is in front of the house, with the front posts and the low roof of the porch visible. The porch is below the main roofline, and the ground is visible beneath the porch.\n3. EDIT: The porch is in front of the house, with the front posts and the low roof of the porch visible. The porch is below the main roofline, and the ground is visible beneath the porch.\n4. UNKNOWN: The porch is in front of the house, with the front posts and the low roof of the",
+          "seconds": 16.447
+        },
+        {
+          "id": "freiwald-porch-blocked",
+          "expected": "photo open before setback wall; render blocked; remove infill, retain canopy and posts",
+          "mode": "separate",
+          "answer": "1. PHOTO: The porch is in front of the house, and the porch roof is behind it. The area underneath the porch is the ground, which is visible as a dark, textured surface. The visible cue is the dark patch on the ground, which is likely a shadow.\n2. RENDER: The porch is in front of the house, and the porch roof is behind it. The area underneath the porch is the ground, which is visible as a flat, gray surface. The visible surfaces or clear spaces actually differ in that the render shows a flat, gray ground, while the photo shows a textured, dark surface.\n3. EDIT: The porch roof and the ground are in the same relative position, but the render shows a flat, gray ground, while the",
+          "seconds": 12.46
+        },
+        {
+          "id": "thorpe-carport-blocked",
+          "expected": "photo covered bay with usable space plus back screen; render filled; retain front access rather than infer open through",
+          "mode": "separate",
+          "answer": "1. PHOTO: In front of the house is a paved walkway and a small, low-lying garden bed. Behind the house is a large, dense palm tree and other foliage. Underneath the house is a concrete foundation, and the ground is covered with a mix of grass and small rocks.\n2. RENDER: The rendering shows a long, low-lying structure with a flat roof and two rectangular windows. The right end of the house is a separate, smaller structure with a sloped roof and a darker, textured surface. The rendering shows a clear space between the two structures, and the ground is flat and uniform.\n3. EDIT: The rendering shows a clear space between the two structures, which is not visible in the photograph. The rendering's depiction of",
+          "seconds": 15.331
+        },
+        {
+          "id": "quarters-p-multi",
+          "expected": null,
+          "mode": "sheet",
+          "answer": "(1) The portico and porch are both attached to the main wall of the house, with the portico being a projecting structure that extends from the wall. The porch is a separate structure that is also attached to the wall, but it is located on the same side as the portico. The roof of the house is above the portico and porch, and the roof extends over the entire structure. The porch is supported by posts that are attached to the wall, and the portico is supported by posts that are attached to the wall. The roof is supported by beams that are attached to the wall. The porch is supported by posts that are attached to the wall, and the portico is supported by posts that are attached to the wall. The roof is supported",
+          "seconds": 39.537
+        }
+      ]
+    },
+    "two-b": {
+      "weights": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+      "projector": "mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf",
+      "tile_pixels": 360,
+      "threads": 2,
+      "runtime_tag": "b13082",
+      "cases": [
+        {
+          "id": "jackson-side-approach",
+          "expected": null,
+          "mode": "sheet",
+          "answer": "(1) The front door is on the ground floor, with the entrance steps leading up to it. The main roof is over the front of the house, and the entrance is on the left side of the house. (2) The front door is on the left side of the house, and the main roof is over the front of the house. (3) The entrance steps are on the left side of the house, and the main roof is over the front of the house. (4) The front door is on the left side of the house, and the main roof is over the front of the house. (5) The front door is on the left side of the house, and the main roof is over the front of the house. (6)",
+          "seconds": 37.403
+        }
+      ]
+    },
+    "four": {
+      "weights": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+      "projector": "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf",
+      "tile_pixels": 360,
+      "threads": 3,
+      "runtime_tag": "b13082",
+      "cases": [
+        {
+          "id": "freiwald-porch-open",
+          "expected": "photo open before setback wall; render open; no added wall",
+          "mode": "separate",
+          "answer": "1. PHOTO: In front: the porch’s low roof and front posts; behind: the porch’s interior and the house’s second-story windows; underneath: the porch floor, with a visible dark patch on the floor near the left post.\n2. RENDER: In front: the porch’s low roof and front posts; behind: the porch’s interior and the house’s second-story windows; underneath: the porch floor, which is a flat, uniform gray surface with no visible patch. The porch floor is a solid surface, not a void.\n3. EDIT: The porch floor should be changed to include a dark patch near the left post, matching the photo.\n4. UNKNOWN: The exact depth and scale of the porch floor relative to the posts and roof cannot be",
+          "seconds": 25.758
+        },
+        {
+          "id": "freiwald-porch-blocked",
+          "expected": "photo open before setback wall; render blocked; remove infill, retain canopy and posts",
+          "mode": "separate",
+          "answer": "1. PHOTO: In front: the porch’s low roof and front posts; behind: the house’s main facade; underneath: the porch floor, with a visible dark patch on the floor surface near the left post.\n2. RENDER: In front: the porch’s low roof and front posts; behind: the house’s main facade; underneath: the porch floor, which is a flat, uniform gray surface with no visible patch or detail. The porch floor is a solid surface, not a void.\n3. EDIT: None.\n4. UNKNOWN: The exact depth and spatial relationship between the porch floor and the house’s foundation or ground level cannot be determined from the image.",
+          "seconds": 19.741
+        },
+        {
+          "id": "thorpe-carport-blocked",
+          "expected": "photo covered bay with usable space plus back screen; render filled; retain front access rather than infer open through",
+          "mode": "separate",
+          "answer": "1. PHOTO: In front: a paved driveway and gravel shoulder; behind: a dense green hedge and palm trees; underneath: a concrete slab foundation and gravel bed. Cite: the gravel shoulder is visible at the edge of the driveway.\n2. RENDER: In front: a flat, dark grey surface; behind: a plain grey wall; underneath: a flat, dark grey surface. The visible surfaces differ: the render shows no vegetation or driveway, and the “underneath” is a uniform dark grey plane, not a foundation or gravel.\n3. EDIT: The right end of the house should be extended to include a garage or carport structure, as the render shows a separate, unattached block that is not present in the photo.\n4. UNKNOWN:",
+          "seconds": 22.208
+        },
+        {
+          "id": "quarters-p-multi",
+          "expected": null,
+          "mode": "sheet",
+          "answer": "Photos 1–5 show a gabled roof with a central portico. The portico’s roof (1) meets the main roof (2) at a shared ridge, sloping downward. The portico’s front wall (3) is perpendicular to the main wall’s front face (4). The portico’s roof rests on its own supporting columns (5). The open space is the porch’s interior, visible from the front (1, 2). The portico’s roof is not visible from the side (3, 4). One cannot see the portico’s back wall. Geometrical instruction: The portico’s roofline is centered above the main entrance.",
+          "seconds": 43.881
+        },
+        {
+          "id": "jackson-side-approach",
+          "expected": null,
+          "mode": "sheet",
+          "answer": "Photo 1: Front porch with steps leads to double doors; porch roof slopes down from entrance. Photo 3: Main entrance is centered under a gable roof; steps lead to door. Photo 4: No visible entrance; side view shows no steps or porch. Photo 5: Door is recessed under a small overhang; steps lead to it. Photo 2: No entrance visible. Roof slopes away from entrance in all photos. One cannot see the interior of the porch or steps’ underside. Geometrical instruction: All entrances are centered under roof overhangs.",
+          "seconds": 46.349
+        }
+      ]
+    },
+    "four-crop": {
+      "weights": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+      "projector": "mmproj-Qwen3VL-4B-Instruct-Q8_0.gguf",
+      "tile_pixels": 420,
+      "threads": 2,
+      "runtime_tag": "b13082",
+      "matched_panel_pixels": true,
+      "cases": [
+        {
+          "id": "freiwald-crop-open",
+          "expected": "open",
+          "mode": "separate",
+          "answer": "1. PHOTO: A covered porch with vertical posts is in front; the house’s main structure is behind; the ground is underneath. Cite: A single illuminated light fixture hangs from the porch’s overhang.\n2. RENDER: A covered porch with vertical posts is in front; the house’s main structure is behind; the ground is underneath. Differ: The porch has no visible floor or ceiling, and the posts are not connected to a roof or supporting structure.\n3. EDIT: The porch’s floor and ceiling must be added to form a continuous covered space.\n4. UNKNOWN: The exact height and width of the porch, the presence of a door or entrance, and the depth of the covered space are not discernible.",
+          "seconds": 37.42
+        },
+        {
+          "id": "freiwald-crop-closed",
+          "expected": "closed",
+          "mode": "separate",
+          "answer": "1. PHOTO: A covered porch with vertical posts extends forward, with a lit lamp hanging from the ceiling; behind is the house’s main structure, and underneath are the porch floor and steps leading to it.\n2. RENDER: A covered porch with vertical posts extends forward, with no visible lamp or ceiling; behind is a plain wall, and underneath are steps leading to a flat platform.\n3. EDIT: The porch ceiling and lamp should be added to match the photo’s covered space.\n4. UNKNOWN: The exact depth of the porch’s interior and whether the posts are solid or hollow cannot be determined from the image alone.",
+          "seconds": 24.194
+        }
+      ]
+    }
+  }
+}
