@@ -1,0 +1,689 @@
+{
+  "air": {
+    "camera_status": "differences_small_or_controls_disagree",
+    "optical_status": "pose_or_control_ambiguity",
+    "hypotheses": {
+      "cycle-0": {
+        "P3": {
+          "status": "projected_reserved",
+          "fit_rms_px": 23.457077470479547,
+          "reserved": {
+            "pixel_errors": [
+              43.05810126706933,
+              65.07528077425005
+            ],
+            "rmse_px": 55.17604667141655,
+            "group_rmse_px": {
+              "inner-projection": 55.17604667141655
+            },
+            "balanced_px": 55.17604667141655
+          },
+          "reserved_directions": {
+            "by_group_median_deg": {
+              "front-window-direction": 6.641448704897375,
+              "west-panel-direction": 2.7364079028376285
+            },
+            "direction_count": 2,
+            "degenerate_ids": []
+          }
+        },
+        "P4": {
+          "status": "projected_reserved",
+          "fit_rms_px": 14.541668177385064,
+          "reserved": {
+            "pixel_errors": [
+              31.798785173936913,
+              92.08779854337901,
+              76.56272050545849
+            ],
+            "rmse_px": 71.53827774998291,
+            "group_rmse_px": {
+              "inner-projection": 84.68179500861714,
+              "threshold": 31.798785173936913
+            },
+            "balanced_px": 58.24029009127703
+          },
+          "reserved_directions": {
+            "by_group_median_deg": {
+              "edge-column-direction": 4.940437478619347,
+              "window-head-direction": 1.1198837794761265
+            },
+            "direction_count": 2,
+            "degenerate_ids": []
+          }
+        }
+      },
+      "cycle-1": {
+        "P3": {
+          "status": "projected_reserved",
+          "fit_rms_px": 8.744084563483089,
+          "reserved": {
+            "pixel_errors": [
+              34.57330636095229,
+              36.42235856464774
+            ],
+            "rmse_px": 35.50986986839034,
+            "group_rmse_px": {
+              "inner-projection": 35.50986986839034
+            },
+            "balanced_px": 35.50986986839034
+          },
+          "reserved_directions": {
+            "by_group_median_deg": {
+              "front-window-direction": 0.5326353945131066,
+              "west-panel-direction": 0.8127439185219071
+            },
+            "direction_count": 2,
+            "degenerate_ids": []
+          }
+        },
+        "P4": {
+          "status": "projected_reserved",
+          "fit_rms_px": 11.813362700667296,
+          "reserved": {
+            "pixel_errors": [
+              39.92585199677884,
+              36.403197810854465,
+              37.706946355986496
+            ],
+            "rmse_px": 38.03980490669448,
+            "group_rmse_px": {
+              "inner-projection": 37.06080553866472,
+              "threshold": 39.92585199677884
+            },
+            "balanced_px": 38.49332876772178
+          },
+          "reserved_directions": {
+            "by_group_median_deg": {
+              "edge-column-direction": 4.106565763782384,
+              "window-head-direction": 0.020863720875311582
+            },
+            "direction_count": 2,
+            "degenerate_ids": []
+          }
+        }
+      },
+      "cycle-2": {
+        "P3": {
+          "status": "projected_reserved",
+          "fit_rms_px": 8.744084563483089,
+          "reserved": {
+            "pixel_errors": [
+              20.112614872269134,
+              23.92381519495293
+            ],
+            "rmse_px": 22.100522736832293,
+            "group_rmse_px": {
+              "inner-projection": 22.100522736832293
+            },
+            "balanced_px": 22.100522736832293
+          },
+          "reserved_directions": {
+            "by_group_median_deg": {
+              "front-window-direction": 0.5326353945131066,
+              "west-panel-direction": 0.8127439185219071
+            },
+            "direction_count": 2,
+            "degenerate_ids": []
+          }
+        },
+        "P4": {
+          "status": "projected_reserved",
+          "fit_rms_px": 13.369000634330373,
+          "reserved": {
+            "pixel_errors": [
+              49.62140668325704,
+              37.14736818974076,
+              34.70986747482744
+            ],
+            "rmse_px": 41.01619950202373,
+            "group_rmse_px": {
+              "inner-projection": 35.9492827713172,
+              "threshold": 49.62140668325704
+            },
+            "balanced_px": 42.785344727287125
+          },
+          "reserved_directions": {
+            "by_group_median_deg": {
+              "edge-column-direction": 4.082223784468729,
+              "window-head-direction": 0.2595381747201117
+            },
+            "direction_count": 2,
+            "degenerate_ids": []
+          }
+        }
+      }
+    }
+  },
+  "plymouth": {
+    "camera_status": "no_common_plausible_fit_or_camera_on_limit",
+    "optical_status": "insufficient_independent_controls",
+    "hypotheses": {
+      "cycle-0": {
+        "P1": {
+          "status": "no_plausible_fit",
+          "fit_rms_px": null,
+          "reserved": null,
+          "reserved_directions": null
+        },
+        "P5": {
+          "status": "no_plausible_fit",
+          "fit_rms_px": null,
+          "reserved": null,
+          "reserved_directions": null
+        }
+      },
+      "cycle-1": {
+        "P1": {
+          "status": "no_plausible_fit",
+          "fit_rms_px": null,
+          "reserved": null,
+          "reserved_directions": null
+        },
+        "P5": {
+          "status": "no_plausible_fit",
+          "fit_rms_px": null,
+          "reserved": null,
+          "reserved_directions": null
+        }
+      },
+      "cycle-2": {
+        "P1": {
+          "status": "no_plausible_fit",
+          "fit_rms_px": null,
+          "reserved": null,
+          "reserved_directions": null
+        },
+        "P5": {
+          "status": "no_plausible_fit",
+          "fit_rms_px": null,
+          "reserved": null,
+          "reserved_directions": null
+        }
+      }
+    }
+  },
+  "air_route": {
+    "modeled": {
+      "status": "modeled_route_clear",
+      "legs": 6,
+      "issues": [],
+      "near_foot_tolerance": 0.022
+    },
+    "overfilled_negative": {
+      "status": "blocked",
+      "legs": 6,
+      "issues": [
+        {
+          "leg": 1,
+          "code": "body_envelope_collision",
+          "status": "blocked",
+          "surface": "injected-section",
+          "evidence": "deduced",
+          "source": "negative control",
+          "witness": [
+            -0.05,
+            -3.5725000000000002,
+            1.285
+          ]
+        }
+      ],
+      "near_foot_tolerance": 0.022
+    },
+    "occlusion_negative": {
+      "status": "unknown",
+      "legs": 6,
+      "issues": [
+        {
+          "leg": 1,
+          "code": "unresolved_body_envelope",
+          "status": "unknown",
+          "surface": "masked-section",
+          "evidence": "unknown",
+          "source": "occlusion control",
+          "witness": [
+            -0.05,
+            -3.5725000000000002,
+            1.285
+          ]
+        }
+      ],
+      "near_foot_tolerance": 0.022
+    }
+  },
+  "scale_priors": {
+    "air": {
+      "scale_status": "overlap",
+      "admissible_scale_interval_only": [
+        0.7920007920007919,
+        1.4206379956089372
+      ],
+      "metrics_verified": false,
+      "scale_centre": null,
+      "diagnostic_only": true,
+      "nominal_geometry_unchanged": true,
+      "anchors": [
+        {
+          "id": "door",
+          "object_id": null,
+          "family": "doors",
+          "view": "P4",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": null,
+          "excluded": [
+            "anchor_not_fully_visible"
+          ],
+          "prior_metres": [
+            1.8,
+            2.25
+          ]
+        },
+        {
+          "id": "glass",
+          "object_id": null,
+          "family": "window-height",
+          "view": "P3",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": [
+            0.7507507507507507,
+            1.5258704397281175
+          ],
+          "excluded": [],
+          "prior_metres": [
+            1.35,
+            2.2
+          ]
+        },
+        {
+          "id": "outside-rail",
+          "object_id": null,
+          "family": "guard",
+          "view": "P5",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": [
+            0.7920007920007919,
+            1.456969996295839
+          ],
+          "excluded": [],
+          "prior_metres": [
+            0.8,
+            1.18
+          ]
+        },
+        {
+          "id": "closed-core-height",
+          "object_id": null,
+          "family": "levels",
+          "view": "P2",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": [
+            0.7766387076731904,
+            1.4206379956089372
+          ],
+          "excluded": [],
+          "prior_metres": [
+            2.25,
+            3.3
+          ]
+        }
+      ],
+      "excluded_anchors": [
+        {
+          "id": "door",
+          "object_id": null,
+          "family": "doors",
+          "view": "P4",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": null,
+          "excluded": [
+            "anchor_not_fully_visible"
+          ],
+          "prior_metres": [
+            1.8,
+            2.25
+          ]
+        }
+      ],
+      "distinct_named_views": [
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "views_with_excluded_evidence": [
+        "P4"
+      ],
+      "inter_family_conflicts": [],
+      "joint_conflicts": [],
+      "candidate_families_to_reinspect": [],
+      "family_bounds": {
+        "guard": [
+          0.7920007920007919,
+          1.456969996295839
+        ],
+        "levels": [
+          0.7766387076731904,
+          1.4206379956089372
+        ],
+        "window-height": [
+          0.7507507507507507,
+          1.5258704397281175
+        ]
+      },
+      "sensitivity_only": null,
+      "ratios": [],
+      "poses": [],
+      "possible_causes": [
+        {
+          "cause": "insufficient_comparability",
+          "next_check": "Find unoccluded endpoints or rectify a common plane without transferring depths."
+        }
+      ]
+    },
+    "plymouth": {
+      "scale_status": "overlap",
+      "admissible_scale_interval_only": [
+        0.9493798731466893,
+        1.6151685393258424
+      ],
+      "metrics_verified": false,
+      "scale_centre": null,
+      "diagnostic_only": true,
+      "nominal_geometry_unchanged": true,
+      "anchors": [
+        {
+          "id": "garage-head",
+          "object_id": null,
+          "family": "garage-opening",
+          "view": "P1",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": null,
+          "excluded": [
+            "anchor_not_fully_visible"
+          ],
+          "prior_metres": [
+            1.75,
+            2.3
+          ]
+        },
+        {
+          "id": "deck-shutter",
+          "object_id": null,
+          "family": "doors",
+          "view": "P3",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": null,
+          "excluded": [
+            "anchor_not_fully_visible"
+          ],
+          "prior_metres": [
+            1.75,
+            2.22
+          ]
+        },
+        {
+          "id": "deck-railing",
+          "object_id": null,
+          "family": "guard",
+          "view": "P5",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": [
+            0.8783783783783783,
+            1.6151685393258424
+          ],
+          "excluded": [],
+          "prior_metres": [
+            0.78,
+            1.15
+          ]
+        },
+        {
+          "id": "rear-level-offset",
+          "object_id": null,
+          "family": "levels",
+          "view": "P2",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": [
+            0.9493798731466893,
+            1.7131052552022976
+          ],
+          "excluded": [],
+          "prior_metres": [
+            2.35,
+            3.4
+          ]
+        },
+        {
+          "id": "rear-glazing",
+          "object_id": null,
+          "family": "window-height",
+          "view": "P3",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": [
+            0.6649506649506649,
+            2.006420545746389
+          ],
+          "excluded": [],
+          "prior_metres": [
+            0.62,
+            1.5
+          ]
+        }
+      ],
+      "excluded_anchors": [
+        {
+          "id": "garage-head",
+          "object_id": null,
+          "family": "garage-opening",
+          "view": "P1",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": null,
+          "excluded": [
+            "anchor_not_fully_visible"
+          ],
+          "prior_metres": [
+            1.75,
+            2.3
+          ]
+        },
+        {
+          "id": "deck-shutter",
+          "object_id": null,
+          "family": "doors",
+          "view": "P3",
+          "plane": null,
+          "axis": null,
+          "joint": null,
+          "provenance": "wide nominal architectural feasibility range",
+          "conditional_interval": null,
+          "excluded": [
+            "anchor_not_fully_visible"
+          ],
+          "prior_metres": [
+            1.75,
+            2.22
+          ]
+        }
+      ],
+      "distinct_named_views": [
+        "P2",
+        "P3",
+        "P5"
+      ],
+      "views_with_excluded_evidence": [
+        "P1",
+        "P3"
+      ],
+      "inter_family_conflicts": [],
+      "joint_conflicts": [],
+      "candidate_families_to_reinspect": [],
+      "family_bounds": {
+        "guard": [
+          0.8783783783783783,
+          1.6151685393258424
+        ],
+        "levels": [
+          0.9493798731466893,
+          1.7131052552022976
+        ],
+        "window-height": [
+          0.6649506649506649,
+          2.006420545746389
+        ]
+      },
+      "sensitivity_only": null,
+      "ratios": [],
+      "poses": [],
+      "possible_causes": [
+        {
+          "cause": "insufficient_comparability",
+          "next_check": "Find unoccluded endpoints or rectify a common plane without transferring depths."
+        }
+      ]
+    },
+    "scope": "Hypothetical priors cross-check model ratios only; no physical scale applied and no owner datum"
+  },
+  "image_directions": {
+    "air-P4": {
+      "segments": 160,
+      "directions": [
+        {
+          "axis": "across_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 56,
+          "hold": 47,
+          "parallel_hold_support": 32,
+          "parallel_hold_median_deg": 2.8983644543185902,
+          "hold_supported": 39,
+          "hold_median_angle_deg": 0.5179170552224457,
+          "finite_beats_parallel": true
+        },
+        {
+          "axis": "uprights_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 31,
+          "hold": 26,
+          "parallel_hold_support": 25,
+          "parallel_hold_median_deg": 2.2514471197225183,
+          "hold_supported": 14,
+          "hold_median_angle_deg": 2.141884253905373,
+          "finite_beats_parallel": false
+        }
+      ],
+      "scope": "Image directions only; may mix planes/buildings. No camera pose or measured angles."
+    },
+    "air-P5": {
+      "segments": 160,
+      "directions": [
+        {
+          "axis": "across_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 14,
+          "hold": 20,
+          "parallel_hold_support": 1,
+          "parallel_hold_median_deg": 23.456790288026358,
+          "hold_supported": 7,
+          "hold_median_angle_deg": 31.90069164629552,
+          "finite_beats_parallel": true
+        },
+        {
+          "axis": "uprights_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 76,
+          "hold": 50,
+          "parallel_hold_support": 50,
+          "parallel_hold_median_deg": 0.19662681436533205,
+          "hold_supported": 50,
+          "hold_median_angle_deg": 0.2438253129872638,
+          "finite_beats_parallel": false
+        }
+      ],
+      "scope": "Image directions only; may mix planes/buildings. No camera pose or measured angles."
+    },
+    "plymouth-P1": {
+      "segments": 160,
+      "directions": [
+        {
+          "axis": "across_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 45,
+          "hold": 36,
+          "parallel_hold_support": 8,
+          "parallel_hold_median_deg": 9.323833775386811,
+          "hold_supported": 7,
+          "hold_median_angle_deg": 8.573535398493698,
+          "finite_beats_parallel": false
+        },
+        {
+          "axis": "uprights_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 24,
+          "hold": 27,
+          "parallel_hold_support": 5,
+          "parallel_hold_median_deg": 19.837278769611324,
+          "hold_supported": 10,
+          "hold_median_angle_deg": 6.390246121782801,
+          "finite_beats_parallel": true
+        }
+      ],
+      "scope": "Image directions only; may mix planes/buildings. No camera pose or measured angles."
+    },
+    "plymouth-P5": {
+      "segments": 160,
+      "directions": [
+        {
+          "axis": "across_image",
+          "status": "candidate_perspective_not_camera_calibration",
+          "fit": 55,
+          "hold": 54,
+          "parallel_hold_support": 17,
+          "parallel_hold_median_deg": 12.699608110843183,
+          "hold_supported": 14,
+          "hold_median_angle_deg": 11.641524201366643,
+          "finite_beats_parallel": false
+        },
+        {
+          "axis": "uprights_image",
+          "status": "unresolved",
+          "fit": 9,
+          "hold": 5,
+          "parallel_hold_support": 1,
+          "parallel_hold_median_deg": 16.57124238329036
+        }
+      ],
+      "scope": "Image directions only; may mix planes/buildings. No camera pose or measured angles."
+    }
+  }
+}

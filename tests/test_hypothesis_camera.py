@@ -125,3 +125,23 @@ def test_absolute_fit_budget_rejects_least_bad_camera():
     assert r["candidates"]["a"]["P1"]["status"]=="fit_landmarks_above_error_budget"
     assert r["preferred"] is None
     assert r["optical_envelope"]["preferred"] is None
+
+
+def test_reserved_vanishing_direction_does_not_steer_fit_or_disguise_mismatch():
+    true,cams,obs,priors=scene()
+    for v,o in obs.items():
+        projection,_=cams[v].project([[1,0,0],[1,0,3]])
+        o["axis_reserved"]={"plumb":dict(axis=[0,0,1],segment=projection.tolist(),group="unfitted-plumb")}
+    x=compare_camera_hypotheses({"a":true,"b":true},obs,priors=priors)
+    assert x["candidates"]["a"]["P1"]["reserved_directions"]["by_group_median_deg"]["unfitted-plumb"] < .001
+    ob=deepcopy(obs)
+    # Swap the same pictured segment to the wrong claimed orientation.
+    ob["P1"]["axis_reserved"]["plumb"]["axis"]=[1,0,0]
+    y=compare_camera_hypotheses({"a":true,"b":true},ob,priors=priors)
+    assert x["seals"]["fit_sha256"]==y["seals"]["fit_sha256"]
+    assert x["seals"]["reserved_sha256"]!=y["seals"]["reserved_sha256"]
+    assert x["candidates"]["a"]["P1"]["camera"]==y["candidates"]["a"]["P1"]["camera"]
+    assert y["candidates"]["a"]["P1"]["reserved_directions"]["by_group_median_deg"]["unfitted-plumb"] > 30
+    ob["P1"]["axis_reserved"]["plumb"]["group"]="host"
+    with pytest.raises(ValueError,match="semantic groups"):
+        compare_camera_hypotheses({"a":true,"b":true},ob,priors=priors)

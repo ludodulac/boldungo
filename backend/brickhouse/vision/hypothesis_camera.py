@@ -37,6 +37,43 @@ def _digest(obj):
     return hashlib.sha256(s.encode()).hexdigest()
 
 
+def _direction_rows(value, w, h):
+    if not isinstance(value, Mapping):
+        raise ValueError("axis witnesses must be keyed by stable ID")
+    out={}
+    for key, line in value.items():
+        _identifier(key)
+        if set(line)!={"axis","segment","group"}:
+            raise ValueError("axis witness requires axis, segment, group")
+        axis=_vector(line["axis"],3)
+        ends=np.asarray(line["segment"],float)
+        if (np.linalg.norm(axis)<1e-8 or ends.shape!=(2,2) or not np.isfinite(ends).all()
+                or np.any(ends<0) or np.any(ends >= [w,h]) or np.linalg.norm(ends[1]-ends[0])<8):
+            raise ValueError("direction witnesses require a nonzero axis and visible segment >=8 px")
+        out[key]={"axis":(axis/np.linalg.norm(axis)).tolist(),"segment":ends.tolist(),"group":_identifier(line["group"])}
+    return out
+
+
+def _directions(pose, lines):
+    # Homogeneous form: the predicted vanishing point need not be finite.
+    # The normalized line-angle error is separate from point RMSE.
+    groups={}
+    degenerate=[]
+    for key, line in lines.items():
+        axis=np.asarray(line["axis"])
+        ends=np.asarray(line["segment"])
+        x,y,z=np.asarray(pose.rotation_rows) @ axis
+        v=pose.focal_px*np.array([x,y])+(np.asarray(pose.principal)-ends.mean(axis=0))*z
+        d=ends[1]-ends[0]
+        if np.linalg.norm(v)<1e-8:
+            degenerate.append(key);continue
+        r=abs(v[0]*d[1]-v[1]*d[0])/(np.linalg.norm(v)*np.linalg.norm(d))
+        groups.setdefault(line["group"],[]).append(float(np.degrees(np.arcsin(np.clip(r,0,1)))))
+    return {"by_group_median_deg":{k:float(np.median(v)) for k,v in sorted(groups.items())},
+            "direction_count":sum(map(len,groups.values())),"degenerate_ids":degenerate}
+
+
+
 def _prepare(observations, priors):
     if not observations or set(observations) != set(priors):
         raise ValueError("prepare exactly one prior for every compared photo")
@@ -45,7 +82,7 @@ def _prepare(observations, priors):
     for name in sorted(observations):
         _identifier(name)
         o, p = observations[name], priors[name]
-        if set(o) != {"fit", "reserved", "groups"}:
+        if not {"fit", "reserved", "groups"} <= set(o) <= {"fit", "reserved", "groups","axis_fit","axis_reserved"}:
             raise ValueError("view requires fit, reserved and groups")
         fit, reserved, groups = [o[k] for k in ("fit", "reserved", "groups")]
         if not all(isinstance(x, Mapping) for x in (fit, reserved, groups)):
@@ -67,6 +104,12 @@ def _prepare(observations, priors):
         w, h = _vector(p["image_size"], 2).tolist()
         if min(w, h) <= 0 or int(w) != w or int(h) != h:
             raise ValueError("image_size must be positive integer raster dimensions")
+        axis_fit=_direction_rows(o.get("axis_fit",{}),w,h)
+        axis_reserved=_direction_rows(o.get("axis_reserved",{}),w,h)
+        if set(axis_fit)&set(axis_reserved):
+            raise ValueError("axis witness IDs must be disjoint")
+        seen_fit.update(v["group"] for v in axis_fit.values())
+        seen_reserved.update(v["group"] for v in axis_reserved.values())
         coords = {k: _vector(v, 2).tolist() for s in (fit, reserved) for k, v in s.items()}
         if any(not (0 <= x < w and 0 <= y < h) for x, y in coords.values()):
             raise ValueError("landmarks must be in the actual working raster")
@@ -81,7 +124,7 @@ def _prepare(observations, priors):
             raise ValueError("initial must be a CameraPose in the same raster")
         views[name] = dict(fit=sorted(fit), reserved=sorted(reserved), groups=dict(groups), coordinates=coords,
                            image_size=[int(w), int(h)], focal_px_options=focal,
-                           center_bounds=[lo.tolist(), hi.tolist()], initial=initial)
+                           center_bounds=[lo.tolist(), hi.tolist()], initial=initial, axis_fit=axis_fit, axis_reserved=axis_reserved)
     if seen_fit & seen_reserved:
         raise ValueError("semantic groups must not appear in both fitting and reservation, even across views")
     return views
@@ -163,10 +206,10 @@ def compare_camera_hypotheses(hypotheses, observations, *, priors,
         scenes[geometry] = {k: _vector(xyz[k], 3).tolist() for k in keys}
     protocol_record = {v: {**o, "initial": o["initial"].serializable() if o["initial"] else None}
                        for v, o in protocol.items()}
-    seals = dict(fit_sha256=_digest({v: {k: o[k] for k in ("fit","image_size","focal_px_options","center_bounds","initial")}
+    seals = dict(fit_sha256=_digest({v: {k: o[k] for k in ("fit","image_size","focal_px_options","center_bounds","initial","axis_fit")}
                                     | {"samples": {k: [o["coordinates"][k], o["groups"][k]] for k in o["fit"]}}
                                     for v,o in protocol_record.items()}),
-                 reserved_sha256=_digest({v: {k: [o["coordinates"][k], o["groups"][k]] for k in o["reserved"]}
+                 reserved_sha256=_digest({v: {"points":{k: [o["coordinates"][k], o["groups"][k]] for k in o["reserved"]}, "axes":o["axis_reserved"]}
                                           for v, o in protocol_record.items()}),
                  hypotheses_sha256={k: _digest(xyz) for k, xyz in scenes.items()})
     runs = {}
@@ -181,7 +224,8 @@ def compare_camera_hypotheses(hypotheses, observations, *, priors,
             try:
                 profile = fit_camera_profile(fit_xyz, fit_uv, groups=[o["groups"][k] for k in f],
                                              image_size=o["image_size"], focal_px_options=o["focal_px_options"],
-                                             center_bounds=o["center_bounds"], initial=o["initial"], sigma_px=sigma_px)
+                                             center_bounds=o["center_bounds"], initial=o["initial"], sigma_px=sigma_px,
+                                             axis_lines=[(l["axis"],l["segment"]) for l in o["axis_fit"].values()])
             except ValueError:
                 profile = ()
             runs[geometry][photo] = profile if profile else []
@@ -222,7 +266,9 @@ def compare_camera_hypotheses(hypotheses, observations, *, priors,
             fits[geometry][photo] = {"status": "projected_reserved" if score else "reserved_not_projectable",
                                      "camera": pose.serializable(), "fit": diag, "fit_ids": o["fit"],
                                      "reserved_ids": rr, "reserved": score, "center_on_prior_limit": on_limit,
-                                     "fit_landmark_rank": rank, "focal_sensitivity_not_used_for_selection": sensitivity,
+                                     "fit_landmark_rank": rank,
+                                     "fit_directions":_directions(pose,o["axis_fit"]),
+                                     "reserved_directions":_directions(pose,o["axis_reserved"]), "focal_sensitivity_not_used_for_selection": sensitivity,
                                      "profile": [{"focal_px": c.focal_px, "fit_robust_cost": d["robust_cost"]}
                                                  for c, d in profile]}
             if poor_fit:

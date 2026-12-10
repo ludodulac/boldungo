@@ -1,0 +1,126 @@
+{
+  "air": [
+    {
+      "view": "P1",
+      "source": "https://commons.wikimedia.org/wiki/File:AIR_House_CTU_%283915%29.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/AIR_House_CTU_%283915%29.jpg/960px-AIR_House_CTU_%283915%29.jpg",
+      "author": "Gampe",
+      "license": "CC BY-SA 4.0",
+      "learn": true,
+      "sha256": "ca1c2de9986a7ff76074816072cd5a7449fcd69e5c732ff6abc8b2fb57533dce"
+    },
+    {
+      "view": "P2",
+      "source": "https://commons.wikimedia.org/wiki/File:AIR_House_CTU_%286742%29.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/AIR_House_CTU_%286742%29.jpg/960px-AIR_House_CTU_%286742%29.jpg",
+      "author": "Gampe",
+      "license": "CC BY-SA 3.0",
+      "learn": true,
+      "sha256": "d287865566a496615866cb46f231db25edb476f06bbaf03a5bb57ab8ff6201d2"
+    },
+    {
+      "view": "P3",
+      "source": "https://commons.wikimedia.org/wiki/File:AIR_House_CTU_%286753%29.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/AIR_House_CTU_%286753%29.jpg/960px-AIR_House_CTU_%286753%29.jpg",
+      "author": "Gampe",
+      "license": "CC BY-SA 3.0",
+      "learn": true,
+      "sha256": "4ac671d7e2c79c2ea9472a11b0c9fdca55c119143c6625c3ff4382d35de64c78"
+    },
+    {
+      "view": "P4",
+      "source": "https://commons.wikimedia.org/wiki/File:AIR_House_CTU_%286754%29.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/AIR_House_CTU_%286754%29.jpg/960px-AIR_House_CTU_%286754%29.jpg",
+      "author": "Gampe",
+      "license": "CC BY-SA 3.0",
+      "learn": true,
+      "sha256": "ca9716f1ccba2b9313a1df30da2a1d8af3965d5a4da1425c0280dcc03fd1807a"
+    },
+    {
+      "view": "P5",
+      "source": "https://commons.wikimedia.org/wiki/File:AIR_House_CTU_%286756%29.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/AIR_House_CTU_%286756%29.jpg/960px-AIR_House_CTU_%286756%29.jpg",
+      "author": "Gampe",
+      "license": "CC BY-SA 3.0",
+      "learn": true,
+      "sha256": "df7e4c58e6b14ddb3fde4da61e6bcd460e59ac559ad5400322aceaeb56a1a5d9"
+    },
+    {
+      "view": "P6",
+      "source": "https://commons.wikimedia.org/wiki/File:AIR_House_CTU_%286755%29.jpg",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/AIR_House_CTU_%286755%29.jpg/960px-AIR_House_CTU_%286755%29.jpg",
+      "author": "Gampe",
+      "license": "CC BY-SA 3.0",
+      "learn": false,
+      "sha256": "2fe799b27a91bf835828bc818e04b72650c59e1c2f45d1314c6d7f600c772481"
+    }
+  ],
+  "plymouth": [
+    {
+      "view": "P1",
+      "source": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry",
+      "download": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry/resolve/main/survey/images/DJI_20261022153336_0667_D.JPG",
+      "author": "Matt1up",
+      "license": "CC BY 4.0",
+      "learn": true,
+      "original_sha256": "772eddc4ebf2c05f222b93c1ea0dca698230ba5b06683fe37c447cc944d10484",
+      "raster_sha256": "c94ee5d08c8d120e4b0ae44eb969e4e0ba470b6a2d7f77a551274c0243439afb",
+      "raster_note": "resized with metadata stripped; no GPS used"
+    },
+    {
+      "view": "P2",
+      "source": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry",
+      "download": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry/resolve/main/survey/images/DJI_20261022153357_0674_D.JPG",
+      "author": "Matt1up",
+      "license": "CC BY 4.0",
+      "learn": true,
+      "original_sha256": "5992aea0382164c463aa896e15834cd2157cfe78d687968f33b7601a0862d623",
+      "raster_sha256": "6ce78c99c22aea69669e76e4173bf135d1e90690a0110efbb74bb0d229dd7ae7",
+      "raster_note": "resized with metadata stripped; no GPS used"
+    },
+    {
+      "view": "P3",
+      "source": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry",
+      "download": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry/resolve/main/survey/images/DJI_20261022153418_0681_D.JPG",
+      "author": "Matt1up",
+      "license": "CC BY 4.0",
+      "learn": true,
+      "original_sha256": "4aa19c3dd4cf6aeda76d9a8816ad1fc5425620fc837f71f7a1a5f1c971c35410",
+      "raster_sha256": "1c80e03459cc10566fd68721b703d26d5cb8f49f3a6b49bd11490d6c13fa4f3e",
+      "raster_note": "resized with metadata stripped; no GPS used"
+    },
+    {
+      "view": "P4",
+      "source": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry",
+      "download": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry/resolve/main/survey/images/DJI_20261022153439_0688_D.JPG",
+      "author": "Matt1up",
+      "license": "CC BY 4.0",
+      "learn": false,
+      "original_sha256": "38f88789440c1ed60c0f9bd4f2fb259830711a3ff35d82ac714c75eac9172100",
+      "raster_sha256": "bfbb93bf59f069020b2977ce32ea1f52353af8f78b062eb277515009c6717ef6",
+      "raster_note": "resized with metadata stripped; no GPS used"
+    },
+    {
+      "view": "P5",
+      "source": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry",
+      "download": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry/resolve/main/survey/images/DJI_20261022153521_0702_D.JPG",
+      "author": "Matt1up",
+      "license": "CC BY 4.0",
+      "learn": true,
+      "original_sha256": "74ba5454f71ecab7a2bfcf2a700f8c255e49440427002676d4784afbe9611cb0",
+      "raster_sha256": "92bbafb5810338b86386811c2c5e8d7a5a979b9b2b3ddd2178131f58e04e2f00",
+      "raster_note": "resized with metadata stripped; no GPS used"
+    },
+    {
+      "view": "P6",
+      "source": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry",
+      "download": "https://huggingface.co/datasets/Matt1up/plymouth-mn-residential-survey-photogrammetry/resolve/main/survey/images/DJI_20261022153500_0695_D.JPG",
+      "author": "Matt1up",
+      "license": "CC BY 4.0",
+      "learn": false,
+      "original_sha256": "79bc37023393f6c03e659c15efaeb2eb2ea45aea1f5eacb12f98a89dd3d377a0",
+      "raster_sha256": "5f98e7aa7f04f75a6254cca27cae2ba718507d6b86e282830334fb6cbd671e68",
+      "raster_note": "resized with metadata stripped; no GPS used"
+    }
+  ]
+}
