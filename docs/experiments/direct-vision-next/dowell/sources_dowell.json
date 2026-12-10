@@ -1,0 +1,66 @@
+{
+  "record": "https://www.loc.gov/pictures/item/or0107/",
+  "collection": "HABS / Library of Congress; USA public domain, public photos only",
+  "photos": [
+    {
+      "view": "P1",
+      "role": "construction",
+      "sha256": "d8a971d807ceb7f2fbf4e78fb9960b43f652f74a2ff6f8e200ef29144bbcc0eb",
+      "raster": [
+        1024,
+        744
+      ],
+      "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/or/or0100/or0107/photos/129689pv.jpg"
+    },
+    {
+      "view": "P2",
+      "role": "construction",
+      "sha256": "6d88fc125d2212b566c7930b2a1a5ecaf13c9639c3e092b414e1419ee724d3a8",
+      "raster": [
+        1024,
+        744
+      ],
+      "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/or/or0100/or0107/photos/129690pv.jpg"
+    },
+    {
+      "view": "P3",
+      "role": "construction",
+      "sha256": "e3a8c703cc82766c39c46d2eaf1b695bcc4e227ed8f3c74dc0d9507091af016c",
+      "raster": [
+        738,
+        1024
+      ],
+      "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/or/or0100/or0107/photos/129691pv.jpg"
+    },
+    {
+      "view": "P4",
+      "role": "construction",
+      "sha256": "4ef21a5f49aebe26fea230d243fbd80e170671cc2bf421bac715f41d37f13970",
+      "raster": [
+        1024,
+        749
+      ],
+      "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/or/or0100/or0107/photos/129692pv.jpg"
+    },
+    {
+      "view": "P5",
+      "role": "construction",
+      "sha256": "322ed0f461bdbd56dea1e58215f4d7390f1d494a4f713b3e5760522e34e1e5a6",
+      "raster": [
+        1024,
+        746
+      ],
+      "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/or/or0100/or0107/photos/129693pv.jpg"
+    },
+    {
+      "view": "P6",
+      "role": "held_after_freeze",
+      "sha256": "5a0f4baad1ce56eca26b662b481c986fedcd414680a7d3146f790afbf2c8c39d",
+      "raster": [
+        740,
+        1024
+      ],
+      "url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/or/or0100/or0107/photos/129695pv.jpg"
+    }
+  ]
+}

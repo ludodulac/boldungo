@@ -1,0 +1,139 @@
+{
+  "public-2b": {
+    "weights": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+    "startup_s": 5.299,
+    "pairs": [
+      {
+        "id": "freiwald-porch-pair",
+        "answers": [
+          "A",
+          "A"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "correct_counterbalanced": false,
+        "candidate_proposal": null
+      },
+      {
+        "id": "thorpe-carport-pair",
+        "answers": [
+          "B",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "correct_counterbalanced": false,
+        "candidate_proposal": null
+      }
+    ],
+    "open": [
+      {
+        "id": "freiwald-source-single",
+        "answer": "UNKNOWN",
+        "seconds": 2.41
+      },
+      {
+        "id": "freiwald-open-single",
+        "answer": "UNKNOWN",
+        "seconds": 7.957
+      },
+      {
+        "id": "freiwald-blocked-single",
+        "answer": "UNKNOWN",
+        "seconds": 7.73
+      },
+      {
+        "id": "freiwald-roof-porch-relations",
+        "answer": null,
+        "seconds": 9.114
+      }
+    ]
+  },
+  "public-8b": {
+    "weights": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+    "startup_s": 9.847,
+    "pairs": [
+      {
+        "id": "freiwald-porch-pair",
+        "answers": [
+          "A",
+          "A"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "correct_counterbalanced": false,
+        "candidate_proposal": null
+      },
+      {
+        "id": "thorpe-carport-pair",
+        "answers": [
+          "A",
+          "B"
+        ],
+        "expected": [
+          "A",
+          "B"
+        ],
+        "correct_counterbalanced": true,
+        "candidate_proposal": {
+          "pick": "first",
+          "issue": "joint",
+          "observed_cues": [
+            "The carport roof connects cleanly to the main roofline at the joint.",
+            "The carport roof connects cleanly to the main roofline with visible support posts."
+          ]
+        }
+      }
+    ],
+    "open": [
+      {
+        "id": "freiwald-source-single",
+        "answer": "OPEN",
+        "seconds": 6.915
+      },
+      {
+        "id": "freiwald-open-single",
+        "answer": "OPEN",
+        "seconds": 22.611
+      },
+      {
+        "id": "freiwald-blocked-single",
+        "answer": "OPEN",
+        "seconds": 18.775
+      },
+      {
+        "id": "freiwald-roof-porch-relations",
+        "answer": null,
+        "seconds": 29.965
+      }
+    ]
+  },
+  "targeted-8b": {
+    "weights": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+    "startup_s": 8.644,
+    "pairs": [],
+    "open": [
+      {
+        "id": "targeted-multiview-photo",
+        "answer": "BLOCKED",
+        "seconds": 27.707
+      },
+      {
+        "id": "targeted-variant-17",
+        "answer": "OPEN",
+        "seconds": 18.098
+      },
+      {
+        "id": "targeted-variant-81",
+        "answer": "BLOCKED",
+        "seconds": 16.593
+      }
+    ]
+  }
+}

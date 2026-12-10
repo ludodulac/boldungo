@@ -1,0 +1,1400 @@
+{
+  "schema": "boldungo.camera-hypotheses.v1",
+  "seals": {
+    "fit_sha256": "eb097cf899575e7fde355b79fc34ade941c7c773da2e2f94d64b87d4a8244614",
+    "reserved_sha256": "706c1b91b52722d6908fb666fa550ca40318047a5b59497b74d83a13c8fa0453",
+    "hypotheses_sha256": {
+      "compact": "f15c341b0d2fa4825ae0e08408827b0d2c429f8560205e7514317500c5fff9ae",
+      "deep": "a67bf324e49a4682b0cbe2120f30e343328198f96ff844c98f15a0d81dab4483",
+      "intermediate": "7e0599ae1e6d003d23b5da6ecb8203df7088b478e0d53c97d8a6f5bc9d844b4a"
+    }
+  },
+  "candidates": {
+    "compact": {
+      "P2": {
+        "status": "projected_reserved",
+        "camera": {
+          "center": [
+            0.31934186303767204,
+            -14.13744045018045,
+            2.8802263329742597
+          ],
+          "rotation_rows": [
+            [
+              0.9949329379499912,
+              0.0998594010538086,
+              -0.011685418408170695
+            ],
+            [
+              -0.013566005051477967,
+              0.01817407597629962,
+              -0.9997428001587965
+            ],
+            [
+              -0.09962134554974993,
+              0.994835565801496,
+              0.01943667994475966
+            ]
+          ],
+          "focal_px": 560.0,
+          "principal": [
+            512.0,
+            401.5
+          ],
+          "image_size": [
+            1024,
+            803
+          ]
+        },
+        "fit": {
+          "status": "projected",
+          "rms_px": 2.012529464944555,
+          "median_px": 1.8439928037332338,
+          "by_group": {
+            "lower-left-light": 1.8439928037332338,
+            "lower-middle-light": 1.786526438640343
+          },
+          "robust_cost": 15.332785072372774
+        },
+        "fit_ids": [
+          "front-A0",
+          "front-A1",
+          "front-A2",
+          "front-A3",
+          "front-B0",
+          "front-B1",
+          "front-B2",
+          "front-B3"
+        ],
+        "reserved_ids": [
+          "front-apex",
+          "front-fan-right",
+          "front-post-3",
+          "front-post-6",
+          "front-right-eave"
+        ],
+        "reserved": {
+          "pixel_errors": [
+            10.692566427162335,
+            18.160003742868426,
+            1.3511153446775408,
+            101.94216901850837,
+            110.33507409248226
+          ],
+          "rmse_px": 67.84095610264727,
+          "group_rmse_px": {
+            "fanlight": 18.160003742868426,
+            "front-gable": 78.38418064824315,
+            "porch-cap-row": 72.09032992320381
+          },
+          "balanced_px": 56.211504771438456
+        },
+        "center_on_prior_limit": false,
+        "fit_landmark_rank": 2,
+        "focal_sensitivity_not_used_for_selection": [
+          {
+            "focal_px": 560.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 18.160003742868426,
+              "front-gable": 78.38418064824315,
+              "porch-cap-row": 72.09032992320381
+            },
+            "fit_rms_px": 2.012529464944555,
+            "reserved_balanced_px": 56.211504771438456
+          },
+          {
+            "focal_px": 730.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 8.918323313356872,
+              "front-gable": 58.05763630319436,
+              "porch-cap-row": 55.30674221621686
+            },
+            "fit_rms_px": 2.0155874310506863,
+            "reserved_balanced_px": 40.7609006109227
+          },
+          {
+            "focal_px": 910.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 4.82953435055248,
+              "front-gable": 46.05388332027161,
+              "porch-cap-row": 43.97465258268244
+            },
+            "fit_rms_px": 2.0200721085476894,
+            "reserved_balanced_px": 31.61935675116884
+          },
+          {
+            "focal_px": 1150.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 7.433401285432231,
+              "front-gable": 37.446599838312146,
+              "porch-cap-row": 33.79660362353904
+            },
+            "fit_rms_px": 2.0273065892674658,
+            "reserved_balanced_px": 26.22553491576114
+          },
+          {
+            "focal_px": 1440.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 11.9168000931096,
+              "front-gable": 33.03552626188219,
+              "porch-cap-row": 25.538798145557916
+            },
+            "fit_rms_px": 2.036708419323117,
+            "reserved_balanced_px": 23.497041500183233
+          },
+          {
+            "focal_px": 1830.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 16.36861993313518,
+              "front-gable": 31.941711369196675,
+              "porch-cap-row": 18.267986092410666
+            },
+            "fit_rms_px": 2.0488628667425695,
+            "reserved_balanced_px": 22.192772464914174
+          },
+          {
+            "focal_px": 2300.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 20.01790352059784,
+              "front-gable": 33.20487836738625,
+              "porch-cap-row": 12.792656613511104
+            },
+            "fit_rms_px": 2.0616634835835947,
+            "reserved_balanced_px": 22.005146167165066
+          }
+        ],
+        "profile": [
+          {
+            "focal_px": 560.0,
+            "fit_robust_cost": 15.332785072372774
+          },
+          {
+            "focal_px": 730.0,
+            "fit_robust_cost": 15.378274000175395
+          },
+          {
+            "focal_px": 910.0,
+            "fit_robust_cost": 15.446500634035127
+          },
+          {
+            "focal_px": 1150.0,
+            "fit_robust_cost": 15.557828701876364
+          },
+          {
+            "focal_px": 1440.0,
+            "fit_robust_cost": 15.703439658316764
+          },
+          {
+            "focal_px": 1830.0,
+            "fit_robust_cost": 15.8925042720579
+          },
+          {
+            "focal_px": 2300.0,
+            "fit_robust_cost": 16.092404905930323
+          }
+        ]
+      },
+      "P3": {
+        "status": "projected_reserved",
+        "camera": {
+          "center": [
+            -22.689273519967838,
+            1.435715620200544,
+            18.840232777796054
+          ],
+          "rotation_rows": [
+            [
+              -0.017270619108742724,
+              -0.9990897001707328,
+              0.03900636779239719
+            ],
+            [
+              -0.7422131161070049,
+              -0.013329143175937475,
+              -0.6700313606249522
+            ],
+            [
+              0.6699413526528498,
+              -0.04052289420747707,
+              -0.7413072770792954
+            ]
+          ],
+          "focal_px": 2300.0,
+          "principal": [
+            512.0,
+            409.5
+          ],
+          "image_size": [
+            1024,
+            819
+          ]
+        },
+        "fit": {
+          "status": "projected",
+          "rms_px": 14.301216165967336,
+          "median_px": 12.541376466583326,
+          "by_group": {
+            "side-front-light": 15.111658778852648,
+            "side-rear-light": 9.982870807948178
+          },
+          "robust_cost": 345.69397966806036
+        },
+        "fit_ids": [
+          "side-A0",
+          "side-A1",
+          "side-A2",
+          "side-A3",
+          "side-B0",
+          "side-B1",
+          "side-B2",
+          "side-B3"
+        ],
+        "reserved_ids": [
+          "near-chimney-1",
+          "near-chimney-2",
+          "near-main-front-edge",
+          "near-wing-peak-0",
+          "near-wing-peak-1"
+        ],
+        "reserved": {
+          "pixel_errors": [
+            395.85087168911934,
+            460.39268549373327,
+            352.4715782748128,
+            108.37035710360931,
+            26.772241028249525
+          ],
+          "rmse_px": 317.9171081125214,
+          "group_rmse_px": {
+            "chimneys": 429.3363119240948,
+            "eave-front-corner": 352.4715782748128,
+            "side-gables": 78.9331590285049
+          },
+          "balanced_px": 286.91368307580416
+        },
+        "center_on_prior_limit": false,
+        "fit_landmark_rank": 2,
+        "focal_sensitivity_not_used_for_selection": [
+          {
+            "focal_px": 2300.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 429.3363119240948,
+              "eave-front-corner": 352.4715782748128,
+              "side-gables": 78.9331590285049
+            },
+            "fit_rms_px": 14.301216165967336,
+            "reserved_balanced_px": 286.91368307580416
+          },
+          {
+            "focal_px": 1830.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 433.91970339455753,
+              "eave-front-corner": 346.6694136741664,
+              "side-gables": 84.50236843958815
+            },
+            "fit_rms_px": 14.30825766915052,
+            "reserved_balanced_px": 288.3638285027707
+          },
+          {
+            "focal_px": 1440.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 438.1485855102771,
+              "eave-front-corner": 336.47552966483465,
+              "side-gables": 91.6495787289059
+            },
+            "fit_rms_px": 14.498353602131278,
+            "reserved_balanced_px": 288.75789796800586
+          },
+          {
+            "focal_px": 1150.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 440.87842878979666,
+              "eave-front-corner": 324.53052294248874,
+              "side-gables": 98.57370054197587
+            },
+            "fit_rms_px": 14.875718558747472,
+            "reserved_balanced_px": 287.9942174247538
+          },
+          {
+            "focal_px": 910.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 441.99361851874215,
+              "eave-front-corner": 311.99082083459723,
+              "side-gables": 105.97441450648707
+            },
+            "fit_rms_px": 15.5098458063736,
+            "reserved_balanced_px": 286.6529512866088
+          }
+        ],
+        "profile": [
+          {
+            "focal_px": 2300.0,
+            "fit_robust_cost": 345.69397966806036
+          },
+          {
+            "focal_px": 1830.0,
+            "fit_robust_cost": 350.1770408788715
+          },
+          {
+            "focal_px": 1440.0,
+            "fit_robust_cost": 356.8168363795396
+          },
+          {
+            "focal_px": 1150.0,
+            "fit_robust_cost": 365.93322471645433
+          },
+          {
+            "focal_px": 910.0,
+            "fit_robust_cost": 380.16542984759855
+          },
+          {
+            "focal_px": 730.0,
+            "fit_robust_cost": 400.1962049109464
+          },
+          {
+            "focal_px": 560.0,
+            "fit_robust_cost": 439.44396512419945
+          }
+        ]
+      }
+    },
+    "deep": {
+      "P2": {
+        "status": "projected_reserved",
+        "camera": {
+          "center": [
+            0.31934186303767204,
+            -14.13744045018045,
+            2.8802263329742597
+          ],
+          "rotation_rows": [
+            [
+              0.9949329379499912,
+              0.0998594010538086,
+              -0.011685418408170695
+            ],
+            [
+              -0.013566005051477967,
+              0.01817407597629962,
+              -0.9997428001587965
+            ],
+            [
+              -0.09962134554974993,
+              0.994835565801496,
+              0.01943667994475966
+            ]
+          ],
+          "focal_px": 560.0,
+          "principal": [
+            512.0,
+            401.5
+          ],
+          "image_size": [
+            1024,
+            803
+          ]
+        },
+        "fit": {
+          "status": "projected",
+          "rms_px": 2.012529464944555,
+          "median_px": 1.8439928037332338,
+          "by_group": {
+            "lower-left-light": 1.8439928037332338,
+            "lower-middle-light": 1.786526438640343
+          },
+          "robust_cost": 15.332785072372774
+        },
+        "fit_ids": [
+          "front-A0",
+          "front-A1",
+          "front-A2",
+          "front-A3",
+          "front-B0",
+          "front-B1",
+          "front-B2",
+          "front-B3"
+        ],
+        "reserved_ids": [
+          "front-apex",
+          "front-fan-right",
+          "front-post-3",
+          "front-post-6",
+          "front-right-eave"
+        ],
+        "reserved": {
+          "pixel_errors": [
+            77.35340402011363,
+            39.34159001180698,
+            10.890061432693567,
+            150.16291147091093,
+            177.51062660274158
+          ],
+          "rmse_px": 111.09349737449304,
+          "group_rmse_px": {
+            "fanlight": 39.34159001180698,
+            "front-gable": 136.91890240284005,
+            "porch-cap-row": 106.46007096425512
+          },
+          "balanced_px": 94.24018779296739
+        },
+        "center_on_prior_limit": false,
+        "fit_landmark_rank": 2,
+        "focal_sensitivity_not_used_for_selection": [
+          {
+            "focal_px": 560.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 39.34159001180698,
+              "front-gable": 136.91890240284005,
+              "porch-cap-row": 106.46007096425512
+            },
+            "fit_rms_px": 2.012529464944555,
+            "reserved_balanced_px": 94.24018779296739
+          },
+          {
+            "focal_px": 730.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 21.60957130604215,
+              "front-gable": 91.34733023956868,
+              "porch-cap-row": 75.66579381656385
+            },
+            "fit_rms_px": 2.0155874310506863,
+            "reserved_balanced_px": 62.87423178739156
+          },
+          {
+            "focal_px": 910.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 12.904492041667556,
+              "front-gable": 64.67775720247529,
+              "porch-cap-row": 56.82921650974468
+            },
+            "fit_rms_px": 2.0200721085476894,
+            "reserved_balanced_px": 44.8038219179625
+          },
+          {
+            "focal_px": 1150.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 11.699592212495771,
+              "front-gable": 43.62544419287347,
+              "porch-cap-row": 41.32086925990005
+            },
+            "fit_rms_px": 2.0273065892674658,
+            "reserved_balanced_px": 32.2153018884231
+          },
+          {
+            "focal_px": 1440.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 16.047742387318134,
+              "front-gable": 29.196860754014455,
+              "porch-cap-row": 29.874414365426397
+            },
+            "fit_rms_px": 2.036708419323117,
+            "reserved_balanced_px": 25.039672502252994
+          },
+          {
+            "focal_px": 1830.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 21.533671913681797,
+              "front-gable": 20.47454792196148,
+              "porch-cap-row": 21.060600998901396
+            },
+            "fit_rms_px": 2.0488628667425695,
+            "reserved_balanced_px": 21.022940278181554
+          },
+          {
+            "focal_px": 2300.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 26.208075795382797,
+              "front-gable": 19.243565908880836,
+              "porch-cap-row": 16.008811565427727
+            },
+            "fit_rms_px": 2.0616634835835947,
+            "reserved_balanced_px": 20.486817756563788
+          }
+        ],
+        "profile": [
+          {
+            "focal_px": 560.0,
+            "fit_robust_cost": 15.332785072372774
+          },
+          {
+            "focal_px": 730.0,
+            "fit_robust_cost": 15.378274000175395
+          },
+          {
+            "focal_px": 910.0,
+            "fit_robust_cost": 15.446500634035127
+          },
+          {
+            "focal_px": 1150.0,
+            "fit_robust_cost": 15.557828701876364
+          },
+          {
+            "focal_px": 1440.0,
+            "fit_robust_cost": 15.703439658316764
+          },
+          {
+            "focal_px": 1830.0,
+            "fit_robust_cost": 15.8925042720579
+          },
+          {
+            "focal_px": 2300.0,
+            "fit_robust_cost": 16.092404905930323
+          }
+        ]
+      },
+      "P3": {
+        "status": "projected_reserved",
+        "camera": {
+          "center": [
+            -20.188214162118452,
+            4.609420614501944,
+            5.914891097853058
+          ],
+          "rotation_rows": [
+            [
+              -0.11540122843890199,
+              -0.9917113582720289,
+              0.05649016152429054
+            ],
+            [
+              -0.2728243559522972,
+              -0.023038248050516907,
+              -0.9617879755569714
+            ],
+            [
+              0.9551174939629192,
+              -0.1264034058125451,
+              -0.267904370485034
+            ]
+          ],
+          "focal_px": 910.0,
+          "principal": [
+            512.0,
+            409.5
+          ],
+          "image_size": [
+            1024,
+            819
+          ]
+        },
+        "fit": {
+          "status": "projected",
+          "rms_px": 13.943059713645974,
+          "median_px": 12.853940768215622,
+          "by_group": {
+            "side-front-light": 12.853940768215622,
+            "side-rear-light": 10.782069097676256
+          },
+          "robust_cost": 333.1090589301371
+        },
+        "fit_ids": [
+          "side-A0",
+          "side-A1",
+          "side-A2",
+          "side-A3",
+          "side-B0",
+          "side-B1",
+          "side-B2",
+          "side-B3"
+        ],
+        "reserved_ids": [
+          "near-chimney-1",
+          "near-chimney-2",
+          "near-main-front-edge",
+          "near-wing-peak-0",
+          "near-wing-peak-1"
+        ],
+        "reserved": {
+          "pixel_errors": [
+            116.857744216706,
+            167.19671338789445,
+            152.75188263308323,
+            99.60902817741977,
+            30.34086247146128
+          ],
+          "rmse_px": 123.11469240431393,
+          "group_rmse_px": {
+            "chimneys": 144.24020478204199,
+            "eave-front-corner": 152.75188263308323,
+            "side-gables": 73.62922799392281
+          },
+          "balanced_px": 123.54043846968267
+        },
+        "center_on_prior_limit": false,
+        "fit_landmark_rank": 2,
+        "focal_sensitivity_not_used_for_selection": [
+          {
+            "focal_px": 910.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 144.24020478204199,
+              "eave-front-corner": 152.75188263308323,
+              "side-gables": 73.62922799392281
+            },
+            "fit_rms_px": 13.943059713645974,
+            "reserved_balanced_px": 123.54043846968267
+          },
+          {
+            "focal_px": 1150.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 166.24497544889363,
+              "eave-front-corner": 179.89455945100985,
+              "side-gables": 73.48076166498043
+            },
+            "fit_rms_px": 13.981258374195678,
+            "reserved_balanced_px": 139.87343218829463
+          },
+          {
+            "focal_px": 730.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 119.97498685534191,
+              "eave-front-corner": 125.81216107466435,
+              "side-gables": 73.29787336542935
+            },
+            "fit_rms_px": 13.9364608040936,
+            "reserved_balanced_px": 106.3616737651452
+          },
+          {
+            "focal_px": 1440.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 183.74479209046225,
+              "eave-front-corner": 204.36612306153745,
+              "side-gables": 72.88568049181654
+            },
+            "fit_rms_px": 14.050813171294502,
+            "reserved_balanced_px": 153.66553188127207
+          },
+          {
+            "focal_px": 560.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 87.30912982077349,
+              "eave-front-corner": 90.90115991114983,
+              "side-gables": 72.36250177216199
+            },
+            "fit_rms_px": 13.958391655587825,
+            "reserved_balanced_px": 83.5242638346951
+          },
+          {
+            "focal_px": 1830.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 198.86013237134026,
+              "eave-front-corner": 227.8903609924612,
+              "side-gables": 71.9053316930679
+            },
+            "fit_rms_px": 14.150739514032441,
+            "reserved_balanced_px": 166.2186083522898
+          },
+          {
+            "focal_px": 2300.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 210.41375942377567,
+              "eave-front-corner": 247.10231839123665,
+              "side-gables": 70.82055936363405
+            },
+            "fit_rms_px": 14.25219043618407,
+            "reserved_balanced_px": 176.11221239288213
+          }
+        ],
+        "profile": [
+          {
+            "focal_px": 910.0,
+            "fit_robust_cost": 333.1090589301371
+          },
+          {
+            "focal_px": 1150.0,
+            "fit_robust_cost": 333.309279584733
+          },
+          {
+            "focal_px": 730.0,
+            "fit_robust_cost": 333.392714602593
+          },
+          {
+            "focal_px": 1440.0,
+            "fit_robust_cost": 333.86847102346474
+          },
+          {
+            "focal_px": 560.0,
+            "fit_robust_cost": 334.1966577249302
+          },
+          {
+            "focal_px": 1830.0,
+            "fit_robust_cost": 334.6186547646163
+          },
+          {
+            "focal_px": 2300.0,
+            "fit_robust_cost": 335.2924780692113
+          }
+        ]
+      }
+    },
+    "intermediate": {
+      "P2": {
+        "status": "projected_reserved",
+        "camera": {
+          "center": [
+            0.31934186303767204,
+            -14.13744045018045,
+            2.8802263329742597
+          ],
+          "rotation_rows": [
+            [
+              0.9949329379499912,
+              0.0998594010538086,
+              -0.011685418408170695
+            ],
+            [
+              -0.013566005051477967,
+              0.01817407597629962,
+              -0.9997428001587965
+            ],
+            [
+              -0.09962134554974993,
+              0.994835565801496,
+              0.01943667994475966
+            ]
+          ],
+          "focal_px": 560.0,
+          "principal": [
+            512.0,
+            401.5
+          ],
+          "image_size": [
+            1024,
+            803
+          ]
+        },
+        "fit": {
+          "status": "projected",
+          "rms_px": 2.012529464944555,
+          "median_px": 1.8439928037332338,
+          "by_group": {
+            "lower-left-light": 1.8439928037332338,
+            "lower-middle-light": 1.786526438640343
+          },
+          "robust_cost": 15.332785072372774
+        },
+        "fit_ids": [
+          "front-A0",
+          "front-A1",
+          "front-A2",
+          "front-A3",
+          "front-B0",
+          "front-B1",
+          "front-B2",
+          "front-B3"
+        ],
+        "reserved_ids": [
+          "front-apex",
+          "front-fan-right",
+          "front-post-3",
+          "front-post-6",
+          "front-right-eave"
+        ],
+        "reserved": {
+          "pixel_errors": [
+            28.36917295123988,
+            26.405520356855455,
+            5.0279902838092,
+            125.01449081436535,
+            141.97720143230575
+          ],
+          "rmse_px": 86.38690966306447,
+          "group_rmse_px": {
+            "fanlight": 26.405520356855455,
+            "front-gable": 102.37757493828148,
+            "porch-cap-row": 88.47006160241192
+          },
+          "balanced_px": 72.41771896584963
+        },
+        "center_on_prior_limit": false,
+        "fit_landmark_rank": 2,
+        "focal_sensitivity_not_used_for_selection": [
+          {
+            "focal_px": 560.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 26.405520356855455,
+              "front-gable": 102.37757493828148,
+              "porch-cap-row": 88.47006160241192
+            },
+            "fit_rms_px": 2.012529464944555,
+            "reserved_balanced_px": 72.41771896584963
+          },
+          {
+            "focal_px": 730.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 12.355159547838882,
+              "front-gable": 70.06942606213778,
+              "porch-cap-row": 65.14998853336388
+            },
+            "fit_rms_px": 2.0155874310506863,
+            "reserved_balanced_px": 49.19152471444685
+          },
+          {
+            "focal_px": 910.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 3.7321116188302828,
+              "front-gable": 50.59121363634919,
+              "porch-cap-row": 50.1972438376219
+            },
+            "fit_rms_px": 2.0200721085476894,
+            "reserved_balanced_px": 34.84018969760046
+          },
+          {
+            "focal_px": 1150.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 5.890483569383096,
+              "front-gable": 35.36947980171223,
+              "porch-cap-row": 37.36740577352736
+            },
+            "fit_rms_px": 2.0273065892674658,
+            "reserved_balanced_px": 26.209123048207562
+          },
+          {
+            "focal_px": 1440.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 12.165504339675433,
+              "front-gable": 25.91634172392067,
+              "porch-cap-row": 27.443599540762985
+            },
+            "fit_rms_px": 2.036708419323117,
+            "reserved_balanced_px": 21.84181520145303
+          },
+          {
+            "focal_px": 1830.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 17.88682400417073,
+              "front-gable": 22.023277709137965,
+              "porch-cap-row": 19.23291154539494
+            },
+            "fit_rms_px": 2.0488628667425695,
+            "reserved_balanced_px": 19.714337752901212
+          },
+          {
+            "focal_px": 2300.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "fanlight": 22.39640640833056,
+              "front-gable": 23.293981532629108,
+              "porch-cap-row": 13.734985854076466
+            },
+            "fit_rms_px": 2.0616634835835947,
+            "reserved_balanced_px": 19.808457931678713
+          }
+        ],
+        "profile": [
+          {
+            "focal_px": 560.0,
+            "fit_robust_cost": 15.332785072372774
+          },
+          {
+            "focal_px": 730.0,
+            "fit_robust_cost": 15.378274000175395
+          },
+          {
+            "focal_px": 910.0,
+            "fit_robust_cost": 15.446500634035127
+          },
+          {
+            "focal_px": 1150.0,
+            "fit_robust_cost": 15.557828701876364
+          },
+          {
+            "focal_px": 1440.0,
+            "fit_robust_cost": 15.703439658316764
+          },
+          {
+            "focal_px": 1830.0,
+            "fit_robust_cost": 15.8925042720579
+          },
+          {
+            "focal_px": 2300.0,
+            "fit_robust_cost": 16.092404905930323
+          }
+        ]
+      },
+      "P3": {
+        "status": "projected_reserved",
+        "camera": {
+          "center": [
+            -30.054307732691534,
+            3.0125239508713135,
+            18.58411048434875
+          ],
+          "rotation_rows": [
+            [
+              -0.030571134845705283,
+              -0.9987807069285102,
+              0.038762161725462096
+            ],
+            [
+              -0.588383445887886,
+              -0.013366853434276571,
+              -0.8084715504174302
+            ],
+            [
+              0.8080039147920897,
+              -0.04752290707281842,
+              -0.5872573941501338
+            ]
+          ],
+          "focal_px": 2300.0,
+          "principal": [
+            512.0,
+            409.5
+          ],
+          "image_size": [
+            1024,
+            819
+          ]
+        },
+        "fit": {
+          "status": "projected",
+          "rms_px": 14.306522538386924,
+          "median_px": 11.71809710492032,
+          "by_group": {
+            "side-front-light": 14.630685444450764,
+            "side-rear-light": 9.695655340170962
+          },
+          "robust_cost": 339.54121239147395
+        },
+        "fit_ids": [
+          "side-A0",
+          "side-A1",
+          "side-A2",
+          "side-A3",
+          "side-B0",
+          "side-B1",
+          "side-B2",
+          "side-B3"
+        ],
+        "reserved_ids": [
+          "near-chimney-1",
+          "near-chimney-2",
+          "near-main-front-edge",
+          "near-wing-peak-0",
+          "near-wing-peak-1"
+        ],
+        "reserved": {
+          "pixel_errors": [
+            270.73760978334684,
+            344.4192597611029,
+            300.10881422946113,
+            100.09693498438114,
+            29.839001335371517
+          ],
+          "rmse_px": 242.0324534510853,
+          "group_rmse_px": {
+            "chimneys": 309.7769196095683,
+            "eave-front-corner": 300.10881422946113,
+            "side-gables": 73.85716753964955
+          },
+          "balanced_px": 227.91430045955966
+        },
+        "center_on_prior_limit": false,
+        "fit_landmark_rank": 2,
+        "focal_sensitivity_not_used_for_selection": [
+          {
+            "focal_px": 2300.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 309.7769196095683,
+              "eave-front-corner": 300.10881422946113,
+              "side-gables": 73.85716753964955
+            },
+            "fit_rms_px": 14.306522538386924,
+            "reserved_balanced_px": 227.91430045955966
+          },
+          {
+            "focal_px": 1830.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 304.78579277749253,
+              "eave-front-corner": 287.38941045775033,
+              "side-gables": 76.97549630239055
+            },
+            "fit_rms_px": 14.211394201400031,
+            "reserved_balanced_px": 223.05023317921112
+          },
+          {
+            "focal_px": 1440.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 297.03331549186277,
+              "eave-front-corner": 268.6457350227693,
+              "side-gables": 80.9979462699229
+            },
+            "fit_rms_px": 14.148441701874823,
+            "reserved_balanced_px": 215.558998928185
+          },
+          {
+            "focal_px": 1150.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 286.5557306580019,
+              "eave-front-corner": 246.39737742176607,
+              "side-gables": 85.02574834131126
+            },
+            "fit_rms_px": 14.177614813238401,
+            "reserved_balanced_px": 205.99295214035973
+          },
+          {
+            "focal_px": 910.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 271.61151390522986,
+              "eave-front-corner": 220.86742978027453,
+              "side-gables": 88.84140863910845
+            },
+            "fit_rms_px": 14.303745672773344,
+            "reserved_balanced_px": 193.77345077487095
+          },
+          {
+            "focal_px": 730.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 253.405527723979,
+              "eave-front-corner": 196.8304746186834,
+              "side-gables": 92.05955471436518
+            },
+            "fit_rms_px": 14.503520222720159,
+            "reserved_balanced_px": 180.76518568567587
+          },
+          {
+            "focal_px": 560.0,
+            "center_on_prior_limit": false,
+            "reserved_group_rmse_px": {
+              "chimneys": 224.68923838348496,
+              "eave-front-corner": 166.30012028116238,
+              "side-gables": 96.48180013631688
+            },
+            "fit_rms_px": 14.965166130976852,
+            "reserved_balanced_px": 162.49038626698805
+          }
+        ],
+        "profile": [
+          {
+            "focal_px": 2300.0,
+            "fit_robust_cost": 339.54121239147395
+          },
+          {
+            "focal_px": 1830.0,
+            "fit_robust_cost": 341.02435194854337
+          },
+          {
+            "focal_px": 1440.0,
+            "fit_robust_cost": 343.2639028658127
+          },
+          {
+            "focal_px": 1150.0,
+            "fit_robust_cost": 346.4371488276082
+          },
+          {
+            "focal_px": 910.0,
+            "fit_robust_cost": 351.722508246683
+          },
+          {
+            "focal_px": 730.0,
+            "fit_robust_cost": 359.46559716275556
+          },
+          {
+            "focal_px": 560.0,
+            "fit_robust_cost": 373.10004168090137
+          }
+        ]
+      }
+    }
+  },
+  "paired": [
+    {
+      "a": "compact",
+      "b": "deep",
+      "a_minus_b_balanced_px": 62.672280792296284,
+      "by_photo_and_group": [
+        {
+          "photo": "P2",
+          "group": "fanlight",
+          "a_minus_b_px": -21.181586268938553
+        },
+        {
+          "photo": "P2",
+          "group": "front-gable",
+          "a_minus_b_px": -58.5347217545969
+        },
+        {
+          "photo": "P2",
+          "group": "porch-cap-row",
+          "a_minus_b_px": -34.36974104105131
+        },
+        {
+          "photo": "P3",
+          "group": "chimneys",
+          "a_minus_b_px": 285.0961071420528
+        },
+        {
+          "photo": "P3",
+          "group": "eave-front-corner",
+          "a_minus_b_px": 199.7196956417296
+        },
+        {
+          "photo": "P3",
+          "group": "side-gables",
+          "a_minus_b_px": 5.303931034582092
+        }
+      ],
+      "preference": null
+    },
+    {
+      "a": "compact",
+      "b": "intermediate",
+      "a_minus_b_balanced_px": 21.39658421091667,
+      "by_photo_and_group": [
+        {
+          "photo": "P2",
+          "group": "fanlight",
+          "a_minus_b_px": -8.245516613987029
+        },
+        {
+          "photo": "P2",
+          "group": "front-gable",
+          "a_minus_b_px": -23.99339429003834
+        },
+        {
+          "photo": "P2",
+          "group": "porch-cap-row",
+          "a_minus_b_px": -16.379731679208106
+        },
+        {
+          "photo": "P3",
+          "group": "chimneys",
+          "a_minus_b_px": 119.55939231452646
+        },
+        {
+          "photo": "P3",
+          "group": "eave-front-corner",
+          "a_minus_b_px": 52.362764045351696
+        },
+        {
+          "photo": "P3",
+          "group": "side-gables",
+          "a_minus_b_px": 5.075991488855351
+        }
+      ],
+      "preference": null
+    },
+    {
+      "a": "deep",
+      "b": "intermediate",
+      "a_minus_b_balanced_px": -41.27569658137961,
+      "by_photo_and_group": [
+        {
+          "photo": "P2",
+          "group": "fanlight",
+          "a_minus_b_px": 12.936069654951524
+        },
+        {
+          "photo": "P2",
+          "group": "front-gable",
+          "a_minus_b_px": 34.54132746455856
+        },
+        {
+          "photo": "P2",
+          "group": "porch-cap-row",
+          "a_minus_b_px": 17.990009361843207
+        },
+        {
+          "photo": "P3",
+          "group": "chimneys",
+          "a_minus_b_px": -165.53671482752634
+        },
+        {
+          "photo": "P3",
+          "group": "eave-front-corner",
+          "a_minus_b_px": -147.3569315963779
+        },
+        {
+          "photo": "P3",
+          "group": "side-gables",
+          "a_minus_b_px": -0.22793954572674124
+        }
+      ],
+      "preference": null
+    }
+  ],
+  "preferred": null,
+  "status": "differences_small_or_controls_disagree",
+  "min_gain_px": 4,
+  "optical_envelope": {
+    "status": "pose_or_control_ambiguity",
+    "preferred": null,
+    "paired": [
+      {
+        "a": "compact",
+        "b": "deep",
+        "lower_px": 9.326387488769976,
+        "upper_px": 129.15820110162085,
+        "preferred": null,
+        "controls": [
+          {
+            "photo": "P2",
+            "group": "fanlight",
+            "lower_px": -34.5120556612545,
+            "upper_px": 8.31831130810207
+          },
+          {
+            "photo": "P2",
+            "group": "front-gable",
+            "lower_px": -104.97719103364338,
+            "upper_px": 59.140614739362306
+          },
+          {
+            "photo": "P2",
+            "group": "porch-cap-row",
+            "lower_px": -93.66741435074402,
+            "upper_px": 56.08151835777608
+          },
+          {
+            "photo": "P3",
+            "group": "chimneys",
+            "lower_px": 218.9225525003191,
+            "upper_px": 354.6844886979687
+          },
+          {
+            "photo": "P3",
+            "group": "eave-front-corner",
+            "lower_px": 64.88850244336058,
+            "upper_px": 261.570418363663
+          },
+          {
+            "photo": "P3",
+            "group": "side-gables",
+            "lower_px": 5.303931034582092,
+            "upper_px": 35.15385514285302
+          }
+        ]
+      },
+      {
+        "a": "compact",
+        "b": "intermediate",
+        "lower_px": -8.966082792073001,
+        "upper_px": 94.4325206676242,
+        "preferred": null,
+        "controls": [
+          {
+            "photo": "P2",
+            "group": "fanlight",
+            "lower_px": -21.575986006302976,
+            "upper_px": 16.28579190176756
+          },
+          {
+            "photo": "P2",
+            "group": "front-gable",
+            "lower_px": -70.4358635690848,
+            "upper_px": 56.36090293910518
+          },
+          {
+            "photo": "P2",
+            "group": "porch-cap-row",
+            "lower_px": -75.67740498890082,
+            "upper_px": 58.35534406912734
+          },
+          {
+            "photo": "P3",
+            "group": "chimneys",
+            "lower_px": 119.55939231452646,
+            "upper_px": 217.3043801352572
+          },
+          {
+            "photo": "P3",
+            "group": "eave-front-corner",
+            "lower_px": 11.882006605136098,
+            "upper_px": 186.17145799365045
+          },
+          {
+            "photo": "P3",
+            "group": "side-gables",
+            "lower_px": -17.548641107811974,
+            "upper_px": 32.11724696683751
+          }
+        ]
+      },
+      {
+        "a": "deep",
+        "b": "intermediate",
+        "lower_px": -104.60631201508892,
+        "upper_px": 51.58816130024928,
+        "preferred": null,
+        "controls": [
+          {
+            "photo": "P2",
+            "group": "fanlight",
+            "lower_px": -14.705928144359683,
+            "upper_px": 35.6094783929767
+          },
+          {
+            "photo": "P2",
+            "group": "front-gable",
+            "lower_px": -83.13400902940064,
+            "upper_px": 114.89562469370208
+          },
+          {
+            "photo": "P2",
+            "group": "porch-cap-row",
+            "lower_px": -72.46125003698418,
+            "upper_px": 92.72508511017865
+          },
+          {
+            "photo": "P3",
+            "group": "chimneys",
+            "lower_px": -222.46778978879485,
+            "upper_px": -14.27547895970929
+          },
+          {
+            "photo": "P3",
+            "group": "eave-front-corner",
+            "lower_px": -209.2076543183113,
+            "upper_px": 80.80219811007427
+          },
+          {
+            "photo": "P3",
+            "group": "side-gables",
+            "lower_px": -25.66124077268283,
+            "upper_px": -0.22793954572674124
+          }
+        ]
+      }
+    ]
+  },
+  "max_group_regression_px": 4,
+  "scope": "relative under the same bounded pinhole assumptions; not metric calibration"
+}

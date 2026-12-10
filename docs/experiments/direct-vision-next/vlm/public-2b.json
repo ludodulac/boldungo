@@ -1,0 +1,101 @@
+{
+  "runtime": "b13082",
+  "weights": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+  "projector": "mmproj-Qwen3VL-2B-Instruct-Q8_0.gguf",
+  "threads": 3,
+  "max_side": 512,
+  "context": 4096,
+  "startup_s": 5.299,
+  "ab_cases": [
+    {
+      "feature": "open_porch_between_posts",
+      "observations": [
+        {
+          "order": "forward",
+          "answer": {
+            "choice": "A",
+            "issue": "joint",
+            "cue": "the open porch between posts is clearly visible and appears to be a continuous structure with the posts and the roofline, showing the joint between the porch and the house.",
+            "parsed": true
+          },
+          "seconds": 17.837,
+          "raw": "{\n  \"choice\": \"A\",\n  \"issue\": \"joint\",\n  \"cue\": \"the open porch between posts is clearly visible and appears to be a continuous structure with the posts and the roofline, showing the joint between the porch and the house.\"\n}"
+        },
+        {
+          "order": "reversed",
+          "answer": {
+            "choice": "A",
+            "issue": "joint",
+            "cue": "the open porch between posts is clearly visible and appears to be a continuous structure with the posts and the roofline, showing the joint between the porch and the house.",
+            "parsed": true
+          },
+          "seconds": 13.145,
+          "raw": "{\n  \"choice\": \"A\",\n  \"issue\": \"joint\",\n  \"cue\": \"the open porch between posts is clearly visible and appears to be a continuous structure with the posts and the roofline, showing the joint between the porch and the house.\"\n}"
+        }
+      ],
+      "order_consistent": false,
+      "proposal": null,
+      "verified": false,
+      "acceptance": "independent architectural and geometry review required",
+      "id": "freiwald-porch-pair",
+      "expected": "first",
+      "pick_correct": false
+    },
+    {
+      "feature": "open_space_between_carport_posts",
+      "observations": [
+        {
+          "order": "forward",
+          "answer": {
+            "choice": "B",
+            "issue": "joint",
+            "cue": "The joint between the carport posts and the main structure is clearly visible in render B, showing the connection and alignment of the posts with the building wall.",
+            "parsed": true
+          },
+          "seconds": 19.521,
+          "raw": "{\n  \"choice\": \"B\",\n  \"issue\": \"joint\",\n  \"cue\": \"The joint between the carport posts and the main structure is clearly visible in render B, showing the connection and alignment of the posts with the building wall.\"\n}"
+        },
+        {
+          "order": "reversed",
+          "answer": {
+            "choice": "B",
+            "issue": "joint",
+            "cue": "The joint between the carport posts is clearly visible and appears to be a clean, straight connection in render B, whereas in render A, the connection is obscured by the carport structure.",
+            "parsed": true
+          },
+          "seconds": 12.955,
+          "raw": "{\n  \"choice\": \"B\",\n  \"issue\": \"joint\",\n  \"cue\": \"The joint between the carport posts is clearly visible and appears to be a clean, straight connection in render B, whereas in render A, the connection is obscured by the carport structure.\"\n}"
+        }
+      ],
+      "order_consistent": false,
+      "proposal": null,
+      "verified": false,
+      "acceptance": "independent architectural and geometry review required",
+      "id": "thorpe-carport-pair",
+      "expected": "first",
+      "pick_correct": false
+    }
+  ],
+  "open_cases": [
+    {
+      "id": "freiwald-source-single",
+      "raw": "UNKNOWN\n\nThe space between the posts is not clearly visible, but there is a solid wall in the plane of the posts. The wall is set back behind the posts, and it is visible in the image.",
+      "seconds": 2.41
+    },
+    {
+      "id": "freiwald-open-single",
+      "raw": "UNKNOWN\n\nOne visible clue is the presence of a small, dark, rectangular shape in the center of the image, which appears to be a window or a door on the house's main body, located behind the posts. This suggests that the wall is not directly visible from the front porch, but it is not clear if it is a solid wall or if it is blocked by the posts.",
+      "seconds": 7.957
+    },
+    {
+      "id": "freiwald-blocked-single",
+      "raw": "UNKNOWN\n\nThe space between the posts below the covered front porch is not clearly visible, and there is no definitive indication of a wall set back behind the posts. The structure appears to be a solid wall in the plane of the posts, but the image does not provide enough detail to confirm this.",
+      "seconds": 7.73
+    },
+    {
+      "id": "freiwald-roof-porch-relations",
+      "raw": "The porch roof is a separate, gabled structure that extends from the main roof, forming a distinct overhang. The far house wall is set back relative to the front porch posts, with the wall appearing to be at a lower elevation. A surface hidden by the column is not visible, as the column is fully covered by the porch roof.",
+      "seconds": 9.114
+    }
+  ]
+}

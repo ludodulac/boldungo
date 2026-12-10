@@ -1,0 +1,17 @@
+# Reconstruction directe, cycle 2 : Brame-Bennett et Dowell
+
+Deux maisons résidentielles historiques jusqu'alors inconnues du lecteur. Cinq prises HABS par cas, sans lecture des plans ni cotes avant la construction, et contrôle photographique après gel. Ce ne sont pas des pavillons récents ; l'échantillon ne mesure aucune performance générale. Les dossiers contiennent une lecture humaine structurée et un programme de géométrie, pas un modèle capable de lire seul cinq images brutes.
+
+- [Brame](brame.md) : trois hypothèses visuelles, six étapes, camera fit P2/P3.
+- [Dowell](dowell/DOWELL.md) : deux cycles, six étapes, fenêtres réellement creusées, escalier latéral, contrôles et réserve.
+- [Essai Qwen3-VL 8B](vlm/README.md) : gratuit sur CPU, photographies publiques, contrôle volontairement bouché et ordre inversé. Le 8B détecte parfois le retrait, mais ne sait pas valider le volume vide de façon fiable.
+
+## Abstraction ajoutée au moteur
+Chaque version possède sa propre pose, et la focale est choisie sans les groupes réservés. Pour l'audit optique, les focales étalonnées séparément dont l'erreur d'ajustement est à moins de sigma/3 du meilleur restent admissibles. Pour chaque famille et chaque photo, on borne la différence entre les erreurs de projection de deux géométries, en couvrant toutes les combinaisons admises. On évite qu'un ouvrage ayant beaucoup de points pèse davantage qu'un autre et on rejette une préférence si une famille indépendante se dégrade trop. Une pose proche d'une borne ou des repères non projetables rendent l'audit non concluant. L'option `max_fit_rms_px` interdit de départager à partir d'une mauvaise pose commune. Les bornes sont issues d'une grille discrète, pas un intervalle de confiance ni un calibrage.
+
+Rejouer les caméras Brame avec `PYTHONPATH=backend python docs/experiments/direct-vision-next/brame_camera.py DOSSIER`. Le script écrit trois maquettes dimensionnelles distinctes, le protocole et la sortie détaillée. Le dernier choix de présentation reste celui de la lecture visuelle, pas celui d'une optimisation sur la réserve.
+
+## Cas privé : essai séparé
+Trois modules ont été reconstruits à partir d'un gabarit d'assemblage existant : témoin 9+9, nouvelle proposition 8+10 avec hauteurs rapprochées, nouvelle proposition 10+9 à volée basse prolongée. Aucune cote du propriétaire ne pilote les modèles. Les deux parapets bas, le vrai vide sous le palier et les pièces de terrasse inchangées restent distincts. La lecture directe repère deux arêtes basses probables près du bord de P4 et une seule dans P5. Les sommets de parapets donnent deux pentes projetées, mais la profondeur et le nombre des marches masquées ne sont pas observables. L'échelle rapportée n'est pas une série de marches et la base du jambage partiellement masquée n'est pas un étalon.
+
+Les projections réservées ne valident aucune variante : P4 préfère marginalement la proposition 8+10 sur les arêtes basses, mais les erreurs absolues restent grandes et P5 ne confirme pas une amélioration des parapets. Les contrôles discrets de passage et de terrasse restent à 12/12 et 9/9. Une référence topologique du propriétaire, consultée pour le bilan après calcul et gel, ne coïncide avec aucune hypothèse ; pas de mesures de hauteur ou giron vérifiées. Il s'agit d'une maison déjà connue, pas d'un test indépendant. Les photos privées, leurs coordonnées et les maquettes privées restent hors Git.

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "targeted-multiview-photo",
+    "photos": [
+      "view-src-a.jpg",
+      "view-src-b.jpg"
+    ],
+    "open_prompt": "The target area is under the shallow porch roof, between its two frontmost central posts. Report whether a person can stand just behind the line of these posts, or whether the strip immediately behind them is filled with a continuous vertical surface. Answer OPEN, BLOCKED or UNKNOWN. Give one visible cue about depth: an actual floor strip continuing behind the posts, occlusion of a rear wall, or a close wall hiding the floor. Do not decide based on whether you see posts or a canopy; those can be present in either case. If the floor edge or wall depth cannot be resolved say UNKNOWN."
+  },
+  {
+    "id": "targeted-variant-17",
+    "photos": [
+      "render-17.jpg"
+    ],
+    "open_prompt": "The target area is under the shallow porch roof, between its two frontmost central posts. Report whether a person can stand just behind the line of these posts, or whether the strip immediately behind them is filled with a continuous vertical surface. Answer OPEN, BLOCKED or UNKNOWN. Give one visible cue about depth: an actual floor strip continuing behind the posts, occlusion of a rear wall, or a close wall hiding the floor. Do not decide based on whether you see posts or a canopy; those can be present in either case. If the floor edge or wall depth cannot be resolved say UNKNOWN."
+  },
+  {
+    "id": "targeted-variant-81",
+    "photos": [
+      "render-81.jpg"
+    ],
+    "open_prompt": "The target area is under the shallow porch roof, between its two frontmost central posts. Report whether a person can stand just behind the line of these posts, or whether the strip immediately behind them is filled with a continuous vertical surface. Answer OPEN, BLOCKED or UNKNOWN. Give one visible cue about depth: an actual floor strip continuing behind the posts, occlusion of a rear wall, or a close wall hiding the floor. Do not decide based on whether you see posts or a canopy; those can be present in either case. If the floor edge or wall depth cannot be resolved say UNKNOWN."
+  }
+]

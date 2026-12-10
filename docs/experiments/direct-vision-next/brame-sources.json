@@ -1,0 +1,38 @@
+[
+  {
+    "view": "P1",
+    "source": "https://tile.loc.gov/storage-services/service/pnp/habshaer/la/la0100/la0101/photos/072277pv.jpg",
+    "construction": true,
+    "sha256": "dd079e1a0115eaad74de3fd643af275d211f71c623367f9c8525401f0b8f71e4"
+  },
+  {
+    "view": "P2",
+    "source": "https://tile.loc.gov/storage-services/service/pnp/habshaer/la/la0100/la0101/photos/072278pv.jpg",
+    "construction": true,
+    "sha256": "a45ee751f4ca4f3a7f37f0b7aa485eb5ce7bd5e2362976669d8a80f8083cae4c"
+  },
+  {
+    "view": "P3",
+    "source": "https://tile.loc.gov/storage-services/service/pnp/habshaer/la/la0100/la0101/photos/072279pv.jpg",
+    "construction": true,
+    "sha256": "725c1f430aac7ef140d7f81cb2c244927bdfec7c647b788e3f48192d1029efbe"
+  },
+  {
+    "view": "P4",
+    "source": "https://tile.loc.gov/storage-services/service/pnp/habshaer/la/la0100/la0101/photos/072280pv.jpg",
+    "construction": true,
+    "sha256": "61027789458f3289003294f39d3bbd74b6bb4a28335e2f7bc01722d294d44ff1"
+  },
+  {
+    "view": "P5",
+    "source": "https://tile.loc.gov/storage-services/service/pnp/habshaer/la/la0100/la0101/photos/072281pv.jpg",
+    "construction": true,
+    "sha256": "fb5dc50963fe5b512d1806b6297e11c2e774172614b98ab0118ef9ff5b6bcd86"
+  },
+  {
+    "view": "P6",
+    "source": "https://tile.loc.gov/storage-services/service/pnp/habshaer/la/la0100/la0101/photos/072284pv.jpg",
+    "construction": false,
+    "sha256": "fee424ed5b1f694714e0c3f70ef96d959348d5c507adcaa591e30df60989d546"
+  }
+]

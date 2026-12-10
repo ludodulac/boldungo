@@ -97,8 +97,47 @@ def _score(pose, world, pixels, gids):
                 group_rmse_px=group, balanced_px=float(np.mean(list(group.values()))))
 
 
+def _optical_envelope(fits, eligible, groups, min_gain_px, max_regression_px):
+    """Treat near-tied fit-only cameras as nuisance parameters, not votes.
+
+    Each reserved group contributes once, even if seen in several photos.
+    The lower/upper endpoints bound arbitrary independent choices from the
+    finite retained profiles; they are not statistical confidence limits.
+    """
+    if not eligible or len(groups) < 2:
+        return dict(status="insufficient_independent_controls", preferred=None, paired=[])
+    if any(not q["focal_sensitivity_not_used_for_selection"] or any(
+            x["reserved_balanced_px"] is None or x["center_on_prior_limit"]
+            for x in q["focal_sensitivity_not_used_for_selection"])
+           for by_photo in fits.values() for q in by_photo.values()):
+        return dict(status="admissible_pose_on_limit_or_unprojectable", preferred=None, paired=[])
+    wins = {k:set() for k in fits}
+    paired=[]
+    for a,b in combinations(fits,2):
+        intervals=[]
+        for photo, qa in fits[a].items():
+            qb=fits[b][photo]
+            for group in qa["reserved"]["group_rmse_px"]:
+                va=[x["reserved_group_rmse_px"][group] for x in qa["focal_sensitivity_not_used_for_selection"]]
+                vb=[x["reserved_group_rmse_px"][group] for x in qb["focal_sensitivity_not_used_for_selection"]]
+                intervals.append(dict(photo=photo, group=group, lower_px=min(va)-max(vb), upper_px=max(va)-min(vb)))
+        def mean(bound):
+            return float(np.mean([np.mean([x[bound] for x in intervals if x["group"]==g]) for g in groups]))
+        lo,hi=mean("lower_px"),mean("upper_px")
+        pref=None
+        if hi < -min_gain_px and max(x["upper_px"] for x in intervals) <= max_regression_px:
+            pref=a
+        elif lo > min_gain_px and min(x["lower_px"] for x in intervals) >= -max_regression_px:
+            pref=b
+        if pref: wins[pref].add(b if pref==a else a)
+        paired.append(dict(a=a,b=b,lower_px=lo,upper_px=hi,preferred=pref,controls=intervals))
+    best=[k for k in wins if len(wins[k])==len(fits)-1]
+    return dict(status="robust_reserved_preference" if best else "pose_or_control_ambiguity",
+                preferred=best[0] if best else None, paired=paired)
+
+
 def compare_camera_hypotheses(hypotheses, observations, *, priors,
-                              min_gain_px=1.5, max_group_regression_px=None, sigma_px=3.0):
+                              min_gain_px=1.5, max_group_regression_px=None, sigma_px=3.0, max_fit_rms_px=None):
     """Fit each geometry/photo pair, then access the reserved pixels once fit is frozen.
 
     Inputs use the same local world frame and units. Keys in `groups` must denote
@@ -112,6 +151,8 @@ def compare_camera_hypotheses(hypotheses, observations, *, priors,
     max_group_regression_px = min_gain_px if max_group_regression_px is None else max_group_regression_px
     if not np.isfinite([min_gain_px, max_group_regression_px, sigma_px]).all() or min_gain_px <= 0 or max_group_regression_px < 0 or sigma_px <= 0:
         raise ValueError("positive error scale/gain, nonnegative allowed group regression required")
+    if max_fit_rms_px is not None and (not np.isfinite(max_fit_rms_px) or max_fit_rms_px<=0):
+        raise ValueError("max_fit_rms_px must be positive and finite")
     protocol = _prepare(observations, priors)
     keys = sorted({k for o in protocol.values() for k in o["groups"]})
     scenes = {}
@@ -160,6 +201,7 @@ def compare_camera_hypotheses(hypotheses, observations, *, priors,
             pixels = np.asarray([o["coordinates"][k] for k in rr])
             gids = np.asarray([o["groups"][k] for k in rr])
             score = _score(pose, world, pixels, gids)
+            poor_fit = max_fit_rms_px is not None and diag["rms_px"] > max_fit_rms_px
             normalized = (np.asarray(pose.center) - o["center_bounds"][0]) / np.diff(o["center_bounds"], axis=0)[0]
             on_limit = bool(np.any((normalized < .005) | (normalized > .995)))
             fcoords = np.asarray([xyz[k] for k in o["fit"]])
@@ -171,7 +213,10 @@ def compare_camera_hypotheses(hypotheses, observations, *, priors,
             for other, fit_diag in profile:
                 if fit_diag["rms_px"] <= rms_max:
                     audit = _score(other, world, pixels, gids)
+                    other_center = (np.asarray(other.center) - o["center_bounds"][0]) / np.diff(o["center_bounds"], axis=0)[0]
                     sensitivity.append({"focal_px":other.focal_px,
+                                        "center_on_prior_limit": bool(np.any((other_center < .005) | (other_center > .995))),
+                                        "reserved_group_rmse_px": audit["group_rmse_px"] if audit else None,
                                         "fit_rms_px":fit_diag["rms_px"],
                                         "reserved_balanced_px": audit["balanced_px"] if audit else None})
             fits[geometry][photo] = {"status": "projected_reserved" if score else "reserved_not_projectable",
@@ -180,7 +225,9 @@ def compare_camera_hypotheses(hypotheses, observations, *, priors,
                                      "fit_landmark_rank": rank, "focal_sensitivity_not_used_for_selection": sensitivity,
                                      "profile": [{"focal_px": c.focal_px, "fit_robust_cost": d["robust_cost"]}
                                                  for c, d in profile]}
-            if not score or on_limit:
+            if poor_fit:
+                fits[geometry][photo]["status"] = "fit_landmarks_above_error_budget"
+            if not score or on_limit or poor_fit:
                 can_rank = False
             if score:
                 errors[geometry].update({(photo,g): e for g,e in score["group_rmse_px"].items()})
@@ -210,5 +257,6 @@ def compare_camera_hypotheses(hypotheses, observations, *, priors,
               "differences_small_or_controls_disagree")
     return dict(schema=_SCHEMA, seals=seals, candidates=fits, paired=comparisons,
                 preferred=winner, status=reason, min_gain_px=min_gain_px,
+                optical_envelope=_optical_envelope(fits,can_rank,sorted(reserves),min_gain_px,max_group_regression_px),
                 max_group_regression_px=max_group_regression_px,
                 scope="relative under the same bounded pinhole assumptions; not metric calibration")

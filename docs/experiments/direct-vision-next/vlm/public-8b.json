@@ -1,0 +1,108 @@
+{
+  "runtime": "b13082",
+  "weights": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "projector": "mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+  "threads": 3,
+  "max_side": 512,
+  "context": 4096,
+  "startup_s": 9.847,
+  "ab_cases": [
+    {
+      "feature": "open_porch_between_posts",
+      "observations": [
+        {
+          "order": "forward",
+          "answer": {
+            "choice": "A",
+            "issue": "joint",
+            "cue": "The porch roof meets the columns at a clean, consistent joint.",
+            "parsed": true
+          },
+          "seconds": 43.332,
+          "raw": "{\n  \"choice\": \"A\",\n  \"issue\": \"joint\",\n  \"cue\": \"The porch roof meets the columns at a clean, consistent joint.\"\n}"
+        },
+        {
+          "order": "reversed",
+          "answer": {
+            "choice": "A",
+            "issue": "joint",
+            "cue": "The porch posts connect cleanly to the roofline and porch floor in Render A.",
+            "parsed": true
+          },
+          "seconds": 33.124,
+          "raw": "{\n  \"choice\": \"A\",\n  \"issue\": \"joint\",\n  \"cue\": \"The porch posts connect cleanly to the roofline and porch floor in Render A.\"\n}"
+        }
+      ],
+      "order_consistent": false,
+      "proposal": null,
+      "verified": false,
+      "acceptance": "independent architectural and geometry review required",
+      "id": "freiwald-porch-pair",
+      "expected": "first",
+      "pick_correct": false
+    },
+    {
+      "feature": "open_space_between_carport_posts",
+      "observations": [
+        {
+          "order": "forward",
+          "answer": {
+            "choice": "A",
+            "issue": "joint",
+            "cue": "The carport roof connects cleanly to the main roofline at the joint.",
+            "parsed": true
+          },
+          "seconds": 50.401,
+          "raw": "{\n  \"choice\": \"A\",\n  \"issue\": \"joint\",\n  \"cue\": \"The carport roof connects cleanly to the main roofline at the joint.\"\n}"
+        },
+        {
+          "order": "reversed",
+          "answer": {
+            "choice": "B",
+            "issue": "joint",
+            "cue": "The carport roof connects cleanly to the main roofline with visible support posts.",
+            "parsed": true
+          },
+          "seconds": 31.836,
+          "raw": "{\n  \"choice\": \"B\",\n  \"issue\": \"joint\",\n  \"cue\": \"The carport roof connects cleanly to the main roofline with visible support posts.\"\n}"
+        }
+      ],
+      "order_consistent": true,
+      "proposal": {
+        "pick": "first",
+        "issue": "joint",
+        "observed_cues": [
+          "The carport roof connects cleanly to the main roofline at the joint.",
+          "The carport roof connects cleanly to the main roofline with visible support posts."
+        ]
+      },
+      "verified": false,
+      "acceptance": "independent architectural and geometry review required",
+      "id": "thorpe-carport-pair",
+      "expected": "first",
+      "pick_correct": true
+    }
+  ],
+  "open_cases": [
+    {
+      "id": "freiwald-source-single",
+      "raw": "OPEN\n\nVisible clue: The space between the porch posts shows a clear view of the house’s blue siding wall set back behind them, with no solid wall or obstruction in that plane.",
+      "seconds": 6.915
+    },
+    {
+      "id": "freiwald-open-single",
+      "raw": "OPEN\n\nVisible clue: The space between the posts shows a clear, unobstructed view of the house’s wall behind them, with no solid structure blocking the view — the wall appears recessed or set back, and the posts are clearly supporting the porch overhang without a solid wall in the plane of the posts.",
+      "seconds": 22.611
+    },
+    {
+      "id": "freiwald-blocked-single",
+      "raw": "OPEN\n\nVisible clue: The space between the posts shows a clear, unobstructed view of the house’s wall behind them, with no solid structure or obstruction visible in that plane.",
+      "seconds": 18.775
+    },
+    {
+      "id": "freiwald-roof-porch-relations",
+      "raw": "Porch roof extends from main roof, sharing its pitch. Far wall is set back relative to porch posts, visible by column spacing. Column hides a surface: the porch’s underside is obscured. Cue: porch roof’s eave line aligns with main roof’s slope. Cue: posts are set back from wall’s edge. Cue: column’s shadow hides the porch’s underside.",
+      "seconds": 29.965
+    }
+  ]
+}

@@ -97,3 +97,31 @@ def test_invalid_or_noncommon_protocol_rejected_and_one_group_never_wins():
     q=compare_camera_hypotheses({"a":true,"b":true},obs,priors=priors)
     assert q["preferred"] is None
     assert q["status"]=="need_two_independent_reserved_feature_groups"
+
+
+def test_optical_envelope_refuses_single_camera_win_when_admissible_pose_reverses():
+    from brickhouse.vision.hypothesis_camera import _optical_envelope
+
+    def audit(porch, roof):
+        return dict(reserved=dict(group_rmse_px=dict(porch=porch[0], roof=roof[0])),
+                    focal_sensitivity_not_used_for_selection=[
+                        dict(reserved_balanced_px=(p+r)/2, reserved_group_rmse_px=dict(porch=p,roof=r),
+                             center_on_prior_limit=False) for p,r in zip(porch,roof)])
+
+    fits={"a":{"P1":audit([2,10],[3,12])},"b":{"P1":audit([6,7],[7,8])}}
+    result=_optical_envelope(fits,True,["porch","roof"],1,1)
+    assert result["preferred"] is None
+    assert result["paired"][0]["lower_px"]<0<result["paired"][0]["upper_px"]
+    fits["a"]["P1"]=audit([2,3],[3,4])
+    assert _optical_envelope(fits,True,["porch","roof"],1,1)["preferred"]=="a"
+    fits["a"]["P1"]["focal_sensitivity_not_used_for_selection"][1]["center_on_prior_limit"]=True
+    assert _optical_envelope(fits,True,["porch","roof"],1,1)["preferred"] is None
+
+
+def test_absolute_fit_budget_rejects_least_bad_camera():
+    true,_cams,obs,priors = scene()
+    obs["P1"]["fit"]["window-header-right"][0] += 28
+    r=compare_camera_hypotheses({"a":true,"b":true},obs,priors=priors,max_fit_rms_px=1.5)
+    assert r["candidates"]["a"]["P1"]["status"]=="fit_landmarks_above_error_budget"
+    assert r["preferred"] is None
+    assert r["optical_envelope"]["preferred"] is None

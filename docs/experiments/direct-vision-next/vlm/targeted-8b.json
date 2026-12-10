@@ -1,0 +1,27 @@
+{
+  "runtime": "b13082",
+  "weights": "Qwen3VL-8B-Instruct-Q4_K_M.gguf",
+  "projector": "mmproj-Qwen3VL-8B-Instruct-Q8_0.gguf",
+  "threads": 3,
+  "max_side": 512,
+  "context": 4096,
+  "startup_s": 8.644,
+  "ab_cases": [],
+  "open_cases": [
+    {
+      "id": "targeted-multiview-photo",
+      "raw": "BLOCKED\n\nVisible cue about depth: Occlusion of a rear wall. The posts are positioned directly in front of the house’s main wall, and the wall behind them is occluded by the posts themselves. There is no visible floor strip continuing behind the posts; instead, the rear wall is hidden, indicating the space behind the posts is blocked by the structure.",
+      "seconds": 27.707
+    },
+    {
+      "id": "targeted-variant-17",
+      "raw": "OPEN\n\nVisible cue about depth: The floor strip continues behind the posts, visible as a shallow porch floor extending backward, with no wall occluding it. The rear wall is visible behind the posts, but the floor strip remains unobstructed, confirming the space is open.",
+      "seconds": 18.098
+    },
+    {
+      "id": "targeted-variant-81",
+      "raw": "BLOCKED\n\nVisible cue: The rear wall is occluded by the vertical posts, and there is no visible floor strip continuing behind them — the space behind the posts is filled with a continuous vertical surface (the wall).",
+      "seconds": 16.593
+    }
+  ]
+}
