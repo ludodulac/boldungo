@@ -38,7 +38,13 @@ def render(root, model_path, views=('face','relief')):
         p=ln.split()
         if p[:1]!=['1']:continue
         col=int(p[1]); x,y,z=map(float,p[2:5]); T=list(map(float,p[5:14])); name=p[14]
-        assert ROT.count(tuple(T))==1, name
+        # Proper signed-axis rotations only. Includes the independent
+        # side-stud witness; no arbitrary deformation of catalog geometry.
+        if (any(v not in (-1,0,1) for v in T) or
+            any(sum(v*v for v in T[i:i+3])!=1 for i in (0,3,6)) or
+            any(sum(T[i+j]**2 for i in (0,3,6))!=1 for j in (0,1,2)) or
+            T[0]*(T[4]*T[8]-T[5]*T[7])-T[1]*(T[3]*T[8]-T[5]*T[6])+T[2]*(T[3]*T[7]-T[4]*T[6])!=1):
+            raise ValueError(f'not a proper LEGO axis rotation: {name}')
         ldraw=lib.load_part(name)
         vertices,faces=by_colour.setdefault(col,([],[]))
         M=Transform(((T[0],T[1],T[2],x),(T[3],T[4],T[5],y),(T[6],T[7],T[8],z),(0.,0.,0.,1.)))
@@ -93,6 +99,21 @@ def render(root, model_path, views=('face','relief')):
         elif view=='relief':
             cam.location=center+Vector((14,-19,32))
             cam.rotation_euler=(center-cam.location).to_track_quat('-Z','Y').to_euler()
+        elif view=='profil':
+            cam.location=center+Vector((0,-54,0))
+            cam.rotation_euler=(center-cam.location).to_track_quat('-Z','Y').to_euler()
+        elif view=='detail':
+            if (model_path.parent/'analyse.json').is_file():
+                data_img=json.loads((model_path.parent/'analyse.json').read_text())
+                accents=data_img['accent_candidates'][:2]
+                if accents:
+                    cx=sum(u['x'] for u in accents)/len(accents)
+                    cz=sum(u['z'] for u in accents)/len(accents)+.075
+                    center_detail=center+Vector(((cx-.5)*max(w-2.,1),-(cz-.5)*max(h-2.,1),0))
+                else: center_detail=center
+            else: center_detail=center
+            cam.location=center_detail+Vector((0,0,54))
+            cam.rotation_euler=(0,0,0)
         elif view=='rasante':
             cam.location=center+Vector((.7,-32,23))
             cam.rotation_euler=(center-cam.location).to_track_quat('-Z','Y').to_euler()
@@ -102,8 +123,8 @@ def render(root, model_path, views=('face','relief')):
         f=[inv@(Vector(pt)-center) for pt in footprint]
         m=[(max(v[i] for v in f)+min(v[i] for v in f))/2 for i in (0,1)]
         ext=[max(v[i] for v in f)-min(v[i] for v in f) for i in (0,1)]
-        cam.location += rot@Vector((*m,0))
-        data.ortho_scale=max(ext[0],ext[1]*1180/900)*1.10
+        if view!='detail':cam.location += rot@Vector((*m,0))
+        data.ortho_scale=w*.46 if view=='detail' else max(ext[0],ext[1]*1180/900)*1.10
         scene.render.filepath=str(model_path.with_suffix(''))+'-'+view+'.png'
         bpy.ops.render.render(write_still=True)
     return len(instances)

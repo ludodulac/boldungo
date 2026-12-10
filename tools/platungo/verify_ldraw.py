@@ -20,16 +20,16 @@ def audit_part(defn, shape):
     """
     mn,mx=defn.bbox.minimum,defn.bbox.maximum
     tol=.001
-    if (abs(mx[1]-shape.bottom_y)>tol or max(abs(mn[0]),abs(mx[0]))>10*shape.x+tol
-        or max(abs(mn[2]),abs(mx[2]))>10*shape.z+tol or
+    ox,oz=shape.origin_xz
+    if (abs(mx[1]-shape.bottom_y)>tol or max(abs(mn[0]-ox),abs(mx[0]-ox))>10*shape.x+tol
+        or max(abs(mn[2]-oz),abs(mx[2]-oz))>10*shape.z+tol or
         mn[1]<shape.bottom_y-8*shape.layers-4*shape.upper_studs-tol):
         raise ValueError(f'{defn.part_id} titre ou enveloppe inattendue : {defn.bbox}')
     def first(origin,direction):
         distances=(_ray_triangle_distance(origin,direction,t) for t in defn.triangles)
         return min((v for v in distances if v is not None),default=float('inf'))
-    for z in range(shape.z):
-        for x in range(shape.x):
-            xx=20*x-10*(shape.x-1)+.0001; zz=20*z-10*(shape.z-1)+.0001
+    for x,z in shape.contacts(0):
+            xx=ox+20*x-10*(shape.x-1)+.0001; zz=oz+20*z-10*(shape.z-1)+.0001
             for dx,dz in ((0,0),(3,0),(0,3),(-3,0),(0,-3)):
                 if first((xx+dx,shape.bottom_y+.05,zz+dz),(0.,-1.,0.))<4.05-tol:
                     raise ValueError(f'{defn.part_id}: pas de place pour le tenon en {(x,z)}')
@@ -39,7 +39,7 @@ def audit_part(defn, shape):
                 if not 1.-tol<=crown<=1.+tol:
                     raise ValueError(f'{defn.part_id}: tenon supérieur non observé en {(x,z)}')
     return {'part':defn.part_id,'name':defn.description,'bbox':[mn,mx],
-            'sampled_sockets':shape.x*shape.z,'sampled_stud_planes':shape.x*shape.z if shape.upper_studs else 0}
+            'sampled_sockets':shape.x*shape.z-len(shape.absent),'sampled_stud_planes':shape.x*shape.z-len(shape.absent) if shape.upper_studs else 0}
 
 
 def verify(directory,library):
@@ -47,7 +47,9 @@ def verify(directory,library):
     lib=LDrawLibrary(library)
     recipe_checks={}
     reports={}
-    for method in ('flat','stepped','sculpted')+(('sculpted-guided',) if (directory/'sculpted-guided.ldr').exists() else ()):
+    models=sorted(p.stem for p in directory.glob('*.ldr') if (directory/(p.stem+'.json')).is_file())
+    if not models:raise ValueError('no LDR models with linked recipe')
+    for method in models:
         scene=json.loads((directory/f'{method}.json').read_text())
         parts=[Placement(**p) for p in scene['parts']]
         proof=audit(parts,combos,scene['dims'])
@@ -69,8 +71,12 @@ def verify(directory,library):
         for p in parts:
             if p.part not in recipe_checks:
                 recipe_checks[p.part]=audit_part(lib.load_part(p.part+'.dat'),SHAPES[p.part])
+        top=lambda p: -(p.center()[1]+recipe_checks[p.part]['bbox'][0][1])
+        arty=[p for p in parts if p.role in ('surface','texture','repere-guide','incrustation','forme-diagonale')]
         reports[method]=proof|{'ldr_verified':True,'inventory_verified':True,
-                              'mesh_types_verified':len({p.part for p in parts})}
+                              'mesh_types_verified':len({p.part for p in parts}),
+                              'actual_bounding_depth_mm':round(.4*max(map(top,parts)),2),
+                              'actual_highest_art_above_backing_mm':round(.4*(max(map(top,arty))-16),2)}
     return {'models':reports,'unique_certificates':recipe_checks,
             'limit':'Measuring a bounded subset of LDraw mesh socket/stud samples plus conservative no-overlap grid; not a physical test.'}
 

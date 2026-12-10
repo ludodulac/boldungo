@@ -1,5 +1,7 @@
 # PLATÜNGO — premier tableau en relief
 
+**Cycle 2 :** [trois directions et trois formats](STUDIO.md), [analyse optionnelle du portrait](PORTRAIT.md), [les quatre techniques LEGO de référence](REFERENCES.md). Ce document conserve le premier cycle comme point de comparaison.
+
 Prototype indépendant de la reconstruction des maisons. L'objectif est un tableau LEGO de face, dans un cadre LEGO. L'entrée reste locale. La photo source, les rendus et les modèles artistiques de l'essai utilisateur ne sont pas inclus dans le dépôt.
 
 ## Ce qui fonctionne

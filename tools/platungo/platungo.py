@@ -26,9 +26,17 @@ class Shape:
     # In some LDraw files the origin is at the underside, not the top.
     bottom_y: int
     catalogue_id: str | None = None
+    origin_xz: tuple[int,int] = (0,0)
+    absent: tuple[tuple[int,int],...] = () # local cell indices; conservatively reserve the full rectangle
 
     def extent(self, q: int):
         return (self.z, self.x) if q % 2 else (self.x, self.z)
+
+    def contacts(self, q):
+        for z in range(self.z):
+            for x in range(self.x):
+                if (x,z) not in self.absent:
+                    yield rotate_cell(x,z,q,self.x,self.z)
 
 
 SHAPES = {
@@ -63,6 +71,16 @@ SHAPES = {
     '35480': Shape(2, 1, 1, 'plaque arrondie', True, 8),
     '25269': Shape(1, 1, 1, 'tuile quart ronde', False, 8),
     '98138': Shape(1, 1, 1, 'tuile ronde', False, 8),
+    '54200': Shape(1,1,2,'pente angulaire',False,0),
+    '85984': Shape(2,1,2,'pente angulaire',False,0),
+    '29119': Shape(1,2,2,'courbe échancrée',False,0),
+    '29120': Shape(1,2,2,'courbe échancrée',False,0),
+    '35787': Shape(2,2,1,'tuile diagonale',False,8,absent=((1,1),)),
+    '14719': Shape(2,2,1,'tuile angulaire',False,8,origin_xz=(10,10),absent=((1,1),)),
+    '85861': Shape(1,1,1,'anneau',True,8),
+    '6141': Shape(1,1,1,'plateau rond',True,8),
+    '59900': Shape(1,1,4,'cône',False,24),
+    '2877': Shape(2,1,4,'brique striée',False,24),
     '2412b': Shape(2, 1, 1, 'tuile grille', False, 8),
 }
 PLATES = ('3031', '3020', '3021', '3022', '3666', '3710', '3023b', '3024')
@@ -72,6 +90,10 @@ SPECIALS = ('15068', '93273', '50950', '11477', '35480', '25269', '98138', '2412
 # canonical rotation around LDraw Y: (x,z) -> (z,-x)
 ROT = ((1,0,0,0,1,0,0,0,1), (0,0,1,0,1,0,-1,0,0),
        (-1,0,0,0,1,0,0,0,-1), (0,0,-1,0,1,0,1,0,0))
+
+
+def rotate_cell(x,z,q,w,h):
+    return ((x,z),(z,w-1-x),(w-1-x,h-1-z),(h-1-z,x))[q]
 
 
 @dataclass(frozen=True)
@@ -89,8 +111,9 @@ class Placement:
 
     def center(self):
         nx, nz = self.size()
-        return (20*self.x + 10*(nx-1), -8*self.layer-SHAPES[self.part].bottom_y,
-                20*self.z + 10*(nz-1))
+        spec=SHAPES[self.part]; ox,oz=spec.origin_xz; t=ROT[self.q]
+        return (20*self.x + 10*(nx-1)-t[0]*ox-t[2]*oz,-8*self.layer-spec.bottom_y,
+                20*self.z + 10*(nz-1)-t[6]*ox-t[8]*oz)
 
 
 def load_catalogue(path: Path):
@@ -124,16 +147,10 @@ def rgb_tuple(h):
     return tuple(int(h[i:i+2],16) for i in [0,2,4])
 
 
-def image_zones(source: Path, w: int, h: int, colors, combo, details=()):
-    """Fixed palette, broad color classes, connected areas; no external inference.
-
-    Small neutral islands surrounded by warm colors can be eyes/highlights rather
-    than sky. This is a geometric/color heuristic, not learned object recognition.
-    """
+def open_crop(source):
     with Image.open(source) as image:
         im=ImageOps.exif_transpose(image).convert('RGB')
-        # Remove short dark horizontal bands (e.g. video frame bars), not
-        # broad black photographic surroundings or valid dark artwork.
+        # Short dark horizontal bars, not broad valid dark backgrounds.
         arr = np.asarray(im,dtype=float)
         med = np.median(arr.reshape(arr.shape[0],-1),axis=1)
         low,high=0,len(med)
@@ -141,7 +158,16 @@ def image_zones(source: Path, w: int, h: int, colors, combo, details=()):
         while len(med)-high < min(len(med)*.025,30) and med[high-1]<105: high-=1
         if not (low and high<len(med) and med[low]>140 and med[high-1]>140):
             low,high=0,len(med)
-        scaled=ImageOps.fit(im.crop((0,low,im.width,high)),(w,h),method=Image.Resampling.LANCZOS)
+        return im.crop((0,low,im.width,high))
+
+
+def image_zones(source: Path, w: int, h: int, colors, combo, details=()):
+    """Fixed palette, broad color classes, connected areas; no external inference.
+
+    Small neutral islands surrounded by warm colors can be eyes/highlights rather
+    than sky. This is a geometric/color heuristic, not learned object recognition.
+    """
+    scaled=ImageOps.fit(open_crop(source),(w,h),method=Image.Resampling.LANCZOS)
     rgb=np.asarray(scaled)
     candidates=[c for c in COLORS if allowed(combo,'3070b',c) and allowed(combo,'3024',c)]
     if not candidates:
@@ -186,12 +212,15 @@ def pack_mask(mask, shapes, combo, color, layer, role, output, x0=0, z0=0, requi
         spec=SHAPES[part]
         for q in ([0,1] if spec.x!=spec.z else [0]):
             wx,hz=spec.extent(q)
-            for z in range(H-hz+1):
-                for x in range(W-wx+1):
-                    s=rem[z:z+hz,x:x+wx]
-                    if s.all():
-                        output.append(Placement(part,color,x+x0,z+z0,layer,q,role))
-                        s[:]=False
+            # Candidate placements require an occupied upper-left cell.
+            # np.argwhere is row-major exactly like the old dense scan.
+            for zz,xx in np.argwhere(rem):
+                z,x=int(zz),int(xx)
+                if z+hz>H or x+wx>W or not rem[z,x]:continue
+                s=rem[z:z+hz,x:x+wx]
+                if s.all():
+                    output.append(Placement(part,color,x+x0,z+z0,layer,q,role))
+                    s[:]=False
     if rem.any() and require_full:
         raise ValueError(f'Cannot cover {rem.sum()} cells with allowed {role} parts for colour {color}')
     return mask & ~rem
@@ -316,14 +345,14 @@ def audit(parts, combo, dims):
         if p.layer==0:
             roots.append(i)
             continue
-        for z in range(p.z,p.z+hz):
-            for x in range(p.x,p.x+wx):
-                j=space.get((x,z,p.layer-1))
-                if j is None or not SHAPES[parts[j].part].upper_studs or parts[j].layer+SHAPES[parts[j].part].layers != p.layer:
-                    errors.append(f'{i} sans tenon sous {(x,z,p.layer)}')
-                    continue
-                interfaces+=1
-                above[j].add(i);below[i].add(j)
+        for xx,zz in SHAPES[p.part].contacts(p.q):
+            x,z=p.x+xx,p.z+zz
+            j=space.get((x,z,p.layer-1))
+            if j is None or not SHAPES[parts[j].part].upper_studs or parts[j].layer+SHAPES[parts[j].part].layers != p.layer:
+                errors.append(f'{i} sans tenon sous {(x,z,p.layer)}')
+                continue
+            interfaces+=1
+            above[j].add(i);below[i].add(j)
     seen=set()
     todo=[roots[0]] if roots else []
     while todo:
@@ -332,7 +361,7 @@ def audit(parts, combo, dims):
         seen.add(n)
         todo.extend((above[n]|below[n])-seen)
     if len(seen)!=len(parts):errors.append(f'{len(parts)-len(seen)} pièces hors composant solidaire')
-    cap_depths=[p.layer+SHAPES[p.part].layers for p in parts if p.role in ('surface','texture','repere-guide')]
+    cap_depths=[p.layer+SHAPES[p.part].layers for p in parts if p.role in ('surface','texture','repere-guide','incrustation','forme-diagonale')]
     return {'passed':not errors,'errors':errors,'pieces':len(parts),'unique_parts':len({p.part for p in parts}),
             'part_colour_pairs':len({(p.part,p.color) for p in parts}),
             'stud_positions_supported':interfaces,'connected':len(seen),
