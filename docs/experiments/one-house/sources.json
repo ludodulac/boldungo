@@ -1,0 +1,102 @@
+{
+  "architect": "Roman Morschett",
+  "documentation": "https://roman-morschett.com/work",
+  "gallery": "https://www.archdaily.com/1019811/bliesgau-house-roman-morschett",
+  "originals_redistributed": false,
+  "place": "Bliesgau",
+  "year": 2022,
+  "images": [
+    {
+      "id": "G01",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e67/af7a/b000/018f/9bf4/medium_jpg/RM_WIB_01.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "b621ebd8107309d0f658a67c7c1b47450cde1cb029480b23cd940bda08818320",
+      "use": "construction"
+    },
+    {
+      "id": "G03",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e68/af7a/b000/018f/9bf6/medium_jpg/RM_WIB_03.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "af40815491684befe00a036a40c1587de25d7ea24024dc2b307803d8fb6eb148",
+      "use": "construction"
+    },
+    {
+      "id": "G04",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e68/af7a/b000/018f/9bf7/medium_jpg/RM_WIB_04.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "9e4413a1e496abdad99fc054eb87089b2417df881f0863aa1831488ea23a3a7a",
+      "use": "construction"
+    },
+    {
+      "id": "G05",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e69/af7a/b000/018f/9bf8/medium_jpg/RM_WIB_05.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "29b2377a8cb5762e0578ffe7604cddfb1ffbf4460c6470cb62a9a5a5a771b252",
+      "use": "context_only"
+    },
+    {
+      "id": "G06",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e69/af7a/b000/018f/9bf9/medium_jpg/RM_WIB_06.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "f7fcd181a8fe837dfbade614fe0b33e8d198d9bfe3d8a47cae803666bd270117",
+      "use": "construction"
+    },
+    {
+      "id": "G08",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e69/af7a/b000/018f/9bfb/medium_jpg/RM_WIB_08.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "95a1f34134165e0174bad1f20460a455fe676a5dae88eead74c0cebbb2d08b7b",
+      "use": "construction"
+    },
+    {
+      "id": "G09",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e69/af7a/b000/018f/9bfc/medium_jpg/RM_WIB_09.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "3963ddb191e148139e535e75a4994eb1c927fa2b818d1aefa6170c2dc00c36f0",
+      "use": "construction"
+    },
+    {
+      "id": "G10",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e69/af7a/b000/018f/9bfd/medium_jpg/RM_WIB_10.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "8fdc99c48e0c0d301dbb8df5b6823186f05d2fbc3ba6da78af38091a7b739ba0",
+      "use": "construction"
+    },
+    {
+      "id": "G11",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e69/af7a/b000/018f/9bfe/medium_jpg/RM_WIB_11.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "355ec5f23111279922791c5fa09e7e36e27384776c668c7b1cb7433ff2550038",
+      "use": "construction"
+    },
+    {
+      "id": "G12",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e69/af7a/b000/018f/9bff/medium_jpg/RM_WIB_12.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "04553d67a770a5099a768323d987030537682ba86cdb2669ee7f32465af0669f",
+      "use": "construction"
+    },
+    {
+      "id": "G13",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e69/af7a/b000/018f/9c00/medium_jpg/RM_WIB_13.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "cf53b816e89202d1bfe7d861c40351160d439fd72c5897de04f16e2ad97de01f",
+      "use": "construction"
+    },
+    {
+      "id": "G15",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e69/af7a/b000/018f/9c02/medium_jpg/RM_WIB_15.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "1a207a32ea0dcfddb00be28c243519fa8d1b2002ed1e12ba9f7910b61b34f81f",
+      "use": "construction"
+    },
+    {
+      "id": "G02",
+      "uri": "https://images.adsttc.com/media/images/66b2/8e67/af7a/b000/018f/9bf5/medium_jpg/RM_WIB_02.jpg",
+      "credit": "Rory Gardiner",
+      "sha256": "b694a027d78c3f7eee4bfcadf1a5d9e4a1ad1f4e6e106a33bed8194acb3a8038",
+      "use": "withheld_before_cycle_2"
+    }
+  ],
+  "cycle_1_before_G02": "119d47cceb574e2d06f7be12ae2c727a5c5c817dbfaf124c5966e56a982e4deb"
+}

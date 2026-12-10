@@ -1,0 +1,30 @@
+{
+  "units": "relative model units",
+  "camera_status": "no_common_plausible_fit_or_camera_on_limit",
+  "cameras": {
+    "cycle-0": {
+      "fit_rms_px": 23.59391344681269,
+      "reserved_balanced_px": 23.963419612531
+    },
+    "cycle-1": {
+      "fit_rms_px": 25.830585134135525,
+      "reserved_balanced_px": 19.720440134590227
+    },
+    "cycle-2": {
+      "fit_rms_px": 23.59391344681269,
+      "reserved_balanced_px": 23.963419612531
+    }
+  },
+  "routes": {
+    "street-to-threshold": "modeled_route_clear",
+    "garden-stairs-to-gallery": "modeled_route_clear",
+    "gallery-to-lower-terrace": "modeled_route_clear",
+    "injected-solid": "blocked",
+    "injected-unknown": "unknown"
+  },
+  "meshes": {
+    "0": 120,
+    "1": 355,
+    "2": 372
+  }
+}
