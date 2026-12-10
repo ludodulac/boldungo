@@ -32,3 +32,7 @@ Source de la géométrie et du nuancier : [bibliothèque officielle LDraw](https
 Le témoin plat a nécessité 2265 pièces ; les paliers, 1730 ; le relief automatique, 2083 ; le relief retouché à partir de dix cellules repérées sur la photo, 2092. Cadre à 56×40 tenons (environ 44,8 × 32 cm), épaisseur nominale maximale 28,8 mm pour la version relief, 22,4 mm de hauteur maximale au-dessus des deux couches de fond et 16 mm entre le niveau d'art le plus bas et le capuchon le plus haut. La forme incurvée réelle varie à l'intérieur d'une pièce. Les contrôles numériques n'ont signalé ni chevauchement ni pièce sans appui. Les contre-tests rejettent une collision, un tenon absent et une tuile empilée directement sur une tuile.
 
 La comparaison de face a révélé que le moyennage de couleur effaçait les pupilles et retenait un fin liseré noir du fichier source. Après suppression du liseré et retouche ciblée, les pupilles réapparaissent dans la version guidée. Chapeau et veste gagnent en volume ; le tracé du sourire, les mèches et les contours fins restent simplifiés. Le relief reste une interprétation locale dépendante de couleur/contraste, pas une compréhension fiable d'une personne ou de la profondeur d'une scène. Pas de test physique, de validation de charge ni de fixation murale ; tester d'abord à plat, ne pas suspendre sans validation spécifique. Aucun achat recommandé à ce stade.
+
+## Atelier contours
+
+[Contours Bézier, modules sculptés et raccords latéraux](CONTOUR_WORKSHOP.md).
