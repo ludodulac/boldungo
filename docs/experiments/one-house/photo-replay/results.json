@@ -1,0 +1,260 @@
+{
+  "rgb_frames": {
+    "G01": {
+      "sha256": "b621ebd8107309d0f658a67c7c1b47450cde1cb029480b23cd940bda08818320",
+      "shape": [
+        422,
+        528
+      ],
+      "segments_ge_18px": 198
+    },
+    "G02": {
+      "sha256": "b694a027d78c3f7eee4bfcadf1a5d9e4a1ad1f4e6e106a33bed8194acb3a8038",
+      "shape": [
+        660,
+        528
+      ],
+      "segments_ge_18px": 221
+    },
+    "G03": {
+      "sha256": "af40815491684befe00a036a40c1587de25d7ea24024dc2b307803d8fb6eb148",
+      "shape": [
+        660,
+        528
+      ],
+      "segments_ge_18px": 190
+    },
+    "G04": {
+      "sha256": "9e4413a1e496abdad99fc054eb87089b2417df881f0863aa1831488ea23a3a7a",
+      "shape": [
+        660,
+        528
+      ],
+      "segments_ge_18px": 200
+    },
+    "G05": {
+      "sha256": "29b2377a8cb5762e0578ffe7604cddfb1ffbf4460c6470cb62a9a5a5a771b252",
+      "shape": [
+        660,
+        528
+      ],
+      "segments_ge_18px": 148
+    },
+    "G06": {
+      "sha256": "f7fcd181a8fe837dfbade614fe0b33e8d198d9bfe3d8a47cae803666bd270117",
+      "shape": [
+        422,
+        528
+      ],
+      "segments_ge_18px": 129
+    },
+    "G08": {
+      "sha256": "95a1f34134165e0174bad1f20460a455fe676a5dae88eead74c0cebbb2d08b7b",
+      "shape": [
+        422,
+        528
+      ],
+      "segments_ge_18px": 94
+    },
+    "G09": {
+      "sha256": "3963ddb191e148139e535e75a4994eb1c927fa2b818d1aefa6170c2dc00c36f0",
+      "shape": [
+        660,
+        528
+      ],
+      "segments_ge_18px": 279
+    },
+    "G10": {
+      "sha256": "8fdc99c48e0c0d301dbb8df5b6823186f05d2fbc3ba6da78af38091a7b739ba0",
+      "shape": [
+        660,
+        528
+      ],
+      "segments_ge_18px": 200
+    },
+    "G11": {
+      "sha256": "355ec5f23111279922791c5fa09e7e36e27384776c668c7b1cb7433ff2550038",
+      "shape": [
+        660,
+        528
+      ],
+      "segments_ge_18px": 237
+    },
+    "G12": {
+      "sha256": "04553d67a770a5099a768323d987030537682ba86cdb2669ee7f32465af0669f",
+      "shape": [
+        660,
+        528
+      ],
+      "segments_ge_18px": 301
+    },
+    "G13": {
+      "sha256": "cf53b816e89202d1bfe7d861c40351160d439fd72c5897de04f16e2ad97de01f",
+      "shape": [
+        660,
+        528
+      ],
+      "segments_ge_18px": 376
+    },
+    "G15": {
+      "sha256": "1a207a32ea0dcfddb00be28c243519fa8d1b2002ed1e12ba9f7910b61b34f81f",
+      "shape": [
+        422,
+        528
+      ],
+      "segments_ge_18px": 196
+    }
+  },
+  "raw_mode": "raw_rgb",
+  "raw_produced_geometry": false,
+  "raw_line_segments": 2769,
+  "guided_measurements": {
+    "high_threshold": {
+      "state": "compatible",
+      "gap": 1
+    },
+    "low_threshold": {
+      "state": "unknown",
+      "gap": null
+    },
+    "post_beam": {
+      "state": "compatible",
+      "gap": 2
+    },
+    "stair": {
+      "state": "consistent",
+      "count_visible_edges": 3,
+      "offset": 19.25,
+      "rise": 9.25
+    },
+    "stair_oblique_line": 0,
+    "line_coverage": {
+      "G13 door threshold": 0,
+      "G13 deck join": 0,
+      "G09 outer beam": 0,
+      "G08 partial ridge": 0.345
+    },
+    "roof_slope_comparison": {
+      "state": "unknown"
+    },
+    "scale": {
+      "state": "insufficient_families",
+      "families": {
+        "door": [
+          1.9,
+          2.2
+        ]
+      },
+      "interval": null
+    }
+  },
+  "guided_assumptions": {
+    "interior_low": -0.24,
+    "gallery": 0.0,
+    "terrace_low": -0.24,
+    "ground": -0.46,
+    "longitudinal_stair": "inferred from exposed step-edge progression",
+    "low_threshold_flush": "assumed (contact was not sufficiently visible)",
+    "roof_slope": "same slope hypothesis; not registered",
+    "nominal_dimensions_only": true
+  },
+  "post_freeze": {
+    "design_only": {
+      "C1": [
+        {
+          "first": "upper",
+          "second": "lower",
+          "status": "compatible",
+          "model_delta": -0.04060913705583756,
+          "reference_delta": -0.043209876543209874
+        },
+        {
+          "first": "lower",
+          "second": "deck_low",
+          "status": "compatible",
+          "model_delta": 0.0,
+          "reference_delta": 0.0
+        },
+        {
+          "first": "street",
+          "second": "upper",
+          "status": "unknown",
+          "model_delta": null,
+          "reference_delta": null
+        }
+      ],
+      "C3": [
+        {
+          "first": "upper",
+          "second": "deck_high",
+          "status": "compatible",
+          "model_delta": 0.0,
+          "reference_delta": 0.0
+        },
+        {
+          "first": "deck_high",
+          "second": "grade",
+          "status": "unknown",
+          "model_delta": null,
+          "reference_delta": null
+        }
+      ]
+    },
+    "model_levels": {
+      "upper": 0.0,
+      "lower": -0.24,
+      "deck_low": -0.24,
+      "deck_high": 0.0,
+      "grade": null,
+      "street": null
+    },
+    "model_span_convention": "ridge-to-street plus ridge-to-garden eave; measure normalized to section roof envelope",
+    "internal_split_absolute_percent_gap": 0.2600739487372314,
+    "model_meshes": 154,
+    "route_semantics": "not structural or actual accessibility validation",
+    "frozen_sha256": "7abb253d1a03e0441a167a5135e86ac7bc3d3e0cec4661214471e7e312b67aa4"
+  },
+  "framing": {
+    "G08": {
+      "values": [
+        -8.3,
+        8.5,
+        1.18,
+        -3.65,
+        1.55,
+        0.82,
+        528
+      ],
+      "attempted_fit_not_used": [
+        -4.869222266929998,
+        8.924065255200375,
+        2.9999999999999996,
+        -4.51977867399831,
+        0.9758222605954069,
+        -0.1512336461550927,
+        485.31228931599566
+      ],
+      "fit_rms": 7.534877456554463,
+      "roof_held_errors": [
+        11.287959201582112,
+        85.59555705437155
+      ],
+      "too_close_to_bound": true,
+      "state": "fit hits height bound; displayed alternative composed by eye"
+    },
+    "G01": {
+      "values": [
+        0.5,
+        -9.6,
+        0.45,
+        0.82,
+        -2.62,
+        0.96,
+        640
+      ],
+      "state": "composed by eye"
+    }
+  },
+  "targeted_tests": 12,
+  "photos_or_plans_redistributed": false
+}

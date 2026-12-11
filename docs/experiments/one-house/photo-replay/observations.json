@@ -1,0 +1,26 @@
+{
+ "protocol":"manual photo witnesses in native 528px images; no plan or model reference",
+ "annotations": {
+  "stair": {"view":"G01","plane":"lower-terrace-front","edges":[[[262,354],[273,353]],[[280,344],[292,344]],[[300,335],[312,335]]]},
+  "interior_stair":{"view":"G15","visible_nosing_y_approx":[350,328,304],"order":"upper landing above living-room floor","projection_confidence":"order only; receding treads"},
+  "high_door":{"view":"G13","plane":"garden-door-threshold","edge":[[331,587],[352,590]],"deck":[[317,586],[331,588]],"contact_visible":true},
+  "low_door":{"view":"G15","plane":"living-sliding-track","edge":[[246,367],[302,367]],"deck":[[281,365],[302,365]],"contact_visible":false},
+  "beam_post":{"view":"G09","plane":"outer-support-front","beam":[[70,226],[133,225]],"post_top":[[126,227],[134,227]],"contact_visible":true},
+  "roof":{"view":"G08","ridge":[[294,129],[359,118]],"note":"partial ridge only; no pair of registered transverse roof profiles"},
+  "street":{"view":"G06","door_y":[246,345],"visible_run_px":528,"note":"door side panel is glazed; no whole facade in frame"},
+  "garden":{"view":"G01","door_y":[226,301],"visible_run_px":528,"note":"framing crops both ends; the right hand volume is offset and lower"},
+  "carport":{"view":"G08","opening":[[140,153],[262,142],[262,224],[140,233]],"back_wall_visible":true,"front_two_posts":true},
+  "terrain":{"view":"G11","note":"concrete perimeter face clearly visible, bottom hidden by grass; datum connecting both sides unknown"}
+ },
+ "scene_hypotheses": {
+  "units":"one nominal door height; not metres",
+  "width_range":[7.2,11.8],"depth_range":[3.1,5.0],"width":9.2,"depth":3.9,
+  "gallery_depth":1.03,"projected_side_wing_depth":1.90,
+  "eave_height":1.23,"roof_rise":0.50,"relief_ground":0.46,
+  "abri_end_fraction":0.23,"terrace_start_fraction":0.73,
+  "garden_openings":[[0.30,0.10],[0.42,0.10],[0.55,0.10]],
+  "street_openings":[[0.268,0.055],[0.37,0.055],[0.78,0.050]],
+  "street_entry":[0.59,0.19],"nominal_stair_riser_per_door":[0.068,0.092],
+  "finish":"schematic photo colors; completeness and hidden room plan unknown"
+ }
+}
