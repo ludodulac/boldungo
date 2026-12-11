@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
 import re
 import sys
@@ -25,7 +26,7 @@ def color_table(root):
             if (m:=line.match(s))}
 
 
-def render(root, model_path, views=('face','relief')):
+def render(root, model_path, views=('face','relief'), *, articulated=False):
     if not model_path.is_file():raise FileNotFoundError(model_path)
     bpy.ops.wm.read_factory_settings(use_empty=True)
     lib=LDrawLibrary(root)
@@ -38,13 +39,15 @@ def render(root, model_path, views=('face','relief')):
         p=ln.split()
         if p[:1]!=['1']:continue
         col=int(p[1]); x,y,z=map(float,p[2:5]); T=list(map(float,p[5:14])); name=p[14]
-        # Proper signed-axis rotations only. Includes the independent
-        # side-stud witness; no arbitrary deformation of catalog geometry.
-        if (any(v not in (-1,0,1) for v in T) or
-            any(sum(v*v for v in T[i:i+3])!=1 for i in (0,3,6)) or
-            any(sum(T[i+j]**2 for i in (0,3,6))!=1 for j in (0,1,2)) or
-            T[0]*(T[4]*T[8]-T[5]*T[7])-T[1]*(T[3]*T[8]-T[5]*T[6])+T[2]*(T[3]*T[7]-T[4]*T[6])!=1):
-            raise ValueError(f'not a proper LEGO axis rotation: {name}')
+        # Free angles are opt-in for files whose joint has been checked
+        # by a separate (construction, not rendering) pass.
+        tol=1.e-6
+        if (any(not math.isfinite(v) for v in (x,y,z,*T))
+            or (not articulated and any(v not in (-1,0,1) for v in T))
+            or any(abs(sum(T[3*i+k]*T[3*j+k] for k in range(3))-int(i==j))>tol
+                   for i in range(3) for j in range(3))
+            or abs(T[0]*(T[4]*T[8]-T[5]*T[7])-T[1]*(T[3]*T[8]-T[5]*T[6])+T[2]*(T[3]*T[7]-T[4]*T[6])-1)>tol):
+            raise ValueError(f'not a proper LEGO rotation: {name}')
         ldraw=lib.load_part(name)
         vertices,faces=by_colour.setdefault(col,([],[]))
         M=Transform(((T[0],T[1],T[2],x),(T[3],T[4],T[5],y),(T[6],T[7],T[8],z),(0.,0.,0.,1.)))
@@ -132,4 +135,5 @@ def render(root, model_path, views=('face','relief')):
 if __name__=='__main__':
     args=sys.argv[sys.argv.index('--')+1:]
     library, model=map(Path,args[:2])
-    print(f'{render(library,model,args[2:] or ("face","relief"))} LDraw parts')
+    opts=[a for a in args[2:] if a!='--articule']
+    print(f'{render(library,model,opts or ("face","relief"),articulated="--articule" in args[2:])} LDraw parts')
