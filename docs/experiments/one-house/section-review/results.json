@@ -1,0 +1,857 @@
+{
+  "levels_frozen": {
+    "C1": {
+      "heights_in_model_units": {
+        "street": -0.035,
+        "upper": 0.07,
+        "lower": 0.23,
+        "deck": 0.23,
+        "grade": -0.554
+      },
+      "normalized": [
+        {
+          "first": "upper",
+          "second": "lower",
+          "status": "different-order",
+          "model_delta": 0.019975031210986267,
+          "reference_delta": -0.043209876543209874
+        },
+        {
+          "first": "lower",
+          "second": "deck",
+          "status": "compatible",
+          "model_delta": 0.0,
+          "reference_delta": 0.0
+        },
+        {
+          "first": "upper",
+          "second": "deck",
+          "status": "different-order",
+          "model_delta": 0.019975031210986267,
+          "reference_delta": -0.043209876543209874
+        },
+        {
+          "first": "street",
+          "second": "upper",
+          "status": "different-order",
+          "model_delta": 0.013108614232209739,
+          "reference_delta": -0.043209876543209874
+        },
+        {
+          "first": "deck",
+          "second": "grade",
+          "status": "different-height",
+          "model_delta": -0.09787765293383272,
+          "reference_delta": -0.03950617283950617
+        }
+      ]
+    },
+    "C3": {
+      "heights_in_model_units": {
+        "street": -0.035,
+        "upper": 0.07,
+        "lower": null,
+        "deck": 0.72,
+        "grade": -0.5539999999999999
+      },
+      "normalized": [
+        {
+          "first": "upper",
+          "second": "lower",
+          "status": "unknown",
+          "model_delta": null,
+          "reference_delta": null
+        },
+        {
+          "first": "lower",
+          "second": "deck",
+          "status": "unknown",
+          "model_delta": null,
+          "reference_delta": null
+        },
+        {
+          "first": "upper",
+          "second": "deck",
+          "status": "different-order",
+          "model_delta": 0.0811485642946317,
+          "reference_delta": 0.0
+        },
+        {
+          "first": "street",
+          "second": "upper",
+          "status": "different-order",
+          "model_delta": 0.013108614232209739,
+          "reference_delta": -0.013201320132013201
+        },
+        {
+          "first": "deck",
+          "second": "grade",
+          "status": "different-height",
+          "model_delta": -0.15905118601747817,
+          "reference_delta": -0.12706270627062707
+        }
+      ]
+    }
+  },
+  "levels_assisted": {
+    "C1": {
+      "heights_in_model_units": {
+        "street": 0.438,
+        "upper": 0.0,
+        "lower": -0.435,
+        "deck": -0.435,
+        "grade": -0.9302629107981221
+      },
+      "normalized": [
+        {
+          "first": "upper",
+          "second": "lower",
+          "status": "compatible",
+          "model_delta": -0.04264705882352941,
+          "reference_delta": -0.043209876543209874
+        },
+        {
+          "first": "lower",
+          "second": "deck",
+          "status": "compatible",
+          "model_delta": 0.0,
+          "reference_delta": 0.0
+        },
+        {
+          "first": "upper",
+          "second": "deck",
+          "status": "compatible",
+          "model_delta": -0.04264705882352941,
+          "reference_delta": -0.043209876543209874
+        },
+        {
+          "first": "street",
+          "second": "upper",
+          "status": "compatible",
+          "model_delta": -0.04294117647058824,
+          "reference_delta": -0.043209876543209874
+        },
+        {
+          "first": "deck",
+          "second": "grade",
+          "status": "compatible",
+          "model_delta": -0.04855518733314922,
+          "reference_delta": -0.03950617283950617
+        }
+      ]
+    },
+    "C3": {
+      "heights_in_model_units": {
+        "street": 0.1044280510018215,
+        "upper": 0.0,
+        "lower": null,
+        "deck": 0.0,
+        "grade": -0.8519413017265707
+      },
+      "normalized": [
+        {
+          "first": "upper",
+          "second": "lower",
+          "status": "unknown",
+          "model_delta": null,
+          "reference_delta": null
+        },
+        {
+          "first": "lower",
+          "second": "deck",
+          "status": "unknown",
+          "model_delta": null,
+          "reference_delta": null
+        },
+        {
+          "first": "upper",
+          "second": "deck",
+          "status": "compatible",
+          "model_delta": 0.0,
+          "reference_delta": 0.0
+        },
+        {
+          "first": "street",
+          "second": "upper",
+          "status": "compatible",
+          "model_delta": -0.013597402474195507,
+          "reference_delta": -0.013201320132013201
+        },
+        {
+          "first": "deck",
+          "second": "grade",
+          "status": "different-height",
+          "model_delta": -0.11092985699564722,
+          "reference_delta": -0.12706270627062707
+        }
+      ]
+    }
+  },
+  "named_surfaces": {
+    "garden-to-terrace-end": -0.435,
+    "gallery-to-terrace-start": 0.0,
+    "gallery-to-terrace-end": -0.435,
+    "living-room": -0.435
+  },
+  "route_scope": "local walkable surfaces only; other surroundings not certified",
+  "routes": {
+    "gallery-to-low-terrace": {
+      "status": "modeled_route_clear",
+      "legs": [
+        {
+          "leg": 0,
+          "role": "floor",
+          "support_ids": [
+            "raised-gallery"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 1,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-0",
+            "raised-gallery"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 2,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-0"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 3,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-0",
+            "gallery-cross-stair-1"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 4,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-1"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 5,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-1",
+            "gallery-cross-stair-2"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 6,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-2"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 7,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-2",
+            "gallery-cross-stair-3"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 8,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-3",
+            "lower-terrace-return"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 9,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-3",
+            "lower-terrace-return"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        }
+      ],
+      "issues": [],
+      "floor_transition_allowance": 0.022,
+      "surface_provenance": {
+        "raised-gallery": {
+          "role": "deck",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "lower-terrace-return": {
+          "role": "deck",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-0": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-1": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-2": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-3": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        }
+      },
+      "scope": "finite modeled surfaces and stated route, not evidence of real-world clearance or code compliance"
+    },
+    "wall-injected": {
+      "status": "blocked",
+      "legs": [
+        {
+          "leg": 0,
+          "role": "floor",
+          "support_ids": [
+            "raised-gallery"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 1,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-0",
+            "raised-gallery"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 2,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-0"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 3,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-0",
+            "gallery-cross-stair-1"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 4,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-1"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 5,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-1",
+            "gallery-cross-stair-2"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 6,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-2"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": [
+            "injected-opening-ambiguity"
+          ]
+        },
+        {
+          "leg": 7,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-2",
+            "gallery-cross-stair-3"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": [
+            "injected-opening-ambiguity"
+          ]
+        },
+        {
+          "leg": 8,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-3",
+            "lower-terrace-return"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": [
+            "injected-opening-ambiguity"
+          ]
+        },
+        {
+          "leg": 9,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-3",
+            "lower-terrace-return"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        }
+      ],
+      "issues": [
+        {
+          "leg": 6,
+          "code": "body_envelope_collision",
+          "status": "blocked",
+          "surface": "injected-opening-ambiguity",
+          "evidence": "assumed",
+          "source": "negative control",
+          "witness": [
+            3.4449999999999985,
+            -3.125,
+            0.36375500000000005
+          ]
+        },
+        {
+          "leg": 7,
+          "code": "body_envelope_collision",
+          "status": "blocked",
+          "surface": "injected-opening-ambiguity",
+          "evidence": "assumed",
+          "source": "negative control",
+          "witness": [
+            3.4449999999999985,
+            -3.125,
+            0.30938
+          ]
+        },
+        {
+          "leg": 8,
+          "code": "body_envelope_collision",
+          "status": "blocked",
+          "surface": "injected-opening-ambiguity",
+          "evidence": "assumed",
+          "source": "negative control",
+          "witness": [
+            3.4449999999999985,
+            -3.125,
+            0.2550049999999999
+          ]
+        }
+      ],
+      "floor_transition_allowance": 0.022,
+      "surface_provenance": {
+        "raised-gallery": {
+          "role": "deck",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "lower-terrace-return": {
+          "role": "deck",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-0": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-1": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-2": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-3": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "injected-opening-ambiguity": {
+          "role": "wall",
+          "occupancy": "solid",
+          "evidence": "assumed",
+          "source": "negative control"
+        }
+      },
+      "scope": "finite modeled surfaces and stated route, not evidence of real-world clearance or code compliance"
+    },
+    "unknown-injected": {
+      "status": "unknown",
+      "legs": [
+        {
+          "leg": 0,
+          "role": "floor",
+          "support_ids": [
+            "raised-gallery"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 1,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-0",
+            "raised-gallery"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 2,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-0"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 3,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-0",
+            "gallery-cross-stair-1"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 4,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-1"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 5,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-1",
+            "gallery-cross-stair-2"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        },
+        {
+          "leg": 6,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-2"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": [
+            "injected-opening-ambiguity"
+          ]
+        },
+        {
+          "leg": 7,
+          "role": "riser",
+          "support_ids": [
+            "gallery-cross-stair-2",
+            "gallery-cross-stair-3"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": [
+            "injected-opening-ambiguity"
+          ]
+        },
+        {
+          "leg": 8,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-3",
+            "lower-terrace-return"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": [
+            "injected-opening-ambiguity"
+          ]
+        },
+        {
+          "leg": 9,
+          "role": "floor",
+          "support_ids": [
+            "gallery-cross-stair-3",
+            "lower-terrace-return"
+          ],
+          "uncovered": [
+            [],
+            [],
+            []
+          ],
+          "envelope_surface_ids": []
+        }
+      ],
+      "issues": [
+        {
+          "leg": 6,
+          "code": "unresolved_body_envelope",
+          "status": "unknown",
+          "surface": "injected-opening-ambiguity",
+          "evidence": "unknown",
+          "source": "negative control",
+          "witness": [
+            3.4449999999999985,
+            -3.125,
+            0.36375500000000005
+          ]
+        },
+        {
+          "leg": 7,
+          "code": "unresolved_body_envelope",
+          "status": "unknown",
+          "surface": "injected-opening-ambiguity",
+          "evidence": "unknown",
+          "source": "negative control",
+          "witness": [
+            3.4449999999999985,
+            -3.125,
+            0.30938
+          ]
+        },
+        {
+          "leg": 8,
+          "code": "unresolved_body_envelope",
+          "status": "unknown",
+          "surface": "injected-opening-ambiguity",
+          "evidence": "unknown",
+          "source": "negative control",
+          "witness": [
+            3.4449999999999985,
+            -3.125,
+            0.2550049999999999
+          ]
+        }
+      ],
+      "floor_transition_allowance": 0.022,
+      "surface_provenance": {
+        "raised-gallery": {
+          "role": "deck",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "lower-terrace-return": {
+          "role": "deck",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-0": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-1": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-2": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "gallery-cross-stair-3": {
+          "role": "tread",
+          "occupancy": "solid",
+          "evidence": "deduced",
+          "source": "manually identified model witness"
+        },
+        "injected-opening-ambiguity": {
+          "role": "wall",
+          "occupancy": "unknown",
+          "evidence": "unknown",
+          "source": "negative control"
+        }
+      },
+      "scope": "finite modeled surfaces and stated route, not evidence of real-world clearance or code compliance"
+    }
+  },
+  "stage_meshes": [
+    5,
+    38,
+    179,
+    227,
+    242,
+    480
+  ]
+}
