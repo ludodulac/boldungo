@@ -1,0 +1,2119 @@
+{
+  "input_sha256": {
+    "G01": "b621ebd8107309d0f658a67c7c1b47450cde1cb029480b23cd940bda08818320",
+    "G03": "af40815491684befe00a036a40c1587de25d7ea24024dc2b307803d8fb6eb148",
+    "G04": "9e4413a1e496abdad99fc054eb87089b2417df881f0863aa1831488ea23a3a7a",
+    "G05": "29b2377a8cb5762e0578ffe7604cddfb1ffbf4460c6470cb62a9a5a5a771b252",
+    "G06": "f7fcd181a8fe837dfbade614fe0b33e8d198d9bfe3d8a47cae803666bd270117",
+    "G08": "95a1f34134165e0174bad1f20460a455fe676a5dae88eead74c0cebbb2d08b7b",
+    "G09": "3963ddb191e148139e535e75a4994eb1c927fa2b818d1aefa6170c2dc00c36f0",
+    "G10": "8fdc99c48e0c0d301dbb8df5b6823186f05d2fbc3ba6da78af38091a7b739ba0",
+    "G11": "355ec5f23111279922791c5fa09e7e36e27384776c668c7b1cb7433ff2550038",
+    "G12": "04553d67a770a5099a768323d987030537682ba86cdb2669ee7f32465af0669f",
+    "G13": "cf53b816e89202d1bfe7d861c40351160d439fd72c5897de04f16e2ad97de01f",
+    "G15": "1a207a32ea0dcfddb00be28c243519fa8d1b2002ed1e12ba9f7910b61b34f81f",
+    "G02": "b694a027d78c3f7eee4bfcadf1a5d9e4a1ad1f4e6e106a33bed8194acb3a8038"
+  },
+  "notes": "Bliesgau known case; manual reference boxes are not inference inputs; no precision metric on unlabeled regions.",
+  "models": {
+    "grounding_dino": {
+      "weight_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+      "seconds_sum": 383.26
+    },
+    "relative_depth_and_segmentation": {
+      "methods": {
+        "depth": "https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf",
+        "semantic": "https://huggingface.co/nvidia/segformer-b0-finetuned-ade-512-512"
+      },
+      "weight_sha256": {
+        "depth": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+        "semantic": "6ae39addd01de6b1b8bde2cf677d43a5cd733424b8d186de3f95d1c51fee23f9"
+      },
+      "sets": {
+        "bliesgau": [
+          {
+            "relative_depth_repeatability": {
+              "pixels": 70533,
+              "correlation": 0.9205,
+              "median_abs_delta": 0.0905,
+              "p90_abs_delta": 0.1214
+            },
+            "semantic_area_candidates": {
+              "building": 0.3166,
+              "sky": 0.4104,
+              "grass": 0.1656
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 1,
+            "seam_count": 2,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 86234,
+              "correlation": 0.7585,
+              "median_abs_delta": 0.0572,
+              "p90_abs_delta": 0.0813
+            },
+            "semantic_area_candidates": {
+              "building": 0.2313,
+              "sky": 0.2498,
+              "grass": 0.0746,
+              "house": 0.0162
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 2,
+            "seam_count": 0,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 36895,
+              "correlation": 0.9223,
+              "median_abs_delta": 0.0653,
+              "p90_abs_delta": 0.0954
+            },
+            "semantic_area_candidates": {
+              "building": 0.0492,
+              "sky": 0.2464,
+              "grass": 0.2865,
+              "house": 0.0567
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 3,
+            "seam_count": 0,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 129548,
+              "correlation": 0.9908,
+              "median_abs_delta": 0.1361,
+              "p90_abs_delta": 0.1653
+            },
+            "semantic_area_candidates": {
+              "building": 0.3718,
+              "sky": 0.2379,
+              "road": 0.1262,
+              "grass": 0.0666,
+              "sidewalk": 0.01,
+              "ground": 0.0078
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 4,
+            "seam_count": 1,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 21559,
+              "correlation": 0.9407,
+              "median_abs_delta": 0.0081,
+              "p90_abs_delta": 0.0203
+            },
+            "semantic_area_candidates": {
+              "wall": 0.0017,
+              "building": 0.0601,
+              "sky": 0.3331,
+              "road": 0.1947,
+              "grass": 0.1512
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 5,
+            "seam_count": 0,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 52989,
+              "correlation": 0.9529,
+              "median_abs_delta": 0.0684,
+              "p90_abs_delta": 0.0801
+            },
+            "semantic_area_candidates": {
+              "building": 0.2111,
+              "sky": 0.4016,
+              "road": 0.1262,
+              "sidewalk": 0.0211,
+              "house": 0.0267,
+              "step_or_stair": 0.0011
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 6,
+            "seam_count": 1,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 36520,
+              "correlation": 0.9367,
+              "median_abs_delta": 0.0126,
+              "p90_abs_delta": 0.026
+            },
+            "semantic_area_candidates": {
+              "building": 0.0014,
+              "sky": 0.3141,
+              "road": 0.3516,
+              "grass": 0.0949,
+              "sidewalk": 0.0065,
+              "ground": 0.0057,
+              "house": 0.1625
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 7,
+            "seam_count": 0,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 164919,
+              "correlation": 0.9687,
+              "median_abs_delta": 0.0789,
+              "p90_abs_delta": 0.1621
+            },
+            "semantic_area_candidates": {
+              "building": 0.4731,
+              "sky": 0.0921,
+              "floor": 0.044,
+              "grass": 0.0097,
+              "sidewalk": 0.0695
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 8,
+            "seam_count": 2,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 84695,
+              "correlation": 0.8547,
+              "median_abs_delta": 0.025,
+              "p90_abs_delta": 0.1457
+            },
+            "semantic_area_candidates": {
+              "wall": 0.0211,
+              "building": 0.2218,
+              "sky": 0.1952,
+              "grass": 0.0434
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 9,
+            "seam_count": 0,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 118450,
+              "correlation": 0.8864,
+              "median_abs_delta": 0.1178,
+              "p90_abs_delta": 0.1872
+            },
+            "semantic_area_candidates": {
+              "building": 0.3399,
+              "sky": 0.2898,
+              "grass": 0.223
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 10,
+            "seam_count": 2,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 171203,
+              "correlation": 0.9819,
+              "median_abs_delta": 0.1038,
+              "p90_abs_delta": 0.1902
+            },
+            "semantic_area_candidates": {
+              "building": 0.4913,
+              "sky": 0.1831,
+              "grass": 0.2501
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 11,
+            "seam_count": 1,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 230243,
+              "correlation": 0.9669,
+              "median_abs_delta": 0.0508,
+              "p90_abs_delta": 0.1568
+            },
+            "semantic_area_candidates": {
+              "wall": 0.0021,
+              "building": 0.6563,
+              "sky": 0.0613,
+              "floor": 0.0889,
+              "grass": 0.0572,
+              "sidewalk": 0.014,
+              "column": 0.0023
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 12,
+            "seam_count": 3,
+            "seam_with_sky_separator": 0
+          },
+          {
+            "relative_depth_repeatability": {
+              "pixels": 133476,
+              "correlation": 0.9815,
+              "median_abs_delta": 0.0377,
+              "p90_abs_delta": 0.0979
+            },
+            "semantic_area_candidates": {
+              "wall": 0.3279,
+              "floor": 0.1087,
+              "opening_window": 0.2164,
+              "opening_door": 0.0548,
+              "step_or_stair": 0.0313
+            },
+            "distinct_regions_proposed": 1,
+            "scale": "relative inverse depth, no absolute dimensions",
+            "flip_and_resolution_changed_together": true,
+            "view": 13,
+            "seam_count": 3,
+            "seam_with_sky_separator": 0
+          }
+        ]
+      },
+      "owner_measurements_used": 0,
+      "seconds": 26.7
+    }
+  },
+  "benchmark": {
+    "union": {
+      "by_role": {
+        "beam": {
+          "right": 1,
+          "missed": 3,
+          "confused_regions": 0
+        },
+        "deck": {
+          "right": 4,
+          "missed": 0,
+          "confused_regions": 1
+        },
+        "door": {
+          "right": 2,
+          "missed": 0,
+          "confused_regions": 1
+        },
+        "post": {
+          "right": 5,
+          "missed": 1,
+          "confused_regions": 0
+        },
+        "roof": {
+          "right": 3,
+          "missed": 0,
+          "confused_regions": 1
+        },
+        "steps": {
+          "right": 2,
+          "missed": 1,
+          "confused_regions": 1
+        },
+        "wall": {
+          "right": 0,
+          "missed": 1,
+          "confused_regions": 1
+        },
+        "window": {
+          "right": 5,
+          "missed": 0,
+          "confused_regions": 1
+        }
+      },
+      "negative_hits": 3,
+      "positive_details": [
+        {
+          "view": "G01",
+          "role": "roof",
+          "name": "rive et couverture",
+          "hit": [
+            0,
+            0.866
+          ],
+          "wrong_labels_on_region": [
+            "beam"
+          ]
+        },
+        {
+          "view": "G01",
+          "role": "beam",
+          "name": "poutre longitudinale de galerie",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "steps",
+          "name": "nez visibles au jardin",
+          "hit": [
+            15,
+            0.509
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "deck",
+          "name": "platelage aperçu sous garde-corps",
+          "hit": [
+            7,
+            0.646
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "post",
+          "name": "poteau central",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "window",
+          "name": "baie vitrée médiane, ouvrant incertain",
+          "hit": [
+            1,
+            0.764
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "door",
+          "name": "vantail ouvert (pas la partie vitrée fixe)",
+          "hit": [
+            1,
+            0.797
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "window",
+          "name": "petite baie gauche",
+          "hit": [
+            4,
+            0.918
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "window",
+          "name": "petite baie médiane",
+          "hit": [
+            3,
+            0.859
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "window",
+          "name": "petite baie droite",
+          "hit": [
+            5,
+            0.873
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "roof",
+          "name": "couverture au-dessus du bardage",
+          "hit": [
+            0,
+            0.782
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "wall",
+          "name": "mur en retour à droite de l’abri",
+          "hit": null,
+          "wrong_labels_on_region": [
+            "door"
+          ]
+        },
+        {
+          "view": "G08",
+          "role": "roof",
+          "name": "couverture principale",
+          "hit": [
+            0,
+            0.898
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "post",
+          "name": "montant médian de l’abri",
+          "hit": [
+            8,
+            0.787
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "post",
+          "name": "montant droit de l’abri",
+          "hit": [
+            6,
+            0.594
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "beam",
+          "name": "poutre avant au-dessus de l’abri",
+          "hit": [
+            13,
+            0.855
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G09",
+          "role": "post",
+          "name": "poteau de premier plan",
+          "hit": [
+            0,
+            0.861
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G09",
+          "role": "beam",
+          "name": "rive porteuse oblique en projection",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G09",
+          "role": "deck",
+          "name": "planches terrasse proche",
+          "hit": [
+            4,
+            0.88
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G10",
+          "role": "window",
+          "name": "œil-de-bœuf en partie occulté",
+          "hit": [
+            0,
+            0.926
+          ],
+          "wrong_labels_on_region": [
+            "door"
+          ]
+        },
+        {
+          "view": "G12",
+          "role": "deck",
+          "name": "bord du platelage proche",
+          "hit": [
+            7,
+            0.541
+          ],
+          "wrong_labels_on_region": [
+            "beam"
+          ]
+        },
+        {
+          "view": "G12",
+          "role": "post",
+          "name": "montant de la galerie au milieu",
+          "hit": [
+            11,
+            0.772
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G13",
+          "role": "post",
+          "name": "montant proche",
+          "hit": [
+            0,
+            0.882
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G13",
+          "role": "beam",
+          "name": "poutre de rive au-dessus du poteau",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G13",
+          "role": "deck",
+          "name": "platelage de circulation",
+          "hit": [
+            4,
+            0.939
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G15",
+          "role": "steps",
+          "name": "escalier intérieur de droite",
+          "hit": [
+            4,
+            0.939
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G15",
+          "role": "door",
+          "name": "vantail vitré étroit, donnant sur une volée",
+          "hit": [
+            0,
+            0.879
+          ],
+          "wrong_labels_on_region": [
+            "window"
+          ]
+        },
+        {
+          "view": "G15",
+          "role": "steps",
+          "name": "escalier extérieur aperçu dans le vitrage",
+          "hit": null,
+          "wrong_labels_on_region": [
+            "deck"
+          ]
+        }
+      ],
+      "negative_details": [
+        {
+          "view": "G09",
+          "role": "post",
+          "name": "reflet du montant dans la vitre",
+          "hit": true
+        },
+        {
+          "view": "G08",
+          "role": "wall",
+          "name": "avant de l’abri, pas une paroi pleine",
+          "hit": true
+        },
+        {
+          "view": "G12",
+          "role": "post",
+          "name": "tuyau de descente, pas un poteau",
+          "hit": true
+        }
+      ],
+      "proposals_outside_positive_assignment": 236
+    },
+    "detector_stable": {
+      "by_role": {
+        "beam": {
+          "right": 0,
+          "missed": 4,
+          "confused_regions": 0
+        },
+        "deck": {
+          "right": 0,
+          "missed": 4,
+          "confused_regions": 0
+        },
+        "door": {
+          "right": 2,
+          "missed": 0,
+          "confused_regions": 0
+        },
+        "post": {
+          "right": 4,
+          "missed": 2,
+          "confused_regions": 0
+        },
+        "roof": {
+          "right": 3,
+          "missed": 0,
+          "confused_regions": 0
+        },
+        "steps": {
+          "right": 2,
+          "missed": 1,
+          "confused_regions": 0
+        },
+        "wall": {
+          "right": 0,
+          "missed": 1,
+          "confused_regions": 1
+        },
+        "window": {
+          "right": 5,
+          "missed": 0,
+          "confused_regions": 0
+        }
+      },
+      "negative_hits": 1,
+      "positive_details": [
+        {
+          "view": "G01",
+          "role": "roof",
+          "name": "rive et couverture",
+          "hit": [
+            0,
+            0.866
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "beam",
+          "name": "poutre longitudinale de galerie",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "steps",
+          "name": "nez visibles au jardin",
+          "hit": [
+            3,
+            0.441
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "deck",
+          "name": "platelage aperçu sous garde-corps",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "post",
+          "name": "poteau central",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "window",
+          "name": "baie vitrée médiane, ouvrant incertain",
+          "hit": [
+            1,
+            0.764
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "door",
+          "name": "vantail ouvert (pas la partie vitrée fixe)",
+          "hit": [
+            1,
+            0.797
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "window",
+          "name": "petite baie gauche",
+          "hit": [
+            4,
+            0.918
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "window",
+          "name": "petite baie médiane",
+          "hit": [
+            3,
+            0.859
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "window",
+          "name": "petite baie droite",
+          "hit": [
+            5,
+            0.873
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "roof",
+          "name": "couverture au-dessus du bardage",
+          "hit": [
+            0,
+            0.782
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "wall",
+          "name": "mur en retour à droite de l’abri",
+          "hit": null,
+          "wrong_labels_on_region": [
+            "door"
+          ]
+        },
+        {
+          "view": "G08",
+          "role": "roof",
+          "name": "couverture principale",
+          "hit": [
+            0,
+            0.898
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "post",
+          "name": "montant médian de l’abri",
+          "hit": [
+            8,
+            0.787
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "post",
+          "name": "montant droit de l’abri",
+          "hit": [
+            6,
+            0.594
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "beam",
+          "name": "poutre avant au-dessus de l’abri",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G09",
+          "role": "post",
+          "name": "poteau de premier plan",
+          "hit": [
+            0,
+            0.861
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G09",
+          "role": "beam",
+          "name": "rive porteuse oblique en projection",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G09",
+          "role": "deck",
+          "name": "planches terrasse proche",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G10",
+          "role": "window",
+          "name": "œil-de-bœuf en partie occulté",
+          "hit": [
+            0,
+            0.926
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G12",
+          "role": "deck",
+          "name": "bord du platelage proche",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G12",
+          "role": "post",
+          "name": "montant de la galerie au milieu",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G13",
+          "role": "post",
+          "name": "montant proche",
+          "hit": [
+            0,
+            0.882
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G13",
+          "role": "beam",
+          "name": "poutre de rive au-dessus du poteau",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G13",
+          "role": "deck",
+          "name": "platelage de circulation",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G15",
+          "role": "steps",
+          "name": "escalier intérieur de droite",
+          "hit": [
+            4,
+            0.939
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G15",
+          "role": "door",
+          "name": "vantail vitré étroit, donnant sur une volée",
+          "hit": [
+            0,
+            0.879
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G15",
+          "role": "steps",
+          "name": "escalier extérieur aperçu dans le vitrage",
+          "hit": null,
+          "wrong_labels_on_region": []
+        }
+      ],
+      "negative_details": [
+        {
+          "view": "G09",
+          "role": "post",
+          "name": "reflet du montant dans la vitre",
+          "hit": true
+        },
+        {
+          "view": "G08",
+          "role": "wall",
+          "name": "avant de l’abri, pas une paroi pleine",
+          "hit": false
+        },
+        {
+          "view": "G12",
+          "role": "post",
+          "name": "tuyau de descente, pas un poteau",
+          "hit": false
+        }
+      ],
+      "proposals_outside_positive_assignment": 59
+    },
+    "fusion": {
+      "by_role": {
+        "beam": {
+          "right": 0,
+          "missed": 4,
+          "confused_regions": 0
+        },
+        "deck": {
+          "right": 1,
+          "missed": 3,
+          "confused_regions": 0
+        },
+        "door": {
+          "right": 2,
+          "missed": 0,
+          "confused_regions": 0
+        },
+        "post": {
+          "right": 4,
+          "missed": 2,
+          "confused_regions": 0
+        },
+        "roof": {
+          "right": 3,
+          "missed": 0,
+          "confused_regions": 0
+        },
+        "steps": {
+          "right": 2,
+          "missed": 1,
+          "confused_regions": 0
+        },
+        "wall": {
+          "right": 0,
+          "missed": 1,
+          "confused_regions": 1
+        },
+        "window": {
+          "right": 5,
+          "missed": 0,
+          "confused_regions": 0
+        }
+      },
+      "negative_hits": 1,
+      "positive_details": [
+        {
+          "view": "G01",
+          "role": "roof",
+          "name": "rive et couverture",
+          "hit": [
+            0,
+            0.866
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "beam",
+          "name": "poutre longitudinale de galerie",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "steps",
+          "name": "nez visibles au jardin",
+          "hit": [
+            3,
+            0.441
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "deck",
+          "name": "platelage aperçu sous garde-corps",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "post",
+          "name": "poteau central",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G01",
+          "role": "window",
+          "name": "baie vitrée médiane, ouvrant incertain",
+          "hit": [
+            1,
+            0.764
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "door",
+          "name": "vantail ouvert (pas la partie vitrée fixe)",
+          "hit": [
+            1,
+            0.797
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "window",
+          "name": "petite baie gauche",
+          "hit": [
+            4,
+            0.918
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "window",
+          "name": "petite baie médiane",
+          "hit": [
+            3,
+            0.859
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "window",
+          "name": "petite baie droite",
+          "hit": [
+            5,
+            0.873
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G06",
+          "role": "roof",
+          "name": "couverture au-dessus du bardage",
+          "hit": [
+            0,
+            0.782
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "wall",
+          "name": "mur en retour à droite de l’abri",
+          "hit": null,
+          "wrong_labels_on_region": [
+            "door"
+          ]
+        },
+        {
+          "view": "G08",
+          "role": "roof",
+          "name": "couverture principale",
+          "hit": [
+            0,
+            0.898
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "post",
+          "name": "montant médian de l’abri",
+          "hit": [
+            8,
+            0.787
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "post",
+          "name": "montant droit de l’abri",
+          "hit": [
+            6,
+            0.594
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G08",
+          "role": "beam",
+          "name": "poutre avant au-dessus de l’abri",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G09",
+          "role": "post",
+          "name": "poteau de premier plan",
+          "hit": [
+            0,
+            0.861
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G09",
+          "role": "beam",
+          "name": "rive porteuse oblique en projection",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G09",
+          "role": "deck",
+          "name": "planches terrasse proche",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G10",
+          "role": "window",
+          "name": "œil-de-bœuf en partie occulté",
+          "hit": [
+            0,
+            0.926
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G12",
+          "role": "deck",
+          "name": "bord du platelage proche",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G12",
+          "role": "post",
+          "name": "montant de la galerie au milieu",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G13",
+          "role": "post",
+          "name": "montant proche",
+          "hit": [
+            0,
+            0.882
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G13",
+          "role": "beam",
+          "name": "poutre de rive au-dessus du poteau",
+          "hit": null,
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G13",
+          "role": "deck",
+          "name": "platelage de circulation",
+          "hit": [
+            4,
+            0.939
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G15",
+          "role": "steps",
+          "name": "escalier intérieur de droite",
+          "hit": [
+            4,
+            0.939
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G15",
+          "role": "door",
+          "name": "vantail vitré étroit, donnant sur une volée",
+          "hit": [
+            0,
+            0.879
+          ],
+          "wrong_labels_on_region": []
+        },
+        {
+          "view": "G15",
+          "role": "steps",
+          "name": "escalier extérieur aperçu dans le vitrage",
+          "hit": null,
+          "wrong_labels_on_region": []
+        }
+      ],
+      "negative_details": [
+        {
+          "view": "G09",
+          "role": "post",
+          "name": "reflet du montant dans la vitre",
+          "hit": true
+        },
+        {
+          "view": "G08",
+          "role": "wall",
+          "name": "avant de l’abri, pas une paroi pleine",
+          "hit": false
+        },
+        {
+          "view": "G12",
+          "role": "post",
+          "name": "tuyau de descente, pas un poteau",
+          "hit": false
+        }
+      ],
+      "proposals_outside_positive_assignment": 72
+    }
+  },
+  "held_out_photo_pairs": [
+    {
+      "views": [
+        "G01",
+        "G02"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G03"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G04"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G05"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G06"
+      ],
+      "mutual": 5,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G08"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G09"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G10"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G11"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G12"
+      ],
+      "mutual": 6,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G13"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G01",
+        "G15"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G03"
+      ],
+      "mutual": 5,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G04"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G05"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G06"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G08"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G09"
+      ],
+      "mutual": 6,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G10"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G11"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G12"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G13"
+      ],
+      "mutual": 6,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G02",
+        "G15"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G03",
+        "G04"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G03",
+        "G05"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G03",
+        "G06"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G03",
+        "G08"
+      ],
+      "mutual": 13,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G03",
+        "G09"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G03",
+        "G10"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G03",
+        "G11"
+      ],
+      "mutual": 4,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G03",
+        "G12"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G03",
+        "G13"
+      ],
+      "mutual": 6,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G03",
+        "G15"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G04",
+        "G05"
+      ],
+      "mutual": 5,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G04",
+        "G06"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G04",
+        "G08"
+      ],
+      "mutual": 6,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G04",
+        "G09"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G04",
+        "G10"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G04",
+        "G11"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G04",
+        "G12"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G04",
+        "G13"
+      ],
+      "mutual": 4,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G04",
+        "G15"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G05",
+        "G06"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G05",
+        "G08"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G05",
+        "G09"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G05",
+        "G10"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G05",
+        "G11"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G05",
+        "G12"
+      ],
+      "mutual": 4,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G05",
+        "G13"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G05",
+        "G15"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G06",
+        "G08"
+      ],
+      "mutual": 4,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G06",
+        "G09"
+      ],
+      "mutual": 4,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G06",
+        "G10"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G06",
+        "G11"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G06",
+        "G12"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G06",
+        "G13"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G06",
+        "G15"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G08",
+        "G09"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G08",
+        "G10"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G08",
+        "G11"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G08",
+        "G12"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G08",
+        "G13"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G08",
+        "G15"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G09",
+        "G10"
+      ],
+      "mutual": 1,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G09",
+        "G11"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G09",
+        "G12"
+      ],
+      "mutual": 4,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G09",
+        "G13"
+      ],
+      "mutual": 9,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G09",
+        "G15"
+      ],
+      "mutual": 7,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G10",
+        "G11"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G10",
+        "G12"
+      ],
+      "mutual": 0,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G10",
+        "G13"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G10",
+        "G15"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G11",
+        "G12"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G11",
+        "G13"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G11",
+        "G15"
+      ],
+      "mutual": 6,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G12",
+        "G13"
+      ],
+      "mutual": 2,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G12",
+        "G15"
+      ],
+      "mutual": 3,
+      "state": "insufficient_textural_overlap"
+    },
+    {
+      "views": [
+        "G13",
+        "G15"
+      ],
+      "mutual": 7,
+      "state": "insufficient_textural_overlap"
+    }
+  ],
+  "ordinal_check_by_view": {
+    "G06": [
+      {
+        "name": "route au premier plan devant le bardage",
+        "near_minus_far": [
+          0.4706,
+          0.4011
+        ],
+        "state": "same_order"
+      }
+    ],
+    "G08": [
+      {
+        "name": "milieu du poteau devant le fond de l’abri",
+        "near_minus_far": [
+          0.0778,
+          0.0566
+        ],
+        "state": "same_order"
+      },
+      {
+        "name": "dalle au premier plan devant le fond de l’abri",
+        "near_minus_far": [
+          0.019,
+          0.012
+        ],
+        "state": "unresolved"
+      }
+    ],
+    "G09": [
+      {
+        "name": "poteau proche devant le mur voisin",
+        "near_minus_far": [
+          0.5518,
+          0.5303
+        ],
+        "state": "same_order"
+      },
+      {
+        "name": "platelage proche devant la galerie",
+        "near_minus_far": [
+          0.2719,
+          0.201
+        ],
+        "state": "same_order"
+      }
+    ],
+    "G12": [
+      {
+        "name": "poteau proche devant la baie éloignée",
+        "near_minus_far": [
+          0.2729,
+          0.2766
+        ],
+        "state": "same_order"
+      }
+    ],
+    "G13": [
+      {
+        "name": "lames proches devant les lames éloignées",
+        "near_minus_far": [
+          0.3632,
+          0.2826
+        ],
+        "state": "same_order"
+      }
+    ],
+    "G15": [
+      {
+        "name": "parquet proche devant la pièce haute",
+        "near_minus_far": [
+          0.6005,
+          0.5028
+        ],
+        "state": "same_order"
+      }
+    ]
+  },
+  "reviewed_relations": [
+    {
+      "view": "G08",
+      "relation": "post_recess",
+      "name": "fond de l’abri en retrait",
+      "hit": false
+    },
+    {
+      "view": "G09",
+      "relation": "post_head",
+      "name": "tête du montant proche et poutre de rive",
+      "hit": false
+    },
+    {
+      "view": "G13",
+      "relation": "post_head",
+      "name": "tête du montant proche sous la galerie",
+      "hit": false
+    },
+    {
+      "view": "G13",
+      "relation": "threshold",
+      "name": "seuil et lames proches",
+      "hit": false
+    }
+  ],
+  "relation_proposals_by_view": {
+    "G09": [
+      {
+        "box": [
+          114.9,
+          339.27,
+          409.4,
+          468.03
+        ],
+        "nearer_posts_than_center": [
+          [
+            0.5141,
+            0.7406
+          ],
+          [
+            0.4915,
+            0.6784
+          ]
+        ],
+        "state": "possible_recess_occupancy_unknown",
+        "relation": "post_recess",
+        "proposals": [
+          0,
+          2
+        ]
+      }
+    ]
+  },
+  "stair_edge_sequences": {
+    "G01": [
+      {
+        "proposal": 3,
+        "edges_yx0x1": [
+          [
+            324.91,
+            331.87,
+            420.63
+          ],
+          [
+            331.99,
+            331.84,
+            421.88
+          ],
+          [
+            340.22,
+            346.86,
+            393.14
+          ]
+        ],
+        "state": "repeated_projected_edges_not_confirmed_stair"
+      }
+    ],
+    "G15": [
+      {
+        "proposal": 4,
+        "edges_yx0x1": [
+          [
+            293.51,
+            349.31,
+            416.9
+          ],
+          [
+            326.3,
+            351.87,
+            395.63
+          ],
+          [
+            358.13,
+            334.33,
+            378.14
+          ]
+        ],
+        "state": "repeated_projected_edges_not_confirmed_stair"
+      }
+    ]
+  },
+  "mapanything_g01_g12": {
+    "views": 2,
+    "raster_wh": [
+      392,
+      392
+    ],
+    "weight_sha256": "c5606f982ca7e70ca94deb152107cc105b1db5f45316d25a2f84e2ee212be2f5",
+    "dtype": "torch.float16",
+    "parameters": 563335382,
+    "verified_tied_aliases": 76,
+    "inference_seconds": 65.896,
+    "threads": 2,
+    "hash_verify_seconds": 2.343,
+    "load_seconds": 7.883,
+    "max_rss_mib": 4706.72,
+    "positive_depth_fraction": 1.0,
+    "image_only": true,
+    "kernel_network_filter_checked": true
+  },
+  "mapanything_independent_rgb_audit": {
+    "rgb_two_view": {
+      "first": 1,
+      "second": 2,
+      "status": "insufficient_reference",
+      "mutual_matches": 6
+    },
+    "scope": "Image-only model; independent RGB feature audit, not architectural verification."
+  }
+}

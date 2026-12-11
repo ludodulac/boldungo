@@ -1,0 +1,54 @@
+{
+ "protocol": "Vérification visuelle de zones sélectionnées avant lecture des boîtes des modèles. Les détections ailleurs ne sont pas notées. Coordonnées des originaux 528 px : les boîtes de profondeur apparente n'impliquent pas une surface plane.",
+ "targets": [
+  ["G01", "roof", "rive et couverture", [0, 175, 526, 222]],
+  ["G01", "beam", "poutre longitudinale de galerie", [0, 196, 464, 224]],
+  ["G01", "steps", "nez visibles au jardin", [257, 322, 421, 363]],
+  ["G01", "deck", "platelage aperçu sous garde-corps", [63, 293, 446, 327]],
+  ["G01", "post", "poteau central", [189, 201, 201, 321]],
+  ["G01", "window", "baie vitrée médiane, ouvrant incertain", [222, 226, 294, 299]],
+  ["G06", "door", "vantail ouvert (pas la partie vitrée fixe)", [325, 244, 360, 346]],
+  ["G06", "window", "petite baie gauche", [90, 264, 122, 299]],
+  ["G06", "window", "petite baie médiane", [170, 263, 202, 299]],
+  ["G06", "window", "petite baie droite", [441, 264, 473, 299]],
+  ["G06", "roof", "couverture au-dessus du bardage", [49, 199, 464, 234]],
+  ["G08", "wall", "mur en retour à droite de l’abri", [275, 149, 383, 230]],
+  ["G08", "roof", "couverture principale", [0, 116, 411, 163]],
+  ["G08", "post", "montant médian de l’abri", [190, 148, 200, 238]],
+  ["G08", "post", "montant droit de l’abri", [264, 144, 275, 232]],
+  ["G08", "beam", "poutre avant au-dessus de l’abri", [136, 144, 273, 163]],
+  ["G09", "post", "poteau de premier plan", [79, 106, 119, 606]],
+  ["G09", "beam", "rive porteuse oblique en projection", [42, 0, 145, 258]],
+  ["G09", "deck", "planches terrasse proche", [161, 494, 376, 659]],
+  ["G10", "window", "œil-de-bœuf en partie occulté", [224, 338, 384, 500]],
+  ["G12", "deck", "bord du platelage proche", [128, 355, 527, 448]],
+  ["G12", "post", "montant de la galerie au milieu", [238, 165, 258, 423]],
+  ["G13", "post", "montant proche", [133, 161, 166, 580]],
+  ["G13", "beam", "poutre de rive au-dessus du poteau", [65, 0, 264, 345]],
+  ["G13", "deck", "platelage de circulation", [157, 441, 362, 659]],
+  ["G15", "steps", "escalier intérieur de droite", [310, 286, 486, 387]],
+  ["G15", "door", "vantail vitré étroit, donnant sur une volée", [237, 165, 311, 366]],
+  ["G15", "steps", "escalier extérieur aperçu dans le vitrage", [242, 288, 301, 341]]
+ ],
+ "negative": [
+  ["G09", "post", "reflet du montant dans la vitre", [416, 223, 445, 575]],
+  ["G08", "wall", "avant de l’abri, pas une paroi pleine", [143, 161, 262, 231]],
+  ["G12", "post", "tuyau de descente, pas un poteau", [321, 89, 365, 493]]
+ ],
+ "ordinal_depth": [
+  ["G08", "milieu du poteau devant le fond de l’abri", [194, 184], [234, 183]],
+  ["G08", "dalle au premier plan devant le fond de l’abri", [204, 230], [235, 204]],
+  ["G09", "poteau proche devant le mur voisin", [96, 353], [176, 390]],
+  ["G09", "platelage proche devant la galerie", [209, 610], [311, 413]],
+  ["G12", "poteau proche devant la baie éloignée", [375, 322], [281, 298]],
+  ["G13", "lames proches devant les lames éloignées", [263, 606], [256, 465]],
+  ["G06", "route au premier plan devant le bardage", [238, 404], [235, 283]],
+  ["G15", "parquet proche devant la pièce haute", [361, 400], [378, 292]]
+ ],
+ "relations": [
+  ["G08", "post_recess", "fond de l’abri en retrait", [202, 163, 268, 221]],
+  ["G09", "post_head", "tête du montant proche et poutre de rive", [96, 112]],
+  ["G13", "post_head", "tête du montant proche sous la galerie", [146, 171]],
+  ["G13", "threshold", "seuil et lames proches", [333, 587]]
+ ]
+}
