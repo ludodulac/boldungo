@@ -78,3 +78,22 @@ def test_real_clip_degrees_and_contact_negative_control(official_library):
         assert proof['outer_wings_axis_gap_ldu'] > 0
         assert all(len(triangles(official_library,p)) for p in b)
     with pytest.raises(ValueError):snap(official_library,180)
+
+
+def test_recover_studs_without_moving_sculpture(official_library,tmp_path):
+    import json
+    from dataclasses import asdict,replace
+    from platungo import Placement
+    from surface_finish import finish,read_ldr
+    p=Placement('3069b',15,0,0,1,0,'surface')
+    previous=tmp_path/'base.json'
+    previous.write_text(json.dumps({'parts':[asdict(p)]}))
+    old=tmp_path/'old.ldr'
+    new=tmp_path/'new.ldr'
+    export(old,[Piece('3023b',15,p.center())])
+    before=read_ldr(old)
+    finish(official_library,previous,old,new)
+    after=read_ldr(new)
+    assert before==after[:1]
+    assert after[1].part=='3069b'
+    assert json.loads((tmp_path/'finition.json').read_text())['closed_studs']==2

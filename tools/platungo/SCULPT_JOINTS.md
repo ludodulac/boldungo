@@ -63,3 +63,24 @@ courbe mince, `assemble:false` pour n'exporter que les alternatives.
 Les sources du cas privé restent hors Git. Les maquettes sont de vrais LDraw
 avec rotations rigides ; la lecture ne transforme jamais l'image originale
 en texture appliquée au modèle.
+
+### Relecture visuelle et finition
+
+Un contre-exemple produit des ovales simples, mais la disparition du regard
+les rend moins fidèles : la pupille devient un composant obligatoire du
+candidat complet. À l'inverse, faire dépasser toutes les attaches rend
+les supports trop visibles. La finition remet des tuiles sur les tenons
+du support laissés libres par le montage, en vérifiant leurs sièges et les
+enveloppes des pièces voisines. Les sections déjà choisies ne bougent pas.
+
+```sh
+python tools/platungo/surface_finish.py <dossier-LDraw> <ossature.json> <sortie>/visage-articule.ldr <sortie>/visage-fini.ldr
+```
+
+Le banc indépendant d'un panneau avec clip passe nos vérifications
+statiques à 0°, 30° et 60° ; il refuse un axe décalé de 2 LDU. Il ne valide
+pas un geste d'encliquetage. La fermeture finale du chapeau, le tracé du
+sourire, la continuité de la cicatrice et les gros contours restent à
+affiner. Le relief dépasse désormais celui d'un simple empilement ;
+cela ne suffit pas à éliminer toutes les marches de l'ossature héritée.
+Aucun travail ne s'est étendu aux bras, aux habits ou au décor.
